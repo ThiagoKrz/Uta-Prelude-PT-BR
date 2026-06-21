@@ -1,0 +1,420 @@
+{
+ "file": "ScriptTextData_00_05_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あれは‥‥",
+   "en": "Is that...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "おいでおいで～",
+   "en": "C'mere!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『クルッ』",
+   "en": "\"Mrrr...\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ガチャタラは差し出された手から肩にまで上ると、カミュに頬擦りをする。",
+   "en": "Gachatara runs up Camyu's arm\\nto her shoulder and rubs\\nagainst her cheek.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あは、可愛い└─┐！",
+   "en": "Ahaha... You're so cuuute!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ほらほら、ユズっちも。",
+   "en": "C'mon. You too, Yuzucchi.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "スリスリスリ‥‥",
+   "en": "*Rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ね、可愛いよね。",
+   "en": "Cute, huh?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ガチャタラは、すっかり皆の\\n人気者だな‥‥ん？",
+   "en": "Looks like Gachatara's already\\npopular with... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あ～‥‥これまた不機嫌そうな顔で",
+   "en": "Hmm... He doesn't look too happy.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "少し前まではムックルが、ああして\\nチヤホヤされていたから無理ないと言えば無理ないが",
+   "en": "Guess that's to be expected. They were\\nfawning over Mukkuru not too long ago.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "前足でアルルゥの背をユサユサと揺する。『構って』の合図だ。",
+   "en": "Mukkuru nudges Aruruu repeatedly\\nwith his front paw, as if saying,\\n\"Pay attention to me!\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "後で。",
+   "en": "Later.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『ヴォゥオ～』",
+   "en": "\"Aroo roo...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それでも諦めずに頬を寄せたりゴロゴロ寝転がったりと、懸命にアルルゥの気を引こうとしている。",
+   "en": "However, Mukkuru doesn't stop. He rubs\\nagainst her cheek, and rolls around on\\nthe floor, trying to get her attention.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ん～、後で。",
+   "en": "Ngh. Later.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『ヴォゥ～‥‥』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『クルルルッ』\\n",
+   "en": "\"Kulululu!\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "（スリスリスリスリ‥‥）",
+   "en": "*Rub, rub, rub, rub*...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そんなムックルのことを知ってか知らずか、ガチャタラが甘えるようにアルルゥに頬をすり寄せる。",
+   "en": "Whether it's aware of what Mukkuru is doing or not, Gachatara starts rubbing against Aruruu's cheek.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『ヴルルルルルル‥‥』",
+   "en": "\"Mrowww...\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "めッ！",
+   "en": "Bad Mukkuru!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『ヒュォ‥‥ヴォ～…』",
+   "en": "\"*Whine*... Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ペロペロペロ…",
+   "en": "*Lick* *lick* *lick*...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "今度はアルルゥの頬を舐める。",
+   "en": "Gachatara then starts licking\\nAruruu's cheek.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ん～、くすぐったい。",
+   "en": "Ngh... That tickles.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『ガ┻╋╋┳ッЦ』",
+   "en": "\"GRAAAHHH!\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "うわぁЧ",
+   "en": "Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ムックル！",
+   "en": "Mukkuru!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『ヒャウン！』",
+   "en": "*Whine*...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そんなムックル‥‥キライ",
+   "en": "Mukkuru, I don't like it when you\\ndo that.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『キョフ～ン！』",
+   "en": "\"Arwoo...\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "アルルゥが顔を背けると、情けない声をあげて謝るようにアルルゥの背に額を擦り付けるムックル。",
+   "en": "Aruruu turns away. Mukkuru dons\\na sad expression and nuzzles up\\nagainst Aruruu's back.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『キュフ～、キュフ└─┐』",
+   "en": "\"Mrawr, mrawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『ヒャゥオゥ└─┐』",
+   "en": "\"Aroorooroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "もうしない？",
+   "en": "You're not gonna do it anymore?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『キュフ～』",
+   "en": "\"Mrrr mrawr.\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "スピスピと鼻を鳴らし、懸命に額を\\n擦り付ける。",
+   "en": "Mukkuru whines through his nose and\\nkeeps rubbing against Aruruu's cheek.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ん。いいこいいこ。",
+   "en": "Yes, that's a good boy.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ぽんぽん、なでなでなで。",
+   "en": "*Pat* *pat* *rub* *rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『ヒャフ‥‥ヴォゥォゥォゥ～ン！』",
+   "en": "\"Aroo! Aroorooroo!\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あふふ、くすぐったい。",
+   "en": "Ahaha! That tickles!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "どしたの？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ア、アルちゃんって…[何*なん]かスゴイ。",
+   "en": "W-Wow, Aru... That was kinda amazing.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "んぅ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "だって、こんなに大きなコのお母さんみたいなんだもん。",
+   "en": "You're like this fella's mama.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ん～、アルルゥはお母さんだよ。",
+   "en": "Mmm. I'm his mama...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "でも、もっとすごいの、いる。",
+   "en": "But he has an even stricter mama.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "すごいの？",
+   "en": "An even stricter one?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ん。ヴァヴァア。",
+   "en": "Yeah. Vavaa.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ヴァ‥‥ヴァ？",
+   "en": "Va...vaa?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『コラ└─┐ッ、ムックルЦ』",
+   "en": "\"Hey! Mukkuru!\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ビク┻╋┳ンЦ",
+   "en": "*Startle!*",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あ、れ、ほ、ど、言ったのに～、\\nまた洗濯物を泥だらけにして└─┐Ц",
+   "en": "HOW. MANY. TIMES. HAVE.\\nI. TOLD. YOU!!! Stop getting mud\\nall over the laundry!!!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『ヒャゥ┻╋╋┳ンЦ』",
+   "en": "*Whimper*...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ダダダダ┻╋┳ッЦ",
+   "en": "Mukkuru runs away.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "待ちなさーいЦ\\n今日という今日は許しませんから┻╋┳Ц",
+   "en": "Stoppp!!! You're not getting away\\nwith it this time!!!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "クスクス‥‥",
+   "en": "*Giggle*...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "もっとすごいの。",
+   "en": "An even stricter one.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "あ‥‥あははは‥‥",
+   "en": "Ah... Ahahaha.",
+   "pt": ""
+  }
+ ]
+}

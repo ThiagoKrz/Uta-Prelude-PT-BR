@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_99_01_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "報告します",
+   "en": "Reporting.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "[國境*くにざかい]の[防人*さきもり]より、彷徨い歩く仮面の者達を発見との報せが入りました。",
+   "en": "Our border sentries have reported \\nsightings of the masked people \\nwandering around!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "御命令を！",
+   "en": "Your orders, please!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "[出陣*で]るぞЦ",
+   "en": "Let's go!!",
+   "pt": ""
+  }
+ ]
+}

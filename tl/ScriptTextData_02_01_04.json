@@ -1,0 +1,138 @@
+{
+ "file": "ScriptTextData_02_01_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふ～ン。んじゃ、\\nこっちの方にも水路を延ばすってんだな？",
+   "en": "Hmm... Well, you said we gotta extend \\nthe canal to over there, too, right?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ええ。そうすればこちら側だけでなく、\\n向うの土地も畑に出来ますからね。",
+   "en": "Yeah. If we do that, then we can grow\\ncrops on the soil over there, too.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "は～、なるほどなぁ。",
+   "en": "Ah, gotcha.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "だいぶこの辺りも畑らしくなってきた。\\nこの調子でいけば‥‥",
+   "en": "This area is really starting to look\\nlike a farm. If we keep this up...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "どうした、アンちゃん。",
+   "en": "What's wrong, brother?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ん？　いや、ちょっと…",
+   "en": "Huh? Oh, it's just...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "何となく、誰かに見られているような気が\\nしたんだが‥‥気のせいか",
+   "en": "For some reason, I feel like somebody's watching us... Could it just be my imagination?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "それでは頼みます。",
+   "en": "Keep up the good work.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "おぅ、任せときな。",
+   "en": "Yeah, you can count on us!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『みんなぁ、\\nそいつが終わったら次はこっちだぁ』",
+   "en": "\"Everyone! When you're done with that, \\nthis one's next!\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『お└─┐ぅ』",
+   "en": "\"Got it!\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "さて、次は━━",
+   "en": "Alright, now...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "気のせいか、\\nさっきから妙に視線を感じるな。\\nいったい…",
+   "en": "Am I just imagining things? I've been feeling like I'm being watched for a while now. What could...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "アルルゥ？",
+   "en": "Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "う～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥何だ？",
+   "en": "...What?",
+   "pt": ""
+  }
+ ]
+}

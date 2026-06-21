@@ -1,0 +1,294 @@
+{
+ "file": "ScriptTextData_50_22_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "よしよし、よく帰ってきてくれたな。",
+   "en": "There, there. Good job making it back.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "足に巻き付けられた糸を調べる。",
+   "en": "I examine the thread attached to \\nthe pigeon's leg.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "その色は紫と黄色、そして…",
+   "en": "It's purple and yellow and...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "赤‥‥",
+   "en": "Red...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "やはり来たか。",
+   "en": "They're here after all.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "誰かいるか！",
+   "en": "Is anyone there?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ハッ、ここに。",
+   "en": "Yes, sire. I am here.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "全軍に召集をかけよ。[戦*いくさ]になるとな。",
+   "en": "Call the army. We must go to battle.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "どうした、時は一刻を争う。",
+   "en": "What's wrong? There's no time to spare.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "お願いが御座います！",
+   "en": "I have a request!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "この[戦*いくさ]、先鋒は[某*それがし]に！　[某*それがし]に御命じを！",
+   "en": "Allow me to spearhead this battle! \\nPlease give me the order!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "オリカカン殿の無念、[如何*いか]程だったか‥‥",
+   "en": "How deep Emperor Orikakan's remorse must have been in his last moments...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "是非！　是非[某*それがし]にЦ",
+   "en": "Please... \\nPlease allow me to do this!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "トウカ…",
+   "en": "Touka...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "いいだろう。先鋒はトウカ、お前とする。",
+   "en": "Fine. You may spearhead the battle.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ハッЦ",
+   "en": "Yes, sire!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "これが敵の進行予想だ。",
+   "en": "This is the path we expect the enemy \\nto advance on.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ここを越えると、その先は樹海への道が続く。",
+   "en": "Beyond here is a path that leads to the forest.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "したがって奴等は樹海を越える前に、必ずこの地で陣営を構えるはずだ。",
+   "en": "They should establish camp here before \\nmoving through the forest.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "そこを叩く。",
+   "en": "We will attack there.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "僭越ながら宜しいでしょうか。",
+   "en": "With your permission... may I?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥ああ。",
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "有難う御座います。",
+   "en": "Thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "今のお話ですと、その為には樹海を突き切らねばなりません。",
+   "en": "According to this, we must pass through \\nthe forest in order to attack.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そうなれば…",
+   "en": "In that case...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥それだけで死傷者が多々出るだろうな。",
+   "en": "...Won't we sacrifice a lot of lives for \\nthat plan?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "だが、それでもここほど襲撃に有利な地は、他にない。",
+   "en": "*Sigh*... But there's no other area better suited for an attack.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "正面から戦い多量の死者を出すか。\\nそれとも少数の犠牲を覚悟で[赫々*かっかく]たる戦果を望むか…",
+   "en": "Attack from the front, and lose many in the end? Or accept some sacrifices and strive to minimize them?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "命を数で計ることは出来ない。だが‥‥",
+   "en": "People's lives can't be measured like \\nnumbers on a page, but...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "お前たちの意見を聞かせてほしい。",
+   "en": "I... I would like to hear your opinions.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "何を聞く必要がある。\\n兄者は只一言『行け』と命じれば、\\nそれでいい。",
+   "en": "What is there to say? Even if you only \\nsaid, \"Go\", we would obey without \\nquestion.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ま、そういうこってす。",
+   "en": "Yeah. He's right.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "この命果てるまで━━",
+   "en": "Until my life's wick has burned out...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "どこまでも、お供いたします",
+   "en": "We'll follow you wherever you go.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "確かに命を数で計ることは出来ません。",
+   "en": "Yes, of course people's lives cannot be \\nsimply counted as numbers on a page.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ですが、どちらを選ぶのかと問われるのなら、迷う事はありません。",
+   "en": "However, if we were to choose between \\nthe two, there is no question.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "カミュは飛べるから平気だよ。",
+   "en": "I can fly, so I'm OK.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "この程度の事、何も尋ねる程のものでも\\nありませんわ。",
+   "en": "There's simply no need to ask about \\nsuch a trivial matter.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "また置いて行くなんて言いませんよね。",
+   "en": "You won't leave us behind again, right?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "一緒。",
+   "en": "Together.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "でしたら、何も言うべき事はありません。",
+   "en": "In that case, nothing more needs to be \\nsaid.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "どうか、存分に采配をお振るい下さい。",
+   "en": "Please do as your heart desires.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "すまない‥‥",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "[出陣*で]るぞ。",
+   "en": "Let's go.",
+   "pt": ""
+  }
+ ]
+}

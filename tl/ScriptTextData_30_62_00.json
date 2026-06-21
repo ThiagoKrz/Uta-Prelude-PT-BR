@@ -1,0 +1,768 @@
+{
+ "file": "ScriptTextData_30_62_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『あの…』",
+   "en": "\"Um...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん、どうした？",
+   "en": "Huh? What is it?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "その…オンカミヤムカイより[國師*ヨモル]様が御目見得になりました。",
+   "en": "\"The yomoru from Onkamiyamukai has \\narrived.\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『[國師*ヨモル]』？　ああ、もう来たのか。",
+   "en": "The yomoru? Oh, they're here already?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ん～‥‥食べ物？",
+   "en": "Mmm... Food?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "たべ‥‥",
+   "en": "Foo--!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "食べ物ではありませんよ。この國にも社が建てられたので、それらを統括なされる方がいらっしゃったのです。",
+   "en": "It is not food. A shrine has been \\nerected in our new nation. Therefore, \\nthe one who oversees them has come.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "う～？",
+   "en": "Mmm?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "だが、そんなのは表向きで、実際には俺達を監視する『目付役』だ。",
+   "en": "That is only why they say they've come. \\nThey're here to oversee us, not the \\nshrines.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "調停者だか何だか知らないが、こんなに急いでくるとは、随分と仕事熱心なことだな。",
+   "en": "I don't know if they're mediators, \\nbut... they must be passionate about \\ntheir work to rush over here.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "う└┐？",
+   "en": "Mmm?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あの‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ああ、すまなかった。\\nでは、[國師*ヨモル]殿を通してくれ。\\nこちらも、これが片づいたらすぐに行く。",
+   "en": "Oh, sorry. Well then, send the yomoru\\nin. Once I'm done here, I'll head on\\nover.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いえ‥‥その…",
+   "en": "No... It's...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『おじさま～！』",
+   "en": "\"Uncle!\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ぅおЧ",
+   "en": "Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "エヘヘ、来ちゃった。",
+   "en": "Hehehe, I'm back!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "カ、カミュЧ　どうしてここに━━",
+   "en": "Camyu!? What are you doing here!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お久しぶりで御座います、ハクオロ皇。",
+   "en": "It has been a while, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ウルト━━",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "何故二人が‥‥",
+   "en": "Why are you two...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "[國師*ヨモル]ウルトリィ、お招きにより、ここにまかり越しました。",
+   "en": "I, the yomoru Ulthury, have come here \\nby invitation.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "補佐となります、カミュです。",
+   "en": "I'm Camyu!! Her advisor!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "[國師*ヨモル]？　まさか、[巫*カムナギ]である貴女等が…",
+   "en": "You're the yomoru? I didn't think a\\nkamunagi, such as yourself, would...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "姫様ぁ‥‥後生ですから、どうかお考え直し下さい。[巫*カムナギ]である貴女様が[國師*ヨモル]など、前代未聞にございます。",
+   "en": "Princess, for goodness' sake, I beg you \\nto reconsider! It's unheard of for one \\nsuch as yourself to be a yomoru!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "何事も最初は前代未聞なものです。",
+   "en": "Everything is unprecedented at first.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ですが、姫様にはもっと大切な御役目が。",
+   "en": "But Princess, you have a higher calling! \\nA more important role!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ムント、大切でない御役目など無いのですよ。",
+   "en": "Munto, an unimportant role does not exist.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "それにこの御役目は、世の均衡を保ち、\\nひいては民を厄から護るという大切な御役目。",
+   "en": "Moreover, this role maintains balance \\nin the world and protects the people \\nfrom misfortune.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "例え人に何と言われようと、[私*わたくし]はこの御役目を誇りに思います。",
+   "en": "It matters not what others say.\\nI think highly of this role.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "き‥‥聞いてたのか。",
+   "en": "Y-You heard us...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "はい、一部始終。",
+   "en": "Yes. I heard everything.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ぐ‥‥",
+   "en": "Rgh...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "それではムント、見送り御苦労様でした。ここまでで結構ですから、國へお戻り下さい。",
+   "en": "Thank you for escorting us, Munto. \\nWe shall be fine now, so please \\nreturn home.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そんな姫様‥‥姫様達を残して、どうして私一人だけ戻れましょうか。",
+   "en": "But Princess... why must I return \\nwithout the two of you?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "まあ…",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ですから姫様、もう一度お考え直しを━━",
+   "en": "Please, Princess, please reconsider--",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "では、ムントもここに残るのですか。",
+   "en": "Munto, would you like to stay here?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ふふっ、頼りにしてますよ。",
+   "en": "Hehe, I'm counting on you now.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "いえ‥‥あの‥‥姫様ぁ。",
+   "en": "No, um... Princess...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ア～ル～ちゃん。エヘヘヘ。",
+   "en": "Hiya, Aru! Hehehe...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ん～",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ユズっち、元気してる？",
+   "en": "How's Yuzucchi?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ん。",
+   "en": "Good.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ユズハも会いたがっていた。",
+   "en": "Yuzuha would like to see you, too, I \\nimagine.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あ━━ボボロ兄様。",
+   "en": "Oh, it's Boboring!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "オボロだ！",
+   "en": "My name is Oboro!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あ、そうだっけ。",
+   "en": "Oh, haha, that's right.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "そんなことより‥‥アルちゃん、\\nはやくユズっちのトコに行こ。",
+   "en": "Well, whatever. It's not important. Aru, \\nlet's go to Yuzucchi's place!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ん。",
+   "en": "...'K.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "そんなこと‥‥コラ、ちょっと待て、ちゃんと訂正していけ！",
+   "en": "N-Not important...!? S-Stop! Learn my \\nname first!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "エルルゥ様、お世話になります。",
+   "en": "Lady Eruruu, we shall be in your care.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "え…ぁ、ハイ！　こちらこそ、よろしくお願いします。",
+   "en": "O-OK! Please make yourselves at home...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "どうした？　複雑そうな顔して。",
+   "en": "What's wrong? You look concerned.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "し、しりません、もぅ…",
+   "en": "I-I'm not... Geez...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "急ぎ部屋を用意させました。自由に使って下さい。",
+   "en": "We prepared a room for you as quickly\\nas we could. Please make yourselves\\nat home.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "成る[可*べ]く再現させたつもりですが、足りないものがあったら何でも言ってください。用意します。",
+   "en": "We tried to make the room exactly like\\nit was. Please let me know if we missed\\nanything, and we'll try to remedy that.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "何から何まで、感謝いたします。",
+   "en": "Thank you for everything.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "他に何かありますか？",
+   "en": "Is there anything else I can do for you?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "それでしたら‥‥街へ連れて行ってもらえますか？",
+   "en": "Well... could you please take us to \\nthe town?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "街‥‥ですか？",
+   "en": "The... town?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ええ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "わかりました。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "らっしゃい、らっしゃいЦ",
+   "en": "Welcome, welcome!!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "はいよ、これとこれね！　まいど━━Ц",
+   "en": "Here you go! Here, and here! Thank you!!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "はいはい、とりたてだよ～Ц　今ならこいつも付けちゃるよ└┐",
+   "en": "Yes, yes, they're freshly picked! Here's \\na bonus for you!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "これはまた盛況な‥‥",
+   "en": "How prosperous...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "そうですか？　オンカミヤムカイや他の國と大差ないのでは。",
+   "en": "You really think so? It can't be much\\ndifferent from other countries, such\\nas Onkamiyamukai.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "いいえ、ここには他にはない活気があります。",
+   "en": "No, there's a liveliness here not found \\nelsewhere.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "おそらく抑圧から解放されたのでしょう。今は皆が『商』・『工』に安心して従事している様子。",
+   "en": "Perhaps it is because they were \\nliberated from their oppression. Now \\neveryone can tend to their livelihoods.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "これは、とても素晴らしいことです。",
+   "en": "This is absolutely wonderful.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "それに…",
+   "en": "Furthermore...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "それに？",
+   "en": "\"Furthermore\"?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "遊び回っている子供達のなんと無邪気な、幸せそうな事でしょう。",
+   "en": "The children running around seem so \\ninnocent and carefree.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "うお～、スゲエ！　羽だぁ。",
+   "en": "Whoooaaa, cool! Wings...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "わ～、ほんとだ└┐",
+   "en": "Wow!! You're right...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "これ、この御方を誰と思っておるのか。",
+   "en": "Stop right there! \\nWho do you suppose this person is?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ムント。",
+   "en": "Munto.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "で、ですが。",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "お姉ちゃんの羽、とってもキレイ。",
+   "en": "Your feathers are so pretty!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "はい、あげる。",
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "わぁっ、ありがとう！",
+   "en": "Wow, thanks!!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "いいなぁ、オレにもЦ",
+   "en": "No fair!! Me, too!!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ああ、姫様‥‥これ、そんなに欲しければ私のを取っていきなさい。",
+   "en": "Ah, Princess... Here, if you want one \\nthat badly, then take one of mine.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "え～、なんかばっちそう～",
+   "en": "Whaaaatt...? Yours look kinda dirty...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ばっ‥‥？！",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ぷっ。",
+   "en": "Hmf--!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "くすくすくす‥‥",
+   "en": "Heheheh...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "ひ、姫様Ч",
+   "en": "P-Princess!!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ごめんなさい。",
+   "en": "My apologies.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "そんなことはありませんよ。ムントは━━この人は[僧正*ヤンクル]の位を持っていて、[私*わたくし]より位の高い法師様なのですよ。",
+   "en": "That isn't true. Munto--this person--\\nholds the title of Yankuru. He is a \\nhigher priest than I.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ほんと？　すげー！",
+   "en": "Really? Wow...!!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "そ、そうだったのか",
+   "en": "I-Is that true?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "じゃ、じゃあ羽もらってもいいЧ",
+   "en": "Then... then, can I have a feather!?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "うむ、好きなだけ取っていきなさい。",
+   "en": "Yes, take as many as you would like.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "やったー！　みんなに自慢しよ━━っと！",
+   "en": "Yay! I'm gonna brag about this to \\neveryone!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "　ザワッ━━",
+   "en": "*Chatter* *chatter*...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "ん？　知らない間に周りに[人集*ひとだか]りが出来ている",
+   "en": "When did this whole crowd form around us?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "　ザワザワッ━━",
+   "en": "*Chatter* *chatter* *chatter*...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "な、なんか周りの空気が妖しい感じに‥‥",
+   "en": "S-Something feels kind of off about\\nthis...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "もし…",
+   "en": "If so...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "本当にいただけるのですか。",
+   "en": "Could I have one as well?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "拙僧のでよろしければ。",
+   "en": "If it suits you.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "はぁぁぁ、ありがたや、ありがたや。",
+   "en": "Amazing... Thank you. Heavens be \\npraised!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "　ブチッ、ブチッЦ",
+   "en": "*Pluck!*",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "んごあЦ",
+   "en": "Agh!!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "わたしにもくだされぃ。",
+   "en": "Please, may I have one?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "　ブチッ、ブチブチッ！",
+   "en": "*Pluck!* *Pluck!*",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "おふうЦ",
+   "en": "Argh!!",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "おっちゃん、オレにも羽くれ。",
+   "en": "Sir, give me one, too.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "こ、これ、やめなさい━━",
+   "en": "H-Hey, hold on--",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ふぎ！",
+   "en": "\\nEh--!!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "わしらにも‥‥",
+   "en": "Us, too...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "ワシが。",
+   "en": "Me, as well.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "おれにも━━",
+   "en": "Me, too--",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ワシがもらうんじゃ┻╋┳",
+   "en": "I want one~!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "ま、待っ‥‥‥‥‥‥",
+   "en": "W-Wait...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "　ブチブチブチブチブチブチブチブチブチッ！",
+   "en": "*Pluck!* *Pluck!* *Pluck!* *Pluck!*",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ぎゃ└─┐ЦЪ",
+   "en": "Ahh!!!!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "だ、大丈夫ですか、ムント。",
+   "en": "A-Are you alright, Munto?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "と、鳥皮に‥‥",
+   "en": "They plucked him clean...",
+   "pt": ""
+  }
+ ]
+}

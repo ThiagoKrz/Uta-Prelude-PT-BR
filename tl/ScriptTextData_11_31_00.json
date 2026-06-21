@@ -1,0 +1,1386 @@
+{
+ "file": "ScriptTextData_11_31_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "待っててね、おばあちゃん。\\nすぐにお薬が出来るから。",
+   "en": "G-Grandma, please...\\nThe medicine will be ready soon...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "だから、だからしっかりして…",
+   "en": "So... please, hang on...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いや‥‥もぉええ‥‥",
+   "en": "It's... alright...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "自分の[躰*からだ]じゃ‥‥もう助からんくらい…\\nワシが一番よくわかっとる‥‥",
+   "en": "I'm beyond help... I know my own body, girl...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "そんな、弱気なこと言わないで。",
+   "en": "Don't say such things!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "おばあちゃん‥‥\\nアルルゥの‥‥アルルゥのせいで‥‥",
+   "en": "Grandma... It's Aruruu's...\\nIt's Aruruu's fault...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "アルルゥのせいでは‥‥ないて‥‥",
+   "en": "It's not... Aruruu's fault...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ちょうどワシも‥‥\\n石をぶつけてやろうと思ってたところじゃて‥‥",
+   "en": "I was about ready... to throw a rock myself.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "可愛い孫達があんなことされて‥‥\\n黙っているほどお人好しじゃないからの‥‥\\nホ…ホホホ‥‥",
+   "en": "For this... to happen to my cute \\ngranddaughters... I'm not kind-hearted \\nenough to stay quiet... Ha... haha...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "おばあちゃん‥‥",
+   "en": "Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "さあ二人とも…\\nもっとよく顔を見せておくれ‥‥",
+   "en": "Come on, you two... Let me see... your \\nfaces better...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "おばあちゃん‥‥",
+   "en": "Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "可愛いのぉ‥‥",
+   "en": "Adorable...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "二人とも‥‥ワシの自慢の孫じゃ‥‥‥",
+   "en": "You two... make me so proud...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "弱気になっちゃダメ！　\\nこんな怪我‥‥すぐに治るから‥‥",
+   "en": "Y-You can't lose hope! This wound... \\nI'll dress it soon, so...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ほほっ…\\nエルルゥは‥‥\\n益々姉様そっくりになってゆくの‥‥",
+   "en": "Haha... Eruruu... you remind me of my \\nolder sister... more and more...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "美しくて‥‥\\nとても優しかった姉様に‥‥‥",
+   "en": "Beautiful... and kind... \\njust like her...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "まだ‥‥言ってなかったねぇ‥‥",
+   "en": "I... haven't told you yet...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『エルルゥ』という名は‥‥\\n大好きだった姉様の名前‥‥",
+   "en": "The name Eruruu... was the name of my\\nolder sister... who I loved...\\nvery much...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それじゃあ‥‥おばあちゃんが、よく聞かせてくれたお話って‥‥",
+   "en": "You mean... the story you told us... \\nGrandma...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ああ‥‥お前の名前は‥‥\\n姉様からいただいたんだよ‥‥",
+   "en": "Yes... Your name... is from my older \\nsister...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "アルルゥや‥‥\\nお前はワシのちっちゃな頃に\\nそっくりじゃ‥‥",
+   "en": "And Aruruu... you look exactly as I \\ndid... when I was young...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ほほ‥‥今じゃあ想像つかんかもしれんがの‥‥あの頃は可愛い可愛いと…よく可愛がられたもんじゃ‥‥",
+   "en": "Haha... You may not be able to picture \\nit now... but back then, my sister \\nteased me often... saying \"how cute\"...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "おばぁ…ちゃん‥‥",
+   "en": "Grand... ma...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "いいかぇ‥‥二人とも仲良くな‥‥",
+   "en": "Listen... Get along well, you two...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "時には言い争うのもえぇ‥‥\\n喧嘩するのもえぇ‥‥",
+   "en": "Arguing occasionally is fine...\\nand so is having some fights...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "じゃが‥‥お前たちは‥‥\\nこの世でたった二人きりの肉親‥‥",
+   "en": "But you two... are the only blood you \\nhave left... in this world...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "どんなことがあっても‥‥\\n二人で力をあわせて‥‥\\nいつまでも仲良くな‥‥",
+   "en": "No matter what happens... \\nwork together... and get along...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "死んじゃヤダ‥‥死んじゃヤダぁ‥‥",
+   "en": "I don't want you to die...\\nI don't want you to die...!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ハクオロや‥‥",
+   "en": "And Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "‥‥はい。",
+   "en": "...Yes?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "最後に‥‥\\n最後にこの老いぼれの頼みを‥‥\\n聞いてもらえんか‥‥",
+   "en": "Will you... hear the last... the last \\nrequest of this old crone...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "頼み‥‥ですか？",
+   "en": "Last... request?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ワシはもう…\\n十分すぎるほど長く生きた‥‥",
+   "en": "I've already... lived more than long \\nenough...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "じゃから‥‥\\nこれからの旅立ちに…\\n何のためらいもない‥‥",
+   "en": "That's why... I'm not afraid...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "じゃが‥‥\\n気掛かりなのはこの子達のこと‥‥",
+   "en": "But... I'm worried about these two...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ワシがいなくなったら…\\nこの子達はどうなるのか‥‥",
+   "en": "If I'm not here... what will happen... \\nto my girls...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "それを考えると‥‥安心して旅立てん‥‥",
+   "en": "When I think of that... I can't breathe \\neasy...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "お願いじゃ‥‥",
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "この子達の…\\nこの子達の側にいてやっておくれ‥‥",
+   "en": "Please stay by their side...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "この老いぼれ‥‥最後の願いじゃ‥‥‥",
+   "en": "This is... my final request...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "どうか‥‥‥",
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "トゥスクルさん‥‥",
+   "en": "Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ダメ、そんなこと言わないで。\\n言っちゃダメ━━",
+   "en": "No, don't say things like that. \\nYou can't--",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "おばあちゃんも‥‥\\nおばあちゃんも一緒じゃなきゃ‥‥",
+   "en": "Grandma, too... Grandma, you need to \\nbe with us, too...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "だって、\\nおばあちゃんが、おばあちゃんが‥‥",
+   "en": "B-But... Grandma is... Grandma is--",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "もう…休ませてあげよう。\\nトゥスクルさんは…もう‥‥",
+   "en": "Let's... let her rest.\\nTuskur is... already...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "イヤЦ　聞きたくないЦ",
+   "en": "No!! Don't say it!! I don't want to \\nhear it!!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "そうやって‥‥トゥスクルさんを苦しめる気なのか…",
+   "en": "Are you trying to add to Tuskur's\\nsuffering...?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "自分でももう、判っているはずだ…",
+   "en": "You should understand...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "そんなの‥‥そんなの‥‥‥",
+   "en": "No... No...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "わかりました。\\nこの[娘*こ]達は責任を持って預かります。",
+   "en": "I understand... I will take\\nresponsibility for these girls.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ですから‥‥‥安心して‥‥",
+   "en": "So, please... put your heart at ease...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "おぉ‥‥そうかぇ‥‥‥‥\\nありがとうよ‥‥‥‥",
+   "en": "Oh... thank you...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "おばあちゃん‥‥おばあちゃん‥‥",
+   "en": "Grandma... Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "手を‥‥",
+   "en": "Your hand...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "スッ━━",
+   "en": "*Grab*...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "おばあちゃん‥‥‥‥",
+   "en": "Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ひとり‥‥",
+   "en": "Alone...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ひとりきりに‥‥なってしもうたが‥‥\\nワシの人生まんざらではなかったの‥‥",
+   "en": "I am... all alone... but my life... \\nwasn't as bad... as others may have \\nbelieved...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "あの人と出会い‥‥ハクオロを授かり‥‥",
+   "en": "I met him... and was blessed... with my \\nson... Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "最後には‥‥\\n可愛い孫達に看取られて‥‥逝ける‥‥",
+   "en": "And in the end... cared for... \\nby my darling granddaughters...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "あぁ‥‥",
+   "en": "Alright...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "これでもう‥‥\\n何も‥‥思い残すことはないて‥‥‥",
+   "en": "With this... I have... no regrets...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "なにも‥‥‥",
+   "en": "Nothing...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "な{W8}に{W8}‥{W8}‥{W8}も{W8}‥{W8}‥{W8}‥{W8}‥{W8}‥{W8}‥",
+   "en": "No... regrets...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "おばあ‥‥ちゃん？",
+   "en": "Grandma...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "おばあちゃん‥‥おばあちゃん‥‥？",
+   "en": "Grandma...? Grandma...?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "お…ば‥‥",
+   "en": "G-Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ユサユサユサ‥‥",
+   "en": "*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あ‥‥‥ぁ‥‥ぁ‥‥‥",
+   "en": "A-Ah...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "おばあちゃん‥‥",
+   "en": "Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『おばあちゃぁぁぁぁぁぁぁぁぁぁぁぁんЦ』",
+   "en": "\"Grandmaaaaaaaaaaaaaa!!\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "『あぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁЦЪ』",
+   "en": "\"Ahhhhhhhhhhhhhhhhhh!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "何も‥‥",
+   "en": "Nothing...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "何も出来なかった‥‥",
+   "en": "There was nothing I could do...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "何も‥‥‥",
+   "en": "Nothing...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "『えぇえぇ、困ったときはお互い様じゃて。\\n第一、まだ傷も癒えとらんそんな[躰*からだ]では、\\n満足に動けんじゃろ』",
+   "en": "\"Yes, yes. We must help one another in \\ntimes of trouble. Besides, you aren't \\nfully recovered. Don't be reckless.\"",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "『言うた筈じゃ、この男は家族じゃと。それとも、それ以上駄々をこねてワシを怒らす気かぇ？』",
+   "en": "\"I told you earlier, Oboro. Hakuowlo is \\nlike family to me. Or are you going to \\nkeep being unreasonable and anger me?\"",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "『ハクオロ、後は任せたよ』",
+   "en": "\"Hakuowlo, I'll leave the rest to you.\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "『他に誰がおるんじゃ？　\\nなに、今までと同じと思えばええ。\\nちょいと忙しくなるがの』",
+   "en": "\"Who else? It's how it's always been for \\nyou, yes? Just a little busier than \\nusual.\"",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "この矢は…",
+   "en": "Is this arrow...?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "呼んでいるのか",
+   "en": "He must be calling...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "‥‥‥‥‥‥待たせたな。",
+   "en": "...Sorry for keeping you waiting.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "『トゥスクル様は‥‥‥‥』",
+   "en": "\"Lady Tuskur...\"",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "『トゥスクル様は‥‥どうなさった』",
+   "en": "\"What happened... to Lady Tuskur?\"",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}‥{W8}‥{W8}‥{W8}",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "逝{W8}か{W8}れ{W8}た{W8}。",
+   "en": "\\nShe passed away...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "顔面に鈍い衝撃。加減のないオボロの拳が頬にめり込む。",
+   "en": "I feel a sharp impact against my mask.\\nUsing as much strength as he can muster,\\nOboro's fist sinks into my cheek.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "生温かな鉄の味が口いっぱいに広がる。",
+   "en": "A tepid iron flavor spreads throughout\\nmy mouth.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "聞こえなかったぞ、もう一度[吐*ぬ]かして\\nみろЦ",
+   "en": "I couldn't hear you. Try saying that \\nagain!!",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "逝かれた。",
+   "en": "She passed away.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "もう一度‥‥もう一度[吐*ぬ]かしてみろ‥‥",
+   "en": "One more time... Say it one more \\ntime--!!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "逝かれた。\\nたった今、旅立たれたところだ。",
+   "en": "She passed away. Just now.\\nShe began her new journey.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "何故だ‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "何故あんたがいながら、\\nトゥスクル様を護れなかったЦ",
+   "en": "You were there so... why didn't you \\nprotect her!?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "アンタには救われた恩もある‥‥\\n何よりユズハに微笑みをくれた。",
+   "en": "I... am in your debt because you saved \\nme. And beyond that, you... made Yuzuha \\nsmile.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "最近、ユズハは\\nアンタのことばかり話すようになった。",
+   "en": "Lately... you're all she talks about.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "アンタのことを、\\n笑いながら楽しそうに話す。",
+   "en": "She laughs and happily talks about you.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "いつも部屋の外を気にして、\\n扉が開くのを待ち焦がれるようになった。",
+   "en": "She's always thinking about the world \\noutside her room and is excited every \\ntime the door opens.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "扉を開けると嬉しそうな笑顔を向けて‥‥\\nアンタじゃないことが分かると一気に沈む。",
+   "en": "When the door opens, she looks up with a \\nhappy smile, only to become depressed \\nwhen she realizes... it isn't you.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "そんなユズハを見て‥‥‥‥\\nそんなにしたアンタに殺意を抱いた。",
+   "en": "When I see her smile fade, I'm overcome \\nwith rage towards you... You, who made \\nher feel that way...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "だがな‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "認めたくはなかったが‥‥\\n惹かれてもいたんだЦ",
+   "en": "I didn't want to admit it... but I was intrigued by you, too!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "なのに━━なのに何故だЦ　\\nあんたが居ながら何故なんだよЦ",
+   "en": "Why...? Why!? How did Lady Tuskur die... \\nwith you there!!?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "何故あの人が、\\nあんな死に方をしなけりゃならないЦ",
+   "en": "Why did she have to die like that!?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "答えろよ‥‥",
+   "en": "Answer me...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "答えろ┻╋╋┳ッЦ",
+   "en": "Answer me--!!",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "たのむ‥‥答えてくれ‥‥‥",
+   "en": "Please... answer... me...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "なんとか‥‥言ってくれよ‥‥‥‥",
+   "en": "Something... Please say something...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}‥{W8}‥{W8}‥{W8}",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "す{W8}ま{W8}な{W8}い{W8}。",
+   "en": "\\nI'm sorry.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "ちくしょう‥‥ちくしょう‥‥\\nち…く…しょ‥‥",
+   "en": "Dammit... Dammit... Damm... it...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "ちくしょぉぉぉぉぉぉぉぉぉぉぉぉぉЦ",
+   "en": "Damm... ittttttttt!!!!",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "‥‥‥‥‥‥ッ、あんたに‥‥頼みがある。",
+   "en": "...Grgh... I have... a request.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "頼み？",
+   "en": "A request?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "ああ、あんたにしか頼めない頼みだ。あるものを預かってもらいたい。",
+   "en": "Yes. A request only you can fulfill. \\nI would like you to take something.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "それは構わないが‥‥何をだ。",
+   "en": "Sure, I don't mind. What do you want\\nme to take?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "お連れしました",
+   "en": "Here it is.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "何やら大きな[駕籠*カゴ]を担いでくる二人。",
+   "en": "The two of them are carrying a large\\nbasket.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "その[駕籠*カゴ]を開けると中には‥‥",
+   "en": "I open it up, and inside, I see...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ユズハ？",
+   "en": "Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "[駕籠*カゴ]の中には\\n寝息をたてているユズハが入っている。",
+   "en": "Yuzuha is sleeping inside the basket.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "オボロはそっとユズハを抱き上げると、\\n押しつけるようにこちらに渡す。",
+   "en": "Oboro gently lifts Yuzuha out, and\\nhands her over to me, as if he's\\nentrusting her to my care.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "預かってほしいというのは、まさか‥‥\\nこれはどういう意味だ。",
+   "en": "This can't be... what you want me\\nto take... What's going on here?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "ついでに‥‥と言って何だが、\\nこいつ達も頼む。",
+   "en": "Ugh, I... how should I say it...? Please \\ntake care of these two as well.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "若様、僕達もお供します！",
+   "en": "Young master, please let us accompany \\nyou!",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "お願いです、連れてって下さい！",
+   "en": "We beg of you, please take us along!",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "お前たちはここに残れ。",
+   "en": "Stay here.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "そして、これからは\\n辺境の民となって暮らすんだ。",
+   "en": "...From now on, move to the outskirts \\nand live well there.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "そんな若様‥‥",
+   "en": "No, young master...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "若様！",
+   "en": "Young master!",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "まさか、お前‥‥",
+   "en": "You can't mean...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "トゥスクル様は、\\n俺達にとって親も同然の方だった。",
+   "en": "Lady Tuskur... was like a mother to us.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "俺は親を殺されて黙っていられるほど、\\nお人好しではないんでな。",
+   "en": "I'm not kind-hearted enough to sit \\nquietly while my mother is slaughtered.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "仇討ちか‥‥\\nそれでトゥスクルさんが喜ぶとでも\\n思っているのか。",
+   "en": "So you've chosen revenge...? Do you\\nthink Tuskur would've approved of that?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "喜ぶどころか、決して俺を許さないだろな。",
+   "en": "Far from it. She would never forgive me.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "それでも俺は、奴等を許さん！",
+   "en": "But despite that, I can't forgive them.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "やめろ。今までお前がしてきたこととは違う。生きては戻れんぞ。",
+   "en": "Wait. This is completely different\\nthan anything you've done before.\\nYou won't be able to return.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "お前がいなくなったら、この子はどうなる！",
+   "en": "If you disappear, what will happen to\\nthis girl?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "あんたがいてくれる。",
+   "en": "You'll be there.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "ユズハは‥‥この先長くはないだろう。",
+   "en": "Yuzuha... doesn't have long.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "ならば、その瞬間まで\\nユズハの好きにさせてやりたい。",
+   "en": "Until then... I want her to do what \\nshe wants.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "まさかお前‥‥そのつもりで。",
+   "en": "You can't mean... You don't intend to...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "これでもう‥‥顔を隠す必要はないな‥‥",
+   "en": "I no longer... need to hide my face.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "ユズハを‥‥頼む。",
+   "en": "Please... Look after Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "待てЦ",
+   "en": "Wait!!",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "クッ、あの馬鹿が‥‥",
+   "en": "Dammit! That moron...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "どうすればいい。\\nこのままではオボロが‥‥",
+   "en": "What should I do?\\nAt this rate, Oboro will...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "すぐに追いかければ━━\\nいや、それではあの男の脚には追いつけない",
+   "en": "If I go right after him--no,\\nI can't catch up to his speed.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "また‥‥",
+   "en": "Again...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "また見殺しにするのか‥‥",
+   "en": "Will I stand by and watch him die...?",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "見殺さなければ…ならないのか‥‥‥‥",
+   "en": "Do I have any choice...?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "みんな‥‥",
+   "en": "Everyone...",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "いつの間にか、周りには集落の者達が集っていた。",
+   "en": "Before I knew it, all of the villagers\\nhad gathered around me.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "誰も喋る者はいない。\\nただ何かを待つように、\\n静かにこちらを見つめている。",
+   "en": "No one utters a single word. They\\nsilently stare at me, as if they're\\nwaiting for me to do something.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "どうする、[村長*むらおさ]。",
+   "en": "What are you gonna do, Chief?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "静かな一言だった。\\n親ッさんの口から呟くような言葉が洩れる。",
+   "en": "He speaks quietly. It's as if the words leak from his mouth through a whisper.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "いつものような豪快さも、\\n激しく憤った感情もない。",
+   "en": "There's none of his usual\\ncheerfulness here, nor any\\nhint of rage or resentment.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "‥‥[村長*むらおさ]？",
+   "en": "...\"Chief\"?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "トゥスクル様は、\\nアンちゃんに全てを託した。",
+   "en": "Lady Tuskur entrusted everything to you.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "なら、これからはアンちゃんが[村長*むらおさ]だ。",
+   "en": "You're the chief now.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "さぁ、言ってくれ。これからどうするのか。",
+   "en": "C'mon, say something. What are we gonna \\ndo now?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "俺達ゃ、\\nどこまでもアンちゃんに付いていく。",
+   "en": "We'll follow you, no matter what.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "全員が静かに肯く。",
+   "en": "Everyone nods in silence.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "自分の‥‥",
+   "en": "Me...?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "駄目だ！",
+   "en": "I can't!",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "あ‥‥いや、自分には[村長*むらおさ]なんか無理だ。",
+   "en": "I... uh, I can't be the chief.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "そういったのは、別の誰かが━━",
+   "en": "There has to be someone else who--",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "いや‥‥‥‥\\n他の誰でもねぇ、アンちゃんがやるんだ。",
+   "en": "No... There's no one else, brother. \\nYou do it.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "再び、全員が静かに肯く。",
+   "en": "Again, everyone nods in silence.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "親ッさん‥‥",
+   "en": "Teoro...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "若様を‥‥若様を助けて下さい。",
+   "en": "Young master... Please save the \\nyoung master!",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "分かるんです。若様はもう‥‥",
+   "en": "I understand. The young master is \\nalready...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "闇の中から幾人もの男がじっとこちらを見ている。",
+   "en": "A couple of men step out from the\\nshadows.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "顔は見えないが、何人かはその屈強な[躰*からだ]つきに見覚えがある。",
+   "en": "I can't quite make out their faces,\\nbut I recognize their toned bodies.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "どうして僕達が辺境の更に奥で、隠れるように住んでいるか知っていますか。",
+   "en": "Do you know why we live even further \\nthan those on the outskirts?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "若様と同じなんです。",
+   "en": "We are the same as the young master.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "権力争いに敗れた一族とか、罪を着せられ追われていたりとか…",
+   "en": "We were from a tribe that lost a power \\nstruggle, or we were blamed for crimes \\nwe didn't commit...",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "こんな所まで逃げて、野垂れ死にするところを救ってもらいました。",
+   "en": "We escaped here and were saved from a \\nbeast's death.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "僕達も‥‥",
+   "en": "We, too...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "僕達も若様と同じなんです！",
+   "en": "We are the same as the young master!",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "自分は‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "駄目だ、言うな。\\nそれを言ったら後戻りできなくなる",
+   "en": "Stop--don't ask this of me. It'd never be over.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "っ‥‥勝手なことを‥‥",
+   "en": "...Such selfishness...",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "みんな、自分達が何をしようとしているのか、分かって言ってるのかЧ",
+   "en": "Do you all understand what you're trying to do!?",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "ん‥‥ぅ‥‥",
+   "en": "Mmm... Uh...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha...?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "後戻りは出来なくなるんだぞ。",
+   "en": "If we do this, there's no turning back.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "ref_ja": "ああ、判ってるさ。",
+   "en": "Yeah, we know.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "ref_ja": "判ってない…",
+   "en": "I don't think you do.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "ref_ja": "女子供を巻き込むことになるんだ！\\nそれも判ってるというのか！",
+   "en": "If this goes badly, the women and\\nchildren will...!",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "ref_ja": "女子供が‥‥何だい？",
+   "en": "Women and children will... what?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "ref_ja": "ソポクさん…",
+   "en": "Sopoku...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "ref_ja": "言ってくれ。後はアンちゃんのひと言さえあればいい。",
+   "en": "Say it. We just need you to say it.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "ref_ja": "アンちゃん‥‥どうする。",
+   "en": "Brother... what will you do?",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "ref_ja": "自分は‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "ref_ja": "トゥスクルさん‥‥自分は‥‥",
+   "en": "Tuskur... I...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "ref_ja": "自分は━━ッЦ",
+   "en": "I--!!",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "ref_ja": "倉を開けろЦЪ",
+   "en": "\\nOpen the storehouse!!!",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "ref_ja": "『おぉぉぉぉぉぉぉぉぉぉぉぉぉぉッЦЦ』",
+   "en": "\"YEAAAAAAAHHHHHH!!!!\"",
+   "pt": ""
+  }
+ ]
+}

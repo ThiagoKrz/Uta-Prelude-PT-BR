@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_20_28_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "来たな…",
+   "en": "Here they come...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "我々は橋周辺で敵を食い止める。",
+   "en": "We will stop them around the bridge.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "出すぎるな。",
+   "en": "Don't stray too far out.",
+   "pt": ""
+  }
+ ]
+}

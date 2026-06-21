@@ -1,0 +1,120 @@
+{
+ "file": "ScriptTextData_20_23_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "そろそろだ…",
+   "en": "Soon...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "そろそろ、他が囮であることに気付くはずだ",
+   "en": "Soon, he'll figure out that everything else\\nwas a decoy.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いや、もう気付いているかもしれない",
+   "en": "No, maybe he has already figured it out!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "親ッさん、頼みます",
+   "en": "Teoro, I'm depending on you.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "━━ッЧ",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "停まりなさい━━Ц",
+   "en": "Stop--!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ッ━━クロウ、クロウは何処です！",
+   "en": "Nngh--Kurou... Where's Kurou!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "イチチ━━大将、ここでさぁ。何とか無事ってとこです。",
+   "en": "Oww... General, I'm over here. I'm OK... \\nsomehow.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "んですが、コイツは‥‥やられやしたね。",
+   "en": "But... he got us.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ええ…これでは、そちら側に渡ることは難しそうです。",
+   "en": "Yes... It appears it will be difficult \\nto cross.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "なぁに、すぐそこなんで、ちょっくら一人で行ってきやすよ。",
+   "en": "What? It's just right there. I can go by \\nmyself for a little bit.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "んですが、\\nここまでコケにされたのって初めてで、\\nちょいとばかり頭に来てやしてね‥‥",
+   "en": "But this is the first time someone's \\nhumiliated us this much. I'm a little \\npissed off.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "本気で[殺*や]りやすぜ。",
+   "en": "I'm really gonna get them back...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥いいでしょう。",
+   "en": "...You should be fine.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "せりャァЦ",
+   "en": "Hiyahh!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "お見通しというわけですか‥‥",
+   "en": "He anticipated this...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ふ‥‥ふふふ‥‥‥",
+   "en": "Hmph... Hahaha...",
+   "pt": ""
+  }
+ ]
+}

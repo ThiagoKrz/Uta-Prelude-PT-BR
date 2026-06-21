@@ -1,0 +1,426 @@
+{
+ "file": "ScriptTextData_30_54_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あの‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "おと～さん…",
+   "en": "Daaaddy...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "あの━━",
+   "en": "Um--!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何故ここにいる。二人とも残るように言った筈だ。",
+   "en": "What are you two doing here? I thought\\nI told you both to stay behind.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ご、ごめんなさい‥‥でも、どうしてわたし達には何も教えてくれないんですか。",
+   "en": "I-I'm sorry, but... why don't we have \\nany orders?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "これから何をするのかも、この後どうするのかも‥‥",
+   "en": "Anything you want us to do now, or \\nmaybe later...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "う～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "みんなに聞いても、誰も教えてくれないし‥‥",
+   "en": "Even when we ask someone else, they \\nwon't give us any either...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "それに、チキナロさんに頼んでいたあれって、何に使うんですか。",
+   "en": "And what are you going to do with the \\nitems you asked Chikinaro for?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あれって、おばあちゃんが禁忌にしてた混ぜ合わせが、いくつかあって‥‥その。",
+   "en": "Some of those make up the ingredients \\nfor something Grandma's forbidden, \\nyou know...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "禁忌‥‥？",
+   "en": "Forbidden...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "混ぜてはいけない組み合わせのことです。",
+   "en": "You shouldn't combine them.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥混ぜるとどうなるんだ。",
+   "en": "...What'll happen if we combine them?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それは‥‥",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そこまでは…おばあちゃん、どうなるかも、その調合法も教えてくれなかったから。",
+   "en": "Grandma never said... and she never \\ntaught me how to make it.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "でも、絶対に混ぜちゃダメって。",
+   "en": "But she said that I shouldn't even try!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥そうか。",
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あの━━",
+   "en": "Um--",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "奴等の戦力は圧倒的だ。その差は小賢しい策で勝てたりするものではない。",
+   "en": "They have overwhelming military power.\\nIt's not something we can overcome with\\nclever planning and tactics alone.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ハクオロさん…",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "だが、今必要なのは勝つことではない。この場を凌ぐことだ。",
+   "en": "We don't need to win, we just need to\\nwithstand their attack.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "その為には、どうしたらいいと思う？",
+   "en": "So, what do you think we should do\\nin order to do that?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "え？　えと‥‥その‥‥",
+   "en": "Huh? Um... well...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "では、人が生きていくのに必要なものは何だと思う。",
+   "en": "Well, what do people need in order to\\nsurvive?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "えっ？　生きていくのに必要なもの‥‥ですか？",
+   "en": "To survive...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ゴハン。",
+   "en": "Food.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "そうだな。",
+   "en": "That's right.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "食糧、水、空気‥‥この一つでも欠けたら人は生きていくことは出来ない。",
+   "en": "Food, water, air... Without even one\\nof those, people can't survive.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "特に人の集まりである軍勢では、食糧の調達が死活問題となる。",
+   "en": "When it comes to assembling military\\ntroops in particular, food becomes a\\nmatter of life and death.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "どんな大軍であろうと、どんな屈強な[武人*もののふ]であろうと、糧が無ければ動くことも戦うことも出来ない。",
+   "en": "No matter how powerful an army--or even \\na mononofu--might be, without food, they \\ncannot move, let alone fight.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥ならば、答えは簡単だ。",
+   "en": "...So, the solution is simple.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "奴等の糧を、潰すまでのこと。",
+   "en": "We must deprive them of food.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ハクオロさ‥‥で、でも、どうやって‥‥",
+   "en": "B-But how...?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ガハハハハハ、我等に恐れをなして逃げおった。",
+   "en": "Hahaha, we scared them off.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "腰抜け共よな。",
+   "en": "Cowards.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ヒック━━お～い、酒が切れたぞぉ！",
+   "en": "*Hiccup!* Hey, we need more booze over \\nhere!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "待ぁてまて、すぐに‥‥ヒック持ってきてやるからよ。",
+   "en": "Calm down, I'll go get some... *Hiccup!*",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "酒～サケサケっと～‥‥ヒック。",
+   "en": "Sake, sake, sake!! *Hiccup!*",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あ～ん、何だこりゃ…",
+   "en": "Huh? What's this...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "キャッЧ",
+   "en": "Aaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "始まった…",
+   "en": "It's started...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "な、なに‥‥燃え…てる？",
+   "en": "S-Something's... burning...?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あ‥‥ぁ‥‥‥",
+   "en": "Oh... Oh, no...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "エルルゥ、これが‥‥その禁忌の答えだ。",
+   "en": "Eruruu, this... is why it was forbidden.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "出来ることなら、二人には見せたくなかった…",
+   "en": "I didn't want you two to see this...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "兄者、獲物が燻り出された。真っ直ぐこっちへ向かってくるぞ！",
+   "en": "Big bro, we've smoked out the enemy!\\nThey're headed in our direction!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "よし。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "二人とも、ここに残れ。",
+   "en": "You two stay here.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "え‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ど、どうしてですかЧ",
+   "en": "Wh-Why!?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "二人には‥‥もうこれ以上、その手を汚させたくはない。",
+   "en": "I... don't want you two to sully your\\nhands any more than you already have.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ここから先は、私達の役目だ。",
+   "en": "What comes next is our duty.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "そんな…",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "輸送隊、来ます！",
+   "en": "The enemy convoy is coming!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "[出陣*で]るぞ。",
+   "en": "Here we go.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "な、何だ、貴様等は。",
+   "en": "Wh-What the heck are you--!?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "悪いが、その荷は置いていってもらうぞ。",
+   "en": "Sorry, but I must ask you to drop\\nyour supplies.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "二人とも、どうして━━",
+   "en": "Why are you two--!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "汚させたくはないなんて、そんなの一方的です。",
+   "en": "It's just like you to keep the two of \\nus out of this!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ん！",
+   "en": "Yeah!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "一緒に‥‥一緒にいます！",
+   "en": "We're... We're in this together!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "いる！",
+   "en": "In this!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥仕様がない[娘*こ]等だ。",
+   "en": "...I can't get you two to listen.",
+   "pt": ""
+  }
+ ]
+}

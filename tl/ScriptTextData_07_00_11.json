@@ -1,0 +1,774 @@
+{
+ "file": "ScriptTextData_07_00_11.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "眠れん‥‥",
+   "en": "I can't sleep...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いや、眠れるわけがない。\\nこの状態で熟睡できる奴は、\\n余程の剛胆か無神経のどちらかだ",
+   "en": "Of course I can't sleep. Only someone\\nwho has no fear or sympathy could\\nsleep in this kind of predicament.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "この‥‥",
+   "en": "This...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "御側付をすると言っていたが、\\nこう見つめられては‥‥",
+   "en": "She said she wanted to be my aide,\\nbut the way she's staring at me...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "………トウカ。",
+   "en": "...Touka.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハッ、御用でありますか。",
+   "en": "Yes, Your Majesty. Do you have orders\\nfor me?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いや、ずっとそうしているが、\\nトウカは休まなくてもいいのか。",
+   "en": "It's just that you've been standing\\nthere like that forever. Don't you\\nneed to sleep?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "勿体なき御言葉。\\nですが御心配には及びませぬ。",
+   "en": "I'm honored by your concern. However, \\nthere is no need to trouble yourself.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[某*それがし]等は\\nこのままで休むすべを心得ておりますゆえ。",
+   "en": "I am prepared to sleep in such a \\nmanner.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ですのでお気になさらず、\\nどうかごゆるりとお休みを。",
+   "en": "Do not be concerned, Your Majesty.\\nSleep peacefully.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ふぅ…休めるわけがないだろ",
+   "en": "*Sigh*... There's no way I can\\nsleep like this.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あの、もしや御迷惑でありますか。",
+   "en": "Um... Could it be that my presence is a \\ndisturbance?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "い、いや、そのようなことは‥‥助かる。",
+   "en": "N-No, what you're doing... is great.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そうでありますか、安心いたしました。では、続けさせていただきます。",
+   "en": "Is that so? I am relieved to hear you \\nsay so. I shall continue, then.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ぅ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "何で迷惑だと言えないかな、私は…",
+   "en": "Why can't I just tell her she's\\nbothering me...?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ええい、仕方ない。\\nとにかく無理にでも眠ろう",
+   "en": "Rrrgh, oh well... Guess I need\\nto force myself to go to sleep.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "眠れんЦЪ",
+   "en": "I can't sleep!!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "聖上？",
+   "en": "Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "こんな時は、呑むに限る。\\nトウカも一献付き合え。",
+   "en": "At times like this, it's best to drink.\\nTouka, join me for a cup of sake.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ですが[某*それがし]は…\\n酒気を帯びるわけには、まいりませぬから。",
+   "en": "But I must not become intoxicated, Your \\nMajesty.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "堅苦しいことを言わず一杯だけ付き合え。\\n一人で呑むなど味気ないことこの上ない。",
+   "en": "Drop the formalities and join me for\\none cup of sake. There's nothing\\nworse than drinking alone.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ですが…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "あまり深く考えるな。\\n何なら、これも御側付の役目と思えばいい。",
+   "en": "Don't think about it so much. If you'd\\nlike, consider it one of your duties as\\nmy aide.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "はあ…",
+   "en": "Yes, sir...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そこまで[仰*おっしゃ]られては断れませぬ。\\nでは…一献だけ。",
+   "en": "Only one cup, if you please. If you \\nword it in such a manner, then I \\nshan't decline.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "色が清んで‥‥これ、お酒なのですか？",
+   "en": "It's clear... Is this sake?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "こういう酒を呑むのは初めてか。\\n新しく蔵をつくらせてな、これまでのように\\n濁りではなく一度[濾*こ]してから寝かせたものだ。",
+   "en": "Is it your first time having this kind\\nof sake? I had our brewery ferment it\\nafter straining it, so it isn't cloudy.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "まぁ、呑んでみるといい。",
+   "en": "Well, try it out.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "は。それでは…",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "これは…美味い。",
+   "en": "...Delicious.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "そうだろう。\\n濁りもあれで味わい深いが、こちらには澄切った酒の美味さがある。",
+   "en": "I know, right? Cloudy sake is flavorful,\\nbut this has a perfectly purified taste\\nto it.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "どうだ、もう一献。",
+   "en": "So, how 'bout another one?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "はい、いただきまする。",
+   "en": "I gladly accept.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥っと、もう空けてしまったか。",
+   "en": "...Oh, it's already empty?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "コックリ、コックリ、コックリ‥‥",
+   "en": "*Doze* *doze* *doze*...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "トウカ？",
+   "en": "Touka?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "トウカ、眠いのか？",
+   "en": "Touka, are you sleepy?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "はえ？　\\nぅあ━━\\nそ、そのようなことはありませぬ！",
+   "en": "Huh?\\nAh--\\nO-Of course not!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そのようなことは━━！",
+   "en": "Of course I am not--",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "トウカの目の前で手を振ってみる。",
+   "en": "I wave my hand in front of Touka's face.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "トウカ。",
+   "en": "Touka.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ビクッЦ",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "な、何でござりまするですか！",
+   "en": "Wh-What is it!?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥眠いか？",
+   "en": "...Are you sleepy?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "そ、そのようなことは決してありませぬ！",
+   "en": "I-Impossible! I am not fatigued!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あまり無理をしなくていいんだぞ。",
+   "en": "You don't need to overdo it.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "無理などしてませぬ。\\n無理など‥‥",
+   "en": "I am not... overdoing it. I am not \\noverdoing...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "本当か？",
+   "en": "Are you sure?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ほ、本当であります。",
+   "en": "Tr-Truly.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ふむ、ならいいが‥‥\\nとりあえず、この指先を見るといい。",
+   "en": "Well, if you say so...\\nHere, follow my finger.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "指先‥‥",
+   "en": "Finger...?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "この人差し指を…",
+   "en": "My index finger, right here...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "人差し指‥‥",
+   "en": "Index finger...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ぐ～る、ぐ└┐る、ぐ└─┐る━━",
+   "en": "*Wave* *wave* *wave*...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "カクン━━",
+   "en": "*Wobble*...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "━━ッ！",
+   "en": "--!!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "‥‥‥‥眠いだろ。",
+   "en": "...You are tired, aren't you?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ね、眠くなど‥‥",
+   "en": "I am not...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "なんなら、もう休んでもいいんだぞ。",
+   "en": "You know, it's OK to go to sleep if\\nyou'd like.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "め、滅相もありませぬ。主より先に横になるなど、エヴェンクルガの誇りにかけて、そのような真似は出来ませぬ。",
+   "en": "D-Don't be absurd! To retire before my \\nmaster? On my pride as an Evenkurugan, \\nI could not behave in that manner.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "そんな大袈裟な",
+   "en": "Well, that's kinda melodramatic...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そこまで言うのなら、何も言わないが。",
+   "en": "If you insist, then I won't say\\nanything about it.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "…トウカ？",
+   "en": "...Touka?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "トウカ、どうした。",
+   "en": "Touka, what's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥‥‥‥‥くぅ～‥‥すぅ～‥‥",
+   "en": "...Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "目を開けたまま寝てる",
+   "en": "She's sleeping with her eyes open...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "おい、トウカ。",
+   "en": "Hey, Touka...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ユサユサ…",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "くぅ～‥‥すぅ～‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "トウカ！",
+   "en": "Touka!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ペチペチペチ…",
+   "en": "*Poke* *poke* *poke*...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "く└┐‥‥すふ～‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "今度は目をさまさなくなった",
+   "en": "Looks like there's no waking her up now.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "トウカ！",
+   "en": "Touka!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ユサユサユサユサユサユサ‥‥",
+   "en": "*Shake* *shake* *shake*...\\n*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "む└┐…",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ぐへッЧ",
+   "en": "Agh!!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ゴロリ…",
+   "en": "*Slump*...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "すぴ└┐‥‥",
+   "en": "Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "└─┐、こ、こいつは…",
+   "en": "Sh-She...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ふぅ、しかし…\\nまさかここに転がして置くわけにもいかんし、\\n仕方がない",
+   "en": "*Sigh*... I can't just leave her\\nlike this. Guess I gotta...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ヨッと‥‥結構軽いな。",
+   "en": "Up we go... She's actually pretty\\nlight...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "トウカを抱き上げ、寝床に寝かせる。",
+   "en": "I carry Touka over to the bed and\\nlet her sleep.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "すぅ└┐‥‥",
+   "en": "Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "やれやれ‥‥\\nこんな寝癖が悪いとは。\\n一度寝たら今度は目を覚まさんし…",
+   "en": "Man... after all that, she suddenly\\nfalls asleep, and now she won't wake\\nup...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "くぅ～‥‥すぅ～‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ところで、私は何処に寝たらいい",
+   "en": "And now that I think about it,\\nwhere am I supposed to sleep?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "はぁ‥‥‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "う‥‥ぅ、朝か。",
+   "en": "Mmm... Is it morning?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "トウカは…",
+   "en": "I wonder how Touka's doing...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ん‥‥んぅ‥‥",
+   "en": "Mm... mm...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "あれ‥‥ここは？",
+   "en": "Huh...? Where is this?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "ま、まさか[某*それがし]は‥‥",
+   "en": "Y-You do not mean, I...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "目が覚めたか。",
+   "en": "Ah, you're awake.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "聖上━━",
+   "en": "Your Majesty--",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "も、申し訳御座いませぬ！\\n[某*それがし]としたことが━━",
+   "en": "M-My deepest apologies! I have no luck--",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "平に、平にお許しをЦ",
+   "en": "P-Please forgive me!!",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "ま、まぁ、気にするな。\\n誰でもこんな事はある。",
+   "en": "Don't worry about it. We all have\\nmoments like these.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "━━とは思えんが、\\nこうでも言っておかないと\\nトウカのことだ",
+   "en": "...I don't actually believe that,\\nbut if I don't say it, Touka will...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "いえ、何たる恥。\\nかくなる上は、この命を━━",
+   "en": "No, it is too shameful. Since it has \\ncome to this, please, take my life--",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "だ、だからそれはやめろ。",
+   "en": "Hey, cut it out.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "ですがこのような失態を犯しては、\\n[某*それがし]の気が収まりませぬ。",
+   "en": "To be disgraced in this manner... \\nI cannot regain my composure.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "だから、腹を切るどうこうではなく、\\nもっと別なことで挽回すればいいじゃないか。",
+   "en": "Look, ritual suicide won't help anyone,\\nso why don't you try to redeem yourself\\nin another way?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "‥‥‥‥判りました。",
+   "en": "...Understood.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "これからは、更に務めに励まさせていただきます。",
+   "en": "Moving forward, I shall devote myself \\neven more to my position and my duties.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "頼む‥‥それもやめてくれ‥‥",
+   "en": "Please don't... I'm begging you...",
+   "pt": ""
+  }
+ ]
+}

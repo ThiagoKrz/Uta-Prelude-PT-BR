@@ -1,0 +1,660 @@
+{
+ "file": "ScriptTextData_04_00_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふう‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "さすがに…疲れたな。\\n少し夜風にでもあたるか。",
+   "en": "Well... I'm really tired. Maybe the\\ncool night air might pep me back up...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ん└─┐ッ。",
+   "en": "Mmm... *Stretch*...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "それにしても、\\n今夜はやけに夜空が綺麗だ‥‥",
+   "en": "Well, at least the sky looks\\nbeautiful tonight...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "静かだ‥‥",
+   "en": "It's so quiet...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "こうしていると、\\n戦乱の世だというのがまるで嘘のようだ",
+   "en": "Nights like these are almost enough to make you think all the wars raging around the world can't be real.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ずっとこんな日が続けばいいのだがな‥‥",
+   "en": "If only a day like this could last\\nforever...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "今のは？　\\n何か音が‥‥空耳か",
+   "en": "What was that just now? I swear\\nI heard some kind of sound...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "いや、やはり聞こえる。\\n水を流しているような‥‥\\n水場からか",
+   "en": "Yup, I definitely heard something.\\nIt sounded like splashing...\\nIs it coming from the well?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "しかし、こんな時間に誰が‥‥",
+   "en": "But who could it be this late at night?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "誰か居るのか？",
+   "en": "Is someone there?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "月明かりにその人影が浮かび上がる。",
+   "en": "The person casts a shadow in the\\nmoonlight.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "その人影は桶に水を酌むと、\\nそれを[躰*からだ]に浴びせ━━\\nいや、それを飲んでいるのだ。",
+   "en": "The shadow shows the person filling a\\nbucket with water and then splashing it\\non themself--no, they're drinking it.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "桶に直接口を付け、勢いよくガブガブと飲み込んでいる為、口元から水があふれ、まるで浴びているかのように[躰*からだ]を流れている。",
+   "en": "But since they're drinking straight\\nfrom the bucket, the water is splashing\\nall over the place.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "月明かりに照らされたその人影は‥‥",
+   "en": "Lit by the moonlight, I can now see\\nthat the shadow is being cast by...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "おじ…さま‥‥？",
+   "en": "Un... cle...?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "カミュ、何を‥‥",
+   "en": "Camyu? What are you...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "のどが…のどが渇くの‥‥",
+   "en": "I... I was thirsty...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "熱いよ‥‥",
+   "en": "It's hot...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "咽が灼けちゃいそうなの‥‥",
+   "en": "It feels like my throat is burning...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "助けて‥‥\\nたすけておじさま‥‥",
+   "en": "Help me... Uncle, please help me...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "気が…おかしくなっちゃいそうなの‥‥",
+   "en": "I... feel like I'm going out of \\ncontrol...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "カミュ…",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "熱いよ‥‥熱いよぉ‥‥",
+   "en": "It's hot... Hoooooot...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ングッ、ングッ、ゴッ、ゴッ、ゴッ━━",
+   "en": "*Gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "や、止めるんだ！　\\nそんなに飲んだら！",
+   "en": "S-Stop! If you keep drinking--",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "やだッ！　もっと飲むの！　\\n水‥‥みず‥‥",
+   "en": "No! I need to drink more!! Water... \\nwater...!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "様子がただごとじゃない‥‥こうなったら力ずくでも",
+   "en": "She's not playing around...\\nI'm going to have to...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "止めるんだ！",
+   "en": "Stop!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "グイッ━━Ц",
+   "en": "*Grab!*",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あぅ！　\\nやぁ、放して‥‥放してェЦ",
+   "en": "Ah!! No, let go... LET GO!!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "こ、こら、そんなに暴れ━━",
+   "en": "H-Hey, stop struggling...!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ガリッ！",
+   "en": "*Scratch!*",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ッ━━Ц",
+   "en": "Agh--!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あっ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "痛ゥ、思いっきり引っかかれたな",
+   "en": "Ow! She scratched me as hard as\\nshe could!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ご、ごめんなさいっЦ　\\nあっ、血が━━",
+   "en": "S-Sorry!! Oh, blood--",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "血がでて‥‥カミュ‥‥カミュ‥‥",
+   "en": "Y-You're bleeding... I... I...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "こんなのかすり傷だ、気にすることはない。\\nそれより、少しは落ち着いたか？",
+   "en": "Don't worry, it's just a scratch.\\nNow, are you going to calm down?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ぁ‥‥う、うん‥‥",
+   "en": "Ah... Y-Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "そうか。\\nしかし、どうしてまたそんなことに‥‥",
+   "en": "Good. So, why are you doing this again?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "一度、エルルゥに診てもらった方が━━",
+   "en": "I should ask Eruruu to take a look\\nat her in the--",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "カミュ？",
+   "en": "Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "カミュ、どうした。黙り込んで。",
+   "en": "What's wrong? You got quiet\\nall of a sudden...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "おじ…さま‥‥",
+   "en": "Un... cle...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "血が‥‥でてるよ‥‥",
+   "en": "You're... bleeding...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "あ…ああ、だからカスリ傷だから、\\n気にしなくても━━ん？",
+   "en": "Y-Yeah, but it's just a small scratch.\\nDon't worry about it--huh!?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "カミュは引っかかれた腕を手に取ると、\\nその傷口をジッと見つめる。",
+   "en": "Camyu grabs the hand that she\\nscratched and stares at the wound.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "そして━━",
+   "en": "And then--",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ペロッ…",
+   "en": "*Lick*...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "おЧ　\\nお、おい━━",
+   "en": "Wha--!? H-Hey!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ペロ…ペロ…ペロ‥‥",
+   "en": "*Lick* *lick*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "カ、カミュ、\\nくすぐったい。\\nそんなことしなくても‥‥",
+   "en": "C-C'mon, Camyu, that tickles.\\nYou don't need to do that...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ペロ…ペロ…ぴちゃ‥‥",
+   "en": "*Lick* *lick* *suck*...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "あ？",
+   "en": "Uh...?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ぴちゃ…ちゅぱ…ちゅぱ‥‥",
+   "en": "*Suck* *suck* *suck*...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "カミュ？",
+   "en": "Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ハァ…ハァ…ハァ━━",
+   "en": "Hah... Hah...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "熱い息‥‥",
+   "en": "Her breath feels hot...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "まるで何かに取り憑かれたように、\\n一心不乱に傷口を舐めてくるカミュ。",
+   "en": "Camyu is transfixed on licking my wound,\\nalmost as if she's possessed.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "だが、何より異様だったのは、その[青玉*ワゥ・カゥン]のように藍色だった瞳が…",
+   "en": "The strangest part of all this is\\nthat her eyes, which are usually\\nsapphire blue...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "まるで[紅玉*ティ・カゥン]のように爛々と輝いていることだ。",
+   "en": "...are shining ruby red!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "違う、傷口を舐めているのではない━━",
+   "en": "Wait, she isn't licking my wound...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ちゅーッ、ちゅーッ、ちゅぱっ…",
+   "en": "*Suck* *suck* *suck*...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "私の血を‥‥吸ってるЩ",
+   "en": "She's... sucking my blood!!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "はふ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "[一頻*ひとしき]り舐め終わり、\\n余韻を反芻するような恍惚な表情。",
+   "en": "She briefly stops licking as an ecstatic expression crosses her face, as if struck with a pleasant aftertaste.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "そして再び口元を寄せてくると、\\nその小さな口を目一杯開く。",
+   "en": "She then opens her small mouth as\\nwide as she can, and moves her head\\nback toward my wound.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そこには先程まで無かった鋭い犬歯が━━",
+   "en": "Inside her mouth, I see the sharpest\\ncuspids I've ever seen--!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "カミュЦ",
+   "en": "Camyu!!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ビクッ━━Ц",
+   "en": "*Shock!*",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "あ‥‥あれ？",
+   "en": "H-Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "わたし‥‥‥‥？",
+   "en": "What was I...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あ…あ～、ごめんなさい、おじさま。\\n傷は、痛くない？",
+   "en": "O-Oh... I'm sorry, Uncle. Does it hurt?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "あ？　ああ…",
+   "en": "Uh, no...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "いつものカミュだ‥‥さっきのは一体？",
+   "en": "She's returned to her usual self...\\nWhat in the world happened just now?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "カミュ、何が‥‥あったんだ？",
+   "en": "Camyu... What happened?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "え？　何のこと？",
+   "en": "Huh? What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "まさか…今のを憶えてないのか？",
+   "en": "Does she really... not remember?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "『カミュ、そこにいるのですか？』",
+   "en": "\"Camyu, what are you doing here?\"",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "お姉様？",
+   "en": "Sis?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ああ、こんな夜更けに黙って外へ出て‥‥\\nあまり心配させないで。",
+   "en": "*Sigh*... Please do not worry me so by going outside late at night without even a word...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ご、ごめんなさい、\\nとっても咽が渇いて‥‥",
+   "en": "S-Sorry, Sis, I was just so thirsty...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "\\nあれ？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "熱くないや‥‥治っちゃった…",
+   "en": "It's not hot now... I feel a lot \\nbetter...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "あんなに咽が渇いてたのに…",
+   "en": "But I was really thirsty just a while \\nago...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ハクオロ様、\\nカミュがご迷惑をおかけしまして。",
+   "en": "Your Majesty, I apologize if Camyu \\ncaused you any trouble.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "いや、それより━━",
+   "en": "It's fine, but more importantly...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "はい？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "‥‥‥‥‥‥いや、何でもない。",
+   "en": "...Never mind, it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "そう…ですか？",
+   "en": "Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "それではカミュ、もう戻りましょう。",
+   "en": "Well then. Camyu, let's go now.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "こんな夜更けに外を出歩いてるなんて\\nムントに知られたら、大騒ぎになります。",
+   "en": "Munto would make a fuss if he were to discover we were walking around at this hour.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "はい、お姉様。\\nおじさま、おやすみなさい。",
+   "en": "Alright, Sis. Good night, Uncle.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "おやすみなさいませ。",
+   "en": "Good night.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ああ、おやすみ…",
+   "en": "Yeah, good night...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "あれは一体なんだったんだ‥‥",
+   "en": "What in the world just happened...?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "私の錯覚なのか？",
+   "en": "Were my eyes playing tricks on me?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "それとも‥‥‥‥‥‥",
+   "en": "Or was it...?",
+   "pt": ""
+  }
+ ]
+}

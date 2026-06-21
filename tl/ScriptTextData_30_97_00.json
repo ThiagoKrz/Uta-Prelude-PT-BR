@@ -1,0 +1,1092 @@
+{
+ "file": "ScriptTextData_30_97_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『や～れやれ、なんとか間に合ったみてぇだなぁ‥‥』",
+   "en": "\"Good grief, it looks like I made it \\njust in time...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『アンちゃん、すっかり[皇*オゥルォ]の貫禄ってヤツが出てきたと思ったら‥‥』",
+   "en": "\"Brother, just when I thought that \\nthing that people call an owlo's \\ndignity was showing up in ya...\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『ダハハハ‥‥まだまだだなぁ‥‥』",
+   "en": "\"Hahahaha... but not yet, huh...?\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『やっぱ‥‥アンちゃんは俺達が一緒じゃねぇとな‥‥』",
+   "en": "\"After all... if we aren't with you...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『ま‥‥‥エルルゥとアルルゥが一緒なんだ‥‥何とかなるだろ‥‥‥』",
+   "en": "\"Well, Eruruu and Aruruu are with \\nyou... so you'll make it somehow.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『ふぅ～‥‥しかし今度ばかしは‥‥さすがに‥‥疲れたぜ‥‥』",
+   "en": "\"Phew... this time... I'm really... \\ndead tired...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『まったく‥‥無茶なことばかりさせるからよ‥‥』",
+   "en": "\"I'm telling ya... I keep having \\nto do reckless things...\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『‥‥‥‥はぁ』",
+   "en": "\"*Sigh*...\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『なんか‥‥眠くなって‥‥きやがった‥‥』",
+   "en": "\"For some reason... I'm getting...\\nsleepy...\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『‥‥‥‥‥‥んぁ？』",
+   "en": "\"...Huh?\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『カァちゃん‥‥‥‥迎えに来てくれたのか‥‥』",
+   "en": "\"Ma... did ya come to get me?\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『どうでぇ‥‥‥‥ちゃんと‥‥約束は‥‥守ったぜぇ‥‥‥‥』",
+   "en": "\"Whatcha think...? I did good... and \\nkept... my promise...\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『なんでぇ‥‥おめぇ達も来てたのか‥‥‥』",
+   "en": "\"Why'd... you all come...?\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『んじゃ‥‥還るとするか‥‥』",
+   "en": "\"Then... is it time to go home...?\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『みんなでパアッてやろうぜ‥‥‥‥』",
+   "en": "\"Let's go out with a bang...\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『あぁ？　いいじゃねぇか‥‥こんな時くらいケチケチすんなって‥‥‥』",
+   "en": "\"Huh? Isn't it fine? ...At times like \\nthese, it's OK to be over the top...\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『それじゃあな‥‥‥‥』",
+   "en": "\"Well, then...\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『がんばれよ‥‥‥‥\\nアンちゃん‥‥‥‥‥‥‥‥』",
+   "en": "\"Keep givin' it your all...\\nBrother...\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "うッ‥‥うぅぅぅ‥‥",
+   "en": "*Sob*...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "えぐッ、うっ、うぅぅぅぅぅぅ‥‥",
+   "en": "*Sob* *sob* *sob*...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "静寂の中、エルルゥの嗚咽だけが漏れている。",
+   "en": "Eruruu's sobbing is the only sound\\nthat pierces the silence.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "その隣では、まだ何が起きているのか理解していないアルルゥが、不安げに冷たくなったテオロを見下ろしている。",
+   "en": "Aruruu stands next to her, looking down\\nat Teoro's cold body, still unable to\\ngrasp what has happened.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『キュフ～ン』",
+   "en": "\"Mrawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "おやじ～",
+   "en": "Uncle...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "おやじ～、起きる…",
+   "en": "Uncle, wake up...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ユサユサユサユサユサ‥‥",
+   "en": "*Shake* *shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "背に突き刺さっていた一本の矢…",
+   "en": "An arrow is sticking out of his back...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "何故‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "何故あの時気付かなかった‥‥",
+   "en": "Why didn't I notice it...?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ご自分を責めないで下さい。\\n誰も‥‥気付けなかったのですから。",
+   "en": "Please do not blame yourself. \\nNo one noticed...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "今戻りやした。",
+   "en": "I just got back.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ご苦労様です。現状の報告を。",
+   "en": "Well done. Your report on the current \\nsituation?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ういっス。敵は既に撤退したと思われ、\\n一帯に敵影はありやせんでした。",
+   "en": "Yes, sir. We think the enemy's already \\nwithdrawn. We couldn't find a \\nsingle trace of the enemy presence.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ヤマユラは‥‥あの集落はどうなっていた。",
+   "en": "Yamayura... What happened to the\\nvillage!?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "それは‥その、いいんですかい？",
+   "en": "That's... um, ya sure?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "クロウはそう言い[淀*よど]み、気まずそうに横に視線を逸らす。",
+   "en": "Kurou seems uneasy as he avoids my gaze.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "その先には涙で顔を歪めたエルルゥが何かに[縋*すが]るように、こちらを見つめていた。",
+   "en": "In front of him, Eruruu's crying face\\nlooks to me as if trying to cling to\\na sliver of hope.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "あの[娘*こ]達には聞かせたくないということか…",
+   "en": "It seems like Kurou doesn't want these\\ngirls to hear what happened...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "だが、隠していてもいずればれる",
+   "en": "But even if he hides it from them,\\nthey'll figure it out, sooner or later.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "それにもう‥‥",
+   "en": "And it's already...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "もう遅い‥‥",
+   "en": "...too late...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ああ…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥わかりやした。",
+   "en": "...Got it.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥報告しやす。",
+   "en": "...Reporting.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "集落の周囲に防壁が積まれ奴等と交戦したものと━━",
+   "en": "They set up a defensive wall around the \\nperimeter of the village and fought \\nthe enemy--",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "回りくどいことはいい。結果は━━どうなった。",
+   "en": "Get to the point. The outcome...\\nWhat happened?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "結果━━",
+   "en": "The outcome...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "結果…集落は炎上。生存者‥‥ありやせん。",
+   "en": "The outcome... The village went up in \\nflames. There... were no survivors.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "━━━━━━━━Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "おやじ…おやじ～‥‥",
+   "en": "Uncle... Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ユサユサユサユサユサ‥‥",
+   "en": "*Shake* *shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "アルルゥ、もう…そっとしてあげるんだ。",
+   "en": "Aruruu, it's time to leave him alone...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "どうして？",
+   "en": "Why?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "おやじ寝てる…",
+   "en": "Uncle's sleeping...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "寝てるだけ‥‥",
+   "en": "Just sleeping...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "親ッさんはもう‥‥目を覚まさないんだ。",
+   "en": "Teoro... isn't going to wake up.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥起きないの？",
+   "en": "...Isn't going to wake up?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "‥‥‥‥‥‥ああ。",
+   "en": "...That's right.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "トゥスクルさんの所へ‥‥行ったんだよ。",
+   "en": "He went to be with... Lady Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "おばあちゃんの‥‥トコ？",
+   "en": "With... Grandma?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ああ‥‥みんなと‥‥一緒に。",
+   "en": "Yeah... and to be with... everyone.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ふるふるふる‥‥",
+   "en": "*Sob*...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "寝てるだけ…",
+   "en": "Just sleeping...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "寝てるだけ‥‥",
+   "en": "Just sleeping...!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "おやじ～",
+   "en": "Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ユサユサユサユサユサ‥‥",
+   "en": "*Shake* *shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "おやじ…起きる‥‥",
+   "en": "Uncle... Wake up...!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ユサユサユサユサユサ‥‥",
+   "en": "*Shake* *shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "アルちゃん‥‥",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "もういい‥‥もうやめるんだ。",
+   "en": "That's enough... Please stop.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "やだ‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "アルルゥ。",
+   "en": "Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "やだ‥‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "やだ┻╋╋┳ッЦ",
+   "en": "No--!!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "おばあちゃん！　おばあちゃんЦ",
+   "en": "Grandma! Grandma!!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "アルルゥ！",
+   "en": "Aruruu!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "突然、アルルゥは腕の中で激しく暴れ出す。",
+   "en": "Aruruu suddenly starts thrashing around\\nwildly in my arms.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "あーッ！　あ゛┻╋┳ッЦ",
+   "en": "Ahhh! Aaahhh!!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "アルルゥ、落ち着くんだ、アルルゥ！",
+   "en": "Aruruu, calm down! Aruruu!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "塞がりかけていた心の傷が開いたのか、\\n半狂乱に泣喚きながらトゥスクルを呼ぶ。",
+   "en": "As if the seal on her painful memories has been torn open, she calls out for Tuskur while crying hysterically.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "いかん、このままでは━━",
+   "en": "This isn't good... At this rate...!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "エルルゥЧ",
+   "en": "Eruruu!?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "暴れるアルルゥを何とか鎮めようとしていたところ、エルルゥが布をアルルゥの口に押し当てた。",
+   "en": "Eruruu covers Aruruu's mouth with a\\ncloth in an attempt to somehow calm\\nher down.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "う゛…う゛└─┐ッЦ",
+   "en": "Mmm...! Mmmmmmhhh--!!",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "すると腕の中で暴れていたアルルゥの力が徐々に弱くなり、やがてグッタリと動かなくなった。",
+   "en": "Aruruu's struggling gradually weakens\\nuntil she eventually stops altogether.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "お薬で‥‥眠らせたんです。",
+   "en": "I... put her to sleep.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "悲しみで心が‥‥潰されないように‥‥",
+   "en": "So the sadness wouldn't... overwhelm \\nher heart...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "わたしは平気です。",
+   "en": "I'm fine.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "平気ですから‥‥",
+   "en": "I'm fine, really...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "そんな青白い顔して、平気なわけがないだろうに‥‥",
+   "en": "The way her face is so pale,\\nthere's no way she's fine...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "抱きしめたかった‥‥",
+   "en": "I want to embrace them...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ただ無性に、この[娘*こ]達を抱きしめたかった。",
+   "en": "I really want to embrace these girls.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "だが出来なかった…",
+   "en": "But I can't...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "エルルゥが手にしていた布を取ると、そっとエルルゥの口を覆う。",
+   "en": "Eruruu takes the cloth she's holding\\nand puts it over her own mouth.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "エルルゥは抵抗することなく、やがて腕の中へと倒れ込む。",
+   "en": "She doesn't put up any resistance,\\nand eventually, she falls into my arms.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "‥‥みんな、少しの間、席を外してくれ。",
+   "en": "...Can everyone please give us some\\nspace?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "何か言いかけるカミュに、ウルトリィはそっと首を振る。",
+   "en": "As Camyu speaks up, Ulthury gently\\nshakes her head, signaling her to stop.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "行きましょう。",
+   "en": "Let us go.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "お姉様‥‥‥",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "さぁ。",
+   "en": "Come.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "‥‥はい。",
+   "en": "...OK.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "アルちゃん‥‥",
+   "en": "Aru...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "何故だ‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "何故…抵抗なんかしたんだ‥‥",
+   "en": "Why... did they put up a fight...?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "逃げれば‥‥あるいは降伏すれば‥‥\\n助かったかもしれないものを。",
+   "en": "If they had run... or surrendered...\\nmaybe we could've saved them.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "みんなのおかげで‥‥ここは守られた。",
+   "en": "Thanks to everyone... we were able to\\ndefend ourselves.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "だが、みんなが死んでは‥‥みんなが死んでは元も子もないだろう。",
+   "en": "But if everyone's dead... then it was\\nall for nothing.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "生きてさえいれば‥‥",
+   "en": "If only they had lived...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "生きてさえいれば、また‥‥",
+   "en": "If only they had lived, we could've...\\none more time...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "『俺達はここで産まれ、ここの土に還るんだ』",
+   "en": "\"I was born and raised in that village.\\nAnd when I die...\"",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "親ッさん‥‥",
+   "en": "Teoro...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "ムックル、この[娘*こ]達を見ていてやってくれ。",
+   "en": "Mukkuru, look after these girls for me.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "『キュフ└┐…』",
+   "en": "\"Mraaawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "ドリィ、グラァ、頼みがある。",
+   "en": "Dorry, Guraa, I have a favor to ask.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ハイ、何でしょう",
+   "en": "Yes, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "親ッさんをみんなの所へ‥‥ソポクさんの隣に埋めてやってくれ。",
+   "en": "Can you take Teoro back to the others...\\nand bury him next to Sopoku?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "ぁ‥‥ハ、ハイ",
+   "en": "Oh... Y-Yes.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "ベナウィ。",
+   "en": "Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "ハッ…",
+   "en": "Yes, sire?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "奴等が何者かの調べはついているな。",
+   "en": "You are investigating who they are,\\nright?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "クッチャ・ケッチャの者に間違いないと…",
+   "en": "There is no mistake. They are from \\nKucca Kecca.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "既にクッチャ・ケッチャに使者を送り、\\n真相を確認中です。",
+   "en": "I have already sent an envoy to confirm \\nthe situation.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "兄者！　俺に奴等の討伐命令を！",
+   "en": "Big bro! Please... Give me the order to hunt them down!",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "いけません。事の真相が明らかになるまで動くべきではありません。",
+   "en": "You mustn't. We should not move until we understand what's happened.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "[巫山戯*ふざけ]るなЦ　敵の面が割れていて真相も糞もあるかЦ",
+   "en": "Dammit! We know who did it, what the hell else's there to understand!?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "[戦*いくさ]となれば民を巻き込むのです。事は感情で動いていいほど、単純ではない！",
+   "en": "If we go to war, the people will be \\ninvolved. One cannot act on emotion \\nalone. It isn't that simple!",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "貴方も一人の将であるなら、その分別は付けなさい。",
+   "en": "If you truly are a general, know the \\ndistinction!",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "クッ━━[反吐*ヘド]が出そうな正論だな。",
+   "en": "Kgh... You're right, but your \\nargument... makes me want to vomit.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "[反吐*ヘド]を吐くだけでよいのなら、いくらでも吐きなさい。その程度ですめば安いものです。",
+   "en": "Consider yourself lucky if vomiting is\\nthe most difficult thing you must do.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "ギリッ━━",
+   "en": "*Twitch!*",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "兄者、俺に命令をЦ",
+   "en": "Big bro, your orders!",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "みんなの仇を━━Ц",
+   "en": "Let me avenge their deaths--!!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}‥{W8}静{W8}ま{W8}れ{W8}。",
+   "en": ".{W8}.{W8}.{W8}Calm {W8}down{W8}.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "兄者、みんな殺されたんだぞЦ",
+   "en": "They killed everyone!!",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}‥{W8}黙{W8}れ{W8}。",
+   "en": ".{W8}.{W8}.{W8}Be {W8}quiet{W8}.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "親ッさんを殺され、何とも思わないのかЦ",
+   "en": "Did Teoro's death mean nothing to you!?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "黙れЦ",
+   "en": "Be quiet!!",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "━━っЧ",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "黙れ‥‥",
+   "en": "Please be quiet...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "兄者‥‥",
+   "en": "Big bro...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "『も、申し上げますЦ　使者の者が戻りましたЦ』",
+   "en": "\"The envoy has returned!!\"",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "全身に傷を負い、息も絶え絶えの兵が抱えられてくる。",
+   "en": "The envoy has injuries all over his\\nbody. His breathing is ragged, as\\nsoldiers carry him in.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "傷は深く、助からない事が目に見えていた。",
+   "en": "His wounds are so severe, it doesn't\\nlook like he can be saved.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "ぅ‥‥あぁ‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "馬鹿野郎、勝手にくたばるんじゃねぇЦ",
+   "en": "You idiot, don't die on me!!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "テメエは何だЧ　務めを果さずにくたばる腰抜けかЦ",
+   "en": "Who do you think you are!? You just \\ngonna give up before finishing your \\nmission!?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "礎になった仲間に何て顔向けするЦ",
+   "en": "How are you gonna face your fellow \\nsoldiers who died for you!?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "漢なら、見事務めを果して見せやがれЦ",
+   "en": "Get your shit together and complete \\nyour mission!!",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "ぅ‥‥ぐ‥‥",
+   "en": "Ugh... Guh...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "クッチャ・ケッチャ‥‥我等‥‥使者‥‥襲撃‥‥じ‥‥自分を残し‥‥みんな‥‥討死‥‥‥‥",
+   "en": "Kucca Kecca... attacked us... \\nThe envoy... Only I... survived... \\nEveryone... died...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "どう‥‥か‥‥‥‥仇を‥‥‥‥",
+   "en": "Please... avenge... us...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "仇を━━Ц",
+   "en": "Avenge--!!",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "よく‥‥務めを果した。胸を張って逝けるぜ‥‥",
+   "en": "Well done... You finished your mission. \\nThey'd be proud of you.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "決裂だ‥‥ベナウィ、文句はないな。",
+   "en": "We have no choice...! Benawi, I assume\\nthis is proof enough for you.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "‥‥はい、御心のままに。",
+   "en": "...Yes, as you wish.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "全軍に知らせよ。クッチャ・ケッチャへ進軍する！",
+   "en": "Inform the entire army that we are\\nadvancing to Kucca Kecca!",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "兄者‥‥",
+   "en": "Big bro...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "行けッ。",
+   "en": "Go.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "応ッ！",
+   "en": "Yes!",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "『貴様等、宴は終わりだЦ』",
+   "en": "\"This farce has ended!!\"",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "『この代償がいかに高いものか、奴等に思い知らせてやれЦ』",
+   "en": "\"We'll show those bastards how high of \\na price they'll have to pay!!\"",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "『ウォォォォォォォォォォォォォォォォォォォォォォォォォォォォォォォォォЦЪ』",
+   "en": "\"Yeaaaaaahh!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

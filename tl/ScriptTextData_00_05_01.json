@@ -1,0 +1,809 @@
+{
+ "file": "ScriptTextData_00_05_01.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "それでは[私*わたくし]はこれで。付き合っていただいて助かりました。",
+   "en": "I'll be going now.\\nThank you for coming with me.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "エルルゥとウルトが一緒に歩いてくる。ちょうど、外から戻ってきたみたいだな",
+   "en": "Eruruu and Uly are walking\\ntogether. Looks like they're coming\\nback after being outside for a while.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "はい。それでは。",
+   "en": "Of course. Well, then...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ウルトリィが静々と歩き出すと、絹のようにきめ細かなハチミツ色の髪がサラリと揺れる。",
+   "en": "As Ulthury quietly walks away,\\nher smooth, honey-colored hair\\nsways gently, like silk in the wind.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "一本一本が光り輝くそれは、幻想的な光景を[醸*かも]し出す。",
+   "en": "Each strand sparkles brightly,\\nlike something out of a fantasy.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そして、動くたびに揺れ動く━━と、いかんいかん",
+   "en": "And every time she moves, they--er,\\noops. Maybe I shouldn't go there...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "しかし、男はもとより例え女だとしても、[あ*・][れ*・]を見てその存在を無視しろというのは無理というものだぞ",
+   "en": "But I don't think anyone could\\nignore THOSE, man or woman.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "エルルゥが自分の髪を手で摘み、それをジッと見つめている。",
+   "en": "Eruruu grabs a chunk of her\\nown hair and stares at it.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "何だ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そして今度は胸に手のひらを当て━━",
+   "en": "Then, she puts a hand to her chest.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ペタペタ…",
+   "en": "*So flat*...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ШЫ",
+   "en": "???",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ハァ～‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "エルルゥの大きなため息。離れたここからでも判るくらい、ガックリと肩を落としている。",
+   "en": "Eruruu heaves a long sigh. I see\\nher shoulders drop from a distance.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "エルルゥ殿、どうなされました？",
+   "en": "Lady Eruruu, whatever is the matter?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ペコリ。",
+   "en": "*Bow!*",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ぁ…ユズハちゃんのお散歩ですか。",
+   "en": "Oh... Yuzuha, are you on a walk?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "はい。今日は日差しが柔らかですので、散歩にお誘いしたのです。",
+   "en": "Yes, the sunlight is so nice today, I \\ninvited her to go for a walk.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "トウカさまには‥‥とても感謝してます…",
+   "en": "And for that, I am very grateful.\\nThank you, Touka.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "感謝などと…そんな礼など不要です。\\n[某*それがし]がしたくて、していることですから。",
+   "en": "There is no need to thank me.\\nI am just doing what I like to do.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "それにトウカさまは‥‥とてもいい香りがして…いい気分です…",
+   "en": "Also, you smell... very lovely.\\nIt's nice...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そう…でしょうか。[某*それがし]にはよくわかりませんが。",
+   "en": "Is that so...? I am not sure about \\nthat...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あの…エルルゥ殿？",
+   "en": "Um... Lady Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ハ、ハイЧ",
+   "en": "Y-Yes?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "先程から、[某*それがし]の顔に…何か？",
+   "en": "Is there something on my face?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "い、いえ、何でもないです。",
+   "en": "N-No, not at all.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そうですか。",
+   "en": "...Very well, then.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "これから‥‥異國のお話を聞かせてもらうの‥‥",
+   "en": "Touka is going to tell me stories about other countries now.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "エルルゥさまも‥‥一緒にどうですか…",
+   "en": "Would you like to join us, Lady Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ああ、そうそう。エルルゥ殿も\\n御一緒に[如何*いかが]です。",
+   "en": "Ah, of course. Lady Eruruu,\\nwill you not join us?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "え？　あ、えと‥‥まだ用事があって‥‥ごめんなさい。",
+   "en": "Huh? Oh, um... I'm sorry. I still\\nhave to take care of something...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そうですか。残念です。",
+   "en": "Is that so...? That is unfortunate.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "では、[某*それがし]たちはこれで。",
+   "en": "Then we shall take our leave.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "はい、それでは。",
+   "en": "Yes, I'll be off then.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ペコリ。",
+   "en": "*Bow!*",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "じっと手を見つめるエルルゥ。",
+   "en": "Eruruu stares at her hands.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "次に服の袖で口元を覆い‥‥まるで匂いをかぐような仕草。",
+   "en": "She then covers her mouth with her\\nsleeve. It seems like she's smelling\\nit...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そして懐から出した手鏡を覗き込み、眉毛や目つきをキリリとさせてみる。",
+   "en": "She pulls a hand mirror out of a pocket\\nand stares at it, then furrows her brow.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ハァ└┐…",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "再び肩を落とし、また大きなため息を吐くエルルゥ。",
+   "en": "Eruruu's shoulders drop again,\\nand she heaves another sigh.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "さっきから‥‥なにをしてるんだ？",
+   "en": "What... has she been doing?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "エルルゥ、どうしまして？",
+   "en": "Eruruu? What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "そんな大きな溜息を吐いて。",
+   "en": "What is with the long sigh?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "い、いえ、何でもないんです。",
+   "en": "I-It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "そう？　それならいいのだけれど。\\nちょっと元気なさそうに見えたから。",
+   "en": "Oh...? If you say so...\\nYou don't look so good.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "エルルゥ？",
+   "en": "Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "エルルゥの視線を感じてか、カルラは\\n少し首を傾げる。",
+   "en": "Feeling Eruruu's gaze,\\nKarulau tilts her head slightly.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "い、いえ‥‥あの、一つ聞いてもいいですか？",
+   "en": "W-Well... Um, can I ask\\nyou something?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ええ、何かしら？",
+   "en": "Absolutely. What is it?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "カルラさんって、とっても綺麗な[躰*からだ]つき\\nしてますけど、何か特別な事とかしてるん\\nですか？",
+   "en": "...You have such a nice body.\\nIs there anything in particular\\nyou do to maintain it?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ふふっ、褒めてくれるのは嬉しいけど、別に何もしてませんわよ。",
+   "en": "Hmhm... Thank you for the compliment,\\nbut I don't really do anything special.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "好きな時に呑んで、好きなだけ惰眠を貪ってるだけですわ。",
+   "en": "I eat what I want, and sleep\\nhowever much I want.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "エルルゥが羨ましいですわ。",
+   "en": "I actually envy you, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "えっ…？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ギリヤギナの者はね、どんなにしても体型を変える事が出来ないから。",
+   "en": "We Giriyagina can't modify our bodies, no matter what we do.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "[戦*いくさ]に適した[躰*からだ]から逃れられませんの。",
+   "en": "You can't escape a body\\nthat's fit for battle.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "女性としての膨らみを帯びていても、どことなく筋張って硬いですしね。",
+   "en": "So even if some of my... \"assets,\"\\nif you will, are fully developed,\\nthey're still as firm as muscles.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "だからエルルゥの、女の子の柔らかさは羨ましい。",
+   "en": "...I'm pretty jealous of your\\nfeminine features.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "それでは、もう行きますわね。",
+   "en": "Well, I shall take my leave.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "あ、ハイ。",
+   "en": "Ah, OK.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "しばらくカルラの後ろ姿を見送っていたエルルゥだが、その姿が見えなくなると、袖をまくり二の腕を摘む。",
+   "en": "Eruruu watches Karulau walk away for\\na bit. When Karulau's out of sight,\\nshe crosses her arms.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "そして次は腰のあたりに手を当て━━",
+   "en": "She then puts her hands on her hips...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ギュッ、ギュッ…",
+   "en": "*Squeeze* *squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "まるで腰に段差をつけるように押さえつけている。",
+   "en": "...as if she's trying to cinch\\nher waist.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そしてまたガックリとうなだれ、トボトボとこちらに歩いてきた。",
+   "en": "She hangs her head in disappointment\\nand starts trudging down the road.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "あ～‥‥何となくだが、判ってきた",
+   "en": "Ohhh...\\nI think I'm starting to understand.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "エルルゥ。",
+   "en": "Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ひゃうЧ",
+   "en": "Ahhh!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "どうした、元気が無いようだが。",
+   "en": "What's wrong? You seem depressed.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "いえ‥‥別に…",
+   "en": "No... It's nothing...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "気にするな、と言っても気にする年頃なんだろうな。それとも、女性というのがそういうものなのか。",
+   "en": "She must be at that age where she worries\\nabout stuff, even if she's told not to.\\nOr is that just how all women are?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "仕方ない。こういう事を口にするのは、あまり好きではないが…",
+   "en": "It's no use. I don't like saying\\nthis stuff, but...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "私は…フサフサしていい匂いのするその黒髪が好きなんだがな。",
+   "en": "You know... I like your thick,\\nblack hair. It smells good, too.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "優しげな愛らしい瞳も、瑞々しい肌も…この手だって働き者の綺麗な手をしている。",
+   "en": "And your kind and loving eyes, and\\nyour supple skin... and your beautiful,\\nhardworking hands.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "み、見てたんですかЧ",
+   "en": "W-Were you watching...!?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "は？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "今までの、ずっと見てたんですかЧ",
+   "en": "Were you spying on me this whole time!?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "いや‥‥その‥‥",
+   "en": "U-Ummm... No...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "と、とにかくだ、人は人、エルルゥはエルルゥだ。エルルゥにはエルルゥにしかない魅力がある。",
+   "en": "A-Anyway, others are others, but you're\\nyou, Eruruu. There are things that only\\nyou possess that make you special.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "だから、もっと自分に自信をだな…",
+   "en": "So you should have more\\nconfidence in yourself.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥ハイ。",
+   "en": "...OK.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "おじ様└─┐Ц",
+   "en": "Uncleeeeee...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "カミュとアルルゥが駆け寄ってくる。",
+   "en": "Camyu and Aruruu sprint toward me.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "何だ、カミュの走り方…前に腕を組んだまま走ったりして",
+   "en": "Why is she running with her arms\\ncrossed...?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "カミュ、腕を組んだままで、どうかしたのか。",
+   "en": "Camyu, what's wrong? And why are\\nyou crossing your arms like that?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "あ━━これ？",
+   "en": "Oh, this?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "最近また、走ったりすると揺れて痛くなるから。",
+   "en": "They jiggle around and hurt\\nwhenever I run.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "そう言って組んだ腕をとくと、押さえられてた胸がブルンとゆれ動く。",
+   "en": "Camyu drops her arms, which makes\\nher chest bounce around.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "くはッ！",
+   "en": "Ahhh!",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "痛いのは大きくなってるからだって、お姉様が言ってたけど。",
+   "en": "Sis said that they're hurting\\nbecause they're growing again.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "まだ大きくЧ",
+   "en": "They're getting even bigger!?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "ムニョ…",
+   "en": "*Boing*...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "あにゃЧ",
+   "en": "Mrah!?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ぃЧ",
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "いきなりカミュの胸を鷲掴みにするアルルゥ。",
+   "en": "Aruruu suddenly grabs Camyu's breasts.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "お～",
+   "en": "Wowww...!",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "むにょむにょむにょ‥‥",
+   "en": "*Squeeze* *squeeze* *squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ア、アルちゃんてば。",
+   "en": "A-Aru...!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "いいな。おっきい。",
+   "en": "So big... I'm jealous.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "そうかなぁ、普通だと思うけど。",
+   "en": "Really? I think they're average.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "━━！",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "アルちゃんだって、もう少ししたら大きくなるよ。",
+   "en": "Yours will be big enough soon, Aru.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "エルルゥを━━正確には、エルルゥの胸の辺りをじっと見つめている。",
+   "en": "Naturally, everyone's gaze gravitates\\ntoward... Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "な、なあに？",
+   "en": "Wh-Whaaat?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "エルルゥとカミュの[そ*・][れ*・]を交互に見比べ、最後に自分のを見て一言━━",
+   "en": "Aruruu compares Eruruu and Camyu's...\\n\"lady parts\" and says one word.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "ムリ。",
+   "en": "Impossible.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "━━！",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "うわ‥‥‥‥",
+   "en": "Oh, no...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "└─┐！",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "あ…あ└┐‥‥",
+   "en": "Ah... Ahhh...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "エルルゥ姉様、どうしたの？",
+   "en": "Eruruu, what's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "いや‥‥まあ‥‥",
+   "en": "Um... Well...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "悪気はないんだろうなぁ。しかし、それがかえって残酷なこともあるのだろうな…",
+   "en": "I'm sure she didn't mean anything by that... but in a sense, that makes it even more cruel.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "頑張れエルルゥ",
+   "en": "It's OK, Eruruu.",
+   "pt": ""
+  }
+ ]
+}

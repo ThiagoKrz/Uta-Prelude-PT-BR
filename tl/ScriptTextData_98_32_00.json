@@ -1,0 +1,1398 @@
+{
+ "file": "ScriptTextData_98_32_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『これで‥‥』",
+   "en": "\"This...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『これでいい‥‥』",
+   "en": "\"This is it...\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『私は‥‥あってはならない存在‥‥』",
+   "en": "\"I... should not exist...\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『このまま‥‥消え去るべきなのだから‥‥』",
+   "en": "\"I should disappear... like this...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『ウルト‥‥』",
+   "en": "\"Uly...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "はい…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『お前には…辛い役目を押し付けてしまったな…』",
+   "en": "\"I have pushed a difficult task... \\nonto your shoulders...\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥いいえ。それが、[私*わたくし]の務めですから。",
+   "en": "...No. This is my duty.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『一つ‥‥頼みを聞いてもらえないか…』",
+   "en": "\"May I make... one more request?\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[私*わたくし]に出来ることでしたら、何なりと…",
+   "en": "Of course. If it is within my capacity \\nto grant it, then I shall.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『この先も‥‥まだ争いが続くだろう‥‥』",
+   "en": "\"War will likely continue... \\nfrom now on...\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『その時‥‥お前が掛橋となって‥‥仲を取り持ってやってほしい‥‥』",
+   "en": "\"When the time comes... I would like \\nfor you to mediate... and serve as \\na bridge between tribes...\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『お前にしか出来ぬ事だ‥‥』",
+   "en": "\"That is something only you can do.\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "はい…確かに[承*うけたまわ]りました。",
+   "en": "I gladly accept this task.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『本当は‥‥』",
+   "en": "\"Honestly...\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『本当に言いたいのは‥‥そんなことではないのに‥‥何故か言葉が出ないものだな‥‥』",
+   "en": "\"That is not what I really want to say, but somehow...\\nI find myself at a loss for words.\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『元気でな‥‥』",
+   "en": "\"Be well... Ulthury.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ハクオロ様も‥‥",
+   "en": "You as well... Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『カミュ‥‥』",
+   "en": "\"Camyu...\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『それとも‥‥ムツミか』",
+   "en": "\"Or is it... Mutsumi...?\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "今は‥‥カミュだよ。",
+   "en": "I'm Camyu right now...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "おじ様がいなくなったら、ちょっとだけ淋しいけど‥‥カミュは大丈夫だよ。",
+   "en": "It's gonna be a little lonely when \\nyou're gone, Uncle, but... I'll be fine.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『そうか‥‥』",
+   "en": "\"I see...\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "おと‥‥おじ様。",
+   "en": "Fa... Uncle.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "カミュのこと、忘れないでね。",
+   "en": "Don't forget about me, OK?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『ああ‥‥忘れない』",
+   "en": "\"I won't...\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『今度は決して、忘れたりはしない』",
+   "en": "\"I promise not to forget this time...\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『明るく‥‥御転婆で‥‥寂しがり屋の‥‥可愛い娘の事を‥‥』",
+   "en": "\"About my cheerful... lively... \\ndarling... and lonesome daughter...\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "お‥‥さま。",
+   "en": "Fa...\\n...No. Uncle.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "またいつか‥‥会えるから、さよならは言わないね。",
+   "en": "I'm sure... I'll see you again, \\nso I won't say goodbye.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "それじゃあ、またね。",
+   "en": "I'll see you again.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『ああ‥‥またいつかな』",
+   "en": "\"Yeah, we'll see each other again...\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『カルラ‥‥これでお前との契約も無効だ…』",
+   "en": "\"Karulau, with this... our pact is voided.\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『本来お前は‥‥何かに縛られる質ではない‥‥』",
+   "en": "\"You are not the type to be restrained.\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『これからは好きに生きるといい‥‥といっても、今までも勝手気ままに生きていたな…』",
+   "en": "\"Live as freely as you wish, now...\\nNot that you've ever done otherwise.\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そんなことは、ありませんわ。",
+   "en": "That's not true at all.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "これでも、あるじ様一筋でしたもの。",
+   "en": "I walk the same path as you, Master.\\nEven now.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『ふふ‥‥そうだったな…』",
+   "en": "\"Haha... you're right...\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "それに、契約はこれからも続きますわ。",
+   "en": "Our pact is still ongoing.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "例え、どれだけの刻が経とうと‥‥何度生まれ変わろうと。",
+   "en": "No matter how much time passes... \\nor how many times I'm reborn...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "必ず出会って、何度でもあるじ様の[も*・][の*・]になってみせますわ。",
+   "en": "We'll meet again, and I'll still be yours.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『‥‥‥‥そうか』",
+   "en": "\"...I see.\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "『好きにするがいい…』",
+   "en": "\"Do as you please.\"",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ええ、好きにしますわ。",
+   "en": "Yes, I will.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "だから、その時まで待ってらして。",
+   "en": "Until then, please wait for me.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『ああ‥‥首を長くして待つとしよう』",
+   "en": "\"...I shall.\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "サハリエ・ナトゥリタ‥‥",
+   "en": "Saharieh, Na Tuurita...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "私の‥‥愛しい[漢*ひと]‥‥",
+   "en": "The man... I love...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『トウカ‥‥』",
+   "en": "\"Touka...\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ハ‥‥ハッЦ",
+   "en": "Y-Yes, Your Majesty!!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『今まで‥‥よく尽くしてくれた‥‥礼を言う…』",
+   "en": "\"You've always gone out of your way \\nfor me... You have my thanks...\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『そして‥‥お前を配下にもてたことを‥‥誇りに思うぞ…』",
+   "en": "\"I am proud... to have a follower such as you...\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "勿体なき御言葉。",
+   "en": "I am honored by your gracious words.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ですが、それではまるで今生の別れではありませぬか。",
+   "en": "However... is this not similar to what \\none would call a final farewell?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "[某*それがし]は聖上の臣。どこまでもお供したく思いまする。",
+   "en": "I am Your Majesty's aide. I intend to \\nfollow you to the end of the world.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "どうか是非、[某*それがし]も━━",
+   "en": "Please, I beg of you. Allow me--",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『お前には‥‥別に頼みたいことがある‥‥』",
+   "en": "\"I have another request of you...\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "『これからも戦乱は絶えぬだろう‥‥』",
+   "en": "\"I imagine conflict and strife will continue...\"",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『そして…その犠牲になるのは‥‥力を持たぬ弱き者達‥‥』",
+   "en": "\"Those who will suffer... are the weak\\nwho lack power...\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "『そんな者達の力になってくれ‥‥』",
+   "en": "\"Please become their strength...\"",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『あのゲンジマルのように‥‥』",
+   "en": "\"As Genjimaru did...\"",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "それは‥‥それは御命令でありましょうか。",
+   "en": "Is that... is that an order, sire?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "『‥‥ああ…最後の命令だ』",
+   "en": "\"Yes... my final order...\"",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "『頼めるか…』",
+   "en": "\"Can I trust you with carrying it out?\"",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ハッ、この命に代えましても！",
+   "en": "Yes, Your Majesty. Even if it costs me \\nmy life, I shall follow your orders.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『相変わらず堅苦しいな‥‥』",
+   "en": "\"Formal as ever...\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "『もう少し肩の力を抜いてもいいと思うがな‥‥』",
+   "en": "\"You should try relaxing a little more, but...\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "これが…性分でありますので…",
+   "en": "This is simply my disposition, sire...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『ふふっ、そうだったな‥‥』",
+   "en": "\"Haha, so it is...\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "またいつか‥‥お仕えさせていただきます…",
+   "en": "I shall once again be in your service someday...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "必ず‥‥必ず！",
+   "en": "I promise this! You have my word...!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "『また‥‥いつか会おうぞ‥‥』",
+   "en": "\"Let's meet again... someday...\"",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ハッ‥‥またいつか。",
+   "en": "Yes, Your Majesty. Someday...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "待て‥‥",
+   "en": "Wait...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "待ってくれ兄者Ц",
+   "en": "Wait, big bro!!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "『オボロ‥‥』",
+   "en": "\"Oboro...\"",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "『後のことは‥‥お前に委ねる』",
+   "en": "\"I leave the rest to you...\"",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "『これからは‥‥お前達が新しい時代をつくるのだ‥‥』",
+   "en": "\"It is time for you to build a new era...\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥そんなことは‥‥そんな事はどうだっていいЦ",
+   "en": "...That's-- \\nWHO CARES ABOUT THAT!?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ユズハは‥‥兄者がいなくなったらユズハはどうなる。",
+   "en": "Yuzuha... Have you thought about what \\nwill happen to her without you!?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "まさか、ユズハを置いて行く気じゃないだろうな！",
+   "en": "You're not really going to leave her \\nbehind, are you!?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ユズハとの約束は‥‥もう一度会えるって約束はどうなったんだЦ",
+   "en": "What about your promise to see her again!?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "『約束‥‥』",
+   "en": "\"Promise...\"",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "『ユズハのおまじないが‥‥切れてしまったな‥‥』",
+   "en": "\"Yuzuha's charm... has worn off...\"",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "『連れて行けるものなら…連れて行きたい…』",
+   "en": "\"If I could bring her with me, I would...\"",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "『会えるものなら…もう一度会いたい‥‥』",
+   "en": "\"I'd like to see her... one last time...\"",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "『だが‥‥すまない‥‥』",
+   "en": "\"I'm sorry... Oboro....\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "『結局私は‥‥あの[娘*こ]を幸せにしてやることが出来なかった‥‥』",
+   "en": "\"In the end... I could not make her happy...\"",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "バカヤロウ‥‥",
+   "en": "You fool...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "兄者さえ側にいてくれれば‥‥ユズハは十分に幸せだったんだ‥‥",
+   "en": "Yuzuha was already happy enough with \\nyou by her side...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "兄者の…兄者の大馬鹿野郎┻╋┳ッЦЪ",
+   "en": "YOU... BIG... STUPID... FOOL--!!!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "兄者の‥‥バガヤロウ‥‥",
+   "en": "You... stupid fool...!!",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "若様‥‥",
+   "en": "Young master...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "『ドリィ‥‥グラァ‥‥』",
+   "en": "\"Dorry... Guraa...\"",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ハ、ハイッ",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "『言うまでもないと思うが‥‥オボロを支えてやってくれ‥‥』",
+   "en": "\"I don't think I need to say it, \\nbut... please take care of Oboro...\"",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "『あれにはまだ‥‥お前達の助けが必要だ\\n‥‥』",
+   "en": "\"He will need someone by his side...\"",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "ハイッ",
+   "en": "We will!",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "『ベナウィ‥‥』",
+   "en": "\"Benawi...\"",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ハッ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "『クロウ‥‥』",
+   "en": "\"Kurou...\"",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "ういっス。",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "『ふふっ…これで…[政*まつりごと]の山から解放されたな‥‥』",
+   "en": "\"Heh, after this... I won't have to do \\nany more paperwork, huh...? No more \\ngovernmental affairs...\"",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "お疲れさまでした。後は我等に任せ、どうかごゆるりと‥‥",
+   "en": "You have done well, Your Majesty. \\nPlease leave the rest to us. \\nI entreat you to rest well.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "『ああ…クーヤとサクヤのこと‥‥頼む‥‥』",
+   "en": "\"Yes... Please look after \\nKuuya and Sakuya...\"",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "御意に…",
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "あの時‥‥聖上に救われた命。",
+   "en": "You once saved my life, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "こうしてお仕えできた事‥‥[武人*もののふ]として、実に本懐でありました。",
+   "en": "I have found my true worth as \\na mononofu through service to you.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "『ふふ、そう言ってもらえると、助けた甲斐があったな‥‥』",
+   "en": "\"Haha, hearing that... I feel like I'm the lucky one...\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "『クロウ‥‥苦しい時は‥‥お前の笑顔には何度も救われた‥‥』",
+   "en": "\"Kurou... when things were difficult... \\nyour smiling face gave me strength...\"",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "『お前達の支えがあったからこそ‥‥存分に采配を振るうことが出来た‥‥』",
+   "en": "\"I was able to lead everyone... \\nbecause of your support...\"",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "『これからも‥‥オボロやベナウィを‥‥支えてやってくれ‥‥』",
+   "en": "\"Please continue to support... \\nOboro and Benawi...\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "総大将の言葉、しかと承りやしたぜ。",
+   "en": "I hear ya loud and clear, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "『もう一度‥‥』",
+   "en": "\"Once more...\"",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "『もう一度皆と‥‥盃を酌み交わしたいものだな‥‥』",
+   "en": "\"I'd like to drink with everyone... \\none more time...\"",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "いつだってお相手しやすぜ。",
+   "en": "I'll be your drinking partner anytime.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "『‥‥‥‥エルルゥ』",
+   "en": "\"...Eruruu.\"",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "行っちゃうの‥‥ですか？",
+   "en": "Are you leaving...?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "『‥‥‥‥ああ』",
+   "en": "\"...Yes.\"",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "『しばらくの間だけ‥‥眠らせてもらう』",
+   "en": "\"I'm going to sleep... for a while.\"",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "しばらくって…どのくらいなんですか…",
+   "en": "For a while...? How long will that be...?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "約束‥‥したじゃないですか。",
+   "en": "You promised, didn't you...?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "一緒にいてくれるって‥‥ずっと一緒にいてくれるって約束したじゃないですかЦ",
+   "en": "Didn't you promise that...\\nwe'd always be together!?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "『エルルゥ‥‥』",
+   "en": "\"Eruruu...\"",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "『お前のその気持ちは、契約で刻まれた\\nまやかし‥‥』",
+   "en": "\"It's because of the pact that\\nyou feel this way...\"",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "知ってます‥‥",
+   "en": "I know...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "『‥‥Ч』",
+   "en": "\"...!?\"",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "そんなこと、ずっと前から知ってました…",
+   "en": "I knew about that already...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ハクオロさんが、ヒトじゃないってことも‥‥",
+   "en": "I knew what you were, that you weren't\\nlike us...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ハクオロさんと、契約をしたことも‥‥",
+   "en": "And that we made a pact...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "そのことでハクオロさんが苦しんでいたことも‥‥",
+   "en": "And that you were suffering because of it...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "みんな‥‥みんな知ってましたЦ",
+   "en": "I knew... everything!!",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "『‥‥では‥‥何故』",
+   "en": "\"...Then... Why...?\"",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "『知っていたのに‥‥何故‥‥』",
+   "en": "\"If you knew, then... why...?\"",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "でも‥‥",
+   "en": "Because...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "でも、そんなの関係ないです。",
+   "en": "Because none of that matters...!",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "ハクオロさんはアルルゥを助けてくれました。",
+   "en": "You saved Aruruu, Hakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "わたし達に温もりをくれました‥‥",
+   "en": "You gave us such happiness...!",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "みんなの為にって、一生懸命で‥‥",
+   "en": "You've worked so hard for all our sakes!",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "そんなハクオロさんが‥‥好きでした！",
+   "en": "That's why...\\nI love you, Hakuowlo!!!",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "好きですって‥‥",
+   "en": "I've always wanted to say...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "言いたかった‥‥",
+   "en": "\\nI love you...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "ハクオロさんが傷ついて‥‥苦しんで‥‥悩んでいた時‥‥抱きしめてあげたかった。",
+   "en": "Every time you were hurt or suffering \\nor thinking about your troubles... \\nI really wanted to embrace you.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "でも‥‥出来なかった‥‥",
+   "en": "But I couldn't...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "契約の楔が心を締め付けて‥‥何も出来なかった‥‥",
+   "en": "I couldn't do anything because...\\nthe restrictions of the pact bound\\nmy soul.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "これからは━━これからなら言えます。",
+   "en": "But now...\\nNow I can finally say it.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "抱きしめてあげられます。",
+   "en": "I can embrace you...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "なのに‥‥なのに━━",
+   "en": "And yet--",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "『ありがとう‥‥』",
+   "en": "\"Thank you...\"",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "━━",
+   "en": "*Sob*...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "『私も‥‥エルルゥといつまでも一緒にいたかった』",
+   "en": "\"I also... wanted to be with you forever, Eruruu...\"",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "そんなの‥‥",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "そんな言い方って‥‥ずるいです‥‥",
+   "en": "When you put it that way...\\nThat's unfair.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "ずるいですよ‥‥",
+   "en": "It just... isn't fair.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "『エルルゥ…』",
+   "en": "\"Eruruu...\"",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "‥‥‥‥ハイ。",
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "『もう一度‥‥』",
+   "en": "\"Once more...\"",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "『もう一度あの時の[子守歌*ユカウラ]を聴かせてくれ…』",
+   "en": "\"Could you sing for me once more?\"",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "『あの時、唄ってくれた[子守歌*ユカウラ]を‥‥』",
+   "en": "\"The lullaby you sang for me then...\"",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "ぁ‥‥‥‥‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "ハイ‥‥",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "おと～さん‥‥",
+   "en": "Daddy...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "『こんな姿を見ても‥‥まだ「お父さん」と‥‥呼んでくれるのか‥‥』",
+   "en": "\"Even though I look like this...\\nyou still call me... daddy?\"",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "どこか‥‥行っちゃうの？",
+   "en": "\"Are you... going somewhere...?\"",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "『もう‥‥お前を撫でてやることが出来なくなってしまったな』",
+   "en": "\"I can't... muss your hair right now.\"",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "ヤダ‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "行っちゃヤダЦ",
+   "en": "Don't go!!",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "アルルゥ、いい子にしてるよ。",
+   "en": "I'll be good!!",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "ちゃんと言うこと聞く。",
+   "en": "I'll listen to you!!",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "だから‥‥だから‥‥",
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "『残念だが‥‥私は行かねばならない‥‥』",
+   "en": "\"I'm sorry, but I have to go...\"",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "『判ってくれ‥‥』",
+   "en": "\"Please understand...\"",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "うそつき‥‥",
+   "en": "Liar...",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "ウソツキ、ウソツキ、ウソツキ┻╋┳ッЦ",
+   "en": "Liar, liar, liar--!!",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "いっしょって言った…",
+   "en": "You said... you'll stay with us...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "ずっといっしょって言ったЦ",
+   "en": "You said you'll stay forever!!",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "やだ‥‥",
+   "en": "No...!",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "やだぁЦ",
+   "en": "NO!!",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "アルルゥも一緒に行く！",
+   "en": "With you!",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "おと～さんといっしょЦ　ずっとずっといっしょЦ",
+   "en": "I'll go with you, Daddy!!",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "『可愛いことを言ってくれるな‥‥』",
+   "en": "\"Such sweet words...\"",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "『アルルゥがいなくなってしまったらエルルゥはどうなる‥‥』",
+   "en": "\"But what would happen to Eruruu if \\nyou weren't here, Aruruu...?\"",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "『残された者はどうなる‥‥』",
+   "en": "\"What happens to those left behind...?\"",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "『お前は独りぼっちじゃない‥‥』",
+   "en": "\"You aren't alone...\"",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "『エルルゥがいる‥‥トモダチがいる‥‥たくさんの兄や姉がいる‥‥』",
+   "en": "\"Eruruu... your friends... you have so \\nmany brothers and sisters...\"",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "でも‥‥おと～さんいない‥‥",
+   "en": "But you won't be here...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "おと～さんいない‥‥",
+   "en": "Daddy won't... be here...",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "『アルルゥ…』",
+   "en": "\"Aruruu...\"",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "お姉…ちゃん？",
+   "en": "Sis...?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "唄お‥‥一緒に‥‥",
+   "en": "Let's sing together...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "カミュち～…",
+   "en": "Cammie...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "カミュが…一緒だよ。",
+   "en": "I'll sing with you, too...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "うん‥‥",
+   "en": "'K...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "『ああ‥‥だんだん‥‥眠く‥‥\\nなってきた‥‥』",
+   "en": "\"I'm getting... more and more... tired...\"",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "『これで‥‥』",
+   "en": "\"With this...\"",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "『これでやっと‥‥眠ることが出来る‥‥』",
+   "en": "\"I can finally... sleep...\"",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "『やっと‥‥‥‥‥‥』",
+   "en": "\"Finally...\"",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "[大封印*オン・リィヤーク]が‥‥完成されます。",
+   "en": "\"The On-Riyahku... is completed.\"",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "ref_ja": "『エルルゥ‥‥』",
+   "en": "\"Eruruu...\"",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "ref_ja": "ハクオロさん━━",
+   "en": "Hakuowlo--",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "ref_ja": "『来るな！』",
+   "en": "\"Don't come!\"",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "ref_ja": "━━",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "ref_ja": "『来ては駄目だ‥‥』",
+   "en": "\"You can't come...!\"",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "ref_ja": "『ミコト‥‥』",
+   "en": "\"Mikoto...\"",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "ref_ja": "『今頃…気付くとはな‥‥』",
+   "en": "\"I realized... too late...\"",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "ref_ja": "『刻を越えて‥‥再び‥‥‥‥』",
+   "en": "\"I'll cross time... once again...\"",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "ref_ja": "『いつかきっと‥‥また会える時が来る‥‥』",
+   "en": "\"Someday... the time will come \\nfor us to meet again...\"",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "ref_ja": "『さらばだ‥‥』",
+   "en": "\"Farewell...\"",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "ref_ja": "‥‥行かないで‥‥",
+   "en": "...Don't go.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "ref_ja": "行かないで、行かないでぇ！",
+   "en": "Don't go...!\\nDON'T GO!!",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "ref_ja": "いやぁぁぁぁぁぁぁぁぁぁぁぁ┻╋┳っЦ",
+   "en": "NOOOOOOOOOOOOOOOOOO!!!!",
+   "pt": ""
+  }
+ ]
+}

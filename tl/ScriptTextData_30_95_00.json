@@ -1,0 +1,126 @@
+{
+ "file": "ScriptTextData_30_95_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "血の川と屍の山か‥‥",
+   "en": "Mountains of corpses and rivers of\\nblood....",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何故‥‥撤退しなかった。",
+   "en": "Why... didn't they retreat?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "脚を封じられた時点で、こうなることは目に見えていた筈だ。",
+   "en": "Once they were trapped, they should've\\nseen this coming.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "死を賭してでも、ここまでする理由があるとでもいうのか。",
+   "en": "What could be their reason for risking\\ncertain death like this?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "グ‥‥ゥゥゥ‥‥",
+   "en": "G-Guh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "生残りか…",
+   "en": "A survivor...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "お…おの‥‥れ‥‥‥",
+   "en": "C-Curse... you...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "おのれェェェェェェェЦ",
+   "en": "Curse youuuuuu!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "これで‥‥これで終わりだと思うなЦ",
+   "en": "Don't think that this... is over!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "我等のこの恨み‥‥必ず同胞がはらしてくれるЦ",
+   "en": "Our comrades will surely settle our \\ngrievances and make you pay for \\nwhat you've done!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ク‥‥ククク‥‥",
+   "en": "Heh... Hehehehe...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "苦しめ‥‥",
+   "en": "Suffer...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "貴様の苦しみこそが‥‥\\n我等を至福に導く‥‥‥",
+   "en": "Only your suffering... will lead to our \\nhappiness...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ハハハ‥‥",
+   "en": "Hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "グハハハハハハハハハハ━━ゴボッЦ",
+   "en": "Gahahahahaha--! *Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥恨み？",
+   "en": "...Grievances?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "[此奴*こいつ]等は一体‥‥",
+   "en": "Why in the world did they...?",
+   "pt": ""
+  }
+ ]
+}

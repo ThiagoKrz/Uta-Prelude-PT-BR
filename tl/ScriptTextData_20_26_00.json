@@ -1,0 +1,372 @@
+{
+ "file": "ScriptTextData_20_26_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ベナウィ！",
+   "en": "Benawi!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ベナウィはおるにゃもЦ",
+   "en": "Benawi, are you there, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "お呼びでしょうか。",
+   "en": "You called?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ぶはァ└┐！\\nよくも、しゃあしゃあと\\n[朕*ちん]に顔を見せられたにゃもЦ",
+   "en": "Nyahaha! You have some nerve, showing your face around here!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "おみゃ～、\\nまた尻尾を巻いて\\n逃げ帰ってきたそうにゃもな。",
+   "en": "It seems you ran back here with your \\ntail between your legs again, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "我が力、及ばず‥‥",
+   "en": "My ability was insufficient...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahaha!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "その間にも、\\nヌワンギはチェンマを制圧したにゃもに、\\nおみゃ～のそのザマは何にゃもЦ",
+   "en": "Nuwangi has gained control of Chenma, \\nbut what have you done, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "チェンマ？",
+   "en": "Chenma?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あそこは叛乱に加わっていない\\n集落ではありませんか！",
+   "en": "Chenma is just a small settlement\\nnot even participating in the rebellion!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ぷふン、\\n厄の芽は小さい内に摘むに限るにゃも。\\n見せしめに、皆殺しにさせたにゃもよ。",
+   "en": "Nyahaha, you must nip troubles in the \\nbud, nyeh. As a lesson, I allowed him \\nto kill them all.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何をしたか‥‥理解しておいでか？",
+   "en": "Do you understand... what you've done?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "にゃも？",
+   "en": "Hmm?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "御自身が何をしたか、理解しておいでか！",
+   "en": "Do you understand what you've done!?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "[朕*ちん]が何をしようと、\\n[朕*ちん]の勝手にゃもよ。",
+   "en": "I can do whatever I want, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "否！",
+   "en": "No!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "國の基盤は民。\\n民無くして國は成り立ちません。",
+   "en": "Citizens are the foundation of the \\ncountry! A country does not work \\nwithout people!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "民を[蔑*ないがし]ろにする國に明日はないでしょう。",
+   "en": "A country that makes light of its \\npeople has no future!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お、おみゃあ‥‥\\n[朕*ちん]に明日がないと言いたいにゃもか。",
+   "en": "D-Did you say... we have no future, \\nnyeh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "御身がそうお思いになるのでしたら‥‥\\nそうなのでしょう。",
+   "en": "If you believe so... then it must be \\ntrue.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "つ、つ、つけ上がるにゃも！",
+   "en": "H-H-How ungrateful, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "今までおみぁの武勲に免じて言わしておったが、この恥知らずの恩知らずめ！",
+   "en": "Until now, I allowed you to speak out \\nof respect for your military \\nachievements, you shameless ingrate!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "今度という今度は、\\nもう我慢ならんにゃもよЦ",
+   "en": "This time, you have crossed the line, \\nnyeh!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "誰ぞ、誰ぞあるにゃも。",
+   "en": "Anyone! Is anyone there, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "はッ、ここに。",
+   "en": "Yes, sir. Right here.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "この狼藉者を牢へ引っ立てるにゃも！",
+   "en": "Take this brute to the dungeons!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "し、しかし…",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ええい、おみゃあも[朕*ちん]に逆らうにゃもかЧ",
+   "en": "Whaaatt!? You dare defy me as well, \\nnyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "い、いえ、そんな━━",
+   "en": "N-No, it's--",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "どうした伯父貴。",
+   "en": "What's wrong, Uncle?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "おぉ、ヌワンギ━━",
+   "en": "Oh, Nuwangi.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "このベナウィが、恩知らずにも[朕*ちん]に明日がないなどと[吐*ぬ]かしおったわ。",
+   "en": "Benawi has uttered slander in our \\npresence. Things like \"we do not have a \\nfuture\", nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ハッ、そいつは許せねぇな。偉大な伯父貴にそんな口をきくたぁな。",
+   "en": "Huh, we can't forgive him for that. \\nSpeaking to my magnificent uncle like \\nthat...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "おみゃあも、そう思うかЧ",
+   "en": "You think so as well, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ああ、もちろんだ。いくら[侍大将*オムツィケル]といえど、[皇*オゥルォ]である伯父貴へのその言葉、許せるモンじゃねぇなぁ。",
+   "en": "Yeah, of course. It doesn't matter if \\nhe's a samurai general. You can't talk \\nto my uncle, the owlo, like that.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "クク━━",
+   "en": "Hehe--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "おいテメェ等、さっさとその[下衆*ゲス]を\\nふん縛れ。それとも、テメェらも一緒に\\n首をくくるか、あぁ？",
+   "en": "Hey, hurry up and arrest that slime. \\nOr should we hang you, too, huh!?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ハハッ！",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "こちらに…",
+   "en": "This way...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "伯父貴。後はオレに任せて、偉大な伯父貴は安心してくつろいでてくれ。",
+   "en": "Uncle, please leave the rest to me. \\nJust sit back and relax.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "にゃも。\\n後のことはヌワンギに任せるにゃもよ。",
+   "en": "Hmm. I'll leave the rest to you, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "クク…",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "クックククク‥‥",
+   "en": "Hahahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ざまァねぇなあ。\\nこれが、あのベナウィ様のなれの果てか。",
+   "en": "Serves you right. This is all that \\nremains of the Great Benawi, huh?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ヘッ、フヌケて言い返すことも出来ねぇか。",
+   "en": "Hmph, you're so cowardly, you can't \\neven respond?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "テメェはもう終わりだ。\\n後はオレ様にまかせて、\\nここで干物にでもなってな。",
+   "en": "It's already over for you. You might as \\nwell wither away here.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "もうすぐだ…",
+   "en": "Not much longer...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "エルルゥ、\\nもうすぐお前がオレのモノになる",
+   "en": "Eruruu... You'll be mine soon.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "もうすぐ俺が[皇*オゥルォ]になるからだ。\\n誰も刃向えねぇ絶対者になるからだ",
+   "en": "I'll be owlo soon. Nobody will oppose \\nme. I'll be the greatest...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そうすれば、\\nお前はオレを認めるようになる",
+   "en": "And when that happens, you'll realize \\nit, too.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "オレにはもう、オマエだけだ",
+   "en": "The only thing I need is you.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "オマエを手に入れる為なら、\\n何でもしてやる",
+   "en": "I'll do anything to get you.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "何だってな…",
+   "en": "Anything...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "クク…",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ククククククククク‥‥",
+   "en": "Hahahahaha...",
+   "pt": ""
+  }
+ ]
+}

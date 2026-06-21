@@ -1,0 +1,1698 @@
+{
+ "file": "ScriptTextData_11_11_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "クスッ…",
+   "en": "Hee hee...!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あれから、何度ここに通っただろうか",
+   "en": "I've been here several times now.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "最近この子の笑顔をよく見るようになった",
+   "en": "She's really been smiling a lot lately.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "初めの頃の痛々しいほどの、か弱い微笑みが、今では微笑みに生命の灯を感じる",
+   "en": "At first, she had a weak, almost pained smile. But now, it shines with life.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ハクオロや、そろそろ帰るぇ。",
+   "en": "Hakuowlo, it's time to go home.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "もう‥‥行ってしまうのですか？",
+   "en": "You're going... already?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "またすぐに来るよ。それまで楽しみに待っててくれ。",
+   "en": "We'll return soon. Please look forward\\nto our next visit.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥はい。",
+   "en": "...I will.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "それでは…ユズハも…お見送りします‥‥",
+   "en": "Well then... allow me... to see you off.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "何を言ってる。お前は大人しく寝ているんだ。",
+   "en": "What!? No, you should rest.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "でも…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あまり兄を困らせないでくれ。",
+   "en": "Please don't make me worry.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "はい…",
+   "en": "Very well...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『それではトゥスクル様。ありがとうございました』",
+   "en": "\"Thank you very much, Lady Tuskur.\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "んむ、それではの。",
+   "en": "Mm, well then.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "トゥスクルさん、先に行ってて下さい。\\n自分はこの男に話があります。",
+   "en": "Tuskur, please go on ahead. There's\\nsomething I need to discuss with him.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『話？』",
+   "en": "\"Discuss? With me?\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "まあええ、先に行ってるで、夜明けまでには戻るんじゃな。",
+   "en": "Well, alright then. I'll go ahead, but \\nbe sure to get home by dawn.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "何だ、俺に話とは。",
+   "en": "What do you have to discuss with me?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥何故、あの子を縛り付ける。",
+   "en": "...Why... are you holding her back?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "もう少しは、あの子のしたいように、やらせてあげたらどうだ。",
+   "en": "Why don't you try letting her do the\\nthings she wants to do a little more\\noften?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "何かと思えば‥‥俺のしていることは、すべてユズハの為だ。赤の他人が口を挟まないでもらおうか。",
+   "en": "You're a complete stranger, but you're \\nmeddling in my affairs? What do you \\nknow? Everything I do is for her.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ユズハの為‥‥か。",
+   "en": "For her...? Really?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "自分には、あの[娘*こ]を檻の中に閉じ込めているようにしか見えないがな。",
+   "en": "From where I stand, it looks more like\\nyou've locked her away in a jail.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "何ッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "不憫な[娘*こ]だ。",
+   "en": "That poor girl...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "日の当たらない部屋に縛り付けられ、外の世界を知ることなく、あまつさえ『友達』という言葉も知らなかった。",
+   "en": "To be confined to a windowless room,\\nknowing nothing of the outside world...\\nShe didn't even know the word \"friend\".",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "これが本当に、あの[娘*こ]の為か！",
+   "en": "You're doing that FOR her!?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "[五月蠅*うるさ]い！",
+   "en": "Enough!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "何も知らない奴が、勝手なことをほざくな！",
+   "en": "Don't talk as if you know anything!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ユズハは強い日差しの下に出る事が出来ない。",
+   "en": "She can't go out when the sun is \\nstrong.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ああしていることが、ユズハにとって一番なんだЦ",
+   "en": "All of this is what's best for her!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あの子がそれを望んでいるか？",
+   "en": "But is that really what she wants?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "たとえ命短くとも、自由に、精一杯生きてみたいと‥‥そう思っていると考えたことはなかったのか。",
+   "en": "For example, even if her life is short,\\nshe wants to live it to the fullest,\\nfreely... Did you know that?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "そんな筈はない。ユズハのことは、俺が一番よく知っている。",
+   "en": "Impossible. I know her better than \\nanyone.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "だとすれば、その目はとんだ節穴だな。",
+   "en": "If that truly is the case, then you\\nmust be blind.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "なに‥‥",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "それとも、そんなに自分のしていることを、あの[娘*こ]に知られたくないのか。",
+   "en": "Or is the reason because you don't want\\nher to know what you've been doing?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ピクッ━━",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あの[娘*こ]を自由にして、自分が賊と知られるのがそんなに怖いか。",
+   "en": "Are you afraid that if you let her out,\\nshe's going to find out you're a thief?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "図星か…",
+   "en": "Did I hit the nail on the head...?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "黙れ‥‥",
+   "en": "Enough...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "だから義賊などと自分を誤魔化し、他を誤魔化し、最後はユズハを誤魔化すつもりか。",
+   "en": "So, you're fooling yourself and others\\nabout being a thief with a code, and\\nyou intend to fool Yuzuha, as well.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "黙れッЦ",
+   "en": "Quiet!!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "もう一度同じ事を抜かしてみろ‥‥",
+   "en": "Say that one more time...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "蟲の鳴き声が消えた‥‥",
+   "en": "The sounds of the forest have gone silent.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "このチリチリとした感覚と以前とは比べものにならない圧迫感…",
+   "en": "There's a chill in the air, and an intense pressure.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "成程な、これがこの男の本質か‥‥",
+   "en": "I see, so this is his true nature...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "何度でも言ってやろう。\\nお前はただ、自分が満足するために、\\nあの[娘*こ]の為だと誤魔化しているだけだ。",
+   "en": "I'll say it as much as I want. You are\\nfooling that girl in order to satisfy\\nyour own desires.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "死ね。",
+   "en": "\\nDie.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "次の瞬間、オボロの姿が霞んで消えた。\\n同時に背筋に悪寒が走る━━",
+   "en": "In an instant, Oboro blurs and vanishes\\nlike the mist. In that same instant,\\na shiver runs down my spine.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "後ろЧ",
+   "en": "He's behind me!?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "身を屈めるのと同時に首のあった位置に一閃が横切った。",
+   "en": "Right when I duck, a blade slices\\nthrough the air where my neck just was.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ッ━━今の、少しでも遅れていたら間違いなく首が飛んでいた",
+   "en": "Damn--if I was any slower, my head\\nwould be rolling around on the ground\\nsomewhere, there's no doubt about it.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "首を[撥*は]ねることに何の[躊躇*ためら]いもない太刀筋‥‥",
+   "en": "There was no hesitation in his\\ntechnique. He went straight for\\na beheading.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "本気‥‥というわけか",
+   "en": "This means... he's not kidding around.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ふッ━━！",
+   "en": "*Whoosh!*",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "クッ、速い━━",
+   "en": "...! He's fast--!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "[殺*シャ]┻╋╋┳ッЦ",
+   "en": "I'll kill you--!!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "弐刀流Щ　しまっ━━",
+   "en": "Now he's dual wielding!? Shit...!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ッ‥‥",
+   "en": "Agh...!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "腕に[焼鏝*やきごて]を押し当てられたような熱さが広がり、そして急速に冷たくなってゆく。",
+   "en": "A searing pain shoots through my arm,\\nlike being stabbed with a red-hot poker,\\nthen instantly becomes numbing cold.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "出血が激しいのか‥‥指先の感覚がない",
+   "en": "Is this from extreme blood loss...?\\nI can't feel my fingertips...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "やるな。今のを避けたのは貴様が初めてだ。",
+   "en": "Hmph. Well done. You're the first person who's managed to dodge.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "だがその傷では、満足に動かすことはできまい。",
+   "en": "But with that injury, you won't be able \\nto move how you want.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "そうでもないな。この程度のかすり傷、舐めれば治る。",
+   "en": "That's not true. Just a few licks, and\\nthis slight graze will be all better.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ふ‥‥そうか。",
+   "en": "Heh, is that so?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "グッ、どうする‥‥辛うじて動くが、これでは。舐めて治れば苦労はしな━━舐める？",
+   "en": "Argh... I can barely move my arm like this. Even if I lick my wound, it won't stop the pain... Wait--lick?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "血を舐める‥‥‥‥血を‥‥",
+   "en": "I could suck up the blood... Blood...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "やってみるか…",
+   "en": "Why not...?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "トゥスクル様に免じて、一度だけ機会を与えてやる。",
+   "en": "I'll give you one last chance, out \\nof respect for Lady Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "さっきの言葉を取り消し、地にひれ伏せ。",
+   "en": "Kneel before me and withdraw your \\naccusations.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "言葉を‥‥取り消す？",
+   "en": "Withdraw... my accusations?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "お前が『ユズハ』という名の愛玩動物を飼っていると言われたことが、そんなに気に障ったか。",
+   "en": "Do you really get this offended every\\ntime someone points out that Yuzuha's\\nnothing more than your beloved pet?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ギリッ━━",
+   "en": "*Shing!*",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "来る━━",
+   "en": "Here he comes...!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "[殺*シャ]Ц",
+   "en": "I'll kill you!!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "今だ！",
+   "en": "Now!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ブ┻╋┳ッ！",
+   "en": "*Spit!*",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "クァЩ",
+   "en": "Aghh!!?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "傷口から啜った血を、オボロの目に吹きかける。",
+   "en": "I spray the blood I sucked up into\\nOboro's eyes.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "└─┐ッ、貴様ァァァァァァァЦ",
+   "en": "...! Youuuuuuuuuu!!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "無駄だ。血というのは案外粘着力があってな。擦ってもそう簡単には拭えんよ。",
+   "en": "Give it up already. Blood is\\nsurprisingly viscous. Sure, you can\\nrub it off, but it won't be easy.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "おぉぉぉぉぉッЦ",
+   "en": "ARGHHHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "目が見えず、ただ闇雲に剣を振回すオボロ。",
+   "en": "Without being able to see, Oboro\\nhaphazardly swings his sword around.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "これで終わりだ。",
+   "en": "This is over.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "━━ガッЦ",
+   "en": "Agh--!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥‥‥ふぅ。",
+   "en": "...Phew...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ッЦ",
+   "en": "Argh!!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "ク…ソ‥‥やはり無理な運動は‥‥するもんじゃないな",
+   "en": "Damn... This was a bad idea...\\nToo much reckless motion...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "グ‥‥クゥ、その程度で‥‥俺が‥‥倒れるとでも思っているのかЦ",
+   "en": "Gah... Did you really think... you could \\ndefeat me... like that!!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "いや、倒れるな。",
+   "en": "No, not defeat you.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "な‥‥に？",
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "か‥‥なん‥‥だ‥‥[躰*からだ]が‥‥‥‥",
+   "en": "Wh--!? My body...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "[躰*からだ]が‥‥いうことを‥‥",
+   "en": "It's not... responding...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "面白いだろう。世界がグルグルと廻り、[躰*からだ]は泥のように重い。",
+   "en": "Fascinating, isn't it? Your whole world\\nis spinning, and your body feels like\\nit's stuck in mud.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "いくら気力を振り絞って立とうとしても、[躰*からだ]がそれを許さない。",
+   "en": "No matter how hard you try to stand,\\nyour body won't allow it.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "キ、貴様‥‥何をしたァЦ",
+   "en": "Y-You... What did you do!?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "少しばかり[揺さぶった*・・・・・]だけだ。感覚が鋭いことが災いしたな。",
+   "en": "I just rattled you a little. Having\\nsuch sharp senses isn't always what\\nit's cracked up to be.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "どう藻掻いても、しばらくは立つことすら出来ん。",
+   "en": "No matter how much you struggle,\\nyou won't be able to stand for a while.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "こういう戦い方があることも憶えておくんだな。",
+   "en": "Remember, there's more than one way\\nto fight.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "ク‥‥オォォォォォォォォォォォォォォォォォォォッЦ",
+   "en": "Gahh... Arghhhhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "っ‥‥？",
+   "en": "Agh...?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "クッ‥‥さすがに‥‥無茶しすぎたか‥‥",
+   "en": "Damn... Was I... too reckless...?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "気が済んだかぇ、このバカタレ共。",
+   "en": "Are you two idiots done?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "な━━トゥスクルさん‥‥先に帰ったのでは。",
+   "en": "Huh!? Tuskur...? I thought you went on\\nahead...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ふん、大方こんな事だろうと思っとったわい。",
+   "en": "Hmph, I thought something like this \\nwould happen.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ほれ、さっさとそこに座らんか。",
+   "en": "Come on. Hurry up and sit down over \\nthere.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "ッ━━イタタタタタタタタタタタタタタタタタタタタタタタタァЦЪ",
+   "en": "Ah! Ow ow ow ow owwwwww!!!",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "別の場所を縫われたくなかったら動くでないよ。",
+   "en": "If you don't want me to sew up somewhere \\nelse, then stay still.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "└─┐ッ。",
+   "en": "...Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "フン、その程度で悲鳴を上げるとはな。",
+   "en": "Hmph, he's overreacting. Stop being a \\nbaby.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "ホレ、お前さんも消毒しとけ。",
+   "en": "Alright. It's your turn, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "い゛ィィィィィィィィィィィィィィィィィィィィィィィィィィィィィィィィィッЦЦ？",
+   "en": "Wha--\\nAhhhhhhhhhhhhhh!!!!?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ト、トゥスクル様ッ、し、沁みる━━",
+   "en": "L-Lady Tuskur, i-it s-s-stings.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "男ならグダグダ言うでないよ。",
+   "en": "Toughen up, and don't whine.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "『悲鳴を上げるとは』‥‥何だって？",
+   "en": "What was that about being a baby...?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "なんだとЧ",
+   "en": "What did you say!?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "あがぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁッЦЦ",
+   "en": "AHHHHHHHHHHHHHHHHHHHHHHH!!!!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ッッッ‥‥酷い目にあったな。",
+   "en": "Damn... We both have terrible luck.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "判っていたさ‥‥",
+   "en": "I understand.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "そんなことは、言われなくたって判っていた…",
+   "en": "What you said. I didn't need you to tell \\nme. I understood.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "だが、俺にはこうするしか‥‥こうしてやることしか出来なかった。",
+   "en": "But... this is all I can do...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "若さまッ、こんなところにЦ",
+   "en": "Young master!! We found you!",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "何事だ、騒がしいぞ。",
+   "en": "What is it? You're too loud.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "ユズハ様が、ユズハ様が━━Ц",
+   "en": "It's Lady Yuzuha... Sh-She's--!",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "ユズハが‥‥ユズハがどうしたЩ",
+   "en": "Yuzuha? Wh-What's happened to her!?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "まさか‥‥",
+   "en": "No... Could it be...?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ‥‥",
+   "en": "*Huff* *huff* *huff* *huff*...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "これは…",
+   "en": "This...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "おい、ユズハ。",
+   "en": "Hey, Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "しっかりしろ、どうしたんだユズハЦ",
+   "en": "What happened? Hang on, Yuzuha!",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ‥‥",
+   "en": "*Huff* *huff* *huff* *huff*...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "いったいユズハに何があった。",
+   "en": "What happened to Yuzuha!?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "そ、それが、若様が出られてからすぐに熱がでて…",
+   "en": "W-Well, as soon as you left, she \\nd-developed a fever...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "それで、どんどん酷くなってくみたいで、もう意識が…",
+   "en": "And it kept getting worse until she lost \\nconsciousness...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "何故もっと早く知らせなかった。",
+   "en": "Why didn't you tell me sooner!?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "申し訳ありません、急いで報せようとしたんですけど、見つからなくて…その‥‥",
+   "en": "M-My apologies. I tried looking for you, \\nbut I couldn't find you... and well...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "ク‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "トゥスクルさん、これは…",
+   "en": "Tuskur, she...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "トゥスクルさん。",
+   "en": "Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "なんということ‥‥",
+   "en": "This is terrible...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "トゥスクルさん？",
+   "en": "Tuskur?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "姉様‥‥‥‥",
+   "en": "Sister...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "トゥスクルさん、どうしたんです！",
+   "en": "Tuskur, what's wrong!?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ‥‥",
+   "en": "*Huff* *huff* *huff* *huff*...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "まさか‥‥\\nまさかこいつはユズハから光を奪った‥‥",
+   "en": "Don't tell me... Not again...!",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "トゥスクル様！　ユズハを、ユズハを助けてあげて下さい！",
+   "en": "Lady Tuskur! Please! Please save Yuzuha!",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "お願いします、この通り━━\\nこの通りですЦ",
+   "en": "Please, I'm begging you--\\nI'm on my knees!!",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "頭を上げよ‥‥誇り高きおぬしが土下座などするものではない。",
+   "en": "Get up. A man with your pride, kneeling \\non the floor? It doesn't suit you.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "このトゥスクル、命にかえてもこの子を見捨てるような真似などせぬ。",
+   "en": "I have no intention of turning my back \\non Yuzuha, even at the risk of my own \\nlife.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "トゥスクル様…",
+   "en": "Lady Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "すごい。エルルゥが調合しているところは何度か見たが、それとは比較にもならない\\n熟練した手[捌*さば]きだ",
+   "en": "Wow, I was impressed when I saw Eruruu\\nprepare medicine, but Tuskur is on a\\nwhole other level!",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "これを見るがええ。",
+   "en": "Take a look.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "そう言い首飾りの玉を割ると、中から紫色の粉が出てくる。",
+   "en": "She breaks a ball on her necklace,\\nand a purple powder comes out.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "その粉は…",
+   "en": "That powder is...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "[琥珀*コゥーハ]を粉末にしたものじゃよ。",
+   "en": "It's powdered amber.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "[琥珀*コゥーハ]？",
+   "en": "Amber?",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "[琥珀*コゥーハ]にしては色が‥‥紫色の[琥珀*コゥーハ]？",
+   "en": "Does amber come in purple...?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "[紫琥珀*ムィ・コゥーハ]というものじゃよ。",
+   "en": "Purple amber does.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "[紫琥珀*ムィ・コゥーハ]Ч　まさか、あの━━何故トゥスクル様がそんなものを。",
+   "en": "P-Purple amber!? It's not possible--\\nwhy... why do you have that, \\nLady Tuskur?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "何をあんなに驚いている。[紫琥珀*ムィ・コゥーハ]とかに何かあるのか。",
+   "en": "Why are you getting so worked up?\\nIs there something special about\\npurple amber?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "え、えと…ボクにもよく分からないんですけど。",
+   "en": "U-Um, I also... do not know, but...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "もしかして‥‥その一欠片で一生遊んでくらせるっていう、あの[紫琥珀*ムィ・コゥーハ]のこととか…",
+   "en": "Perhaps... that small amount could be \\nenough to live off of for the rest of \\nyour life, if you were to sell it?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "そしてこれを━━",
+   "en": "And now--",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "先ほど調合した薬品と混ぜ合わせ‥‥煎ずる。",
+   "en": "Mix it with the medicine I just made. \\nThen, boil it.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "出来たよ。これを少しずつ、湿らせるようにして飲ませるんじゃ。",
+   "en": "It's done. Add a little water and have \\nher drink it.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "は、はい…",
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "ほら、ユズハ‥‥",
+   "en": "Alright, Yuzuha...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "ハァ、ハァ、ハァ…ハァ‥‥",
+   "en": "*Huff* *huff* *huff* *huff*...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "ハァ‥‥ハァ‥‥ハフ‥‥…ハ…ァ‥‥",
+   "en": "*Huff* *huff* *huff* *hah*...",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "すぅ‥‥すぅ‥‥すぅ‥‥",
+   "en": "*Hah* *hah* *hah*...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "落ち着いたようじゃな。これで、峠は越えたじゃろ…",
+   "en": "She seems to have gotten over the worst \\nof it now...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "本当ですかЧ",
+   "en": "R-Really!?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "ありがとうございます、ありがとうございます、ありがとう…ございます‥‥",
+   "en": "Thank you, thank you, thank... you...",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "よかったなユズハ‥‥本当に‥‥本当によかった‥‥",
+   "en": "It's wonderful news, isn't it, Yuzuha? \\nIt's wonderful...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "じゃが‥‥あのまま旅立った方が、幸せだったかもしれん‥‥",
+   "en": "But maybe it would've been better if\\nshe passed away like that...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "な？　それはどういう意味ですか。",
+   "en": "Huh? What do you mean by that?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "まだ‥‥終わっとらん…",
+   "en": "It isn't... over.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "いいかぇ、心して聞くとええ。",
+   "en": "Now, listen carefully.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "ユズハのこの発作は…これだけで終わらん。",
+   "en": "What happened just now will not end \\nhere.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "二度、三度と‥‥不定期に、その命が尽きるまで続くはずじゃ。",
+   "en": "Her fits will come again randomly until \\nshe is too exhausted to go on.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "で、ですが、発作がおこったとしても…\\n薬が…この薬さえあれば…",
+   "en": "B-But even if it happens again, with the \\nmedicine... If we have the medicine--",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "その度に、この[紫琥珀*ムィ・コゥーハ]の粉を使うのかぇ？",
+   "en": "Do you plan on using powdered purple \\namber every time?",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "━━！",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "ワシが持っているのも、あと数回分しか残っておらん。",
+   "en": "I don't have much left.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "それを使い切り‥‥そして、その次の発作がおこったら‥‥",
+   "en": "If we use it all, then the next time it \\nhappens...",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "その時は‥‥覚悟しておくれ。",
+   "en": "Prepare yourself for that occasion.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "そ…そんな‥‥そんな‥‥",
+   "en": "N-No... Surely...?",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "では、また発作が起きたら…この子は‥‥",
+   "en": "If she has another fit, she'll...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "他に方法は‥‥",
+   "en": "Another way...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "ユズハが助かる方法はないんですかЧ",
+   "en": "Is there another way to save her!?",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "ref_ja": "その言葉にトゥスクルは静かに首をふる。",
+   "en": "Tuskur answers by solemnly shaking\\nher head.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "ref_ja": "何故だ‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "ref_ja": "何故ユズハばかりが…",
+   "en": "Why Yuzuha...?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "ref_ja": "この子が一体…何をした‥‥",
+   "en": "What did she do to deserve this...?",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "ref_ja": "とても素直で‥‥優しくて‥‥蟲一匹だって殺したことのないこの子に、いったい何の罪が‥‥",
+   "en": "She's a good girl... and kind... She \\nwouldn't have the heart to kill even a \\nbug. What could she have possibly...?",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "ref_ja": "オボロ‥‥",
+   "en": "Oboro...",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "ref_ja": "ん‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "ref_ja": "ユズハ…？",
+   "en": "Yuzuha...?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "ref_ja": "お兄さま‥‥？",
+   "en": "Brother...?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "ref_ja": "ユズハ‥‥もう…大丈夫なのか…？　気分は‥‥悪くないのか…？",
+   "en": "Yuzuha, are you alright now? How are \\nyou feeling?",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "ref_ja": "え…？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "ref_ja": "ユズハは‥‥どうかしてたのですか…？",
+   "en": "Did... something happen?",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "ref_ja": "ユズハ‥‥？",
+   "en": "Yuzuha...?",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "ref_ja": "もしかして、発作があったことを憶えてないのか？",
+   "en": "Does she really not remember having a\\nfit?",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "ref_ja": "お兄さま、声が震えてますけど‥‥どうしたのですか？",
+   "en": "Brother, your voice is trembling...\\nWhat's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "ref_ja": "な‥‥何でも‥‥な‥‥",
+   "en": "N-Nothing...",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "ref_ja": "すまないな、起こしてしまって。少し騒がしかったか？",
+   "en": "Sorry for waking you up.\\nWere we too loud?",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "ref_ja": "あ…ハクオロさま‥‥",
+   "en": "Ah... Lord Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "ref_ja": "お帰りになったのでは‥‥",
+   "en": "I thought you had gone home...",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "ref_ja": "ちょっと忘れ物をしてしまってな。そしたらつい、話に夢中になってしまった。",
+   "en": "Oh, I forgot something... and when I\\nreturned, we got carried away with our\\nconversation.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "ref_ja": "騒がしくてすまなかったな。",
+   "en": "Sorry for being so loud.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "ref_ja": "急に起こしたりして気分は悪くなってないかい？",
+   "en": "You were woken up so suddenly. Are you \\nfeeling alright?",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "ref_ja": "あ、トゥスクルさま…",
+   "en": "Ah, Lady Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "ref_ja": "はい、何だかとってもいい気分です‥‥",
+   "en": "Yes, for whatever reason, I feel very\\nwell...",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "ref_ja": "こんな気分…久しぶり‥‥",
+   "en": "It has been a while... since I've\\nfelt like this...",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "ref_ja": "そうかい、それは良かった。",
+   "en": "I see. I'm glad.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "ref_ja": "その分なら、もうすぐ治るじゃろ。",
+   "en": "That means you'll be healed soon.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "ref_ja": "本当‥‥？",
+   "en": "Really...?",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "ref_ja": "ああ、もちろんじゃて。",
+   "en": "Yes, of course.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "ref_ja": "そしたらわたし‥‥やってみたいことがあります…",
+   "en": "In that case... There are things I\\nwant to do...",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "ref_ja": "‥‥なんだい？",
+   "en": "What kinds of things?",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "ref_ja": "ユズハは‥‥思いっきり走ってみたいです…",
+   "en": "I... want to run as fast and hard as\\nI can...",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "ref_ja": "いい香りのするお花畑の中を‥‥思いっきり‥‥",
+   "en": "...through a field of sweet-smelling\\nflowers... for as long as I can...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "ref_ja": "そうかぇ‥‥",
+   "en": "Oh, is that so?",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "ref_ja": "それなら、[躰*からだ]が治るように頑張らないといけないねぇ。",
+   "en": "Well, then you have to rest well so that \\nyour body will recover, hmm?",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "ref_ja": "はい…",
+   "en": "Very well...",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "ref_ja": "ドスッ…",
+   "en": "*Thwack!*",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "ref_ja": "何をしている",
+   "en": "What is he doing?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "ref_ja": "オボロに肘打ちを喰らわす。",
+   "en": "I elbow Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "ref_ja": "う…あ‥‥？",
+   "en": "U... hhh...?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "ref_ja": "笑え、声を出して愉快に笑え。この子に悟られるな",
+   "en": "Laugh cheerfully, you idiot. Otherwise,\\nshe's gonna figure it out...",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "ref_ja": "あ‥‥ぅあ‥‥",
+   "en": "A... Ha...",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "ref_ja": "オボロは必死に笑おうとするが、別の感情がそれを許さない。",
+   "en": "Oboro desperately tries to laugh,\\nbut another emotion won't allow it.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "ref_ja": "笑え━━！",
+   "en": "Laugh--!",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "ref_ja": "オボロの顔に笑みがうかぶ。",
+   "en": "Oboro manages to make a faint smile.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "ref_ja": "それは涙でクシャクシャに歪んだ笑顔。",
+   "en": "His smile is distorted by his tears.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "ref_ja": "ハ…ハハハハ、急に走ったりして転ぶなよ。",
+   "en": "Ha... Hahahaha, be careful not to fall \\nwhile you're running.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "ref_ja": "クスッ‥‥",
+   "en": "Hee hee...!",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "ref_ja": "ユズハが微笑む…",
+   "en": "Yuzuha smiles...",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "ref_ja": "その、何の含みもない透き通った笑顔が、胸を締め付ける。",
+   "en": "Her smile is so pure, it tugs at my\\nheartstrings.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "ref_ja": "さて、もう戻らないとな。",
+   "en": "Well, we better get going again.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "ref_ja": "ユズハは、もう少し寝ていたほうがいい。",
+   "en": "Yuzuha, you should get a little more\\nsleep.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "ref_ja": "また‥‥また今度も‥‥来てもらえますか？",
+   "en": "Will you... come... back sometime?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "ref_ja": "‥‥ああ、きっと来るよ。",
+   "en": "...Yes, of course I will.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "ref_ja": "だから、ちゃんとご飯を食べて薬を飲んで‥‥一日もはやく元気になるんだ。",
+   "en": "So, make sure to eat well and take\\nyour medicine... Get healthy as soon\\nas possible.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "ref_ja": "そっとユズハの頭を撫でる。",
+   "en": "I gently stroke her hair.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "ref_ja": "最初は少し驚いていたようだが、やがて気持ちよさそうに目を細めた。",
+   "en": "It surprises her at first, but she eventually closes her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "ref_ja": "はい‥‥待ってます‥‥",
+   "en": "Yes... I'll be waiting...",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "ref_ja": "何故、こんなにも無垢な子が‥‥‥‥",
+   "en": "Why does a girl this pure have to...?",
+   "pt": ""
+  }
+ ]
+}

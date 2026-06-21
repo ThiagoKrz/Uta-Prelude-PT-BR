@@ -1,0 +1,732 @@
+{
+ "file": "ScriptTextData_20_20_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ホレ、さっさと歩けって』",
+   "en": "\"Hey, hurry up and walk.\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あぃたた、痛いですよぉ。歩きますから、そんなに突っつかないで下さい。",
+   "en": "Ow, ow, ow, ow, it hurts... \\nI'm walking!! Don't keep jabbing me!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "どうかしたんですか？",
+   "en": "Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "おぅ、エルルゥ。なに、ちょいと怪しい男を捕まえたんでな、連行するところだ。",
+   "en": "Hey, Eruruu. I caught this suspicious \\nguy hanging around, so I was just \\ntaking him away.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "怪しい男？",
+   "en": "\"Suspicious guy\"?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "キョロキョロと、この辺りを探るように、うろついてやがった。",
+   "en": "He was wandering around this area like \\nhe was searching for something.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そんなぁ…あっしはただ、行商の為に\\nここに寄っただけで━━",
+   "en": "No way, I simply stopped by to trade--",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "だったらどうして、忍び込むような真似をしたんだ。",
+   "en": "If that's the case, then why were you \\nsneaking in?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ですから、ここには良くしてもらってんですってば。",
+   "en": "Well, I heard the trading's good here.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "今回も行商ついでに宿を借りようとしたのですが、いくら頼んでも中に入れてくれない。",
+   "en": "I tried to rent a room this time, too, \\nbut they wouldn't let me inside, no \\nmatter how much I asked.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "番の人が変わって、私のことを知らされてないと思ったんです、ハイ。",
+   "en": "The guard on duty changed, and I \\nthought perhaps the new one wouldn't \\nknow about me...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ですから、中に入りさえすれば温かい寝床で寝られると思ったのですが。",
+   "en": "That's why. If I could only come \\ninside and sleep in a warm bed...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そしたら、ここはあなた達に占領されたっていうではありませんか。",
+   "en": "...Besides, didn't all of you seize \\nthis place?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "…と、まぁこう言ってんだがよ。",
+   "en": "...Um, well, it's because--",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "もう勘弁してください。\\n本当に私はただの[商人*あきんど]なんです。",
+   "en": "Please forgive me, I'm just a merchant.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "なんなら、調べてもらっても\\n構いませんから。",
+   "en": "If it pleases you, I wouldn't mind if \\nyou would like to take a look at my \\nwares.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "商人か…",
+   "en": "A merchant, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "アンちゃん、どうすんだ？",
+   "en": "Brother, what should we do?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうだな…じゃあ、どんなものを扱っているんだ？",
+   "en": "Hmm... What kind of wares do you carry?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お頼みになられれば、人身売買以外は何でも扱いますですハイ。",
+   "en": "Whatever you want! As long as it's not \\npeople, I'll carry anything.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ここでは、こんなのがよく売れていましたです、ハイ。",
+   "en": "Here, this is a best-seller.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "薬としてよく使われるのですが…",
+   "en": "It's often used as medicine.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "これって‥‥",
+   "en": "Is this...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "━━マポッテイの…？",
+   "en": "...Mapotti?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "これはこれは、よくご存じで。",
+   "en": "Well, well, you're quite knowledgeable.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "この[娘*こ]は[薬師*くすし]だからな。",
+   "en": "Well, she is a healer...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ほぅほぅ、道理で。",
+   "en": "Hoho, no wonder, then.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "それでは、これなんかどうです。こんなのは奥地では手に入りませんですよ。",
+   "en": "Well, how about something like this? \\nYou can't find this in the outskirts.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あ‥‥あぅ‥‥",
+   "en": "A-Ah...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "それも何かの薬なのか？",
+   "en": "Is this also used as some sort of\\nmedicine?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "えと‥‥その‥‥",
+   "en": "U-Um, well...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "なんでぇ、知らねえのか。",
+   "en": "What? You don't know?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "知ってます！",
+   "en": "I do!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "じゃ、何でい。",
+   "en": "What is it, then?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そ、それは‥‥",
+   "en": "I-It's...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "これは、海に住むヘラペッタという動物の……ですな。",
+   "en": "This comes from an animal that lives in \\nthe sea, the herapetta's... you know.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "チ━━",
+   "en": "Eh--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "精力剤として効果は抜群です、ハイ。",
+   "en": "It's highly effective at boosting \\nvitality! Better than the rest.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "精力剤ねぇ。効くんかそんなの？",
+   "en": "Oh... Boosts vitality, huh? Does it \\nreally work?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "もうそれはそれは。一晩中、相手を寝かせませんですよ、ハイ。",
+   "en": "Oh, yes! Indeed, it does! Your partner \\nwon't be able to sleep all night, yes!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "おひとつ‥‥どうです？",
+   "en": "Would you like one?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ダハハハハ、今度試してみっかな。",
+   "en": "Hahahaha, yeah, I want to try it out \\nsoon--",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "イデ、イデ、何すんだ━━",
+   "en": "Ow, ow, what was that for!?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "旦那様も[如何*いかが]です、おひとつ。",
+   "en": "How about one for you, too, sir?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "└─┐",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "い、いや、結構。",
+   "en": "N-No, I'm fine.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "とにかく、ここはいついくさ場になってもおかしくない。すぐにここを立ち去った方がいい。",
+   "en": "Anyway, this place is liable\\nto become a battlefield soon.\\nYou better clear out before then.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "長居をすれば、巻き添えを食うことになる。",
+   "en": "I'm sure you wouldn't wanna get caught\\nup in it.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そんな旦那、御冗談を。でしたら、何でこの[娘*こ]やあの[娘*こ]のような可愛い女の子がいるんです？",
+   "en": "Hilarious, sir! If that was the case, \\nwhy are there women and children here? \\nLike these two?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あの[娘*こ]？",
+   "en": "\"These two\"?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "おと～さん。",
+   "en": "Daaaddy.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "アルルゥか、どうした？",
+   "en": "Aruruu, what's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ん└┐…\\n",
+   "en": "Mmm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "（ゴロゴロスリスリ…）",
+   "en": "(*Rub* *rub* *purr* *purr*...)",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "娘さんですか。可愛いですねぇ。",
+   "en": "Is this your daughter? How cute.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ピクン━━",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ん、まあ…そんなところだ。",
+   "en": "Uh, well... you could say something\\nlike that.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ホント、可愛いですねぇ。",
+   "en": "She's really very cute.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "こんにちは、お嬢さん。飴をどうです。",
+   "en": "Hello, young lady. Would you like a \\ncandy?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "あら？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ああ、気を悪くしないでくれ。",
+   "en": "Sorry, don't take it personally.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "この[娘*こ]は極度に人見知りするものだから。",
+   "en": "She suffers from extreme stranger\\nanxiety.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "そうですか。",
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "しかし、いくさ場になるというのは本当に冗談ではないのですか？",
+   "en": "Hm, were you really serious about this \\nplace becoming a battlefield?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "だとしたら、娘さんをこんな場所においては…",
+   "en": "If you were, then... to let your \\ndaughter stay...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "確かにそうだが、離れたがらなくてな…",
+   "en": "You're certainly right, but she\\ndoesn't want to leave...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "この[娘*こ]達の気持ちは嬉しいんだが。",
+   "en": "I'm happy these girls feel this way,\\nbut...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "とにかく、無関係の人を巻き添えにするわけにはいかない。",
+   "en": "Anyway, we don't want any more innocent\\npeople to get caught up in it.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "貴方はすぐにここから離れた方がいい。",
+   "en": "So, you had best leave right away.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "はぁ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "すみませんねェ、ご迷惑かけたうえに水と食料までいただいてしまって。",
+   "en": "My apologies. I caused trouble for you, \\nbut you even gave me food and drink.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "いや、道中気を付けてな。",
+   "en": "Don't worry about it. Have a safe\\njourney.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "はい。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "あぁ、そうそう。",
+   "en": "Ah, yes, yes.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "お礼に少しばかりご忠告を…",
+   "en": "As thanks, I have some advice for you. \\nA small warning, perhaps.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "忠告？",
+   "en": "A warning?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "はい‥‥これです。",
+   "en": "Yes. Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "━━ッЧ",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "んグッ、何だ━━",
+   "en": "What the--!?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "何だッ、この背筋に突き刺さるような冷たい悪寒は━━！",
+   "en": "There's a cold chill reaching to the\\ncore of my spine!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "空気が凍り付いたような感覚、まさかこの男…",
+   "en": "It feels as if the air has frozen in\\nplace... Could this man possibly be...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "不用心です、ハイ。",
+   "en": "You were careless, yes.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "もし私が刺客でしたら‥‥\\n既に貴方のお命、頂戴しておりました。",
+   "en": "If I were an assassin... I would have \\nalready taken your life.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "お前は‥‥",
+   "en": "You are...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "動かないで下さいませ。",
+   "en": "Please don't move.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "既に間合いでありますから。",
+   "en": "You could die if you do, yes.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "男が手にしていた杖が二つに分れ、その隙間からは鈍い光が漏れる。",
+   "en": "The man splits the cane he was holding\\nin two. A sharp light shines through\\nthe newly-formed gap.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "動いたら‥‥わかりますね？",
+   "en": "You understand, yes? If you move?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "仕込み杖━━",
+   "en": "A sword cane...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "グ‥‥",
+   "en": "Rgh...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "自分を‥‥斬るか？",
+   "en": "Are you... going to cut me?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "いえいえ。先程も申し上げました通り、少しばかりの忠告と思いまして…っとととと。",
+   "en": "No, no. Like I said before, this is just \\na small warning... but, but, but...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "あ、あの、お嬢さん。何もしませんから、後ろの[そ*・][れ*・]を引っ込めていただけませんか。",
+   "en": "Th-That young lady. I won't do anything, \\nso would you please call off your \\nbeast?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "お嬢ちゃん？",
+   "en": "Young lady?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "『ヴルルルルルルルルルルルル…』",
+   "en": "\"Aroorooroorooroo...!\"",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "これはいけませんです、ハイ。では私はこれで退散させていただきますです。",
+   "en": "This won't do. Yes, well, I'll be \\nretreating then.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "グ━━",
+   "en": "Urgh!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "わた━━",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "居ない‥‥逃げたか。",
+   "en": "He's gone...? Did he run away?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "あいつ‥‥",
+   "en": "He...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "うおっと…",
+   "en": "Hup.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "う└─┐…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "アルルゥ…すまないな、心配させてばかり。",
+   "en": "Sorry, Aruruu... It seems all I do is\\nworry you.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "しかしあの男、一体‥‥",
+   "en": "But that man... What did...?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "御苦労です、チキナロ。それで[如何*いかが]でした。",
+   "en": "Well done, Chikinaro. How did it go?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "なかなか面白い御方でしたです、ハイ。",
+   "en": "He's a very interesting person, yes.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "面白い…",
+   "en": "Interesting...?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "惹き付けられるのです。一見そんな風には見えないのですが、惹き付けて[已*や]まないのです、ハイ。",
+   "en": "He captivated me. It doesn't seem like \\nit at first, but you can't help but be \\ncaptivated by him, yes.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "約束のものです。",
+   "en": "As I promised...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "御代は確かに。毎度、ありがとうございますです、ハイ。",
+   "en": "I've received the payment, yes. As \\nalways, thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "詳しい内容は、こちらを御覧下さい。",
+   "en": "Please take a look here for more \\ndetails.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "それでは私はこれで…",
+   "en": "I'll be on my way, now...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "ヒトを惹き付ける‥‥ですか。",
+   "en": "He... captivates people?",
+   "pt": ""
+  }
+ ]
+}

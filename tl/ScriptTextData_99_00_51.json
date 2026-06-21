@@ -1,0 +1,90 @@
+{
+ "file": "ScriptTextData_99_00_51.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "大変です、ハクオロさん！",
+   "en": "This is bad, Hakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どこからかキママゥが押し寄せてきて、市庭を荒らしているそうです！",
+   "en": "There've been reports of kimamaus rushing into the marketplace from somewhere and causing a ruckus!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "キママゥが？",
+   "en": "Kimamaus...?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "何故こんな所にまで。すぐに衛士を向かわせてくれ。",
+   "en": "Why are they coming this far into town? \\nJust have some guards take care of it.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "それが他にもあちこち現れて暴れているらしく、そっちを追い払うのに手一杯で、とても人手が足りないそうです。",
+   "en": "The reports say they've been appearing \\nand rampaging everywhere! They're doing \\nall they can, but they lack manpower!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "むぅ…",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "このままだと市庭が…",
+   "en": "At this rate, the marketplace will be...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "仕方がない、我等で[出陣*で]るぞ。",
+   "en": "We don't have a choice... Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "よろしいのですか？",
+   "en": "Are you certain?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "この際、なりふり構ってられん。",
+   "en": "We can't be bothered by what others \\nwill think about this...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "これ以上混乱が広がる前に、一気に鎮圧する。",
+   "en": "We need to nip this in the bud before \\nthe chaos spreads any further.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "御意に。",
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "まさか、[皇*オゥルォ]になってまでキママゥの相手をすることになるとは…",
+   "en": "*Sigh*... To think... I still have to face off against kimamaus even after becoming an owlo...",
+   "pt": ""
+  }
+ ]
+}

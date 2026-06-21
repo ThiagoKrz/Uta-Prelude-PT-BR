@@ -1,0 +1,444 @@
+{
+ "file": "ScriptTextData_07_04_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "どうだ、少しはここに慣れたか？",
+   "en": "So, have you gotten used to living\\nhere at all?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "聖上。",
+   "en": "Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "勿体なき御言葉。おや━━？",
+   "en": "I'm honored. Oh--?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "あの子…",
+   "en": "That girl...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ぁ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "振り向くと、柱の蔭に隠れるアルルゥの姿。",
+   "en": "I look over and see Aruruu hiding\\nbehind a pillar.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "どうしたアルルゥ。",
+   "en": "What is it, Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "覗き込むように、じっとこちらを\\n見つめている。",
+   "en": "The way she's staring in our direction,\\nshe's definitely watching us.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "成程、\\nトウカが側にいるから近寄れないのか。\\n相変わらず、恥ずかしがり屋だな",
+   "en": "Oh, I get it. Since Touka is next to\\nme, Aruruu is too shy to come over.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "どうした、そんなとこに隠れて。\\nおいで、トウカのことは知ってるだろう。",
+   "en": "Why are you hiding over there?\\nCome on, you know Touka, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "━━っと。",
+   "en": "Hup.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ギュッ‥‥",
+   "en": "*Squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "こらこら、後ろに隠れちゃ仕方ないだろ。\\nほら、トウカに挨拶だ。",
+   "en": "Hey, now. What's with all the hiding?\\nCome say hello to Touka.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ふぅ…駄目か",
+   "en": "*Sigh*... It's no use...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "御菓子‥‥食べる？",
+   "en": "How about... a sweet?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "中に[カリンカ*果実のハチミツ漬け]が入った、\\nとっても美味しい御菓子。",
+   "en": "A honey-covered kalinka fruit. It is a \\nvery tasty snack.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "う～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "おっ、上手い。菓子で釣ろうとするとは",
+   "en": "Oh, she's good... Trying to lure her\\nwith sweets, huh?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "う└┐…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "物欲しそうにソワソワ。\\nそして時々何かを窺うように\\nチラチラとこっちを見る。",
+   "en": "She fidgets wistfully. Every so often,\\nshe glances at us, as if she's spying\\non us.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "おと～さん‥‥いじめない？",
+   "en": "Won't bully... Daddy?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "もう‥‥おと～さんをいじめない？",
+   "en": "Won't bully Daddy... anymore?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "敵対していた時のことを言っているのか",
+   "en": "She must be talking about the times\\nwe fought each other.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "もちろんだよ。\\nこれからは、御仕えするのだから。",
+   "en": "Of course not. I serve him from now on.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥ん。",
+   "en": "...'K.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "コクリとうなづき、\\nおずおずと手を伸ばすアルルゥ。",
+   "en": "Aruruu nods and timidly stretches out\\nher hand.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "はい。",
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ちゃんと、お礼を言うんだぞ。",
+   "en": "Make sure to thank her.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥ありがとお。",
+   "en": "...Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "どういたしまして。",
+   "en": "You are welcome.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "あむ‥‥",
+   "en": "*Chomp*...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "おいしい？",
+   "en": "Is it tasty?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "あむ‥‥",
+   "en": "*Chomp*...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "もう一個、どうぞ。",
+   "en": "Here's another one for you.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ん。",
+   "en": "...'K.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あむ‥‥",
+   "en": "*Chomp*...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "現金なものだ。トウカが美味しいモノをくれる人と判ったら、オドオドしてた態度は何処へやら‥‥だ",
+   "en": "It worked like magic. Once she realized\\nTouka is a source of delicious snacks,\\nall of her anxiety... just vanished.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ハッЧ",
+   "en": "Ah!!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "も、申し訳ありません。\\n御前にもかかわらず、\\nまた、皇女にこのような振る舞いを━━",
+   "en": "My apologies... Despite being in the \\npresence of Your Majesty, I treated \\nthe princess in such a manner...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "皇女？",
+   "en": "Princess?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥誰がだ？",
+   "en": "...Who are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "いえ、ですから‥‥アルルゥ皇女\\n‥‥でいらっしゃられます‥‥よね？",
+   "en": "Um, is she not... Princess Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "アルルゥが‥‥‥‥皇女。",
+   "en": "Aruruu... is a princess?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ああ、そう言われてみれば、\\nそうなるんだったな。\\nすっかり忘れていた。",
+   "en": "Oh, now that you mention it, you're\\nright. I completely forgot...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "は‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "そんなことは気にするな。\\n堅苦しい方がかえって疲れる。",
+   "en": "Don't worry about it. After all,\\nit takes too much effort to worry\\nabout formalities.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "アルルゥ、トウカに頭を下げられ\\nたいか？",
+   "en": "Aruruu, would you like Touka to bow\\nher head to you?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ふるふる。",
+   "en": "*Shakes head!*",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "トモダチになりたいか。",
+   "en": "Do you want her to be your friend?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥ん～",
+   "en": "...Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "お姉ちゃん。",
+   "en": "Big Sis.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "お姉さんがいいか。",
+   "en": "Oh, Big Sis, is it?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ん。トウカお姉ちゃん。",
+   "en": "Yeah. Big Sis Touka.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "だ、そうだ。\\n皇女だのなんだのを意識してるのは\\nトウカだけ━━",
+   "en": "That's what she wants. Touka, you're\\nthe only one who thinks of her as a\\nprincess.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ん…どうした。",
+   "en": "Huh? ...What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "[某*それがし]が‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "[某*それがし]がお姉ちゃん‥‥",
+   "en": "I have become an older sister...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ビクッЧ",
+   "en": "*Twitch!*",
+   "pt": ""
+  }
+ ]
+}

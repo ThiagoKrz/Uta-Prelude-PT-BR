@@ -1,0 +1,600 @@
+{
+ "file": "ScriptTextData_30_21_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "失礼します。",
+   "en": "Excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "オンカミヤムカイより\\n使者を名乗る方が参られまして、\\nハクオロ皇にお目通り願いたいとのことです。",
+   "en": "A person who identifies herself as an emissary from Onkamiyamukai has arrived and requests an audience with the owlo.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いかが致しましょうか？",
+   "en": "What are your thoughts?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "オンカミヤムカイ…",
+   "en": "Onkamiyamukai...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "…とは、何だ？",
+   "en": "...What is that, exactly...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "もう来たのですか。\\nさすが、『調停者』を自負するだけあって\\n素早い。",
+   "en": "Have they already arrived? Their speed befits the ones who pride themselves so greatly on being mediators.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "調停者？",
+   "en": "A mediator?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[如何*いかが]なさいますか？",
+   "en": "What say you?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "[如何*いかが]も何も、説明してもらわないと判らん。",
+   "en": "I'm not qualified to have an opinion,\\nsince I don't know anything about them.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "その『オンカミヤムカイ』やら、\\n『調停者』とは何のことだ。",
+   "en": "What is an \"Onkamiyamukai\", and why are\\nthey \"mediators\"?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ああ、そうでしたね。",
+   "en": "Ah, that's right.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『オンカミヤムカイ』はオンカミヤリュー族の統べる始まりの國とも言われる最古の國‥‥",
+   "en": "\"Onkamiyamukai\" is the First Nation, \\ngoverned by the Onkamiyaryu tribe. It is \\nalso known as the oldest nation...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "いえ、\\n國と言うより『ウィツァルネミテア』の\\n総本山と言った方がいいでしょう。",
+   "en": "No... More than a nation... Perhaps it would be better to call it the head temple of Uitsualnemetia.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ウィツァルネミテア？",
+   "en": "\"Uitsualnemetia\"?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "何か、変なことを聞いたか？",
+   "en": "Did I ask a stupid question?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "いえ。",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『ウィツァルネミテア』とは、\\n我等が[大神*オンカミ]の名であり、\\nその教えそのものを指したりもします。",
+   "en": "Uitsualnemetia is the name of our Onkami, and also refers to the Onkami's teachings.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ウィツァルネミテアは\\n私たちの生活に根強く浸透しており…",
+   "en": "Uitsualnemetia is strongly ingrained in \\nour daily lives.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "[誕生*アックン]、[元服*コポロ]、[婚姻*ハシェク]、[葬儀*ハハラ]━━\\nあらゆる儀がウィツァルネミテアの名の下で\\n行われます。",
+   "en": "All our ceremonies are done in its name, from births and coming-of-age rituals to marriages and funerary rites.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "つまり私達は、産まれながらに\\nウィツァルネミテアの信徒と言っても\\nいいでしょう。",
+   "en": "In summary, it might be better to say... \\nwe are born as disciples of \\nUitsualnemetia.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "話を戻します。",
+   "en": "...As for your question.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "その総本山である『オンカミヤムカイ』は、\\n國や部族間の仲介や、災いを防ぐことを\\n自らの役目としています。",
+   "en": "The Onkamiyamukai task themselves with mediating between tribes and preventing war.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "その為に各地を見張り、\\n必要とあらば干渉してくるのです。",
+   "en": "That is why they keep watch everywhere \\nand come to negotiate as necessary.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "今回の来訪も、ここの情勢と新しい[皇*オゥルォ]を\\n見定める為のものでしょう。",
+   "en": "I imagine this visit, too, is most \\nlikely to ascertain the state of affairs \\nhere, as well as the new owlo.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "それで『調停者』…ということか。",
+   "en": "So that's why they're called\\nmediators...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "以前はオンカミヤムカイの干渉を\\n拒絶していました。",
+   "en": "Until now, Onkamiyamukai's mediations \\nwere rejected.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "その為、社を建てることも\\nオンカミヤムカイから[國師*ヨモル]を招くことも\\nできませんでしたが。",
+   "en": "A yomoru of Onkamiyamukai could not \\neven be invited to build a shrine.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "なるほど、\\n会うだけ会ってみた方がいいというわけか。",
+   "en": "I see, so it seems like it would be good\\nfor me to just go ahead and meet them.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "それでは、客人を通してくれ。\\n私もすぐに向かう。",
+   "en": "Well then, please let our guest\\nthrough. I'll see them right away.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "はい",
+   "en": "Yes, sir!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "あの、お茶を持ってきました。",
+   "en": "Um, I brought some tea.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "すまない、\\n客人が来たので、後でいただくよ。",
+   "en": "Sorry, a visitor just arrived.\\nI'll drink it later.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『ハクオロ皇、御出座┻╋┳Ц』",
+   "en": "\"Emperor Hakuowlo is in attendance!!\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "お初にお目にかかります、ハクオロ皇。",
+   "en": "Good day, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "この度、[賢大僧正*オルヤンクル]から\\n使節の命を授かり参りました、\\nウルトリィと申します。",
+   "en": "On this occasion, I come as an\\nemissary by the decree of the\\nOruyankuru. My name is Ulthury.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "どうかお見知りおきの程、\\nよろしくお願いいたします。",
+   "en": "I am pleased to make your acquaintance.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "思わず見とれるような光景だった。",
+   "en": "This is truly a sight to behold.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "一人の供を従えた見目麗しい女性が、その金色に輝く髪をゆらし優雅に頭を下げる。",
+   "en": "A beautiful woman, accompanied by a\\nsingle attendant, sweeps her bright,\\ngolden hair aside as she bows elegantly.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "その仕草一つ一つが気品にあふれ、まるで芸術品を見ているような感じにさせる。",
+   "en": "Every single movement she makes\\nis perfectly refined. It feels like\\nI'm looking at a work of art.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "同じく、ムントに御座います。",
+   "en": "As am I. My name is Munto.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "遠いところ、御足労申し上げる。",
+   "en": "I would like to express my gratitude\\nfor the long distance you have had to\\ntravel to meet me.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥臣下のベナウィに御座います。",
+   "en": "...I am the retainer Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ウルトリィ皇女のお越し、恐悦至極にございます。",
+   "en": "I cannot find the words to express my \\ngratitude for your visit, Princess \\nUlthury.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "皇女？",
+   "en": "Princess?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "どうか堅苦しい挨拶は抜きにして、\\n遠慮なく、おくつろぎ願いたい。",
+   "en": "Can we do away with all the stiff,\\nformal stuff? Please relax and speak\\nfreely.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "お気遣い、痛み入ります。",
+   "en": "I appreciate your kindness.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "どういうことだ。\\nベナウィは視察のようなことを言っていたが、\\nまさかそれに皇女が来るものなのか",
+   "en": "What's going on? Benawi made it sound like they'd sent an inspection team, not a princess.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "しかも、こんな辺境の小國に━━",
+   "en": "And on top of that, to send her to such\\na tiny nation on the outskirts...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ベナウィに目配せする。\\nベナウィは『あり得ない』と答えるように\\n目を伏せた。",
+   "en": "I glance over to Benawi, who closes his eyes, as if responding with a, \"You're on your own.\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥それで、皇女ともあろう御方が、\\n我が國にはどういった御用件で参ったのか。",
+   "en": "...So, uh, Princess, what is the\\nnature of your visit to our country?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "友好を。",
+   "en": "Friendship, of course.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "友好？",
+   "en": "Friendship?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "はい。[私*わたくし]共は御國との友好を望んでいます。",
+   "en": "Yes. We desire to establish friendly \\nrelations with your country.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "その為に、\\nあなた方を理解したく参りました。",
+   "en": "We are here to understand you.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "そして、[私*わたくし]共を理解していただくことを\\n望んでおります。",
+   "en": "And in the same way, we wish for you to \\nunderstand us.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "友好‥‥か。その真意はまだ読めないが、この感じ‥‥とても上辺だけのものとは思えない",
+   "en": "Friendship... huh? I don't know what\\nher true intentions are, but I get the\\nfeeling... they aren't that simplistic.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "にしても、この女性の存在感‥‥皇女とはこれ程のものなのか",
+   "en": "Whatever they may be, this woman's\\npresence... is exactly what you\\nwould expect from a princess.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "失礼します。",
+   "en": "Pardon the intrusion.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あの、粗茶ですが…よろしければ‥‥",
+   "en": "Um, it's only a cup of low-grade tea... \\nbut if it pleases you...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "粗茶…でございますか？",
+   "en": "...Low-grade tea, you said?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "どうやら…\\n我々は歓迎されていないようですな。\\n残念です。",
+   "en": "It appears... we are not welcome. What \\na shame.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "とくに残念でもなさそうに、そう呟く。",
+   "en": "Though he quietly mutters that,\\nhe doesn't really seem disappointed.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "では、\\n私共は、これにて失礼させていただきます。",
+   "en": "We shall be taking our leave.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "あ‥‥あの…Ч",
+   "en": "Uh... Um...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "美味しい‥‥",
+   "en": "Delicious...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "粗茶などと、御謙遜を。",
+   "en": "The tea, as well as your modesty.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ふむ‥‥これは、なかなかの御手前。",
+   "en": "Hmm... I say, what skill...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "思い違いをしておりました。このような場で[遜*へりくだ]るとは、お人が悪い。",
+   "en": "I misjudged. To humble yourself at a \\ntime like this... Oh, how you jest.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "あ‥‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ふふっ、可愛い女官さんですね。",
+   "en": "Hehe, what an adorable lady-in-waiting.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "にょ━━？",
+   "en": "Lady...?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "女官‥‥",
+   "en": "...in-waiting?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あ…いや、彼女は女官ではなく\\n私の家族です。",
+   "en": "Oh... um, she's not a lady of the court.\\nShe is a member of my family.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "まあ、申し訳ありません。[私*わたくし]てっきり…",
+   "en": "Oh, my apologies. I had no idea...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "皇后様でいらっしゃいましたか。",
+   "en": "Are you His Majesty's wife?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "そ、そんな‥‥",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "いえ、私は独り身です。\\nこの[娘*こ]は妹みたいなものですか。\\nハハハ━━",
+   "en": "No, I am not married. She is like a\\nyounger sister to me. Hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "カクン━━",
+   "en": "*Plonk*...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "では、よろしければ、しばらくここに。",
+   "en": "Well then, if it suits you,\\nplease stay here a while.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "樹立して間もない辺境の國‥‥\\n何もない田舎ですが、\\n精一杯のもてなしをしましょう。",
+   "en": "We are a newly-founded rural nation in\\nthe middle of nowhere, but we'll try our\\nbest to treat you to our hospitality.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "あい、かたじけのう御座います。\\nですが━━",
+   "en": "Yes, we cannot thank you enough. \\nHowever--",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "慎んでご厚意をお受けいたします。\\nしばらくの間、御迷惑をおかけします。",
+   "en": "We humbly accept your offer. We will \\ntrouble you for only a while.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ひ、姫様‥‥",
+   "en": "P-Princess...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "では、すぐに部屋を手配させますので、\\nそこを自由に使って下さい。",
+   "en": "Well then, we will prepare rooms for\\nyou right away. Please make yourselves\\nat home.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "何から何まで、感謝いたします。",
+   "en": "Thank you for everything.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "そうだ、エルルゥ。",
+   "en": "Of course. Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "はい。",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "私は今日中に仕上げなければならない\\n事がある。代わりに、御二方を\\n案内差し上げてくれ。",
+   "en": "There is something I must finish today.\\nWould you please show them around in my\\nstead?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "で、でも‥‥",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "わたし、\\n作法とかそんなの、全然わからなくて‥‥\\nさっきだって、それで‥‥",
+   "en": "I don't know anything about court \\netiquette... and just now...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ベナウィ、お前は護衛を頼む。",
+   "en": "Benawi, I request that you provide\\nprotection.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "はっ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "はい。",
+   "en": "OK.",
+   "pt": ""
+  }
+ ]
+}

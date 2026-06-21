@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_31_02_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "裏切り者とは、どういう意味だ！",
+   "en": "Why do you say I'm a traitor!?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "惚けるでない！\\nその罪、忘れたとは言わせぬぞЦ",
+   "en": "Play not the fool! I will not allow \\nyou to behave as if you have \\nforgotten your crimes!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "これらはすべて、断罪であるЦ",
+   "en": "May this be your judgement!",
+   "pt": ""
+  }
+ ]
+}

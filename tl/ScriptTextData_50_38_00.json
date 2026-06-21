@@ -1,0 +1,72 @@
+{
+ "file": "ScriptTextData_50_38_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ぁ‥‥あ‥‥‥ああ‥‥‥‥",
+   "en": "Ah... Ah... Aaahh...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "クッ━━何してる、早く上がれЦ",
+   "en": "...!!\\nWhat are you doing!? \\nGet out of the water!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "掴まれ┻╋┳ッЦ",
+   "en": "Grab onto my hand--!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "あぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ━━ЦЪ",
+   "en": "AAAAAAAAAHH--!!!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "もしかして‥‥みんな‥‥\\n流されちゃったの…？",
+   "en": "Did... everyone... get swept away...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "間一髪でした。もう少し遅れていたら‥‥",
+   "en": "We only narrowly escaped. Had we waited \\na moment longer...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あの男‥‥自分の臣下すら犠牲にするのか‥‥",
+   "en": "That man... Niwe sacrificed his \\nown subjects...?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "だが‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "その代償は高くつくぞ…",
+   "en": "He'll pay for this...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,1284 @@
+{
+ "file": "ScriptTextData_90_11_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "カミュ‥‥そしてあの男‥‥‥",
+   "en": "Camyu... and that man...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "依然として、何の手がかりも掴めない。",
+   "en": "We still haven't been able to find \\nany clues.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "今はどんな些細な事でもいい、情報が欲しい‥‥",
+   "en": "Even the smallest bit of information \\nwould help...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ウルト、入るぞ。",
+   "en": "Ulthury, I'm coming in.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥ウルト？　いないのか。",
+   "en": "...Uly? Is she not here?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "何だ、いるなら返事くらい…",
+   "en": "Hey, if you're here, at least say \\nsomething.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ウルト？",
+   "en": "Uly?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥えっ？",
+   "en": "...Oh?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あっ、申しわけありません。",
+   "en": "Ah, please excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "何か御用でしょうか。",
+   "en": "Is there a matter you wish to discuss \\nwith me?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ああ、少しばかり尋ねたい事があってな。",
+   "en": "Yeah, there's something I'd like to \\nask you.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "はい、何でしょうか。",
+   "en": "What might that be?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "カミュの事‥‥いや、知っている事を全部聞かせてもらいたい。",
+   "en": "It's about Camyu--\\nNo, I want to know everything.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "それは‥‥",
+   "en": "That...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "どこまで知っている。",
+   "en": "How much do you know?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "それは‥‥[私*わたくし]の口からは‥‥",
+   "en": "That is... to hear it from me--",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それに御父様‥‥\\nいえ、[賢大僧正*オルヤンクル]は席を外しておりますので。",
+   "en": "And Father-- The Oruyankuru... he is currently away.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "そう、だからその[賢大僧正*オルヤンクル]である貴女に\\nお[訊*き]きしたいのだ。",
+   "en": "Yes, that's why I'm asking you... \\nThe Oruyankuru.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "まずはカミュのことだ。",
+   "en": "First... Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あれは一体何だ。何故、別人のように‥‥いや、あれはもう別人だ。",
+   "en": "What was that? Why was she like a completely different person... No, she was a different person.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "カミュに何があった。",
+   "en": "What happened to her?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "おそらく‥‥ハクオロ様の[仰*おっしゃ]るように、\\nあの子はもう別の‥‥",
+   "en": "Presumably... it is as you say, Your \\nMajesty. She is now a different...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "別の？",
+   "en": "A different...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥いいえ‥‥いいえ違います！",
+   "en": "...No! No, I misspoke!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あの子はカミュ。\\n[私*わたくし]の‥‥私の可愛い妹です！",
+   "en": "That is Camyu. My... my adorable younger \\nsister!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ウルト…",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "申し訳ありません…",
+   "en": "My apologies.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そう呟くと、ウルトリィは[俯*うつむ]くようにして\\n目を逸らす。",
+   "en": "Ulthury mumbles and casts her eyes \\ndownward, avoiding eye contact.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "では、あの男‥‥ディーと言っていたあの男は何者だ。知り合いみたいだが。",
+   "en": "OK, then... that man. Who's that man \\nthat calls himself Dii? It seemed \\nlike you knew him.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ディーは‥‥オンカミヤムカイの哲学士で、[私*わたくし]の師でもあった方です。",
+   "en": "Dii... is an Onkamiyamukai philosopher. \\nHe was my mentor.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "優しく、明るくて‥‥\\nどことなく無邪気で‥‥\\nとても博識な方でした。",
+   "en": "He was kind and cheerful... \\nand surprisingly innocent... \\nand very intelligent.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "でした？",
+   "en": "\"Was\"?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "以前、大きな地震があったのを覚えていますか。その何日か前に突然姿を消して、そのまま…",
+   "en": "Do you remember the large earthquake \\nsome time ago? A few days before, he \\nsuddenly disappeared and then...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "地震‥‥",
+   "en": "An earthquake...?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『ところで、家の方はもう直ったの？』",
+   "en": "\"By the way, is your house all fixed now?\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『ま‥‥あと少しってとこだな』",
+   "en": "\"It's... going to take a little longer.\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『まったく、突然揺れたと思ったら容赦なくヒトん[家*チ]を倒していきやがって』",
+   "en": "\"It suddenly started shaking,\\nand then the house collapsed.\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『だから建てる時に、もう少し真面目にやれと言ったじゃないか』",
+   "en": "\"Well, that's why I told you\\nto do a better job when you\\nwere building it.\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『それをアンタときたら、面白がって変な風に組み上げたりして』",
+   "en": "\"And then you started goofing off\\nand built it all wonky.\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『うちだけだよ、あんな見事にぶっ倒れたのは』",
+   "en": "\"Ours was the only house\\nthat collapsed, you know.\"",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "集落にいた頃、そんな話をしていたな…",
+   "en": "They mentioned it back at the village...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "姿を消し、次に現れた時には、ああなっていたのか。",
+   "en": "He disappeared, and when he showed up, \\nhe was like that, huh?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ですが[私*わたくし]が知っているディーは、あのような方ではありません。",
+   "en": "That man... he was not the person... \\nthe Dii... I knew.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あのような‥‥",
+   "en": "He was not like that before...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "そのディーという男の身に、何かあったと？",
+   "en": "What happened to Dii?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ディーに何があったのかは判りません。",
+   "en": "I know not of what happened to him.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ただ、御父様が一言、\\n『魅入られてしまったか』‥‥と。",
+   "en": "But Father made a brief comment. \\n\"He was possessed\".",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "魅入られた？",
+   "en": "Possessed?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "何に魅入られたと言うんだ。",
+   "en": "What was he possessed by?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ウルトリィは再び口を閉ざす。",
+   "en": "Ulthury falls silent once again.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "それは、あのゲンジマルや[巫*カムナギ]であるお前が\\n[頑*かたく]なに口を閉ざすもの‥‥ということか。",
+   "en": "You and Genjimaru both keep your mouths \\nstubbornly shut, is that it?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "いえ━━！",
+   "en": "No...!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "そういう‥‥訳では‥‥",
+   "en": "That isn't...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "やはり姉妹なんだな。カミュも嘘をつくのが下手だった。",
+   "en": "You're really sisters, aren't you? \\nCamyu was also really bad at lying.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ウルト‥‥答えてくれ。[あ*・][れ*・]は何なんだ。",
+   "en": "Uly, please... answer me. What was that?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "あの化物のような[も*・][の*・]は。",
+   "en": "That beast-like thing...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ディーという男は何かに魅入られたと言ったな。",
+   "en": "You said Dii was possessed by something, \\nright?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ならば[あ*・][れ*・]は、その[何*・][か*・]に魅入られた者の姿なのか。",
+   "en": "Is that the form of the thing that possessed him?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "私は‥‥何者なんだ。",
+   "en": "What... am I?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "[あ*・][れ*・]と同じ化物になる私は‥‥",
+   "en": "I turn into the same beast as him...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "化物などではありません。",
+   "en": "It is no beast.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "貴方様は化物なのではありません。",
+   "en": "You are no beast.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "何故そんな事が言える。",
+   "en": "How can you say that?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "お前もあの姿を見ただろう。クーヤがああなったのも私の姿を見たからだ。",
+   "en": "You've seen that thing, haven't you? \\nAfter seeing me in that form, Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "それは‥‥違います。",
+   "en": "That isn't true...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "少なくとも[私*わたくし]にとって、掛け替えのない御方…",
+   "en": "To me, it is someone irreplaceable...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "申し訳ありませんが、これ以上のことは\\n[私*わたくし]の口から話す事は出来ません。",
+   "en": "My apologies, but I can say no more.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "それは…私が何者であるか知っているんだな。",
+   "en": "So you know... what I am, then?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "[私*わたくし]が知っているのは、ほんのわずかな事だけ。それも憶測でしかありません。",
+   "en": "I am only aware of a sliver of the truth,\\nand even that is only speculation.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "何故そんな事を知っている。何故言う事が出来ない。",
+   "en": "Why do you know? Why can't you tell me?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "[私*わたくし]がオンカミヤリューの娘だから‥‥",
+   "en": "I am a daughter of the Onkamiyaryu, \\ntherefore...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "生まれながらにしての‥‥",
+   "en": "From birth, I...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "そこまで言いかけると、思い留まるように口を[噤*つぐ]む。",
+   "en": "That's all she manages to say before \\nshe clams up.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "おそらくゲンジマル様も、同じ理由で何も語れなかったのでしょう。",
+   "en": "I imagine Lord Genjimaru also did not \\nspeak for the same reason.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ゲンジマルが？",
+   "en": "Genjimaru... what?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "さぞ、もどかしかったでしょう…",
+   "en": "Indeed, it must be vexing...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "契約‥‥‥か？",
+   "en": "A... pact?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ゲンジマルも、ウルトも━━",
+   "en": "Both you and Genjimaru--",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "いや、その言い方からすると、オンカミヤリュー族もというべきか。",
+   "en": "\\nNo, I should say the Onkamiyaryu tribe, shouldn't I?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ディーと、魅入られた[何*・][か*・]と、[何某*なにがし]かの\\n契約をしたということか。",
+   "en": "Dii and whatever possessed him made a \\npact with all of you?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "━━私がエルルゥにしたように。",
+   "en": "...As I did with Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥判った。",
+   "en": "I... understand.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "最後にあと一つだけ聞かせてくれ。",
+   "en": "Please let me ask you one last thing.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "[私*わたくし]に答えられる事でしたら…",
+   "en": "If I am able to answer...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "‥‥カミュは何処にいる。",
+   "en": "...Where is Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "━━Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "な、何の事でしょう？　[私*わたくし]には‥‥",
+   "en": "Wh-What do you mean!?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "やはり知っているのか。これまでの話からして、そんな気はしていたが‥‥",
+   "en": "So you knew, after all. It seemed that \\nway, from our conversation, but...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "‥‥何の‥‥ことでしょうか。",
+   "en": "...What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "そう言いつつもウルトリィは、\\nこちらと目を合わせようとはしない。",
+   "en": "Ulthury completely avoids eye contact \\nwhile saying that.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "言っただろう、お前は嘘をつくのが下手だと。",
+   "en": "I already told you, Ulthury. \\nYou're a very bad liar.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "何の為にそんな事を聞かれるのですか。",
+   "en": "Why are you asking me about that...?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "本気で言っているのか。もちろんカミュを連れ戻す為だ。",
+   "en": "Are you seriously asking me why? \\nTo bring Camyu back, of course.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "‥‥そうですか。",
+   "en": "...Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "カミュを連れ戻しに行かれると‥‥\\n[仰*おっしゃ]るのですね。",
+   "en": "You said... to bring Camyu back.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "あの子を連れ戻す為にと。",
+   "en": "To bring her back.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ああ‥‥",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "だが、悲しそうにこちらを見ていたウルトリィは、やがて静かに首を横に振る。",
+   "en": "Ulthury looks at me with a sad \\nexpression and shakes her head \\nquietly.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "それはカミュの為ではありません。",
+   "en": "That is not for Camyu's sake.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "貴方様は、引き寄せられているのです。\\nあの子の側にいる存在に。",
+   "en": "You are being lured by the entity at \\nher side.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "引き寄せられている？",
+   "en": "Lured?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "それは一体‥‥あの子の側にいる存在というのは、あのディーという男の事か？",
+   "en": "What do you mean \"the entity at her \\nside\"? Do you mean Dii?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "答えられない‥‥か。",
+   "en": "You can't say... huh?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ならばその場所へ案内してほしい。それなら出来るはずだ。",
+   "en": "Then take me there. You should be \\nable to do that, at least.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "判りました。",
+   "en": "\\nI understand.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "御案内します。カミュのいる‥‥\\nオンカミヤムカイの深淵へ。",
+   "en": "I shall guide you to where Camyu is... \\nthe abyss of the Onkamiyamukai...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "オンカミヤムカイの名の場所へ。",
+   "en": "...to the place... that gives our land its name.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "オンカミヤムカイの名の場所‥‥？",
+   "en": "To the place named... Onkamiyamukai...?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "オンカミヤムカイ‥‥",
+   "en": "Onkamiyamukai...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "[大神*オンカミ]の眠りし地‥‥",
+   "en": "The land where the Onkami sleeps...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "サクヤ、入るぞ。",
+   "en": "Sakuya, I'm coming in.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "あっ、ハクオロさま。",
+   "en": "Ah, Emperor Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "どうだ、クーヤの様子は。",
+   "en": "How is Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "ハイ、元気で困りすぎるくらいです。",
+   "en": "She's very lively and cheerful.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "あぅ～",
+   "en": "Ahh...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "クーヤ、おいで。",
+   "en": "Kuuya, c'mere.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "お～‥‥おろ～",
+   "en": "Ohh, Owlo...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "膝の上を軽く叩くと、クーヤはそこに頭を乗せてコロリと横になった。",
+   "en": "I gently pat my lap. Kuuya rests her \\nhead.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "きゃお└─┐",
+   "en": "Wahoo...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "ふふっ、クーヤさまったら、やっぱりそこがお気に入りなんですね。",
+   "en": "Heehee, Kuuya really seems to like\\nthat a lot.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "う└─┐さく、さく～",
+   "en": "Unn... Saku... Saku...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "クーヤが胡座の上をパフパフと叩く。",
+   "en": "Kuuya pats my legs.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "もしかして、一緒に‥‥",
+   "en": "Do you mean... ",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "ですか？",
+   "en": "together?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "さく└┐",
+   "en": "Sakuuu...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "で、でも‥‥",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "う└┐",
+   "en": "Uuuhh...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "あ、あの…どうしましょう。",
+   "en": "U-Um... what should I do...?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "構わんよ。一緒に横になるといい。",
+   "en": "It's fine. Let's lie down together.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "あ└┐",
+   "en": "Aaahh...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "　ぱふぱふぱふ。",
+   "en": "*Pat* *pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "そ、それでは…し、失礼します。",
+   "en": "Th-Then... p-please excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "ああ。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "きゃお└┐",
+   "en": "Wahoo...!",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "わ、わぁ‥‥",
+   "en": "A-Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "あぅ～",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "アハッ、クーヤさま、くすぐったいですよ～",
+   "en": "Ahaha, Kuuya, that tickles!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "　なでりなでり‥‥",
+   "en": "*Stroke* *stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "二人の頭を優しくなでてやる。",
+   "en": "I gently stroke their heads.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "はふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "ん‥‥",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "　なでりなでり‥‥",
+   "en": "*Stroke* *stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "ふぁ‥‥",
+   "en": "Whaaa...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "ほどなく二人の静かな寝息が聞こえてきた…",
+   "en": "Soon, I hear both of them snoring \\nquietly.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "おやすみ‥‥‥",
+   "en": "Good night...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "みんな、揃ったな。",
+   "en": "Everyone's here, huh?",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "あの、まだドリィさんとグラァさんが。",
+   "en": "Um, Dorry and Guraa aren't back yet...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "[彼奴等*あいつら]、こんな時に何をしてるんだ…",
+   "en": "What are the two of them doing at a time \\nlike this?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "だが兄者、本当にこれだけの人数でいいのか？",
+   "en": "Big bro, are you sure about going with such a small\\nteam?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "ああ、人数が多いとかえって身動きがとり辛くなる。",
+   "en": "Yeah, the more of us there are, the harder\\nit'll be to move around.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "ここは少数精鋭で行くべきだろう。",
+   "en": "Only the best of the best should go.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "ユズハ様、こちらです",
+   "en": "This way, Lady Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "ハクオロさま…",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "ユズハ、見送りに来てくれたのか。",
+   "en": "Yuzuha, have you come to see us off?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "はい…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "出来ることなら‥‥ユズハも一緒に\\nカミュちゃんの所へ行きたいです‥‥",
+   "en": "I wish I could go, too...",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "ユズハが一緒だと‥‥\\n足手まといになってしまいます‥‥",
+   "en": "If I go with you, I'll just be a burden.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "だからユズハは…帰りを待ってます‥‥",
+   "en": "That's why... I'll wait for your return.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "その小さな肩に手を置くと、ユズハはそっと\\n[躰*からだ]を寄せてきた。",
+   "en": "I put my hands on her shoulders. \\nYuzuha gently leans on me.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "帰ってきて‥‥くれますか…？",
+   "en": "You'll return, won't you...?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "ユズハ？",
+   "en": "Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "もう一度ユズハを…抱きしめてくれますか…？",
+   "en": "You'll hold me again... won't you?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "心配性だな、ユズハは。大丈夫だ、必ずカミュを連れ戻してくる。",
+   "en": "You worry too much. I'll be fine. \\nI promise to bring Camyu back.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "おまじない…",
+   "en": "A charm...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "おまじないしても…いいですか…？",
+   "en": "May I... give you a charm...?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "おまじない？",
+   "en": "A charm?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "ああ、あの、再び会えるというおまじないか",
+   "en": "Ah, that charm so we'll meet again.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "ああ、いいよ。",
+   "en": "Yeah, go ahead.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "髪の毛を一本抜くと、ユズハの手を取り、\\nそれを小指に結びつける。",
+   "en": "I take a strand of my own hair. Yuzuha \\ntakes it from me and ties it around \\nher pinky.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "これでよしと。",
+   "en": "Alright then.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "ユズハも…",
+   "en": "Me, too...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "そう言って髪を[数本*・・]抜くと、それを[縒*よ]って小指に結んでくる。",
+   "en": "She takes a few strands of her own hair, \\nthen twists them together and ties the \\nstrands around my pinky.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "こうすれば…大丈夫‥‥",
+   "en": "Now it will be... all right...",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "きっと‥‥",
+   "en": "I'm sure...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "そうだな、もう大丈夫だ。",
+   "en": "You're right. Everything will be OK now.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "それではハクオロ様。",
+   "en": "Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "ああ‥‥行くぞ。",
+   "en": "Yeah... let's go.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "ここがオンカミヤムカイの[宗廟*そうびょう]ですか…",
+   "en": "This is the ancestral shrine of \\nOnkamiyamukai?",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "ここが‥‥",
+   "en": "This place is...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "わたし、初めて来ました。",
+   "en": "It's my first time here.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "カミュち～は？",
+   "en": "Where's Cammie?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "ここの何処に姫さんがいるんですかい？",
+   "en": "Yeah, where's the princess, exactly?",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "はい。この先の最奥部に、皇族にしか知らされない[封印*リィヤーク]の門があります。",
+   "en": "She is ahead, in its depths. At the \\nentrance to the On-Riyahku, which only \\nthe royal family knows of.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "こちらに…",
+   "en": "This way...",
+   "pt": ""
+  }
+ ]
+}

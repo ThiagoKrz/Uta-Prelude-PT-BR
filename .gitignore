@@ -1,0 +1,11 @@
+# build intermediates & outputs (regenerated from the game + tl/)
+work/
+dist/
+
+# pristine game files are cached locally, never committed (copyrighted)
+work/originals/
+
+# backups / python cruft
+*.orig
+__pycache__/
+*.pyc

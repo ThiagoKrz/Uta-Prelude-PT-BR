@@ -1,0 +1,77 @@
+{
+ "file": "ScriptTextData_70_32_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "速伝‥‥？",
+   "en": "An urgent message...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "よしよし、ご苦労だったな。",
+   "en": "There, there, good job.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そこに結ばれた茶と橙と赤の糸…",
+   "en": "Brown, orange, and red threads are tied \\nthere...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『ヌンバニ、ハップラプ、クンネカムンニ侵攻ス━━』",
+   "en": "\"Numbani and Happurapu are invading \\nKunnekamun--\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "クンネカムンに侵攻Ч",
+   "en": "Invading Kunnekamun!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "どういうことだ。ノセシェチカの一件でクンネカムンの恐ろしさは十分に知られたはず",
+   "en": "What's going on? After Noseshechika, \\nthey should fully understand the extent \\nof Kunnekamun's power...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "二國が同時ならばとでも思ったのか",
+   "en": "Did they think the two of them together \\ncould...!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[あ*・][れ*・]は、その程度でどうにかなるものではないのだぞ",
+   "en": "This isn't something that can be handled \\nwith teamwork.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "何だ、この胸騒ぎは‥‥",
+   "en": "What's this uneasy feeling...?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "とてつもなく嫌な予感がする",
+   "en": "I've got a bad feeling about this.",
+   "pt": ""
+  }
+ ]
+}

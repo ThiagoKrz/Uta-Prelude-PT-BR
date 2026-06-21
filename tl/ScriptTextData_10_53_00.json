@@ -1,0 +1,654 @@
+{
+ "file": "ScriptTextData_10_53_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "━━つまり、こっち側にも\\n水路をもってくるって訳か。\\nそいつはちょいとばかり‥‥",
+   "en": "Move the canal over here, too. That one. \\nJust a little bit...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あ～、いや、まかしときなって。\\nその位なら朝飯前だ。",
+   "en": "Ah! No, leave it up to me. It'll be a \\ncinch.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『うお～し、みんな作業に入るぞぉ！』",
+   "en": "\"Alright, everyone! Let's get to work!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『うーす！』",
+   "en": "\"Alright!\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ふぅ‥‥次は━━",
+   "en": "Phew... Next is--",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『ハクオロさ┻╋┳んЦ』",
+   "en": "\"Hakuowlo!\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハァ、ハァ、ハァ━━",
+   "en": "*Huff* *huff*...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "どうした、そんなに慌てて。",
+   "en": "What happened!? You're all worked up...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "た、大変なの！　\\n人が、人がいっぱい来て━━",
+   "en": "I-It's awful! S-So many people--",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "人？",
+   "en": "People?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "だから、ええと‥‥\\nと、とにかく来て下さい！",
+   "en": "A-Anyways, please just come!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "グイッ━━",
+   "en": "*Tug!*",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "っと、何をそんなに…",
+   "en": "Huh? Why is she so...?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "人がいっぱい？",
+   "en": "\"So many people\"...?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そうかぇ、[戦*いくさ]を逃れての。",
+   "en": "So... they came here fleeing warfare.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "最近、他國では[戦*いくさ]が絶えないとの噂は\\n耳にするが‥‥",
+   "en": "Lately, I've heard rumors about endless conflict in other countries...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "数は百五十人弱。そのほとんどが極度の\\n疲労と飢えによって衰弱しきっていたので、今は食事を与えて休ませています。",
+   "en": "There's nearly 150 people. Most are weak\\nfrom exertion and starvation. We gave\\nthem food and are letting them rest.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "うむ、ご苦労じゃったの。",
+   "en": "Hmm, well done.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "じゃが、あの山脈を越えてくるとは\\n何と無茶なことを‥‥",
+   "en": "But it was quite reckless to go over \\nthat mountain range.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "んで、[村長*むらおさ]。\\nいったいどうするつもりですかい。",
+   "en": "Chief... What are you... gonna do?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "うぅむ‥‥",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "まさか、\\nあれだけの数を受け入れるってんじゃ━━",
+   "en": "You can't mean... You're gonna take in \\nthat many--",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥受け入れねば…なるまいてな。",
+   "en": "...We have to take them in.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ちょ、ちょいと待ってくれ！",
+   "en": "W-Wait up!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "いくら何でもあんな大人数━━\\n百五十人ってったら、ここのヤツらより\\n多いじゃないですかい。",
+   "en": "No matter how we look at it, that many \\npeople... You said 150? That's already \\nmore than the entire village!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そりゃあ、ちったあ蓄えも出来た。\\nしかし、あれだけの数が増えたら、\\nアッという間に干上がっちまう！",
+   "en": "We grew a little food, but it'll run \\nout in no time if our numbers \\nincrease that much...!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そんなことは、\\n[村長*むらおさ]が一番よく知っているでしょうが。",
+   "en": "Chief, you know that better than anyone, don'tcha!?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "では、おぬしはあの者達を見捨てろと？",
+   "en": "You would turn your back on them?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "んぐッ、そ、そりゃぁ━━",
+   "en": "*Gasp!* Th-That's--",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "[戦*いくさ]で家を焼かれ、住む場所を追われ、\\n断腸の思いで故郷を捨て‥‥",
+   "en": "Their homes were burned down. They've \\nbeen chased out of their villages. They \\nhad to abandon their hometowns.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "何人もの[同胞*はらから]の屍を踏み越えながら\\n山脈を越え、ここまで辿り着いたあの者達を、\\n見捨てろと言うのかぇ？",
+   "en": "They had to leave their dead brothers \\nbehind to make it here. But you tell \\nme to turn my back on them?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "で、でもよ━━",
+   "en": "B-But--",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "忘れたかぇ。\\nワシらは助け合わねばならぬという事を。",
+   "en": "Have you forgotten, Teoro? We must help \\none another.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "助け合うからこそ、ワシらは\\nこの貧しい地で生きていけるのだという事を。",
+   "en": "It is only because we help one another \\nthat we are able to survive in this \\nharsh land.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それにも限度ってモンが…",
+   "en": "But there's gotta be a limit...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "一人二人ならまだしも、ここには\\nあれだけの人数を養える食料も場所も\\n無ェってのに。",
+   "en": "If it was just a couple of people... \\nBut we don't have the room or the \\nfood for that many....",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "確かに‥‥\\n食料も住居も足りないのは事実だ",
+   "en": "He isn't wrong... It's a simple fact,\\nwe don't have enough food or shelter.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "蓄えてある食料も、\\nあれだけ人が増えたらすぐに尽きてしまう",
+   "en": "Even with the food we harvested, we'll\\ncompletely run out if our population\\nincreases by that many people.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "現実的に考えれば、この集落では\\nあれだけの人数を受け入れることは‥‥\\nまず無理だ",
+   "en": "Realistically speaking, this village\\ncan't support that many people...\\nIt's impossible.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "んだな…",
+   "en": "Right...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "だからといって、\\n見捨てることは出来んダニ。困ったニ‥‥",
+   "en": "Even then, we can't just leave 'em be. \\nWhat should we do...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あの、こうしたらどうですか。",
+   "en": "Um, how about this?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "とりあえず、あの人達には\\n疲れが癒えるまでいてもらって、\\nその後で他の集落や都に行ってもらうとか…",
+   "en": "We can let them stay until they feel \\nbetter, but then they can go to \\ndifferent villages and cities...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "そいつぁ無理だろなぁ。\\n他ン所も似たようなモンさ。\\n受け入れてくれるとは思えねぇ。",
+   "en": "That won't work. It's gotta be the same \\nin other places. I don't think they'll \\ntake anyone in.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『ザワザワザワ…』",
+   "en": "\"*Chatter* *chatter*...\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "現状では、あれだけの人数を受け入れられない。かといって受け入れなければ見殺しにするも同じ‥‥か",
+   "en": "In our current state, we can't take in\\nthis many people. However, if we don't,\\nit's the same as... leaving them to die.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "問題は食糧━━いや、それだけの食糧を\\nまかなうことの出来る土地か",
+   "en": "The problem is food--or rather, the lack of good land to grow enough of it.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ハクオロや。",
+   "en": "Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥はい？",
+   "en": "...Yes?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "お前さんなら‥‥こんな時どうするかぇ？",
+   "en": "If it were up to you, what would you do \\nat a time like this?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥自分なら？",
+   "en": "...If it were up to me?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "そうじゃ。\\nお前さんの意見を聞かせてくれんか。",
+   "en": "Yes. Would you share your thoughts?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『ザワザワザワ…』",
+   "en": "\"*Chatter* *chatter*...\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "あ…しかし、それは余所者の自分が\\n口を挟めることじゃ…",
+   "en": "Uh... I'm just an outsider, I don't know if it would be right for me to...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "いいや、すでにお前さんは、ここの男じゃ。",
+   "en": "It's fine. You are already one of us.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ここにおる皆が、それを認めとる。",
+   "en": "Everyone here has accepted you.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『ザワザワザワ…』",
+   "en": "\"*Chatter* *chatter*...\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "んだな、\\nオイもアンちゃんの意見を聞いてみてえ。",
+   "en": "Yes. I would like to hear your thoughts.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "そうじゃの…",
+   "en": "That's right...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "うん…",
+   "en": "Mmhm...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "アンちゃん。\\nアンちゃんの正直な意見を\\n聞かせてくれねぇか？",
+   "en": "Brother. Please tell us what you really \\nthink. Your honest opinion.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "自分が‥‥",
+   "en": "My...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "さぁ、聞かせておくれ。お前さんの考えを。\\nお前さんなら、これをどう乗り切るかを。",
+   "en": "Come now. Please tell us your thoughts. \\nHow would you overcome this?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "自分なら、これをどう乗り切るか‥‥？",
+   "en": "How WOULD I overcome this...?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "自分なら‥‥‥",
+   "en": "If it were up to me...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "遠慮せんでえぇ、言うてみぃ。",
+   "en": "Don't hold your true thoughts back. Go \\nahead.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "自分は‥‥ここのみんなに助けられました。\\nだから━━だからこそ、同じ境遇である\\nあの人達を見捨てたくはありません。",
+   "en": "I... was saved by everyone here. That's\\nwhy I personally wouldn't want to turn\\nmy back on anyone in the same situation.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "うむ…",
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "しかし…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『しかしここには、あれだけの人を\\n受け入れる余裕がない』\\n‥‥じゃな？",
+   "en": "\"There's not enough left over for this \\nmany people.\" Is that what you're \\nthinking?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥はい。",
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "それでも受け入れなければならぬとしたら\\n‥‥どうするかぇ？",
+   "en": "Even so, if you had to take them in, \\nwhat would you do?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "それでも受け入れるのであれば‥‥",
+   "en": "If I had to take them in...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "受け入れるのであれば、まず集落の拡張と、\\n人数分の食糧を生産できる土地の確保が\\n必要です。",
+   "en": "First, I would expand the village. We\\nneed enough harvestable land to produce\\nenough food for this many people.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "周囲の土地となると、今度は傾斜に畑を\\n作ることになりますが、今までの経験から、\\n不可能ではないと思います。",
+   "en": "Considering the land around us, we'll\\nneed to grow crops on the hillsides. It\\nwon't be easy, but it's not impossible.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "うむ。",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ですがそれより問題なのは、\\nすべて自給できるようになるまでの間の\\n食糧です。",
+   "en": "But the real problem is feeding\\neveryone until we'd be able to\\nharvest those crops.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "これだけの人数となると、\\n今蓄えてあるだけの食糧では、\\nとても足りません。",
+   "en": "We don't have nearly enough food to\\nlast until then.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ですから‥‥\\n足りない分は[他所*よそ]から購入します。",
+   "en": "Therefore... we must purchase the\\nfood we'll need from elsewhere.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ちょっと待ってくれや。\\nんな簡単に言って、\\n何処にそんな金があるんだ？",
+   "en": "Wait, wait. You say this pretty easily, \\nbut where are we gonna get the money \\nfrom?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "自慢じゃねぇが、ここにゃそんな金も、\\n交換出来そうなモンも、\\n何も無ぇんだぜ？",
+   "en": "I'm not proud, but we don't have that \\nkind of money or any goods we can trade.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "だから金になりそうな物を造るんですよ。\\n金属なんかがいいと思うんですが。",
+   "en": "Then we'll have to produce something\\nof value. I think some kind of metal\\nwould be good.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "特に鉄なら、銅より貴重だから\\n都に持っていけば高く売れます。",
+   "en": "Especially iron. It's more valuable\\nthan copper, so we can sell it for a\\nhigh price if we bring it to the city.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "そして帰りに、\\nその金で食糧を仕入れれば…",
+   "en": "And on the way back, we can stock up\\non food with the money we'll earn...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "お、おいおいアンちゃん、無茶言うなって。\\n確かに鉄ッつったらバカ高ェけどよ、\\nンなモンどうやって造るってんだ。",
+   "en": "H-Hey, brother... That's nonsense. \\nIron's stupidly expensive, but how \\nare we gonna make it?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ああ、鉄の製法くらいなら\\n自分が知ってますよ。",
+   "en": "Oh, I know how we can produce iron.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "純度の高いものを造るには高熱に耐えうる炉や、その燃料、他に薬品とかも必要ですが‥‥まぁ、何とかなるでしょう。",
+   "en": "To produce high-purity iron we just need a forge that can withstand intense heat, plus fuel and some other chemicals.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "何とかなるって‥‥何でアンちゃんが、ンな事まで知ってんだ。どっかじゃ、造り方すら秘密にされてるって話だぜ。",
+   "en": "You say that, but... how do you know?\\nYou didn't even tell us you knew how\\nto make it until just now.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "それは‥‥",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "そう言われれば、\\n何故自分はそんなことを知っている…",
+   "en": "Now that he mentions it,\\nhow do I know that...?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ドッ！",
+   "en": "*Thud!*",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "突然、\\nソポクがテオロの脇腹に肘打ちを喰らわす。",
+   "en": "Sopoku elbows Teoro in his side.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "何、細かいこと気にしてんの、\\nガラでもない。",
+   "en": "Why are you so worried about the \\ndetails? It's not like you!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "ハクオロが、この状況をどうにか出来るって言ってるんだよ。だったら、そんなのどうでもいいじゃないかい。",
+   "en": "Hakuowlo said we can do it, so who cares \\nabout the small things?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ゲフッ、ゴフッ、\\nあ、あぁ‥‥そりゃそうだな。",
+   "en": "*Cough* *cough*... A-Ah... \\nYou got a point...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "んじゃ、頼んだよハクオロ。",
+   "en": "Now, we're counting on you, Hakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "そう言って、片目を閉じる。",
+   "en": "She winks as she says that.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "うむ、では決まりじゃな。",
+   "en": "Mm, then it's decided.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "ハクオロ、後は任せたよ。",
+   "en": "Hakuowlo, I'll leave the rest to you.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "自分が‥‥ですか？",
+   "en": "To... me?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "他に誰がおるんじゃ？　\\nなに、今までと同じと思えばええ。\\nちょいと忙しくなるがの。",
+   "en": "Who else? It's how it's always been for \\nyou, yes? Just a little busier than \\nusual.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "はぁ‥‥",
+   "en": "Right...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "では、これで散会じゃ。皆、ご苦労じゃったの。明日からの作業に備えて、今日はゆっくりと休んでおくれ。",
+   "en": "Now then, our meeting is over. Thank \\nyou, everyone. We'll start preparing \\ntomorrow. Get plenty of rest today.",
+   "pt": ""
+  }
+ ]
+}

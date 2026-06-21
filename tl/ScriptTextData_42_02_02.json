@@ -1,0 +1,360 @@
+{
+ "file": "ScriptTextData_42_02_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん？　あなたは‥‥",
+   "en": "Hm? You are...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ぬふふふ～、何処の誰かは知らないけど、見ちゃったからにはコテンパンに━━",
+   "en": "Eheheheheh, I don't know who you are or \\nwhere you're from, but since you've \\nseen us--",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "コテンパン…にぃ…？",
+   "en": "We'll beat you to a... hm?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あれ～？　はて、どこかで見たことあるようなないような～？",
+   "en": "Huh? Have I seen you before somewhere?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "まさか‥‥",
+   "en": "Are you...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "んぁ～、気のせいかなぁ？　とにかく、見ちゃったからにはコテンパンにしちゃうぞ、もぅ！",
+   "en": "Mmm, I must be imagining things... but \\nsince you saw us, I'll have to beat you \\nto a pulp, after all!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あん？　オメェ、確かどこかで…",
+   "en": "Huh? I'm sure I've seen you somewhere \\nbefore.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "おやや～？　あなたどこかで～",
+   "en": "Ohohoho... I've seen YOU somewhere...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ～‥‥",
+   "en": "Ah?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "え～と～‥‥",
+   "en": "Umm...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "まぁ、気のせいか。",
+   "en": "I guess it's just my imagination.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "きっと、気のせいだ～ね～",
+   "en": "It must be my imagination, riiight...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "貴様等が、その倉荒しか。",
+   "en": "So you're the ones who've been going \\nthrough our warehouse.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "へへ～ン、ボクちん悪くないモン。見抜けなかった方が悪いんだもんね～",
+   "en": "Heheheh, I didn't do anything wrong... \\nIt's your fault for letting your guard \\ndown, hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そう、貴様の言うとおりだ。見抜けないヤツが間抜けなだけだ。",
+   "en": "Yes, it's as you said. It's our fault \\nfor letting our guard down.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ほへ？",
+   "en": "Oh?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "だが‥‥だからこそ、倉を破るのに法術などを使うのは許せん！",
+   "en": "However... I won't forgive you for \\nusing thaumaturgy to break into our \\nstorage!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "この邪道がッ！",
+   "en": "Your methods are vile!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ひ、ひええっЧ",
+   "en": "E-Eeep!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ホントにオンカミヤリューだったんだ…",
+   "en": "So it really was an Onkamiyaryu...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "でも、あの厳格な人達が、どうしてこんなことを。",
+   "en": "But why would someone who comes from a \\nplace with such strict beliefs do such \\na thing?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ぬふふふ、ボクちんのような天才になると、あんな戒律は窮屈なだけなんだよね～",
+   "en": "Mmehehehe, for a genius such as myself, \\nthose rules are just too rigid...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "何しろボクちんは、金を塩にしたり、焼きたて食べ頃のモロロに命を吹き込んで喋らせたり…",
+   "en": "I can turn money into salt, you see. I \\ncan even bring a mororo to life and make \\nit talk right before someone eats it...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そんなことが出来るくらい天才なんだからね～",
+   "en": "I'm that much of a genius!! I can do \\nhard things like that!!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "えええっЧ　す、すごいかも…",
+   "en": "Whaaa!? Th-That's amazing...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "あ、でも‥‥確かにすごいけど、それって駄目駄目のような‥‥",
+   "en": "Oh, but... that might be amazing,\\nbut somehow, I get the feeling\\nit's not very useful...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "かーっ、所詮はチミも、天才のなんたるかを理解できない凡人ですか～？",
+   "en": "Whaaat!? Aren't you a no-talent lowlife \\nwho just doesn't understand what \\ngeniuses are!?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ぬぅぅ、そんな子にはお仕置きが必要ですねぇ。",
+   "en": "Grr... A brat like you just needs a \\nlesson, don't you!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ホントにオンカミヤリューだったんだ…",
+   "en": "So it really was an Onkamiyaryu...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "でも、あの厳格な人達が、どうしてこんなことを。",
+   "en": "But why would someone who comes from a \\nplace with such strict beliefs do such \\na thing?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ぬふふふ、ボクちんのような天才になると、あんな戒律は窮屈なだけなんだよね～",
+   "en": "Mmehehehe, for a genius such as myself, \\nthose rules are just too rigid...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "何しろボクちんは、金を塩にしたり、焼きたて食べ頃のモロロに命を吹き込んで喋らせたり…",
+   "en": "I can turn money into salt, you see. I \\ncan even bring a mororo to life and make \\nit talk right before someone eats it...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そんなことが出来るくらい天才なんだからね～",
+   "en": "I'm that much of a genius!! I can do \\nthose hard things!!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "えええっЧ　す、すごいかも…",
+   "en": "Whaaa!? Th-That's amazing...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あ、でも‥‥確かにすごいけど、それって駄目駄目のような‥‥",
+   "en": "Oh, but... it might be amazing, but \\nsomehow, I get the feeling it isn't \\npermitted...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "かーっ、所詮はチミも、天才のなんたるかを理解できない凡人ですか～？",
+   "en": "Whaaat!? Aren't you a no-talent lowlife \\nwho just doesn't understand what \\ngeniuses are!?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ぬぅぅ、そんな子にはお仕置きが必要ですねぇ。",
+   "en": "Grr... A brat like you just needs a \\nlesson, don't you!?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "何故こんな所にキママゥが。",
+   "en": "Why is a kimamau here?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ウギЧ　ギギャギャーЦ",
+   "en": "Ugi!? Gigyaa--!!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ふむ、まるでキママゥと呼ばれたことに怒っているみたいですね。",
+   "en": "Hm, it almost appears as if... it is \\nupset with me for calling it a kimamau.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "キママゥかよ…",
+   "en": "A kimamau...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "グギャ、ギギーッЦ",
+   "en": "Gyaa, gii... gii--!!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "うおЧ　何だぁ、急に怒り出しやがった。",
+   "en": "Whoa!? What's going on!? \\nWhy's it angry all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "キママゥだと？　何でこんなのを相手に…",
+   "en": "A kimamau? Why do I have to deal with \\nit...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "　ブフス～ッ！",
+   "en": "*Swish!*",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ぐあッЧ　コ、コイツ、漢の顔面に向かって、よくも屁など━━Ц",
+   "en": "Gaaah!? How dare you fart in MY face--!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ギッ、ギッ、ギッ、ギ～",
+   "en": "Gi, gi, gi, gi!!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "こ、殺すッЦ",
+   "en": "I-I'll kill you!!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ギーッ、グギギッ！",
+   "en": "Gii, guugii... gii!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "うわわっЧ　な、なんか血走った目でこっちを見てる。",
+   "en": "Waaaa--it's looking at me with \\nbloodshot eyes...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "フンハッ、フンハッ、フンハーッЦ",
+   "en": "Hoaaahhh, hoooowahh!!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "うぅぅ、別の意味で身の危険を感じるよ…",
+   "en": "Ugh, I sense... danger.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ギーッ、グギギッ！",
+   "en": "Gii... gyuu... gigi!!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "うわわっЧ　な、なんか血走った目でこっちを見てる。",
+   "en": "Waaaa--it's looking at me with \\nbloodshot eyes...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "フンハッ、フンハッ、フンハーッЦ",
+   "en": "Hoaaahhh, hoooowahh!!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "うぅぅ、別の意味で身の危険を感じるよ…",
+   "en": "Ugh, I sense... danger.",
+   "pt": ""
+  }
+ ]
+}

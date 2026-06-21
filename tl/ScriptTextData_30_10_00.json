@@ -1,0 +1,228 @@
+{
+ "file": "ScriptTextData_30_10_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "以上が詳細となります。",
+   "en": "That's everything.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "そうか‥‥また一つ國が滅びたか…",
+   "en": "I see... Another country has fallen...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "必然でございましょう。\\nかの國の情勢は末期にありました故。",
+   "en": "It was inevitable, you see. That \\ncountry was on the verge of collapse.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふむ‥‥",
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "して、新たな國は。[皇*オゥルォ]はどんな人物か？",
+   "en": "And the new country? What is their owlo \\nlike?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "はい、新たな國の名は『トゥスクル』と。",
+   "en": "Ah, yes. The new country's name is \\n\"Tuskur\".",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥トゥスクル？",
+   "en": "...Tuskur?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "まさか‥‥して、[皇*オゥルォ]の名は？",
+   "en": "It couldn't be... And the owlo's name?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "申し訳ございません。そこまでは。",
+   "en": "My apologies. I do not know the details.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ふむ…そうか。賢明な[皇*オゥルォ]であると良いが…",
+   "en": "Hm, I see... A wise owlo would be nice, \\nbut...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ではムントよ。\\n使節団の派遣、[其方*そなた]に任せよう。",
+   "en": "...Munto. I'll leave the mission \\ndelegation to you.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "[畏*かしこ]まりました。",
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『[賢大僧正*オルヤンクル]』",
+   "en": "\"Grand Oruyankuru.\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そのことで、お願いしたき儀がございます。",
+   "en": "I have a request related to the matter.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ふむ？[其方*そなた]が願いとは珍しい。",
+   "en": "Hm? How unusual.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "申してみなさい。",
+   "en": "Go ahead.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "はい。そのお役目、\\n是非[私*わたくし]にお申し付けいただきたいのです。",
+   "en": "Yes. Please entrust this task to me.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "[其方*そなた]を？",
+   "en": "You?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ひ、姫様、何をおっしゃられますか！　\\nおやめ下され、危のうございます！",
+   "en": "Princess, what nonsense! I beg of you, \\nplease do not! It is dangerous!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "戦乱間もない地、\\n國はいまだ混沌としておりましょう。",
+   "en": "The land was engulfed in war not too \\nlong ago! The country must still be \\nin chaos!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ましてや叛乱により成り上がった[皇*オゥルォ]など、\\nどんな[賤*いや]しい[輩*やから]か知れたものでは\\nありませぬぞ。",
+   "en": "In addition, the owlo rose to power \\nas the leader of the rebellion! \\nWe know not his lineage!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ふふっ、ムントは心配性ですね。",
+   "en": "Heheh, Munto... always the worrier.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "でも心配いりません。[私*わたくし]はもう子供ではありませんから。",
+   "en": "You need not worry. \\nI am no longer a child.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "い、いえ、そういう問題では━━",
+   "en": "N-No, that is not the issue--",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ふむ…何か思うところがあるのだな？",
+   "en": "Hm... I assume you have something \\nin mind?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ふぅむ‥‥",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "[巫*カムナギ]である[其方*そなた]が言うのであれば\\n何も言うまい。\\n思うようにしてみなさい。",
+   "en": "You are a kamunagi. If you say so, then I won't say any more. Do as you wish.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ありがとうございます。",
+   "en": "Thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "な、なにをおっしゃられますか！\\nそのようなことは断固認め━━",
+   "en": "Wh-What!? This cannot be allowed under \\nany circumstance--",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "それではムント、支度の程をお願いします。",
+   "en": "Munto, please proceed with \\nthe preparations.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ひ、姫様ぁ！",
+   "en": "P-Princess!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "クスッ…",
+   "en": "Hehe...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "クスクスクスクス‥‥",
+   "en": "Hehehehe...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "いいこと聞いちゃった。",
+   "en": "That's some pretty interesting news...",
+   "pt": ""
+  }
+ ]
+}

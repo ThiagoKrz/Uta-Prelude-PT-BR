@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_98_98_50.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "「特別戦闘」について。",
+   "en": "[About Special Battle]",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "敵味方総力をあげて戦う特別な戦闘ステージです。本編で戦った強力なボス達が揃って攻撃を仕掛けてきます。",
+   "en": "Bosses from the main story will team up \\nin the special battle stage. Stats of \\nallies and enemies are enhanced.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "難易度の高い、歯応えのある戦いになりますが、是非クリアに挑戦してみてください。",
+   "en": "It will be a difficult and challenging \\nbattle, so please do your best.",
+   "pt": ""
+  }
+ ]
+}

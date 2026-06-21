@@ -1,0 +1,552 @@
+{
+ "file": "ScriptTextData_00_03_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "聖上、ここからここまでの項目に対しての指示をお願いします。",
+   "en": "Your Majesty, please give your orders \\nfor these items.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "これらの書に印をお願いします。",
+   "en": "Please approve these documents.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "今期の目安箱です。御目通しを。",
+   "en": "This is the suggestion box for this period.\\nPlease take a look through the entries.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "これらを全て、本日中に、お願いします。",
+   "en": "And take care of these by today.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "これを全部‥‥か？",
+   "en": "...All of them?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "はい。全部、本日中に、お願いします。",
+   "en": "Yes. All of them. By today. Please.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ぐ‥‥‥‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "おと～さん。",
+   "en": "Daaaddyyy!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ん、ああ‥‥ちょっと待っててくれ。",
+   "en": "Huh? Oh, yes... Wait a second.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ええと、まずは‥‥",
+   "en": "Let's see... First, I should...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "おと～さん、おと～さん。",
+   "en": "Daddy! Daaaddyyy!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "アルルゥ、ハクオロさんは忙しいん\\nだから、あんまりウロチョロして邪魔しちゃダメ。",
+   "en": "Hakuowlo is busy, Aruruu.\\nStop bothering him.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "う～‥‥",
+   "en": "Awww...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ん？　ああ‥‥すぐに終わるから、私の部屋で待ってるといい。",
+   "en": "Huh? Oh... I'll be done soon.\\nYou can wait in my room.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そうだな…後でハチの巣でも持って行こう。",
+   "en": "Oh, I know. I'll bring you a honeycomb\\nlater.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ホント？",
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ああ、ホントだ。",
+   "en": "Yes, really.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ハクオロさん。",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『また甘やかして…』\\nそう言いたげな、ちょっと拗ねたような、\\nそんな顔。",
+   "en": "\"You're spoiling her again...\"\\nis what Eruruu's sulking\\nexpression seems to say.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ま、まぁ、いいじゃないか。最近忙しくて、なかなか相手をしてあげられなかったからな。",
+   "en": "W-Well, it can't hurt, can it? I've been\\nso busy lately that I haven't been able\\nto pay any attention to her.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "もぅ…",
+   "en": "Sheesh...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "待ってる。",
+   "en": "I can wait.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "さてと…",
+   "en": "Alrighty then...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ついでに、こちらの方も目を通しておいて下さい。",
+   "en": "While you're at it, could you please\\nlook at this?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ついでに‥‥か？",
+   "en": "\"While I'm at it\"...? Huh?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "はい、ついでにです。",
+   "en": "Yes, precisely.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "やれやれ、やっと‥‥終わったか。",
+   "en": "Phew. Finally finished.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "お疲れ様です。",
+   "en": "Well done.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "さすがに疲れた…\\n今日はこれで勘弁してくれ。",
+   "en": "I'm really tired...\\nI hope that's all for today.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "はい。では、私はこれで。",
+   "en": "It is. If you'll excuse me,\\nI'll be going home now.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ああ‥‥",
+   "en": "Alright.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "お疲れ様でした。",
+   "en": "You must be tired.\\nThanks for your hard work.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ああ、ありがとう。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ああ、もうこんな時間か…\\n今日はもう、風呂入って寝よう",
+   "en": "Oh, it's already so late...\\nI'll just take a bath\\nand rest for the night.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "待てよ？　何か‥‥忘れている気が",
+   "en": "Wait... I feel like I'm forgetting\\nsomething.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "待ってる。",
+   "en": "I can wait.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あЦ",
+   "en": "Ohhh!!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "し、しまった‥‥",
+   "en": "Oh... Oh, no...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "アルルゥは‥‥‥‥",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "いた",
+   "en": "\\nAh, there she is.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "部屋の隅で寝転がって‥‥\\nもしかして寝ちゃってるのか？",
+   "en": "She's lying in the corner...\\nIs she asleep?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "背を向けてるから、よく分からん‥‥",
+   "en": "Her back's facing me, so I can't tell...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "アルルゥ？",
+   "en": "...Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "タン━━",
+   "en": "*Thump*...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "返事はない。",
+   "en": "She doesn't answer.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "代わりに返ってきたのは、尻尾で床を叩く音。",
+   "en": "All she does is thump the floor with\\nher tail.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ま…待ったかな？",
+   "en": "H-Have you been waiting long...?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "タン━━",
+   "en": "*Thump*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "やはり返事はなく、代わりに尻尾の音が返ってくるだけ。",
+   "en": "She thumps the floor with her tail\\nagain.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "起きてるみたいだが‥‥",
+   "en": "It seems like she's awake...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "アル‥‥",
+   "en": "Aru--",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "タン━━！",
+   "en": "*THUMP!*",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "怒ってるな‥‥間違いなく",
+   "en": "Yeah, she's definitely mad...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "まぁ、こんな時は…",
+   "en": "Well, at times like these...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ほ～らアルルゥ、大好きなハチの巣を持ってきたぞ～",
+   "en": "Here, Aruruu. I brought you your\\nfavorite... Honeycombs!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ピクン━━",
+   "en": "*Twitch*...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "来た来た",
+   "en": "Here she comes.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "さぁ、一緒に食べようか。",
+   "en": "Alright, let's eat.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ピタリ━━",
+   "en": "*Freeze*...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ど、どうした？",
+   "en": "Huh? What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "プイッ━━",
+   "en": "Hmph!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ゴロリ…",
+   "en": "*Roll*...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "う…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "また、ふて寝を…",
+   "en": "She's sulking again...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ハチの巣でも通用しないとなると、こいつは厄介だぞ",
+   "en": "Honeycombs didn't work...\\nThis is pretty bad.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "仕方がない、気が収まるまで、しばらくそっとしておくか",
+   "en": "Guess I'll just leave her alone\\nuntil she feels better.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "グイッ━━",
+   "en": "*Tug!*",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "何かがそでを引っ張る感触。",
+   "en": "It feels like something's pulling\\non my sleeve.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "う└┐！",
+   "en": "Hrmph!!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "いた、あたたっ━━こら…アル‥‥",
+   "en": "Ow ow ow ow--hey! Aru--!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "悪かった、私が悪かった━━",
+   "en": "I'm sorry, it's all my fault...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "う└─┐Ц",
+   "en": "HRMPH!!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "イタタ‥‥お願いだから機嫌を直してくれ。",
+   "en": "Please...! I said I was sorry.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ゲホッЧ",
+   "en": "*Cough*...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ギュ└┐ッ！",
+   "en": "*Squeeze!*",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "み、みぞおち‥‥く、苦し…アルルゥ、苦しい‥‥",
+   "en": "M-My solar plexus...\\nTh-This hurts... Please stop...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ギュ└┐ッЦ",
+   "en": "*Squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ゲホッ、ゲホッ‥‥",
+   "en": "*Cough* *cough*...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ふぅ、甘えん坊だな‥‥",
+   "en": "Geez... She's such a spoiled child...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "もうしばらく‥‥こうしててやるか",
+   "en": "Looks like I'm gonna be here for\\na while...",
+   "pt": ""
+  }
+ ]
+}

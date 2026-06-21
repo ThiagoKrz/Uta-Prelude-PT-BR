@@ -1,0 +1,114 @@
+{
+ "file": "ScriptTextData_50_35_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "御報告します。",
+   "en": "Reporting.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "トゥスクルへの先陣が敵襲を‥‥",
+   "en": "The vanguard heading towards Tuskur was \\nambushed...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "必要ない、下がってよい。",
+   "en": "I don't need your report. You may leave.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ハ‥‥？　しかし‥‥",
+   "en": "Huh...? B-But...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "下がれ。",
+   "en": "Leave.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ハハッ！",
+   "en": "Y-Yes, Your Majesty!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "クク‥‥",
+   "en": "Keke...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "クククク‥‥",
+   "en": "Kekekekeke...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『煮え湯を飲まされたというのに\\n嬉しそうだな』",
+   "en": "\"You seem awfully happy even though you \\nhave suffered a loss.\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "クククク━━この喜び、貴様には判るまい。",
+   "en": "Kekekeke... You cannot even begin to \\nunderstand my joy.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "礼を言うぞ。あのような、又とない獲物を与えてくれたことにな。",
+   "en": "Allow me to express my thanks for \\ngiving me such... unusual prey.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『ふむ‥‥確かお前は狩猟部族だったな。\\nその血が騒ぐか』",
+   "en": "\"Hm... If I remember correctly, are you \\nnot from a hunting tribe? Is that why \\nyou are so excited?\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『だが、狩人は時に獲物に喰い殺される。\\n[呉々*くれぐれ]も[侮*あなど]らないことだ』",
+   "en": "\"Sometimes the hunter may be devoured by the prey. Be sure not to underestimate him.\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ふふふ、それもまた一興よ。",
+   "en": "Hehe, well... even that can be \\nentertaining once in a while.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『そうか。では、じっくりと見物させて\\nもらうとしよう…』",
+   "en": "\"I see. Well, then I shall watch \\nin amusement...\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "クククク‥‥",
+   "en": "Kekeke...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "クカカカカカカカカカカカカカカカカカカ\\nカカカカカカカカカ┻╋╋┳ッЦЪ",
+   "en": "Kekekehahahahahahahahaha--!!!",
+   "pt": ""
+  }
+ ]
+}

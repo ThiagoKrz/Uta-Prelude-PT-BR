@@ -1,0 +1,618 @@
+{
+ "file": "ScriptTextData_20_12_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あ‥‥お出かけですか？",
+   "en": "Oh, are you going somewhere?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ああ、ちょっとそこまで…ユズハの様子を見にな。",
+   "en": "Yeah, to just over there... to check\\non Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あの子の？",
+   "en": "Y-Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そうだ、よかったらエルルゥも一緒に来ないか。",
+   "en": "Yeah. Hey, why don't you come with me?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "え？　あ‥‥でも‥‥",
+   "en": "H-Huh? B-But...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん、行く。",
+   "en": "Mmm, I go.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ア、アルルゥ。",
+   "en": "A-Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "エルルゥは行かないのか？",
+   "en": "Don't you want to go, too, Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "あ…いえ…その…い、行きます、行きますっ。",
+   "en": "Ah... um, well... I-I'll go, I'll go.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "何を慌ててるんだ",
+   "en": "Why does she seem so flustered?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あの子は━━",
+   "en": "Yuzuha is...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "はい？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ユズハは幼い頃からずっと寝たきりで、\\n友達と呼べる者が居なかった。",
+   "en": "She's been bedridden since she was\\nyoung, so she never had any friends.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "だからという訳じゃないが、二人ともちょうど同じ年頃だ。仲良くしてあげてくれないか。",
+   "en": "Since you two are around the same age\\nas her, would you please try to get\\nalong with her?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "は、はい…",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ありがとう。",
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あの子は幸せになるべきだ。誰よりも幸せに…",
+   "en": "That'll make her really happy...\\nHappier than anyone else...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "あの子には、その権利がある‥‥",
+   "en": "And that's something... she really\\ndeserves...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "あの━━",
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あ‥‥いえ、何でも…",
+   "en": "Ah, no... It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ハクオロさま‥‥？",
+   "en": "Lord Hakuowlo...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "気分はどうだ、よく眠れたか。",
+   "en": "How do you feel, Yuzuha? Did you sleep\\nwell?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "はい…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "どれ。",
+   "en": "Let me see.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ユズハの額に手を乗せ、熱を計ってみる。",
+   "en": "I check Yuzuha's temperature by placing\\nmy hand on her forehead.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ん、熱はないようだな。",
+   "en": "Hmm, it doesn't seem like you have a\\nfever.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "クスッ…",
+   "en": "Hee hee...!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "なんだか…お兄さまみたい‥‥",
+   "en": "You're acting just like... my brother...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "そ、そうか？　いかんな、オボロにあんな偉そうなことを言っておきながら。",
+   "en": "Huh? You really shouldn't compare me\\nto him.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "でも‥‥ハクオロさまの手‥‥お兄さまよりおっきくて‥‥いい気持ち…",
+   "en": "But... your hand is... bigger than\\nhis... and feels nicer, too...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "なでりなでり‥‥",
+   "en": "*Pat* *pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あの…後ろの方たちは？",
+   "en": "Um... who are those two behind you?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "━━っと、そうだった。紹介しよう。この[娘*こ]達が…",
+   "en": "*Rises*... Oh, that's right, let me\\nintroduce you. These girls are...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥エルルゥ？",
+   "en": "...Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "はぇЧ　あ、いえ、その━━",
+   "en": "Y-Yes!? Ah, um, well--",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "どうした、ほうけたりして。",
+   "en": "What's wrong? You seem out of it...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そ、そんなことないです、そんなこと━━",
+   "en": "N-No! Th-That's not--",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "はじめまして…ユズハです‥‥",
+   "en": "Nice to meet you. I'm Yuzuha...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ユズハは寝床から[躰*からだ]を起こすと、そっと頭を下げる。",
+   "en": "Yuzuha lifts herself out of the bed\\nand gently bows her head.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "あ‥‥は、はじめまして。",
+   "en": "Ah, n-nice to meet you...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ペコリ…",
+   "en": "*Bow*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "あ…わたし、エルルゥです。この子は妹のアルルゥ…",
+   "en": "I-I'm Eruruu. This is my little sister, \\nAruruu...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "トゥスクルさまと…同じ香り‥‥",
+   "en": "You have the same fragrance...\\nas Lady Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "いろんな草と‥‥温かな香り‥‥\\nトゥスクルさまと同じ香り‥‥",
+   "en": "It's a warm fragrance... of a variety\\nof medicinal herbs... Just like\\nLady Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "おばあちゃんと‥‥",
+   "en": "You knew my grandmother?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "よろしくね、ユズハちゃん。",
+   "en": "I'm... very glad to meet you, Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "これからは、おばあちゃんに代わって、わたしがユズハちゃんを診ますから。",
+   "en": "I'll be taking care of you from now on, \\ninstead of my grandmother.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "はい‥‥よろしくお願いします…",
+   "en": "OK... I'm very glad to meet you, too.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ほら、アルルゥも━━",
+   "en": "H-Hey, Aruruu. Your turn--",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "シャク、シャク、ムシャムシャムシャ━━",
+   "en": "*Munch* *munch* *munch* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "んぅ？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "いつの間にか、置いてあった果物を勝手に食べている。",
+   "en": "Before anyone can stop her, Aruruu starts eating a fruit that was left for Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ア、アルルゥったら、勝手に食べちゃダメってば。",
+   "en": "A-Aruruu, you can't eat other people's \\nfood without asking first!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "クスッ…本当でした…",
+   "en": "Hee hee...! So it is true...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ハクオロさまが…エルルゥさまと…アルルゥさまのこと…いっぱいお話ししてくれました‥‥",
+   "en": "Lord Hakuowlo... has told me a lot\\nabout Lady Eruruu... and Lady Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "エルルゥさまのこと‥‥とても可愛くて…あたたかで‥‥",
+   "en": "Lady Eruruu is a... very cute...\\ncaring...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "そ、そんな‥‥",
+   "en": "Th-That's... not true...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "愉快な[娘*こ]って‥‥",
+   "en": "...and delightful girl...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ゆか━━",
+   "en": "Huh!? Delight--",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "い゛━━",
+   "en": "Uh...!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "この間の‥‥[躰*からだ]を洗っている途中‥‥\\n裸でアルルゥさまと‥‥\\n家中を追いかけっこしてたお話‥‥",
+   "en": "I heard that recently... while\\nbathing... you and Aruruu were chasing\\neach other around the house naked.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そ、その話は‥‥",
+   "en": "Th-That story was...!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "とっても‥‥楽しそう‥‥",
+   "en": "It sounded... very fun...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "い、いかん‥‥何やら雲行きが怪しくなってきた。",
+   "en": "N-N-No...! This is getting bad...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "すぐに戦略的撤退を‥‥",
+   "en": "This calls for an immediate, strategic\\nretreat...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "コソコソコソ‥‥",
+   "en": "*Sneaks away*...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "何処へ‥‥行くんですか？",
+   "en": "Where do you think you're going, \\nHakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "（ビクッ━━）",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "い、いや、ここは若いモンに任せて、\\n年寄りは退散しようかと‥‥",
+   "en": "U-Uh... I figured that since you kids\\nwere starting to get along, the adults\\nshould leave...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "それではユズハ、私は行くから。",
+   "en": "So, uh, I'll be going now, Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "なでりなでり‥‥",
+   "en": "*Pet* *pet* *pet*...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "はい‥‥",
+   "en": "Very well...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "おと～さん、おと～さん\\n",
+   "en": "Daaaddy, Daaaddy!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "（チョン、チョン…）",
+   "en": "*Poke* *poke*...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "アルルゥにも。",
+   "en": "Aruruu, too.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ああ、甘えん坊だなアルルゥは。ほら…",
+   "en": "OK, here you go, Aruruu... You're so\\nspoiled...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "なでりなでり‥‥",
+   "en": "*Pet* *pet*...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "んぅ└┐…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "エ、エルルゥも、ほら…",
+   "en": "And here you go, Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "なでりなでり…",
+   "en": "*Pet* *pet*...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "\\n━━がぶッЦ",
+   "en": "\\n*Chomp!*",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "ギャ゛┻╋╋┳ッЦЪ",
+   "en": "Aggghhh--!!!",
+   "pt": ""
+  }
+ ]
+}

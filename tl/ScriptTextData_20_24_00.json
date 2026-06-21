@@ -1,0 +1,72 @@
+{
+ "file": "ScriptTextData_20_24_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "イチチ━━少しは腕を上げたかい。",
+   "en": "Oww... You improved a little, huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "今日は分が悪い。この辺で引き揚げるとするかね。",
+   "en": "The odds are against me today... Guess \\nI'll withdraw for now.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "待てっ、逃げられるとでも思ってるのか！",
+   "en": "Wait, don't think I'd let you run away!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そらよっと。",
+   "en": "Well, there we go.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "━━ッ。",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ンじゃな。",
+   "en": "See ya.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "[彼奴*あいつ]━━Ц",
+   "en": "You--!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "やられたな。見ろ、今の間にあらかた撤退してしまっている。",
+   "en": "They got us. Look, they've almost all\\nretreated.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "自分達は、まんまと時間稼ぎにつき合わされたというわけだ。",
+   "en": "He was just keeping us occupied to\\nbuy them some time.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "自分達の勝利には変わりないが‥‥素直に喜べないというか、複雑な気分だな。",
+   "en": "It doesn't change our victory...\\nbut now I have mixed emotions.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "file": "ScriptTextData_00_04_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『クスクスクス‥‥』",
+   "en": "*Giggle, giggle*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "おや？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "アルルゥとカミュが何やらモゾモゾと‥‥あんな所で何してるんだ。",
+   "en": "Aruruu and Camyu are whispering\\nabout something... What are they\\ndoing over there?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『グゥ└─┐…ンゴ└─┐‥‥』",
+   "en": "\"Grgr... Zzz...\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "[僧正*ヤンクル]殿が腰掛けに座ったまま、うたた寝…\\nと言うには[些*いささ]か豪快な感じで寝ている。",
+   "en": "The Yankuru has nodded off to sleep from a seated position. That's a pretty daring pose to nap in.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "珍しいな、[僧正*ヤンクル]殿がこんな所で大イビキとは",
+   "en": "It's a rare sight to see the Yankuru\\nsleeping here... not to mention snoring,\\ntoo.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "さすがの[僧正*ヤンクル]殿も、今日のこの陽気な日差しに誘われたか",
+   "en": "I guess even he fell victim to\\nthis beautiful weather.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "とはいえ、厳格な[僧正*ヤンクル]殿のことだ、こんな所で大イビキをかいている姿など他の者には見られたくはないだろう",
+   "en": "Even so, Yankurus live strict lives. I'm\\nsure he wouldn't want people to see him\\nsnoring up a storm in a place like this.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "それに、もう少しすると日も傾くしな。",
+   "en": "Besides, it's almost sunset.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[僧正*ヤンクル]殿、こんな所で寝ては風邪を引く。",
+   "en": "Lord Yankuru, you'll catch a cold\\nif you sleep here much longer.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ぅ‥‥むぅ‥‥",
+   "en": "Urghm... Hrmmm...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ムクッ━━",
+   "en": "His face looks different than I remember...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ぐほっЧ",
+   "en": "*Cough*...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "お、おお…これはお恥ずかしいところを。",
+   "en": "Oh... Ohhh... How embarrassing...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "あまりに陽気な日差しなもので、ついうたた寝をしてしまいました。",
+   "en": "The sunlight was so warm,\\nI fell asleep before I realized.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ゲホッ、ゲホッ、ゴホッ━━",
+   "en": "*Cough, cough, cough*...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "はて、どうなさいました？",
+   "en": "Oh, what's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そ、その顔は一体…",
+   "en": "...What's wrong with your face?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "顔がどうなさいました。",
+   "en": "What about it?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "いや…だから…",
+   "en": "Uh... It's just...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "気付いてないのか‥‥",
+   "en": "He hasn't noticed...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『クスクスクス‥‥』",
+   "en": "*Giggle, giggle*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "犯人はあの子等だな‥‥",
+   "en": "This must be their doing...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "それでは、私はこれにて。",
+   "en": "Now, if you'll excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ちょ、[僧正*ヤンクル]殿━━",
+   "en": "Wait, Lord Yankuru--",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『あっ、[僧正*ヤンクル]様。\\n今日はよいお天気━━",
+   "en": "\"Ah, Munto! Nice day we're havi--",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "わきゃЧ』",
+   "en": "\\nOH MY--\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『これはこれはエルルゥ様。\\n良いお天気で‥‥どうなさいました？』",
+   "en": "\"Well, if it isn't Lady Eruruu.\\nVery nice weather... What's the matter?\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『あ、あの‥‥それは一体‥‥』",
+   "en": "\"Uh, ummm... What is that...?\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『それ？　それとは何がですかな？』",
+   "en": "\"That? What do you mean?\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『え？　あ、いえ、その━━頑張って下さい』",
+   "en": "\"Huh? Oh no, it's nothing...\\nG-Good luck...\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "何か無理矢理自分を納得させたような、引きつった笑み。",
+   "en": "Eruruu has a strained smile on her\\nface, like she's trying to believe\\nher own words.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あれは、何か勘違いしてるな",
+   "en": "Hmmm... I don't think he gets it.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "はて？　エルルゥ様は何を慌ててらしたのか…",
+   "en": "I wonder why Lady Eruruu was alarmed...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それは逃げるだろ…",
+   "en": "Can't blame her for running away.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『これは[僧正*ヤンクル]殿。━━",
+   "en": "\"Why, if it isn't Munto--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ひょあЧ』",
+   "en": "\\nWHAAA--\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『おおトウカ殿。‥‥どうなされた？』",
+   "en": "\"Ah, Lady Touka... What is the matter?\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『それは一体‥‥』",
+   "en": "\"What is that...?\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『それ‥‥とは？』",
+   "en": "\"What...?\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『い、いえ、そのような呪印があったとは、[某*それがし]としたことが勉強不足でありました』",
+   "en": "\"N-No, I wasn't aware of marks like that.\\nI suppose I need to study more.\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『ふむ‥‥よく判りませんが精進なさることです』",
+   "en": "\"Hm... I don't quite understand, but it is\\ngood to be devoted to your studies.\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『はいっ！』",
+   "en": "\"Yes, sir!\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『‥‥さすが[僧正*ヤンクル]殿だ。あのような呪印があるとは露知らなかった』",
+   "en": "\"...I should have expected as much\\nfrom Munto. I had no idea such a \\nmark existed.\"",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ナイナイ…",
+   "en": "That's because it doesn't...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "file": "ScriptTextData_20_23_22.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "チッ━━遅かったかい。",
+   "en": "Tch... I was too late.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "やれやれ、一人で行って来るなんて大口叩いちまったからな━━ったく、大将に何て言い訳すりゃいいんだか。",
+   "en": "Oh, man... I came here by myself,\\nbut I was just talking shit.\\nNow what'm I gonna tell the general...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "お前は‥‥",
+   "en": "You're...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "おう、俺はクロウだ。覚えててくれや。",
+   "en": "Yeah, I'm Kurou. Don't forget it.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あの男はどうした！",
+   "en": "What happened to that man!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あの男？　ああ、ウチの大将かい。なに、わざわざ大将が出るまでもねえってことだな。",
+   "en": "That man? Ah, you mean my general? Hm, \\nhe doesn't need to come all the way \\nout here.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "しかし、そこのボウズ。大将にずいぶんとお熱みたいだが、少しは腕ェあげたのか。",
+   "en": "But you... You're really worked up over \\nmy general, but have your skills \\nimproved at all?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "いつまでも、あの頃のままだと思うな。",
+   "en": "Don't think I'll always be at the same \\nlevel I was the last time.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ほほぅ？　んじゃ、見せてもらおうかね。",
+   "en": "Really? Then why don't you show me?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "行くぜァЦЪ",
+   "en": "Let's go!!!",
+   "pt": ""
+  }
+ ]
+}

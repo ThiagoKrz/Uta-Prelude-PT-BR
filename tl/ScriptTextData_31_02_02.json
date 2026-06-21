@@ -1,0 +1,126 @@
+{
+ "file": "ScriptTextData_31_02_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "覚悟せよ、ラクシャイン！",
+   "en": "Prepare yourself, Rakshain!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ラクシャイン…それが私の名前なのか。",
+   "en": "Rakshain...! Is that my name?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "まだしらを切るか！\\n…だが、そのような往生際の悪さこそが悪人の証！　成敗するっЦ",
+   "en": "You still feign ignorance!? ...Not \\nknowing when to concede is proof of \\nyour evildoing! Receive your punishment!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "くそっ、やるしかないのか…",
+   "en": "Damn, looks like I have to...!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "兄者を侮辱する者は俺が許さんぞ！",
+   "en": "I won't forgive anyone who insults big bro!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "兄者だと？　…貴様、あの男がどんな奴かわかって言っているのかЧ",
+   "en": "Big bro? ...You call him that knowing what kind of person he is!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "お前がどう思っていようが、俺は俺の信じた通りに生きる。それだけだっ！",
+   "en": "It doesn't matter what you think. I'll \\nlive my life the way I want! That's all \\nthere is to it!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "おと～さんをいじめるな！",
+   "en": "Stop bullying Daaaddy!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "こんな年端も行かぬ子供までいくさ場に巻き込むとは…卑怯なりラクシャイン！",
+   "en": "To drag such a young child to the \\nbattlefield... Rakshain, you coward!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "フフッ、あなた…面白いわね。",
+   "en": "Hehe, there's something...\\ninteresting about you.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そ、[某*それがし]を馬鹿にする気かっ！",
+   "en": "A-Are you mocking me!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ちょうど退屈してたところなの。相手してくださらない？",
+   "en": "And here I was, starting to get bored.\\nCare to be my sparring partner?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "このような場でふ、不謹慎なっ！　望みどおり切り捨ててくれるっ！",
+   "en": "H-How dare you... As you wish... \\nI shall cut you down!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "僕だって…僕だって！",
+   "en": "I can do it... I can do it--!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "バカめ！　その程度の弓矢で騎馬の動きについてこれるか！",
+   "en": "Fool! You think your shots can track my steed, young archer?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ついていってみせる！　…若様、僕に力を！",
+   "en": "I'll keep up! ...Young master, give me \\nstrength!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "僕だって…僕だって！",
+   "en": "I can do it... I can do it--!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "バカめ！　その程度の弓矢で騎馬の動きについてこれるか！",
+   "en": "Fool! You think your shots can track my steed, young archer?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ついていってみせる！　…若様、僕に力を！",
+   "en": "I'll keep up! ...Young master, give me \\nstrength!",
+   "pt": ""
+  }
+ ]
+}

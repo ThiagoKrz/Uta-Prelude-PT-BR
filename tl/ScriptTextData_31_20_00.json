@@ -1,0 +1,780 @@
+{
+ "file": "ScriptTextData_31_20_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "アルルゥが大きな鍋を抱えてヨロヨロ歩いている。",
+   "en": "Aruruu is carrying a large pot as she\\ntotters away.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "アルルゥ、鍋をかかえて何処へ行くんだ。",
+   "en": "Uh, Aruruu, where are you going with\\nthat pot?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "下。ゴハン持ってく。",
+   "en": "Below. Bringing food.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "下？　ああ、牢に入れられた連中の所か。",
+   "en": "Below? Oh, for the prisoners?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "しかし、どうしてアルルゥが‥‥アルルゥは、そんな仕事をしなくてもいいんだぞ。",
+   "en": "But, why are you doing that...?\\nSomeone else can...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん～ん。みんな忙しいから、お手伝いする。",
+   "en": "No... Everyone busy, so I'm helping.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥そうか、偉いな。",
+   "en": "...I see, great job.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "んぅ～",
+   "en": "Mmm...!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "きっと、何かの役に立ちたいのだろうな。そんなことをしなくても、十分に役立っているのに",
+   "en": "She clearly wants to help out.\\nBut even without doing that,\\nshe's already been plenty of help.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "しかし牢での給仕か。確か牢にはあのエヴェンクルガの女も繋がれている筈だったな",
+   "en": "But serving food to the prisoners?\\nThat's right, that Evenkurugan woman\\nshould be down there, too.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "まさかとは思うが、アルルゥを一人だけで行かせるのも心配だ",
+   "en": "I'm sure Aruruu'll be fine, but I\\ndon't really want her to go alone.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "よし、それなら一緒に行こうか。",
+   "en": "Alright, then may I accompany you?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ん。",
+   "en": "...'K.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "どれ、重いだろ。私が持とう。",
+   "en": "That looks pretty heavy. Why don't I\\ncarry it?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ダメ。アルルゥの仕事だからアルルゥが持つ。",
+   "en": "No. Aruruu's job, so Aruruu carries.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そ、そうか…",
+   "en": "O-OK, fine...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "背伸びしたがる年頃なのかもしれないな",
+   "en": "I guess she's at that age where she\\nwants to do everything for herself...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ゴハン。",
+   "en": "Food.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ああ、いつもすまな━━",
+   "en": "Ah, as always, I thank you--",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ム？",
+   "en": "\\nHm?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "エヴェンクルガの女はアルルゥの姿を見ると、顔を[綻*ほころ]ばせて微笑むが、背後のこちらの存在に気付くと、表情を嶮しいものへと変える。",
+   "en": "The Evenkurugan woman smiles when she\\nsees Aruruu, but her expression sours\\nwhen she notices me.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "食べる。いっぱいあるから、おかわりする。",
+   "en": "Eat. There's a lot, so eat a lot.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ああ、ありがとう…",
+   "en": "Yes, my thanks...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ほぅ…アルルゥには警戒を解いているようだな",
+   "en": "Hmm... It seems like she lets her\\nguard down around Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "碗によそい、それを一人々々に配っているアルルゥ。",
+   "en": "Aruruu scoops the food into bowls,\\nand then serves them to each of\\nthe prisoners.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そんなアルルゥに聞こえないようにする為か、女は呟くように言う。",
+   "en": "The woman whispers to me, perhaps to\\nmake sure Aruruu can't hear her.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "こんな所に何の用だ。言っておくが詮議なら無駄だ。",
+   "en": "What business have you here? There is \\nno use in questioning me.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "我等エヴェンクルガは、その身に[如何*いか]なる苦痛や辱めを受けようと屈したりはしない。",
+   "en": "I am an Evenkurugan. I shall not yield, \\nno matter how much suffering and \\nhumiliation I am made to endure.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "馬鹿を言うな、誰がそんなことをするか。",
+   "en": "You have the wrong idea about us.\\nWe wouldn't do that.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "では、[某*それがし]を嘲笑いに来たのか。成程、いい趣味をしてる。",
+   "en": "Have you come to ridicule me, then?\\nHmph, I see now... What sick\\npastimes you have.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "違う。私は娘が心配で付き添いで来ただけだ。",
+   "en": "No. I'm just worried about my daughter,\\nso I came along.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥娘？",
+   "en": "...Daughter?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あの子が貴様の娘だと‥‥",
+   "en": "That girl is your daughter...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "キッ━━っと睨んでくる。",
+   "en": "She shoots me a sharp glare.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "[皇*オゥルォ]が娘を[奴隷*ケナム]のようにこき使い、\\n自分はのうのうと高見の見物かЦ",
+   "en": "The owlo puts even his own daughter to \\nwork as a servant and sits idly by as a \\nlofty spectator?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "さっきから何を‥‥何でそうなる。",
+   "en": "You know, from the moment we met...\\nWhy do you have to treat me like this?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "━━Ч",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『う、動くな！　動けばコイツの命は無いぞ！』",
+   "en": "\"D-Don't move! If you move, she's \\ndead!\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "突然、器の割れるけたたましい音が牢中に響き渡る。",
+   "en": "Suddenly, the sharp sound of shattering\\npottery echoes throughout the prison.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そこには投獄されていたクッチャ・ケッチャの兵が牢越しにアルルゥを捕まえ、その喉元に割れた器の破片を突きつけていた。",
+   "en": "A Kucca Kecca prisoner is holding\\nAruruu up against the bars of his cell\\nwith a shard of his bowl to her throat.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "アルルゥは掴まった時にどうかしたのかグッタリと意識がない。",
+   "en": "I'm not sure what happened, but Aruruu\\nis out cold in his grasp.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "アルルゥЦ",
+   "en": "Aruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "う、動くなぁЦ　こんなのでも、咽をかっ斬ることは出来るんだぞ！",
+   "en": "D-Don't move!! I can still slit her \\nthroat with this!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ク━━",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "こ、こいつが娘だとはな。いいことを聞かせてもらった。",
+   "en": "S-So she's your kid, huh? Thanks for \\ntelling me.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "娘の命が大切なら、言うことをきいてもらうぞ。",
+   "en": "If you value her life, then do as I \\nsay!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥判った。",
+   "en": "...Alright.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "さあトウカ殿、今の内に錠を━━",
+   "en": "Now, Lady Touka! The lock--",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥見損なうな、馬鹿者が！",
+   "en": "...I thought you were above such \\nthings, fool!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "な‥‥",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "少女を人質にとって助かろうなどと‥‥しかもその子は我等の世話をしてくれた子なんだぞ。",
+   "en": "Taking a hostage in order to escape... \\nWhat's more, she treated us with care!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "それを‥‥それでも貴様は、義を掲げる[武人*もののふ]か！",
+   "en": "You do this and still call yourself a righteous mononofu!?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ク‥‥そ、それが‥‥それがどうした！",
+   "en": "Urk... Wh-Who cares about that!?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "こんな所にいたら、何時殺されるか判らない。",
+   "en": "We don't know when we'll be killed if \\nwe stay!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "俺にはな、妻もいれば子もいるんだ。絶対に生きてかえってやる‥‥こんな所で死んでたまるかЦ",
+   "en": "I have a family! I have to return to \\nthem alive! As if I'll die in a \\ndungeon!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "さぁ、ここを開けろЦ　開けるんだよЦ",
+   "en": "Now! Open the lock!! Open it!!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "さぁ、望み通り錠は開けた。その[娘*こ]を放してやってくれ。",
+   "en": "There, I opened the lock as you wanted.\\nNow, let her go.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "放してくれるのなら、この先無事に逃がすことを約束する。",
+   "en": "If you let her go, I promise you safe\\npassage out of here.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "黙れ、そんなのに騙されるとでも思ってるのか。",
+   "en": "Shut up! You think you can fool me!?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "そう思うのなら代わりに私を人質にしろ。その[娘*こ]よりは、人質としての価値がある筈だ。",
+   "en": "If you don't trust me, then take me\\ninstead. I should be a much more\\nvaluable hostage.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "それは‥‥いや、駄目だ。\\n下手にキサマなんかを人質にしたら、\\n余計に逃げられなくなる。",
+   "en": "That's... No, that's no use. I can't \\nescape with someone like you as a \\nhostage.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ふ、ふふふ、いいぞ…\\n[此奴*こいつ]を‥‥皇女を人質として連れて戻れば、捕虜になった汚名を返上できる…",
+   "en": "Heh... heheheheh, OK... I-If I bring \\nback this princess as a hostage, I can \\nrestore my honor...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "それどころか成上がる事だって夢じゃ\\nない。",
+   "en": "Climbing the ranks won't be a dream \\nafter that!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "お前は‥‥妻や子が居るから、\\nそうまでして逃げたいのではないのか。",
+   "en": "I thought you said you were resorting\\nto this... for the sake of your wife\\nand child...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "動くな！",
+   "en": "Don't move!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "それがどうした。そんなものキサマには関係ない！",
+   "en": "What does it matter to you!? It's got \\nnothing to do with you!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "では、どうしてもその[娘*こ]を放すつもりはないのだな。",
+   "en": "Then you have no intention of ever\\nletting her go.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "安心しろ。抵抗さえしなければ何もしない。",
+   "en": "Don't worry. She'll be fine as long as \\nshe doesn't fight back.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "貴様ぁЦ",
+   "en": "You...!!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "いいか、ここから動くなよ。",
+   "en": "Don't move, you hear me!?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ならばこれが最後の[忠告*・・]だ。今すぐに、\\nその[娘*こ]を放せ。今ならまだ目を[瞑*つむ]ろう。",
+   "en": "This is your final warning. Let that\\ngirl go right now, and I'll pretend\\nlike this never happened.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "[巫山戯*ふざけ]るなよ。こっちだって大事な人質を傷つけたくはないが、それ以上[吐*ぬ]かせば…",
+   "en": "Shut up, I don't want to hurt something \\nas valuable as a hostage either, but if \\nyou keep talking...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "その[娘*こ]は[森の母*ヤーナマゥナ]だ。命が惜しければすぐに手を離せ。",
+   "en": "That girl is the Yaana Mauna. If you value your life, you had best let go right now.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "森の‥‥Ч",
+   "en": "Yaana Mauna...!?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "何を訳の判らないことを‥‥",
+   "en": "I have no idea what you're talking \\nabout...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "[森の母*ヤーナマゥナ]━━\\nいけない、今すぐその[娘*こ]を放せЦ",
+   "en": "Yaana Mauna...! You can't--!\\nRelease that girl at once!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "一緒になって‥‥そんな言葉に騙されるとでも‥‥",
+   "en": "You think you can pull one over on me \\nif you team up!?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "馬鹿者┻╋┳ッЦЪ",
+   "en": "You fool--!!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "突然━━",
+   "en": "Suddenly--!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "アルルゥを捕らえていた男の腕が[無くなった*・・・・・]。",
+   "en": "The arm that had been holding Aruruu...\\nvanishes.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "あ‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "支えを失ったアルルゥの[躰*からだ]は崩れるように地に倒れ、男は自分の腕が無くなっていることに理解できず、だだ呆然としている。",
+   "en": "Without anything left to hold her up,\\nAruruu collapses to the floor.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "そして‥‥",
+   "en": "Then...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ギャ┻╋╋┳ッЦ",
+   "en": "Gaaaahh--!!",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "腕が‥‥腕がぁぁぁぁぁぁぁぁぁぁぁЦ",
+   "en": "My arm... My aaaaaarm!!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ギヒッЧ",
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "『ヴォルルルルルルルル‥‥』",
+   "en": "\"Arooroorooroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ひ‥‥ひ‥‥ひぁ‥‥",
+   "en": "Ah... ah... aaahh...!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "やめろ、もういいだろうЦ\\nやめるんだЦ",
+   "en": "Stop! Is that not enough!? Stop!!",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "た、たすけ‥‥",
+   "en": "H-Help...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "もう遅い…",
+   "en": "It's too late...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "あ゛┻╋╋┳ッ！",
+   "en": "Aaaaaahh--!!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ズルズルズルズル‥‥",
+   "en": "*Drag* *drag* *drag*...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "やめろォォォЦ　",
+   "en": "Stoooooopp!!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "『ヒギィ、た、たすけ‥‥トウカさま━━トウカさまぁЦ』",
+   "en": "\"Ahh, h-help...! Lady Touka, Lady \\nToukaaa!!\"",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "━━━━",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "『ぎいぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃッЦЪ』",
+   "en": "\"Aaaaaaaaaaaaaaaaaaaaahh!!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "パキュッЦ",
+   "en": "*Rip*...!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "ボリ、ゴリゴリゴリ━━",
+   "en": "*Munch* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "アルルゥ‥‥",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ん‥‥ぅ～‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "怪我はないようだな…",
+   "en": "It doesn't look like she's hurt...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "何故だ‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "何故殺した‥‥",
+   "en": "Why did you kill...?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "あの者には、帰りを待つ妻子が\\nいたんだぞЦ",
+   "en": "He had a family waiting for his \\nreturn!!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "やはりお前は…あのラクシャインなのだな。",
+   "en": "You really are... Rakshain, are you \\nnot?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "己が欲の為に、何百もの[同胞*はらから]と、妻と子をその手にかけた男…",
+   "en": "You killed hundreds of your brethren \\nand even your own wife and child, for \\nyour own ends...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "Щ",
+   "en": "!!!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "忘れたというのであれば、何度でも思い出させてやるЦ",
+   "en": "It matters not how long it would \\ntake... If you've forgotten, I will \\nmake you remember!",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "憶えておけ、貴様の名はラクシャイン！　妻と子と、何百もの[同胞*はらから]の命を奪った忌むべき男だЦ",
+   "en": "Remember this! Your name is Rakshain! \\nYou stole the lives of hundreds of \\ninnocents, you detestable man!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ん…ん‥‥",
+   "en": "Mmm... Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "おとうさん？",
+   "en": "Daddy?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "気が付いたか。",
+   "en": "You're awake?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "‥‥アルルゥ、どうしたの？",
+   "en": "...What happened to Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "覚えていないのか。疲れて倒れたんだ。こうしててあげるから、少し休むといい。",
+   "en": "Don't you remember? You got tired and\\ncollapsed. Here, just lie down and rest\\nfor a while.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "ん‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "『憶えておけ、貴様の名はラクシャイン！　妻と子と、何百もの[同胞*はらから]の命を奪った忌むべき男だЦ』",
+   "en": "\"Remember this! Your name is Rakshain! \\nYou stole the lives of hundreds of \\ninnocents, you detestable man!\"",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "私の…名は‥‥",
+   "en": "My name... is...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "file": "ScriptTextData_10_35_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ホラ、見てください。モロロがこんなに！",
+   "en": "Wow! Look at all these mororos...!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "思った以上の収穫量だ",
+   "en": "There are more than I expected.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "畑が荒らされた時はどうなる事かと\\n思ったが、これでみんなが飢えで苦しむ\\nことはなくなる",
+   "en": "When the field was ruined, I was\\nworried, but with this harvest,\\nno one should go hungry.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ダハハハハハハ、やったなアンちゃん！",
+   "en": "Hahahahah, good job, brother!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "本当に‥‥やっちまったんだなぁ‥‥",
+   "en": "You really did it...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そいじゃカァちゃん、後は頼んだぜ。",
+   "en": "Alright, Ma, we'll leave the rest to you.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あいよ。さぁみんな、始めるよ。",
+   "en": "Mm! OK, let's start, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハイ。",
+   "en": "OK!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "エルルゥ、何をするつもりなんだ？",
+   "en": "Eruruu, what are you planning on doing?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ、これからモロロを焼くんです。",
+   "en": "Ah, we'll be roasting them!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "焼く？",
+   "en": "Roasting?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ああ、そうか。\\nう～ん、穫れたてだから美味いんだろうな。",
+   "en": "Ah, I see. And because they're so fresh,\\nthey must be especially delicious.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ん？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "クスッ━━",
+   "en": "Hehe...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "クスクスクス‥‥",
+   "en": "Hehehe...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "な、何だ？",
+   "en": "Wh-What is it?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "モロロを焼くのは食べるからじゃなくて、\\n保存するために焼くんです。",
+   "en": "We don't roast them to eat, we roast \\nthem to preserve them.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "保存？",
+   "en": "To preserve them?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "はい。\\nモロロは軽く火で焙ると、\\nとっても日持ちするんです。",
+   "en": "Yes, if we roast them on a small flame, \\nthey keep for a long time.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "だから倉へ入れる前に、\\nこうして一度焼くんですよ。",
+   "en": "That's why before we store them, we \\nroast them one at a time.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "う‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "でも、やっぱりモロロは\\n獲れたてが一番美味しいです。",
+   "en": "But you're right! Mororos fresh from \\nthe field are the best.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "アルルゥ、\\n今日は、とれたてのモロロを使おっか？",
+   "en": "Aruruu, should we eat a fresh one today?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "きゃっほぅ。",
+   "en": "Woohoo!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "うん。",
+   "en": "Alright. ",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "それじゃ、ハクオロさんも\\n楽しみにしてて下さい。",
+   "en": "Please look forward to it, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "行こ、アルルゥ。",
+   "en": "Let's go, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "何だ？　人の顔をジッと見て…",
+   "en": "What is it? She's staring right at me...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "どうした？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "今の‥‥‥‥",
+   "en": "Just now...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あのアルルゥが‥‥自分に？",
+   "en": "Did Aruruu just...?",
+   "pt": ""
+  }
+ ]
+}

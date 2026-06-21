@@ -1,0 +1,462 @@
+{
+ "file": "ScriptTextData_02_01_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あそこに居るのは…",
+   "en": "Is that...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "うつら‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "アルルゥが木の根本に座り込んだまま、\\nうつらうつらと[微睡*まどろ]んでいる。",
+   "en": "Aruruu is sitting against a tree, dozing off.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "うつら‥‥うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あの[娘*こ]‥‥何故か自分と顔を合わせるだけで逃げてしまうんだよな",
+   "en": "That girl... Why does she run away\\nas soon as she sees my face?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "初めは嫌われているのかと思ったが、\\nエルルゥはそうじゃないと言ってくれた",
+   "en": "I thought she hated me at first,\\nbut Eruruu assures me that isn't true.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "だとしたら、どうしてあんなにも避けるんだ？",
+   "en": "But if she doesn't, then why does\\nshe keep running away like that?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "うつら‥‥うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "今なら…",
+   "en": "Finally...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "寝惚けまなこの今なら、\\nあの[娘*こ]に近づけるかもしれない…",
+   "en": "With her sleeping like this,\\nI might be able to approach her...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そっと…足音を立てないように‥‥",
+   "en": "Quietly... without making a sound...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ピクン。",
+   "en": "*Twitch*...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "う…",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "半歩だけ前に踏み込んだその瞬間、\\nアルルゥの耳が\\n反応するようにピクンと動く。",
+   "en": "The moment I lift my foot to step\\nforward, Aruruu's ears perk up.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "結構鋭いな…",
+   "en": "She's very perceptive...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "それなら、もっと静かに‥‥‥",
+   "en": "In that case, I need to be even quieter...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "静かに‥‥‥",
+   "en": "Quietly...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "息を潜め‥‥気配を‥‥殺す‥‥‥‥‥",
+   "en": "Don't breathe... Eliminate...\\nthe faintest trace...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "うつら‥‥うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "手を伸ばせば届く位置。\\nアルルゥは気持ちよさそうに\\n頭を浮き沈みさせてる。",
+   "en": "I'm so close, I could reach out and touch her. Aruruu looks so peaceful, the way her head is bobbing up and down.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "よし、まだ気付いてない…",
+   "en": "Good, she still hasn't noticed me...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "うつら‥‥うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥可愛い寝顔をしてるな",
+   "en": "...Her face looks so cute when she's sleeping...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "無垢‥‥というのか。\\n見ていて心が和むような、\\nそんな感じがする",
+   "en": "She looks so... innocent. Seeing her\\nhere like this is very calming.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "その寝顔につられたのかもしれない。\\n無意識に手が伸び、\\nアルルゥの髪を撫でる。",
+   "en": "Her sleeping face may have entranced me. \\nBefore I know it, I'm patting her on the head.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "サワッ…",
+   "en": "*Pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ん～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "しまった、つい━━！",
+   "en": "Damn, I didn't mean to...!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "んニュ‥‥‥",
+   "en": "Mmm... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "うつら‥‥うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥今の、気付かなかったのか？",
+   "en": "...Did she really not notice what I just did?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "うつら‥‥うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "もう一度…",
+   "en": "Let's try it again...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "サワッ…",
+   "en": "*Pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ん～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "うつら‥‥うつら‥‥‥うつら‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "なんか…大丈夫みたいだな",
+   "en": "It seems... she doesn't mind this...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "それなら、これは…",
+   "en": "In that case...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "今度はアルルゥの髪を、\\n手櫛をするように撫でてみる。",
+   "en": "This time, I try combing my fingers\\nthrough her hair.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "そっと…そっと…優しく‥‥",
+   "en": "Quietly... Quietly... Gently...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ん‥‥んぅ‥‥",
+   "en": "Mmm... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ん└┐…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "するとアルルゥは気持ちよさそうに甘い声をあげ、もっとせがむかのように頭をすり寄せてきた。",
+   "en": "Aruruu makes the sweetest little sound,\\nand then angles her head as if she's\\nasking me for more.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "次第に嬉しさがこみ上げてくる。",
+   "en": "Her happiness is obvious.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "寝惚けているとはいえ、\\nこの[娘*こ]が自分に甘えてくれている。\\nただそれが嬉しかった。",
+   "en": "Although she's half-asleep, this girl is\\nasking me to pamper her... and I'm happy\\nwith that.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "パタ‥‥パタ‥‥",
+   "en": "*Swoosh* *swoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "パタパタパタ‥‥",
+   "en": "*Swoosh* *swoosh* *swoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "この[娘*こ]のシッポが‥‥",
+   "en": "Her tail is...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "パタパタパタパタ‥‥",
+   "en": "*Swoosh* *swoosh* *swoosh* *swoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "揺れて━━",
+   "en": "...wagging...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "パタパタパタパタパタパタパタパタパタパタパタパタパタパタパタパタパタパタ━━",
+   "en": "*Swoosh* *swoosh* *swoosh* *swoosh*\\n*swoosh* *swoosh* *swoosh* *swoosh*\\n*swoosh* *swoosh* *swoosh* *swoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "揺れ━━んぷ",
+   "en": "It's really wagging--ah!",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "\\nシッポが顔に━━ふぁ、ふぁ━━━━",
+   "en": "\\nIt's wagging in my face! Ah! Ahhh...!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ハクショ┻╋╋┳イЦ",
+   "en": "Achoo!!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ビク━━━━ンЦ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "シュタタタタタタ┻╋╋┳ッ。",
+   "en": "*Runs away!*",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "あ‥‥",
+   "en": "Oops...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "あ└┐あ‥‥",
+   "en": "Oh well...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "やっぱり駄目だったか━━ん？",
+   "en": "Guess it's no use after all... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ジ└┐",
+   "en": "*Stare*...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "物陰からジッとこっちを見てるよ…",
+   "en": "She's staring at me from a hiding place...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ほら、おいで。",
+   "en": "Hey, come over here.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "プイッ━━",
+   "en": "*Woop!*",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "やれやれ、失敗したな…",
+   "en": "Man, I screwed up...",
+   "pt": ""
+  }
+ ]
+}

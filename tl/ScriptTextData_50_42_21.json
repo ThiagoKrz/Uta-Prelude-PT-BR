@@ -1,0 +1,114 @@
+{
+ "file": "ScriptTextData_50_42_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "もう終わりだな。",
+   "en": "It's already over...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "これ以上は犠牲を出したくない。全軍降伏してもらえないか。",
+   "en": "I don't want any more bloodshed. \\nWill you not surrender?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そうしてくれるのなら、貴方の身も保障しよう。",
+   "en": "I promise your safety if you do.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "降伏？",
+   "en": "Surrender?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "クックック‥‥",
+   "en": "Kekeke...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "[戦*いくさ]とは狩りよ。周到に罠を仕掛け、身を潜めて獲物を待ち続ける。",
+   "en": "War is about hunting, you see. You must \\nplant traps in the surrounding area and \\nwait in hiding for your prey.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "果てにあるものは喰うか喰われるか、二つに一つ。それ以外の何がある。",
+   "en": "In the end, it is either eat... or be \\neaten. There are no other options.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "クッチャ・ケッチャを…オリカカン皇を謀ったのも、その為の罠だとでも言うのか。",
+   "en": "Kucca Kecca and their owlo was just \\na part of your trap...?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "罠？",
+   "en": "Trap?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "クックック‥‥",
+   "en": "Kekeke...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "クッカッカッカッカッカッカЦ",
+   "en": "Kekekehahahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あれは汝という獣を育てるための[贄*にえ]！",
+   "en": "That was a sacrifice to train the \\nbeast!! To train you!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "汝は久々に[見*まみ]えた獣よ。",
+   "en": "I haven't seen a rare beast like you in \\na while.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "だが、[如何*いか]な獣といえど、赤子を狩っても虚しきもの。",
+   "en": "No matter the beast, hunting a cub is \\nboring. There is no sport.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そぅれ。幾千もの血肉を喰らい、見事な雄に成りおったわ。",
+   "en": "But you... you have devoured the flesh \\nof thousands... You've grown into a \\nfine specimen.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ならば‥‥喰い殺される覚悟は出来ているのだな。",
+   "en": "...You must be ready to be devoured, \\nthen.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "クッカッカッカッカ、ならばやってみるが良い、獣よЦ　そうでなくてはつまらぬというものよЦ",
+   "en": "Kekehahahaha, make your attempt!! If \\nyou do not, it will simply be too \\nboring to bear!!",
+   "pt": ""
+  }
+ ]
+}

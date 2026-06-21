@@ -1,0 +1,24 @@
+{
+ "file": "ScriptTextData_99_00_72.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "兄者、もう一度アレをやるぞ。",
+   "en": "We intend to run drills again, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あの程度ではもの足りん。もっと強く！　もっと過酷にだ！",
+   "en": "It wasn't enough! Make it stronger! \\nMore difficult!",
+   "pt": ""
+  }
+ ]
+}

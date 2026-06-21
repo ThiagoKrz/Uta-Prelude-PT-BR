@@ -1,0 +1,342 @@
+{
+ "file": "ScriptTextData_90_20_22.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "チィ━━",
+   "en": "Tch--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『アハハハハ、ギャハハハハハハハハハハハハハЦЪ』",
+   "en": "\"AHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA!!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『あ～、[躰*からだ]が軽い、力が溢れてくるよォ‥‥最高の気分だよォォォЦ』",
+   "en": "\"Ah, my body feels light, \\nand I feel so powerful... \\nIT FEELS GREAT!!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『クッキキキ…さァて、そろそろ』",
+   "en": "\"Ahahahahaha, it's about time...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『アハッ、アハハハハハハハハハハハハЦ』",
+   "en": "\"AHAHAHAHAHAHAHA!!\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『どうやって殺しちゃおうかなァЩ\\nキヒャヒャヒャヒャヒャヒャ━━ピグッЧ』",
+   "en": "\"Now... how shall I kill you!!? \\nGAHAHAHAHAHAHAHAHAHA--GAH!?\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『ぁ‥‥か‥‥カ‥‥あがЧ』",
+   "en": "\"Ah... Kgh... Ghh...!!\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『ぐェあ゛ァァァァァァァァァァァァァァァァァァァァァァァ┻╋╋┳ッЦ』",
+   "en": "\"GAAAAAAAAAAAAAAAHH--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "何だッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『ギィィ、ギィィィィィィィィ┻╋╋┳イЦ』",
+   "en": "\"KGH... KGHHHHK--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『ぎひぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃЦЪ』",
+   "en": "\"GAAAAAAAAAAAAAAHHHHHHHH!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『ハウエンクア‥‥』",
+   "en": "\"Hauenkua.\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『ぎひっ…ぎひひ‥‥』",
+   "en": "\"HEH... HEHEHEH...\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『ぎひひひひひひひッ…』",
+   "en": "\"EHEHEHEHEHEHEHEHEHEHEH...\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『ぎひゃひゃひゃひゃひゃひゃひゃひゃひゃひゃひゃひゃひゃひゃひゃ┻╋╋┳ッЦЪ』",
+   "en": "\"HAHAHAHAHAHAHAHAHAHA--!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『イヒッ、イヒッ、イヒヒヒヒハハハハハハハッЦЪ』",
+   "en": "\"EHEHEHEHEHEHEH... AHAHAHAHAHAHAHAH!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『ハウエンクア！』",
+   "en": "\"Hauenkua!\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『キヒャ┻╋╋┳Ц』",
+   "en": "\"HAHAAAAAAA--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『あ゛あ゛あ゛あ゛あ゛あ゛あ゛Ц』",
+   "en": "\"AAAAAAAAAAHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『そうか‥‥もう‥‥‥』",
+   "en": "\"I see... it's already...\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『カキヒィ、ギィィィィィィィィィィィィィィィィЦЪ』",
+   "en": "\"KEHEHEHEHEHEHE, KGH!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『苦しいのか、ハウエンクア…』",
+   "en": "\"Are you in pain, Hauenkua...?\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『ひゃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃЦЦ』",
+   "en": "\"HIYAAAAAAAAAAAAAAAAAAAHHHH!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『今‥‥楽にするよ』",
+   "en": "\"...I'll put you at ease.\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ЦЪ",
+   "en": "!!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『ヒ‥‥ヒヒ…ひ‥‥ヒひヒ‥‥‥‥』",
+   "en": "\"Hee... heehee... hee... heeheehee...\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『ぐへッЦ』",
+   "en": "\"Geh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『あ‥‥あが‥‥？』",
+   "en": "\"A-Argh...?\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『ヒ…エン‥‥？』",
+   "en": "\"Hi... en...?\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『ハウエンクア‥‥どうやら、自分達はここまでのようだ』",
+   "en": "\"Hauenkua... it seems this is the end \\nfor us.\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『なれば‥‥判るな』",
+   "en": "\"If so... you understand, yes?\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『い‥‥』",
+   "en": "\"No...\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『いや‥‥だ‥‥』",
+   "en": "\"N-No...\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『い゛やだ‥‥死にたぐ…』",
+   "en": "\"No... I don't want to...\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『死にだぐない゛…』",
+   "en": "\"I don't want to die...\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『だずげで‥‥』",
+   "en": "\"Help...\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『だずげでぇぇ‥‥』",
+   "en": "\"Help me...\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『い゛やだぁぁぁぁぁぁぁぁぁぁぁ、死゛にだくない゛ぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃЦ』",
+   "en": "\"NOOOOOOOOOOOOOOOOO!!!!!!\\nI DON'T WANT TO DIIIIIIEEEEEEEE!!!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "何故だ…",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あの男は、お前の[同胞*はらから]ではなかったのか。",
+   "en": "Wasn't Hauenkua on your side?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『[同胞*はらから]故に‥‥』",
+   "en": "\"It is because Hauenkua is my \\ncompanion.\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『漢が、死ぬべき時に死なぬは恥さらしなだけ。その刻を誤るほど哀しい事はありませぬ』",
+   "en": "\"When one does not die when one ought to, it is nothing but shameful. There is nothing more deplorable.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『何より、変り果てる姿を見るのは忍びない…』",
+   "en": "\"More than that... I cannot bear to see \\nHauenkua changed so.\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そうか、その力‥‥仮面の力か。",
+   "en": "I see. Is that the power... of the mask?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『‥‥いずれこの[躰*からだ]も負荷に耐えられず、\\n[あ*・][れ*・]と同じ道をたどる』",
+   "en": "\"...In time, my body will become unable to withstand it, and I shall walk down the same path as Hauenkua.\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "何故そこまでして力を欲する。\\nその末路‥‥知らぬわけではあるまい。",
+   "en": "Why did you desire power so badly? \\nThere's no way you weren't aware \\nof the consequences.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『力の根元‥‥ヒトならぬ御身に、藻掻く者の心中など理解できますまい』",
+   "en": "\"With a body such as your own, you \\ncannot comprehend the feelings of one \\nwho struggles in search of strength...\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『さぁ、続きを』",
+   "en": "\"Now, let us continue.\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『我がこの命、燃尽きるまで━━』",
+   "en": "\"Until my life force is exhausted--\"",
+   "pt": ""
+  }
+ ]
+}

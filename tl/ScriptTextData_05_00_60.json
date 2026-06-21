@@ -1,0 +1,413 @@
+{
+ "file": "ScriptTextData_05_00_60.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥ユズハ？",
+   "en": "...Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "すぅ‥‥すぅ‥‥すぅ‥‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "何だ、寝ているのか…",
+   "en": "Oh, is she still sleeping...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "休んでいるところを邪魔してはいけないな。\\n起こさないうちに出ていくか",
+   "en": "I don't want to disturb her while\\nshe's sleeping. I better leave.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥ハクオロさま？",
+   "en": "...Lord Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あ…あ、すまない、起こしてしまったな。",
+   "en": "Oh... Sorry, did I wake you?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥夢を。",
+   "en": "...Dream.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "夢をみてました‥‥",
+   "en": "I was having a dream...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ユズハが‥‥\\nたくさんの子供に囲まれている夢‥‥",
+   "en": "...where I was surrounded by\\nmany children...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "その子たち‥‥\\nユズハを[母*はは]様と呼んで‥‥\\n甘えてくるの‥‥",
+   "en": "Those children... called me mother...\\nand loved me...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "とってもとっても温かな‥‥幸せな夢‥‥",
+   "en": "It was a very warm... and blissful\\ndream...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "何だい。",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ユズハは‥‥\\nハクオロさまとの赤ちゃんが‥‥\\nほしいです‥‥",
+   "en": "I want... to have... your baby...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "いЧ　あ、赤ちゃんって…",
+   "en": "What!? My baby...!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "赤ちゃんって‥‥\\nこんな場合、なんて答えたらいいんだ",
+   "en": "My baby...?\\nWhat kind of answer can I give her?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "いや…その…だな、\\nどうして子供が…ほしいと？",
+   "en": "Um... well... uh...\\nWhy do you want... a baby?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ユズハの‥‥証を残したいから…",
+   "en": "Because I want to leave behind proof...\\nthat I existed...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "証を…",
+   "en": "Proof...?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "しかし、それは…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "子供が欲しいという理由としては\\n何か違うような",
+   "en": "That doesn't really seem like a valid\\nreason for wanting to have a child...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "いや、思いの形は人それぞれだ。\\nとくにユズハがそう思うのは\\n無理ないのかもしれない",
+   "en": "Well, everyone has their own motivations.\\nGiven her condition, it's not out of\\nthe question for her to think like that.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "しかしユズハ、\\n子供がほしいって、どうやって子供が\\nできるのかとかは‥‥知っているのか？",
+   "en": "Okay, so you said you want to have a\\nbaby, but do you know... how they're\\nmade?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "女の[嗜*たしな]みだと‥‥\\nトゥスクルさまが‥‥教えてくれました‥‥",
+   "en": "Tuskur... taught me... what it means\\nto be a woman...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "トゥスクルさん、なに教えてるんですか…",
+   "en": "Tuskur!? What did you teach this\\ngirl...?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "でも…どういう意味で‥‥\\nどうやるのか‥‥\\nよく判らないから‥‥",
+   "en": "But... I don't really know... what\\nit entails... or how it is done...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ハクオロさま‥‥どうすればいいの？",
+   "en": "Lord Hakuowlo... what must I do?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "それは‥‥まぁ‥‥\\n口で説明するのは難しいからな、うん。",
+   "en": "Well... it's hard to describe it\\nwith words... Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "それなら‥‥ユズハにしてください…",
+   "en": "Then... please demonstrate it with me...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あ？",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "いや、してくれと言われてもな。",
+   "en": "Um, even if you only want a\\ndemonstration...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "[そ*・][れ*・]は確かに子供を作る行為だが、\\n同時に男と女が愛し合う為のものだ。",
+   "en": "The \"technique\" isn't just the way to\\nmake a baby, it's also a way men and\\nwomen show affection for each other.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "だから…だな。",
+   "en": "So... you see...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "大丈夫‥‥",
+   "en": "It's all right...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ユズハは‥‥ハクオロさまが好き‥‥",
+   "en": "I... love you, Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "いちばん‥‥いちばん好きだから‥‥",
+   "en": "I love you... more than anyone...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ユズハ…",
+   "en": "Yuzuha...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "だが、お前の[躰*からだ]の事を考えたら、\\nそれは‥‥‥‥‥‥",
+   "en": "When you consider your body, well...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ユズハなら平気です‥‥‥‥",
+   "en": "I will be fine...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ユズハは‥‥‥\\nユズハを忘れられることの方が怖いです。",
+   "en": "I'm... more afraid of being forgotten.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "これで‥‥少しでも、ハクオロさまの\\n思い出のひとつになれたら‥‥",
+   "en": "If this... creates even one more\\nmemory for you, Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "しかし‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ユズハは‥‥後悔、したくないです‥‥",
+   "en": "I... don't want to have any regrets...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ハクオロさまは‥‥ユズハのこと‥‥\\n嫌いですか？",
+   "en": "Do you... dislike me... Lord Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "馬鹿を言うな、\\nユズハが嫌いだなんて筈が━━",
+   "en": "Don't be absurd, there's no way\\nI could dislike you, Yuzuha--",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "その華奢な腰を抱きしめると、\\nユズハも、そっと腕をまわしてきた。",
+   "en": "I wrap my hands around her delicate\\nwaist. Yuzuha gently does the same\\nto me.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ハクオロさま‥‥温かい‥‥",
+   "en": "Lord Hakuowlo... You're so warm...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "それに‥‥とってもいい香り‥‥",
+   "en": "And, you smell... very nice...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "幸せの‥‥香り‥‥",
+   "en": "You smell like... happiness...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "そっと頭を撫でると、ユズハはスリスリと\\n頬ずりし、顔を埋めてきた。",
+   "en": "I softly stroke her hair, and Yuzuha\\nrubs her face up against me.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥ん？",
+   "en": "...Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ユズハを‥‥覚えていてくれますか？",
+   "en": "Will you... remember me?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ユズハを忘れるわけがないだろう。",
+   "en": "I could never forget you.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "キュッと、少しだけユズハの腕に\\n力がこもった。",
+   "en": "Yuzuha embraces me a little tighter.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ユズハは‥‥とっても幸せです‥‥",
+   "en": "I'm... so happy...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥そうか。",
+   "en": "...Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "とっても‥‥とっても‥‥\\nしあわせ‥‥",
+   "en": "\\nI'm very... very... happy...",
+   "pt": ""
+  }
+ ]
+}

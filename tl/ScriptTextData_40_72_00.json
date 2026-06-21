@@ -1,0 +1,240 @@
+{
+ "file": "ScriptTextData_40_72_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん～と、『六－二』",
+   "en": "Hmm... \"six-two\".",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『二－五』",
+   "en": "\"Two-five.\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "う～ん‥‥よしっ、『五－五』で重。",
+   "en": "Hmm... OK, \"five-five\", and stack.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥『五－四』と『五－六』‥‥二重です。",
+   "en": "...\"Five-four\" and \"five-six\"... \\nDouble-stack.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "エヘヘヘヘ、ごめんねユズっち。これで二重返し！",
+   "en": "Heheh, sorry, Yuzucchi. \\nReverse double-stack!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ええ、それでいいのですよ。それを‥‥",
+   "en": "Yes, well done. Take that...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ち、ちょっと、お姉様？\\nユズっちの後ろで物騒なコト呟いちゃダメぇ。",
+   "en": "W-Wait, Sis! You can't just whisper \\nsomething scary like that right behind \\nYuzucchi!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "でも…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "遠慮はいりません。勝負で手を抜く事は、相手に失礼ですから。",
+   "en": "There is no need to hold back. It is \\nimpolite to your opponent.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "お姉様ったらぁ。",
+   "en": "Geez, Sis...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『零』‥‥四重返しです。",
+   "en": "\"Zero\"... Reverse quad-stack.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥ええっЧ",
+   "en": "...Whaa!?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "これ、カミュち～行き～",
+   "en": "Here. Go, Cammie...!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ジャラジャラジャラ…",
+   "en": "*Crash!* *Shuffle*...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "うぁ～‥‥こんなにィ└┐",
+   "en": "Whoa... What the heck!?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ごめんなさい‥‥",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "アハ、謝んなくてもいいよ。お遊びなんだし。",
+   "en": "Haha, you don't have to say sorry! \\nIt's just a game.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうですよ。勝者が敗者にかける言葉など無いのです。",
+   "en": "Correct. The winner does not need to \\nsay anything to the loser.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お姉様は非道いと思うけど…",
+   "en": "You're so mean, Sis...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "でも、教えたばっかなのにユズっちってどんどん強くなってくね。驚いちゃった。",
+   "en": "I'm so surprised! Yuzucchi just learned \\nthe game, but she's getting so good!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ありがとう…",
+   "en": "Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "まだ、[不貞腐*ふてくさ]れてますの？",
+   "en": "Are you still sulking?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "呆れて何も言えんだけだ。",
+   "en": "I'm so dumbfounded I can't say anything.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "私を巻き込むのは‥‥まぁいい。だが、この[娘*こ]達を巻き込むとなれば話は別だ。",
+   "en": "I don't care if I get caught up in what \\nhappens, but if these girls get \\ninvolved, that's another matter.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ナ・トゥンクへ行き、叛軍の加勢をするつもりなのだろうが、それに巻き込むとは。",
+   "en": "I knew we were bringing reinforcements \\nto Na Tuunk, but to be this involved...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "怒らないで‥‥",
+   "en": "Don't be angry...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ユズハ？",
+   "en": "Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "こんなに楽しいの‥‥こんなにうれしいの‥‥初めて‥‥",
+   "en": "It's the first time... I've had so \\nmuch fun... I'm so happy...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "だから‥‥",
+   "en": "So...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "むぅ‥‥",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そんな顔をされるとな…",
+   "en": "When she looks like that...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ハクオロ様、みなさんをお連れしたのは\\n[私*わたくし]です。責めるのでしたら、どうか私を。",
+   "en": "Your Majesty, it was I who brought them \\nalong. If you are to reprimand anyone, \\nit should be me.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "むぅぅ…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "責めたりなどしたら、ウルトは必ずその責任をとる。それが判ってて責められるはずがないだろう…",
+   "en": "If I'm reprimanding anyone, it should \\ndefinitely be Uly. But if she already \\nunderstands, then there's no use.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "しかし、今頃はオボロが半狂乱になってる頃だろうなぁ…",
+   "en": "...But I bet Oboro's panicking \\nright now...",
+   "pt": ""
+  }
+ ]
+}

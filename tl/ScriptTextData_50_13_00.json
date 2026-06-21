@@ -1,0 +1,720 @@
+{
+ "file": "ScriptTextData_50_13_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "聖上、カルラゥアツゥレイの[皇*オゥルォ]を\\n名乗る者が物資援助の礼に参ったと、目通り願い出ております。",
+   "en": "Your Majesty, a person who identifies himself as the owlo of Karulawaturei has arrived and wishes an audience to express his thanks.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "御目見えの刻は過ぎておりましたので後日出直すように申し上げたのですが、[皇*オゥルォ]の来訪を足蹴にするのがこの國の礼儀かと申され…",
+   "en": "It is past time for an audience, so I \\nrequested he return in a few days. He \\nthen complained about our etiquette...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "場を離れようといたしません。",
+   "en": "...and said it was impolite to turn \\naway an owlo. It appears he has no \\nintention of leaving.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "カルラゥアツゥレイの[皇*オゥルォ]…",
+   "en": "The owlo of Karulawaturei...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "そうか、デリホウライが来たか",
+   "en": "Derihourai is here?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "[如何*いかが]なさいますか。",
+   "en": "What will you do?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "すぐに会おう。朝堂へ通しておいてくれ。",
+   "en": "I'll see him right away. Show him in.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "御心のままに。",
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "遅い。いつまで待たせるつもりだ。",
+   "en": "How slow! Just how long am I going to \\nhave to wait!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "デリホウライ様、お礼に参ったというのに、そのようなことを。",
+   "en": "Please, Lord Derihourai! We came here to offer our thanks, not to offend!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[皇*オゥルォ]が訪ねてきたのだ。\\nそれ相応の礼儀を払うが当然。違うか。",
+   "en": "An owlo's come to visit. It's only \\nnatural for me to be treated with the \\nrespect I deserve. Am I wrong!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "それはそうかもしれませんが、でしたらせめて感謝を込めませぬと。",
+   "en": "That may very well be true, but we must \\nshow our gratitude...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何故頭を下げる必要がある。",
+   "en": "Why should I bow my head?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "礼は言おう。だが、[皇*オゥルォ]を名乗るからには、常に他の[皇*オゥルォ]とは対等の立場でなければならん。",
+   "en": "I'll thank them, but I'm an owlo.\\nI must always claim equal status\\nwith other owlos.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "それが崩れる時‥‥その時、俺は[皇*オゥルォ]ではなくなる。違うか。",
+   "en": "When that's not upheld, then I'm no \\nlonger an owlo. Isn't that right?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それは…",
+   "en": "W-Well...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "鼻っ柱が強いのは相変わらずだな。",
+   "en": "Strong-willed as ever, I see.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "何ッ━━‥‥なЧ",
+   "en": "What--\\nWha...!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "貴様‥‥何故ここに。",
+   "en": "You... Why are you here!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ハクオロ皇、御出座であるЦ",
+   "en": "Emperor Hakuowlo is in attendance!!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ハクオロ皇‥‥？",
+   "en": "Emperor... Hakuowlo...?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "貴様がトゥスクルの[皇*オゥルォ]‥‥ハクオロ‥‥",
+   "en": "You're the owlo of Tuskur... Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "さて、貴公とは初対面の筈だが。",
+   "en": "Yeah, this is our first time meeting \\neach other, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そう‥‥だったな。",
+   "en": "That's... right.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "初にお目にかかる。\\n俺の名はデリホウライ。",
+   "en": "It's nice to meet you. \\nMy name is Derihourai.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "[貴邦*きほう]による数々の加勢により、\\nついに怨敵を[屠*ほふ]ることが出来た。",
+   "en": "Due to your country's reinforcements, \\nwe were able to defeat our sworn enemy.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ここに、その感謝の意を示したく参上した。",
+   "en": "I called upon you today in hopes of \\nexpressing my gratitude.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "すべての民に代わり、\\nこの通り御礼申し上げる。",
+   "en": "On behalf of my people, I humbly give \\nmy thanks.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そう述べると床に拳を付き、\\n深々と頭を下げるデリホウライ。",
+   "en": "Saying that, he bows his head low.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "デリホウライ様…",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "礼はいらん。\\n実際、私はお前達を見捨てるつもりだった。",
+   "en": "There's no need to thank me. I actually \\nintended to look the other way.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "だが、ある女に頼まれた。",
+   "en": "But a certain woman asked me to help you.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "礼も既に、相応‥‥\\nいや、それ以上の代償を受け取っている。",
+   "en": "I've already received all the thanks I require--and more.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それは‥‥",
+   "en": "Was it...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "いや、その者は‥‥",
+   "en": "No, is that...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "その者は‥‥元気であるか。",
+   "en": "Is that person... doing well?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ああ、元気すぎて困るくらいにな。",
+   "en": "Yeah. She's doing so well, it's a \\nlittle troublesome.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "どうなされた。",
+   "en": "What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "いや‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "何でも‥‥ない‥‥‥‥",
+   "en": "It's... nothing.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "何でも‥‥",
+   "en": "Nothing at all.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "こんな所にいたのか。随分と探したぞ。",
+   "en": "So you were here? I looked all over \\nfor you.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "本当に‥‥会わなくても良かったんだな？",
+   "en": "Is it really OK... for you not to \\nsee him?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "さすがに堪えたか。\\n口では何と言っても、やはり辛いのだろうな",
+   "en": "She's keeping it all in, huh? It must \\nbe hard for her... no matter what \\nshe says.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "元気が無いのも無理はない‥‥",
+   "en": "No wonder she feels down.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "しばらくは、そっとしておいてやるか",
+   "en": "I guess I'll let her be alone for \\na while.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "グイッ━━",
+   "en": "*Grab!*",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ぅおあ┻╋╋┳ッЩ",
+   "en": "Agh--!!?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "い、いい━━いきなり[裾*すそ]を掴むなЦ\\n危うく脳天から落下するところだったぞЦ",
+   "en": "D-D-Don't grab my sleeve without \\nwarning!! I almost fell!!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "何処へ行くつもりですの？",
+   "en": "Where do you think you're going?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "何処へも何も、しばらくそっとしておいてやろうとだな━━",
+   "en": "Where--I was going to leave you \\nalone for a while!!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥‥ふぅ、\\n相変わらず、こういう事には疎いのですわね。",
+   "en": "*Sigh*... You're clueless as always.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ぐ‥‥",
+   "en": "Rgh...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "全然堪えていない。心配した私が馬鹿だった‥‥",
+   "en": "She's fine. I was an idiot for worrying.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "こんな時‥‥\\n殿方は黙って隣にいてくれればいいのですわ。",
+   "en": "In times like these... you should just \\nstay by my side quietly.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "隣に…ね",
+   "en": "By her side... right...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "カルラの隣にしゃがみ込む。",
+   "en": "I crouch down next to Karulau.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "これでいいのか。",
+   "en": "Is this OK?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ん～、\\n背中から包むように抱いてくれると\\n更に良し、ですわ。",
+   "en": "Hmm, it would be better if you embraced \\nme, you know.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "そこまでは勘弁してくれ。",
+   "en": "Give me a break, Karulau.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ふふっ…",
+   "en": "Heh.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "少し微笑むと、再び遠くを見つめるカルラ。",
+   "en": "Karulau smiles gently, then stares off \\ninto the distance.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "昔ね‥‥",
+   "en": "Long ago...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "これは昔の話‥‥",
+   "en": "This is a story about a long time ago...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "とあるところに、\\nとても大きな國がありましたわ。",
+   "en": "There was once a very large country.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "それまでに無いほどの富と\\n権力によって栄え、屈強な戦闘部族が\\n数多くの部族を従えた大きな國が。",
+   "en": "This country prospered from riches and \\npower unheard of at the time, and the \\nstrong fighting tribe subjugated many.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "それを統べるは、\\n類ない強さを誇った部族の中でも、\\n更に類なく強い漢。",
+   "en": "The one who ruled this country was the \\nstrongest of his tribe, which prided \\nitself on its unparalleled strength.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "その漢には、二人の子が居ましたわ。",
+   "en": "That man... had two children.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "外の世界を何も知らない無垢な少女と、\\nまだちっちゃなちっちゃな‥‥\\nとても可愛い男の子。",
+   "en": "One of them was an innocent girl who \\nknew nothing of the world, and the other \\nwas a very small and adorable boy.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "その男の子はものすごいお姉ちゃん子で、\\n何処へ行くにも\\n姉さま姉さまと後を付いてきて‥‥",
+   "en": "The boy was very attached to his sister. \\nNo matter where she went, he followed.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "女の子も、その子が可愛かったから\\nつい可愛がり過ぎて‥‥\\nそしたら益々甘えん坊になって。",
+   "en": "The girl loved her brother so much... \\nso much so that she spoiled him.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ずっと続くかと思われた日々‥‥",
+   "en": "They thought these days would \\nlast forever.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "何も知らなかった楽しかった日々。\\n永劫と思われた栄華‥‥",
+   "en": "Those days were filled with innocence \\nand happiness. The glory of the country \\nseemed eternal...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "でも、形あるものは、\\nいつか滅びるのが[運命*さだめ]。",
+   "en": "However, all material things must be \\ndestroyed eventually. Such is fate.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "その國も例外なく滅びの道を\\n歩んでいきましたわ。",
+   "en": "That country was no exception. It, too, \\nwas walking on the path towards its \\nown destruction.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "驕り高ぶった為に心を知らず、知ろうともしなかった為に、それまで蔑み鼻にもかけなかった下層部族の叛乱によって。",
+   "en": "The people of that arrogant tribe did \\nnot know or care how other tribes \\nfelt. Minor tribes led a rebellion.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "そして國は滅び、\\nその姉弟は離れ離れとなり、\\nその後二度と会うことはありませんでした。",
+   "en": "The country was destroyed. The two \\nsiblings were separated, and they never saw \\neach other again.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "‥‥おしまい。",
+   "en": "...The end.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "本当に、それでいいのか。",
+   "en": "Is that really how it ends?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "昔話というのは\\n『めでたしめでたし』で終わるものだ。",
+   "en": "Fairytales end with \"and they lived \\nhappily ever after\".",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "前にも言ったが、\\n一緒に行ってもいいんだぞ。",
+   "en": "I've said this before, but you're free \\nto leave.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ただ一人の肉親なら尚のこと━━",
+   "en": "If you only have one blood relative, \\nit's all the more reason--",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "あるじ様は何か勘違いしてますわ。",
+   "en": "You've misunderstood something, Master.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "勘違い？",
+   "en": "Misunderstood?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "今のは昔々の物語‥‥私とは何の関係もありませんもの。",
+   "en": "That was a story about a long time ago. \\nIt has nothing to do with me.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "そして‥‥私はカルラ。\\nあるじ様の…貴方様だけの[所有物*もの]…\\nそれ以外の何者でもありませんわ。",
+   "en": "My name is Karulau. I serve you only. \\nI hold no other obligations.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "しかし…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "二度も言わせないで下さいな。\\nカルラゥアツゥレイと言う名の女は‥‥\\nもう[この世*ツァタリィル]には存在しませんの。",
+   "en": "Please don't make me say it again. \\nThe woman named Karulawaturei... \\nno longer exists in this world.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "カルラ…",
+   "en": "Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "後悔‥‥しないか。",
+   "en": "Don't you... have regrets?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "すると、カルラは\\n何も答えずに手を握ってくると、\\nその手に頬を擦り寄せる。",
+   "en": "Without responding to my question, \\nKarulau takes my hand and rubs her \\ncheek against it.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "カ、カルラ？",
+   "en": "K-Karulau?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ガリッ━━",
+   "en": "*Chomp!*",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "だだだだだだだッЦ\\nか、噛むな、いきなりЦ",
+   "en": "Ow, ow, ow, ow, ow!!\\nD-Don't bite me out of nowhere!!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "エルルゥとは違いますわ。\\n次に同じことを言いましたら‥‥\\n喰い千切りますわよ。",
+   "en": "I'm not like Eruruu, you know. The next \\ntime you say that, I'll chew it into \\na thousand pieces.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "う‥‥あ、ああ‥‥すまなかったな。",
+   "en": "Rgh... Y-Yeah... Sorry...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "微笑んではいるが、あの目は本気だ…",
+   "en": "She's laughing, but those eyes \\ndon't lie...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "あるじ様…",
+   "en": "Master...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "なんでもありませんわ。",
+   "en": "Nothing.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "そう言うと、そっと[躰*からだ]をあずけ、再び手に頬を擦り寄せてくる。",
+   "en": "After saying that, she leans onto me \\ngently and rubs her cheek against my \\nhand once again.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "カルラ‥‥",
+   "en": "Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "サハリエ・ナトゥリタ‥‥",
+   "en": "Saharieh, Na Tuurita...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "サハ…何か言ったか？",
+   "en": "Sah... Did you say something?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ふふっ‥‥何でもありませんわ。",
+   "en": "Hehe... it was nothing.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "file": "ScriptTextData_43_02_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "まさか、こうもあっさりと尻尾を掴まれるとは思わなかったぇ。さすがやなぁ、ベナウィ。",
+   "en": "To think you would catch us like this... \\nAs expected of you, Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "こちらこそ、まさかこの一連が貴女の仕業だとは想像すらしませんでしたよ。",
+   "en": "No, it is I who would have never \\nimagined this was your doing.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "んふふっ、誉め言葉として受け取っておこうかねぇ。",
+   "en": "Heheh, I'll take that as a compliment.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "本当に、本当にあの姫さんなんですかぃ？",
+   "en": "Are you really... REALLY that princess?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あの、可愛らしかった姫さんだと‥‥",
+   "en": "That once-adorable princess...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "クロウ‥‥",
+   "en": "Kurou...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "それが‥‥こんな‥‥",
+   "en": "That turned into...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥それが‥‥こんな？",
+   "en": "That turned into... what? This?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "たЧ　いや、別に深い意味は━━",
+   "en": "Gah!? No, that's not what I meant--",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "こ‥‥こ‥‥殺すッ！",
+   "en": "Y-Y-You're dead!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ちょЧ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そうか、あのインカラの娘か。",
+   "en": "I see. So you're Inkalla's daughter.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "だったら何だと言うのかぇ。",
+   "en": "And if I am!? What of it!?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "さてな。難しいことを考えるのは俺の領分じゃない。",
+   "en": "It doesn't matter to me. I'm not the \\none who has to think about difficult \\nthings. It simply isn't my business.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "だが‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あんたの出方次第では、俺の領分となる。覚えていてもらおうか。",
+   "en": "Depending on what you do, it may become \\nmy business. I hope you remember this.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "さっきはお相手出来なかったけど、お前さん白くて綺麗な肌をしてるんやなぁ。",
+   "en": "I couldn't deal with you earlier, so I \\ndidn't notice but... your skin is so \\npale and beautiful.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ど、どうも…",
+   "en": "Th-Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "その白い肌‥‥打てばさぞいい色に染まるんだろうねぇ。",
+   "en": "Hm, with skin that pale... I bet it \\nwould be dyed a lovely color if \\nI hit you!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ええっЧ　そ、そんなことないですからぁ！",
+   "en": "Whaaa--!? Th-That's not true at all!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "さっきはお相手出来なかったけど、お前さん白くて綺麗な肌をしてるんやなぁ。",
+   "en": "I couldn't deal with you earlier, so I \\ndidn't notice but... your skin is so \\npale and beautiful.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ど、どうも…",
+   "en": "Th-Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "その白い肌‥‥打てばさぞいい色に染まるんだろうねぇ。",
+   "en": "Hm, with skin that pale... I bet it \\nwould be dyed a lovely color if \\nI hit you!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ええっЧ　そ、そんなことないですからぁ！",
+   "en": "Whaaa--!? Th-That's not true at all!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "やはり貴方でしたか、ノポン。",
+   "en": "So it was you after all, Nopon.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "うぬぬぬ～、どこかで見たことがあるな～と思ったら、ベナウィ！",
+   "en": "Gnnngh! I knew I'd seen you somewhere\\nbefore, Benawi!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あの頃の恨み、ボクちん忘れてないんだからねぇ！",
+   "en": "I haven't forgotten my grudge against \\nyou all this time!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "恨み？",
+   "en": "Grudge?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ボクちんが一度だって恋文をもらったことないのに…",
+   "en": "I've never received a love letter... \\nNot even once...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "それを、それをお前ばっかり女の子にモテモテで、お前ばっかり、お前ばっかり…\\nぬく└┐ッЦ",
+   "en": "But you!! You're always so popular! \\nIt's always you... always you!! \\nNaaaarghhh!!!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "絶対に絶対に許さない└┐ッЦ",
+   "en": "I'll never, never, never forgive you!!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "は、はぁ…",
+   "en": "U-Uh...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "クロウしゃん、チミとは戦いたくないんだよ。そう、ボクちん達は仲間なんだからね。",
+   "en": "Mister Kurou... I don't want to fight \\nyou... We're the same...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あん？　そりゃ、どういうことだ。",
+   "en": "Huh? What do ya mean by that?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ボクちん達は影。あのベナウィしゃんを、より輝かせる為の影なんだからねぇ。",
+   "en": "We're shadows... meant to make that \\nBenawi shine even brighter.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "その証拠に、ベナウィしゃんばっかモテて、ボクちん達は恋文一つもらったことがないんだから。",
+   "en": "Just look at how popular he is, while \\nwe haven't gotten even one \\nlove letter!!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ンだとお？[巫山戯*ふざけ]んな。恋文の一つや二つ‥‥",
+   "en": "Whaaat? You're lying. I've gotten a \\ncouple of love letters...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "そ、そう言われてみれば‥‥",
+   "en": "N-Now that you mention it...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そう言われてみれば、女から文を貰ったことが…無え‥‥",
+   "en": "Now that you mention it, I've... \\nnever gotten a single letter \\nfrom a woman...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ぬふふふ～。そうだよクロウしゃん、ボクちん達は仲間なんだよ～",
+   "en": "Mmmeheheheh, isn't that right, Mister Kurou? We're the same, you see...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ぐぅぁ‥‥何てこった。",
+   "en": "Gaaah... How could this be true!?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "何かにつけ姫さんが文をよこしてきたから、てっきり女から頻繁に文をもらってたものと‥‥",
+   "en": "Well, I thought women were writing me \\nletters, but they were just from the \\nprincess, so...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "何ですと┻╋┳ッЧ",
+   "en": "What did you say--!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "チ、チ、チ、チミは今、本気でボクちんを怒らせた┻╋┳Ц",
+   "en": "Y-Y-Y-You've really... made me mad!!!!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "今度は逃がさん！",
+   "en": "I won't let you get away this time!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ぬ～ふ～ふ～、さっきと同じと思ったら大間違いなんだからね～",
+   "en": "Mmheheheh, if you think this will be \\naaanything like the last time, \\nyou are sooorely mistaken!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ならば何処がどう違うのか、見せてもらおうか。",
+   "en": "Let's see what the difference is this \\ntime.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "しかし～、見れば見るほど可愛いお嬢さんですねぇ。",
+   "en": "Oh, but the more I look... \\nWhat a cutie you are!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "え？　もしかしてボクのこと？",
+   "en": "Huh? Are you talking to me?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そ、そうですか？　えへへ。",
+   "en": "R-Really? Heehee...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "お嬢さん、キミのような可愛い子とは戦いたくないんだ。ここは、このボクちんに免じて、退いてくれないか？",
+   "en": "Young lady, I don't want to fight such a \\ncute girl like you. Won't you please let \\nme retreat?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "はぁ…。あの…でもボク、男ですよ？",
+   "en": "Huh? U-Um, you know I'm a... man?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ぬがぁぁぁぁんЦ",
+   "en": "Whaaaaaaaaatt!?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "\\nだ、だ、騙された└┐Ц",
+   "en": "\\nI-I-I was mistaken!?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "\\n陰謀だ～、策略だ～、裏切だ└┐Ц",
+   "en": "\\nY-You...!! Such cuteness... wasted!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "えええっЧ",
+   "en": "Whaaa--!?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ゆ、許さない‥‥純真無垢なボクちんの心をもてあそぶなんてぇぇ！",
+   "en": "I-I won't forgive this!!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "そ、そんなこと言われたって…",
+   "en": "E-Even if you say so, I can't just...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "しかし～、見れば見るほど可愛いお嬢さんですねぇ。",
+   "en": "Oh, but the more I look... \\nWhat a cutie you are!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "え？　もしかしてボクのこと？",
+   "en": "Huh? Are you talking to me?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "そ、そうですか？　えへへ。",
+   "en": "R-Really? Heehee...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "お嬢さん、キミのような可愛い子とは戦いたくないんだ。ここは、このボクちんに免じて、退いてくれないか？",
+   "en": "Young lady, I don't want to fight such a \\ncute girl like you. Won't you please let \\nme retreat?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "はぁ…。あの…でもボク、男ですよ？",
+   "en": "Huh? U-Um, you know I'm a... man?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ぬがぁぁぁぁんЦ",
+   "en": "Whaaaaaaaaatt!?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "\\nだ、だ、騙された└┐Ц",
+   "en": "\\nI-I-I was mistaken!?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "\\n陰謀だ～、策略だ～、裏切だ└┐Ц",
+   "en": "\\nY-You...!! Such cuteness... wasted!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "えええっЧ",
+   "en": "Whaaa--!?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ゆ、許さない‥‥純真無垢なボクちんの心をもてあそぶなんてぇぇ！",
+   "en": "I-I won't forgive this!!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "そ、そんなこと言われたって…",
+   "en": "E-Even if you say so, I can't just...",
+   "pt": ""
+  }
+ ]
+}

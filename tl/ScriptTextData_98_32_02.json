@@ -1,0 +1,144 @@
+{
+ "file": "ScriptTextData_98_32_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロさん…",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ダメ、腕にさえぎられて届かない。",
+   "en": "I-I can't reach!! \\nHis arms are blocking the way!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そんな、矢が全部弾かれる…",
+   "en": "It cannot be... My arrows were all \\ndeflected...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "っ……せめて、あの腕の邪魔さえなかったら。",
+   "en": "...If only those arms weren't in the \\nway!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "そんな、全然効いてないЧ",
+   "en": "It cannot be! Nothing's working!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そうか、あの腕に全部弾かれちゃうんだ…",
+   "en": "...I see. His arms are repelling \\neverything...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "クッ━━まるで効いちゃいない。",
+   "en": "Kgh--\\nNothing seems to be working...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "腕を…その両腕を封じさえすれば。そうなんだな、兄者…",
+   "en": "His arms... We only have to stop them,\\nright, big bro...?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "う└┐",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "もう‥ヤ‥‥‥おと～さん‥‥おと～さん‥‥",
+   "en": "Daddy... stop...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ッ━━この程度では歯が立たないということですか。",
+   "en": "...!\\nDoes this mean we will be unable \\nto strike directly?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "まずは、あの両腕を封じるしか無いようですね。",
+   "en": "It seems we must stop his arms first.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ッ└┐、硬ぇ。今ので無傷だなんて、そりゃないですぜ。",
+   "en": "Eeesh, this is tough... and he doesn't \\neven have a scratch? That's definitely \\ncheating, somehow.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "しかも、あの腕に阻まれて思うように攻撃できねぇ。",
+   "en": "Agh, thanks to his arms, I can't even \\nattack the way I want to...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "さすが、あるじ様ですわ。力を封じているのにもかかわらず、傷一つ追わせることが出来ないなんて。",
+   "en": "Even though your power is sealed, \\nI can't hurt you at all...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ならばその腕、潰すしかないようですわね。",
+   "en": "It appears we have no choice but to \\ncrush your arms.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "念が通らない…",
+   "en": "I cannot get through to him...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ぁ…両の腕を封じる…そうなのですね、ハクオロ様…",
+   "en": "Ah, stop your arms... \\nIs that it, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "これじゃあ、駄目なんだ…",
+   "en": "We can't do anything at this rate...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "え？　おじ様…腕を…封じるの？",
+   "en": "Huh? Uncle... Do you want us to... \\nstop your arms?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "[某*それがし]の技が通じないЧ　そんな、これ程までとは…",
+   "en": "I am unable to...!? Such strength...!!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "まず、あの腕を何とかしなくては…",
+   "en": "I must stop those arms of his somehow...",
+   "pt": ""
+  }
+ ]
+}

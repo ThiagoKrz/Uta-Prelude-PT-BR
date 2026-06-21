@@ -1,0 +1,108 @@
+{
+ "file": "ScriptTextData_99_00_91.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "兄者、賊共の正体が判ったぞ。",
+   "en": "Big bro, I've discerned the true identity of those bandits.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どうりで見覚えがあると思ったら[彼奴等*やつら]、インカラの残党共だ。",
+   "en": "I thought they seemed familiar... \\nThey're remnants from Inkalla's regime.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "やはり、そうか。",
+   "en": "So it was them after all?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "知っていたのか。",
+   "en": "You were already aware?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "確証はなかったがな。何となく、そんな気はしていた。",
+   "en": "I wasn't certain, but I suspected it.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "さすがだな、兄者。",
+   "en": "That is... truly amazing, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "しかし[彼奴等*やつら]、しぶとさだけは一流だな。",
+   "en": "...They would be the victors if this \\nwere a competition in persistence.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "蹴散らしても蹴散らしても他の賊共や流れてきた落人を吸収して、また元に戻りやがる。",
+   "en": "We rout them constantly, but they \\nrecruit more people and return again \\nwith their forces replenished.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "キママゥか、[彼奴等*やつら]は…",
+   "en": "Are they kimamaus...? \\nThey feel just as annoying.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "報告しやす！",
+   "en": "Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ツアカリの集落がインカラの残党に襲撃を受けておりやす！",
+   "en": "The village of Tuakari is under attack \\nby the bandits!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "[彼奴等*やつら]ぁ、性懲りもなくЦ",
+   "en": "Those fools really never learn!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "現在、辛うじて持ちこたえるも、それも時間の問題と！",
+   "en": "They're barely hanging on right now, \\nbut it's just a matter of time!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "急ぎ兵を━━クッ、それでは間に合わん。",
+   "en": "Send soldiers at once--aghh!! \\nThey won't make it in time.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "我等で[出陣*で]るぞЦ",
+   "en": "We'll have to go!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "応ッЦ",
+   "en": "Understood!!",
+   "pt": ""
+  }
+ ]
+}

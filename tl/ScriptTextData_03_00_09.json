@@ -1,0 +1,1104 @@
+{
+ "file": "ScriptTextData_03_00_09.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ウルトは、どうしてるだろうな‥‥",
+   "en": "I wonder how Uly is doing...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "この間の‥‥あの子を手放して以来、\\nずっと[鬱*ふさ]ぎ込んだままで\\n見るのも辛かったが‥‥",
+   "en": "Ever since she gave the child back the\\nother day... she's been moping around.\\nIt's been hard to even look at her...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "少し‥‥様子を見に行くか",
+   "en": "Maybe I should... go check and see\\nhow she's doing...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥ゴホン。ウルト、入ってもいいか。",
+   "en": "...Ahem. Uly, may I come in?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ウルト、いないのか？",
+   "en": "Uly, are you here?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ウルトなら居ませんわよ。",
+   "en": "You won't find Uly here.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥カルラか。",
+   "en": "...Karulau?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "居ないということは、\\nどこかへ出ているのか。",
+   "en": "If she isn't here, then where has\\nshe gone?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "さあ？　興味有りませんもの。\\n判りかねますわ。",
+   "en": "Who knows? I'm not keeping tabs on her.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そうか。",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥ただ最近、\\n用もないのに、供も連れずに\\nよく外へ出歩いてるみたいですわね。",
+   "en": "...But, I have often seen her wandering\\naround outside by herself lately.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "外へ…？",
+   "en": "Outside...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "一体何をしに‥‥",
+   "en": "Why would she...?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "あるじ様。",
+   "en": "Master.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥いいえ、何でもありませんわ。",
+   "en": "...Never mind.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "それにしても、今日はいいそよ風が\\n漂ってきますわね。",
+   "en": "Anyway, there's been a nice breeze\\ntoday.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "こんな日は、都の外れでこの風を酒菜に、一献傾けるのも乙というものですわ。",
+   "en": "On a day like this, a pleasant breeze\\noutside the capital makes a fine cup\\nof sake even more enjoyable.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "都の外れ‥‥？",
+   "en": "Outside the capital...?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "都の‥‥‥‥む、もしかすると",
+   "en": "The capital... Hmm, maybe...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "そうだな、それはいいかもしれないな。",
+   "en": "OK, that does sound nice.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "では、私はこれで失礼しますわ。",
+   "en": "Then I shall take my leave.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "カルラは行かないのか。",
+   "en": "Oh, you're not coming with me?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "今回は遠慮しておきますわ。\\nそんな野暮ではありませんもの。",
+   "en": "I shall pass this time. I'm not so\\nboorish as to need to do that all\\nthe time.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そうか。",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "相変わらず素直でないな",
+   "en": "She's still as calculating as ever.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "さて‥‥",
+   "en": "Well then...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "都の外れでウルトが行きそうな所‥‥",
+   "en": "It seems Uly left the capital...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "\\nだとしたら、おそらく━━っとЧ",
+   "en": "\\nBut where would she go...? Oh!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "しかし、すごい喧噪だな。\\n少し視察しない間に、更に人が増えたか",
+   "en": "But, it's so lively. I think it's\\ngotten even more popular in the\\nshort time since my last visit.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "移住に対し、都の拡張が追いつかないと\\n報告されてはいたが、これは大幅に増員する必要があるな",
+   "en": "The reports say the expansion of the city\\ncan't keep up with the influx of immigrants.\\nWe need to hire more people.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "もっとも、この人混みだからこそ、\\nこんな所を歩いていても私の存在を\\n気付かれずにすむのだが‥‥",
+   "en": "However, thanks to all these people, I can walk around without being noticed...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "大通りの喧噪の中を、ずっと下ってゆく。",
+   "en": "I walk amongst the bustling crowd down\\nthe main street.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "そして都の外れ、\\nこの辺りは最近拡張された一郭だ。",
+   "en": "I enter the newly-opened district on\\nthe outskirts of the capital.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "今この都には、人が集まってきている。\\nある者は富を求めて、ある者は[戦*いくさ]や圧政から逃れて。そして‥‥",
+   "en": "People are coming to the capital now.\\nSome of them seek riches, while others\\nseek to escape war and tyranny. And...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "賑やかな、幾人もの子供の声が聞こえてきた。",
+   "en": "I hear the lively voices of children.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "そして、それを遠くから見守る、\\n純白の翼‥‥。",
+   "en": "And far off in the distance, watching\\nover those children, is someone with\\nwhite wings...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "やはり、ここに居たか。",
+   "en": "So, this is where you've been.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あ‥‥ハクオロ様。どうしてここへ。",
+   "en": "Ah, Your Majesty. Why ever are you \\nhere?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "それは私の台詞のような気がするが‥‥\\nそうだな、少しウルトと他愛のない話でも\\nと思ってな。それでは駄目か？",
+   "en": "I feel like that question is better\\nasked of you, but... fair enough.\\nI wanted to talk to you. May I not?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ハクオロ様‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "いいえ、喜んで。",
+   "en": "No, I would be pleased.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "その時、ウルトの手元から小気味よい音が\\n聞こえてきた。",
+   "en": "I hear a delightful sound coming from\\nUlthury's hand.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "それはウルトが、あの子をあやすのに\\n使っていた綺麗な音が鳴る玩具…",
+   "en": "It's a toy that makes a beautiful sound.\\nUly used to use it to soothe that child...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "一瞬、ウルトリィの表情が強張る。\\nそして自分でそれに気付き、\\n困ったように微笑んだ。",
+   "en": "For a moment, Ulthury's expression\\nstiffens. When she notices that,\\nshe forces a sheepish smile.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "お恥ずかしい。\\nつい、片付けるのを忘れてまして。",
+   "en": "How embarrassing. I've forgotten to \\nput it away.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ウルト…",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そんな顔をなさらないで下さい。",
+   "en": "Please do not look at me with such an \\nexpression.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "確かに‥‥本当はまだ吹っ切れたわけではありません。",
+   "en": "I... have not been able to let go of \\nthe past completely.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "でも、あの子への想いは、\\nこの胸の中にあります。",
+   "en": "My love for her still resides in my \\nheart.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "この想いがあれば‥‥[私*わたくし]は大丈夫です。",
+   "en": "If I have this love... I shall be fine.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥そうか。",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ウルト‥‥お前は強い[女性*ひと]だ",
+   "en": "Uly... is a strong person.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "しかしそれは、愛し慈しむ‥‥母の強さ",
+   "en": "It's the kind of strength that comes\\nfrom love... the strength of a mother.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "母は強い‥‥",
+   "en": "Mothers are strong...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "だが、逆に子を失った母ほど\\n弱いものはない",
+   "en": "However, nothing is more fragile than\\na mother who has lost a child.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "私は‥‥お前に何をしてやれるのだろうか",
+   "en": "What can I do for you...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "こんな言い方は押し付けがましいのかも\\nしれない",
+   "en": "It may be pushy to say it like this...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "だが私は‥‥何かしてやりたい‥‥",
+   "en": "But... I have to do something...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥さすがはハクオロ様です。",
+   "en": "...As expected from Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥先日、この辺りを視察していた時、\\n子供達の声が聞こえてきまして。\\nそれで初めて、ここのことを知りました。",
+   "en": "...A few days ago, when I was visiting \\nthis area, I heard children's voices. It \\nis how I first learned of this place.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ハクオロ様は、子供達の為に、\\n[学舎*まなびや]を設立なされていたのですね。",
+   "en": "Your Majesty, you established a \\nschoolhouse for the children, did you \\nnot?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "[政*まつりごと]というものは、どうしても目先のことに囚われがちになります。",
+   "en": "Matters of state are bound to be \\npressing issues, no matter the \\ncircumstances.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "それをこのように國と民の先を見据え、\\n子供達に学ぶ機会を与える。\\nなかなか出来ることではありません。",
+   "en": "You focused on the country and the people's future by granting children an opportunity to learn. Such foresight is rare.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "それは‥‥買いかぶりと言うものだ。\\nそんな大層なことをしてるわけじゃない。",
+   "en": "It's true... but not to that extent.\\nYou are giving me far too much credit.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ふふっ、ご謙遜を。",
+   "en": "Hehe, what modesty.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "それにここは‥‥学舎ではない‥‥",
+   "en": "By the way... this isn't a school...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "ここは[戦*いくさ]や病などで親を亡くした‥‥\\n身寄りのない子らを集め育てている孤児寮だ。",
+   "en": "This is an orphanage for children who\\nlost their parents to wars and\\ndiseases... and have no one to turn to.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "そう‥‥なのですか‥‥あの子達は‥‥",
+   "en": "Is that so...? These children...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "これは、せめてもの罪滅ぼし‥‥\\nいや、こうすることで、罪悪感を誤魔化して\\nいるだけなのだろうな‥‥",
+   "en": "This is an attempt at atonement...\\nNo, this is just a way to gloss over\\nmy sense of guilt, isn't it...?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ハクオロ様‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "『なにすんだよ！』",
+   "en": "\"Whatcha doin'!?\"",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "『やったな、このヤロー！』",
+   "en": "\"You've really gone and done it now, \\nya idiot!\"",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "『こ、これ、お止めなさい！　お止めなさい！』",
+   "en": "\"H-Hey, stop it!! Stop it!!\"",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "何があったのか、突然、子供達が\\nつかみ合いの喧嘩を始めた。",
+   "en": "A spontaneous fight is breaking out among the children, for seemingly no reason.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "乳母である女性が、それを止めようとするが、子供達は喧嘩を止めようとしない。",
+   "en": "The nurse attempts to split the fight,\\nbut they refuse to stop.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "『ふぇぇぇッ、ふぇぇぇぇぇッ━━』",
+   "en": "\"Waaahh, waaahh--\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "その喧噪の中から、赤ん坊の泣き声が\\n聞こえてきた。",
+   "en": "Amidst the ruckus, I hear a baby crying.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "その声にウルトはビクリと身体を強張らせる。",
+   "en": "Uly suddenly stiffens at the sound.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "見ると、アルルゥより少し幼い感じの少女が、妹なのだろうか、背負った赤ん坊を必死に\\nあやしていた。",
+   "en": "The cries are coming from a baby being\\ncradled by a young girl who I assume\\nmust be her sister.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "『ふぇぇぇぇぇッ、ふぇぇぇぇぇッ━━』",
+   "en": "\"Waaahh, waaahh--\"",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "乳母も喧嘩を止めるのに手一杯で、\\nその子にまで手が回らないようだ。",
+   "en": "The nurse is too busy breaking up the\\naltercation to tend to the baby.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "少女がいくらあやしても赤ん坊は\\n泣きやまない。",
+   "en": "Despite the girl's efforts, the baby's\\ncries don't subside.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "ついには少女の方も、今にも泣き出しそうにクシャリと顔を歪めた。",
+   "en": "Before long, the girl bursts into tears.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "小気味よい音が鳴った。",
+   "en": "But then--I hear a pleasant chime.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "見ると、ウルトが手にしていた玩具を転がし、音を鳴らしていた。",
+   "en": "I look over and see Uly squeezing a\\ntoy in her hand.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "その音に少女は涙を浮かべた瞳で、こちらを見つめる。",
+   "en": "Upon hearing the sound, the girl looks\\nat us, tears still streaming down.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "ウルトは、その両腕をそっと広げ、\\n少女に優しく微笑む。",
+   "en": "Uly opens her arms with a warm smile.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "それに驚いたのか、少女は泣きそうになっていたのも忘れ、目を丸くする。",
+   "en": "The girl forgets she was crying the\\nmoment before, and beams at Uly.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "それでもやがて、まるで誘われるかのように、ゆっくりとウルトのもとへ歩いてきた。",
+   "en": "Slowly, she begins walking toward Uly's\\nwelcoming arms.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "少女が正面に立つと、\\nウルトは少女の[帯*トゥパイ]を解き、\\n背負っていた赤ん坊を抱き上げる。",
+   "en": "The girl stands up straight before Uly. Uly unties the girl's tupai, and lifts the baby into her arms.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "あ～、あ～ぅ～",
+   "en": "Ah... Aaahh...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "不思議なことに、ウルトに抱かれると、\\nそれだけでその子はピタリと泣くのをやめた。",
+   "en": "Strangely enough, the baby's cries\\ncease entirely that very moment.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "これを。",
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ウルトは半ば呆然としている少女に、\\n持っていた玩具を差し出す。",
+   "en": "Uly offers the toy she's holding to the girl, who stares in awe.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "少女は戸惑っていたが、おそるおそるそれを受け取ると、赤ん坊の前で鳴らしてみせた。",
+   "en": "She's hesitant at first, but accepts it timidly, then jiggles it for the baby.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "あ～あぅ～、きゃぉ～",
+   "en": "Ah... aaahh... ooohh...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "赤ん坊の喜びの声に、ウルトは優しく\\n目を細めると、静かに歌を口ずさんだ。",
+   "en": "The baby babbles with joy. Uly closes\\nher eyes and begins humming a tune.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "それは‥‥ウルトがいつもフミルィルに\\n詠って聞かせた[子守歌*ユカウラ]。",
+   "en": "It's the lullaby that Uly sang to Fumirul.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "その美しい歌声が静かに流れ、やがて‥‥\\n赤ん坊は大きなアクビをすると、すぅすぅと可愛い寝息をたてて眠ってしまった。",
+   "en": "Her tranquil voice fills the air.\\nThe baby yawns, then falls asleep\\nwithout another peep.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "おやすみなさい‥‥",
+   "en": "Sleep well...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "あ‥‥の‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "‥‥差し上げます。",
+   "en": "...Please take this.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "ぇ‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "それは、フミルィルとの大切にしていた…",
+   "en": "That was one of the things Fumirul\\ntreasured...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "それに気付いたのかウルトは『いいのです』と言うように、優しく微笑んだ。",
+   "en": "Uly smiles, assuring me that everything is all right.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "またこの子が[憤*むずか]ったら、\\nそれであやしてあげて下さい。",
+   "en": "If the child becomes upset again, \\nplease use this to lull them to sleep.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "ウルトの微笑みに少女は\\nモジモジとしていたが、しばらくして━━",
+   "en": "The girl fidgets anxiously.\\nUly looks at her, then--",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ぁりが…とう‥‥",
+   "en": "Thank... you...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "そう呟くように礼を言い、胸に抱くように\\n玩具を握りしめた。",
+   "en": "The girl mumbles her thanks while\\nholding the toy close to her.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "この子の、お姉さんですか？",
+   "en": "Are you this child's older sister?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ウルトの問いに、コクリと肯く少女。",
+   "en": "The girl nods shyly.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "‥‥偉いのですね。",
+   "en": "...You are doing a wonderful job.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "ここに居るということは、おそらく両親が\\n居ないのであろう。",
+   "en": "Her and the baby's being here was likely\\ndue to their parents being gone.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "ウルトもそれが判っているのか、それ以上は何も聞かず、ただひと言そう言葉をかけた。",
+   "en": "As if understanding this, Uly doesn't\\nask further questions, instead\\nengaging in cheerful conversation.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "そして[衣嚢*いのう]から取り出した純白の手巾で、\\nまだ残っていた少女の涙をそっと拭う。",
+   "en": "She procures a white handkerchief,\\nand wipes away the girl's dried tears.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "クシャリと、少女の顔が歪んだ。",
+   "en": "The girl's face contorts.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "そして瞳からは、拭いたはずの涙がボロボロと溢れ出てくる。",
+   "en": "Then, tears start forming in her eyes\\nonce more.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "ぅ‥‥ぅ‥‥あぅ‥‥ぁ‥‥",
+   "en": "*Sniffle*...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "何か言おうとしているのだろう。",
+   "en": "I wonder what she's trying to say...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "だがそれは言葉にならず、\\n少女は口をパクパクとさせるだけだった。",
+   "en": "She tries to form the words, but her\\nmouth simply keeps opening and closing\\nin vain.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "そんな少女を、ウルトは自分の胸に\\n埋めるように、そっと抱きしめ、頭を撫でる。",
+   "en": "Uly gently embraces the girl and\\nstrokes her hair, allowing the girl\\nto rest against her body.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "優しく、まるで母親のように‥‥。",
+   "en": "Gently, just as a mother would.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "うッ‥‥あ‥‥あぅ‥‥あぐぅぅ‥‥",
+   "en": "*Sniffle*...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "これまで抑えてきたものが弾けたように、\\n少女はウルトの胸にしがみつき、\\n嗚咽を漏らした。",
+   "en": "The girl clings to Uly's chest, sobbing loudly, as if whatever had been holding her feelings at bay has been removed.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "ひぐっ‥‥ひっく‥‥マーマ‥‥\\nマーマぁ‥‥",
+   "en": "*Sob* *sob*... Mama...\\nMama...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "悲痛なほどの母親を求める声に、\\nウルトは少女の頭を撫で続けた。",
+   "en": "Uly continues to stroke the girl's hair\\nin an attempt to comfort her while she\\npainfully cries for her mother.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "いつの間にか、それまでの喧噪が止み、\\n辺りは静まりかえっていた。",
+   "en": "Meanwhile, the squabbling stops, and\\nour surroundings have gone quiet.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "いくつもの小さな瞳がウルトを見つめている。",
+   "en": "The children's small eyes are all fixed\\non Uly.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "その瞳は、どれも羨望‥‥\\nというのだろうか、飢えにも似た強い憧れが\\nこもった色をしていた。",
+   "en": "They're filled with envy--or rather, with a sense of longing that seems akin to starvation.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "愛情に飢え、母を求める眼差しだ。",
+   "en": "These children are desperate for love, longing for their mothers.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "その瞳達にもウルトは優しく目を細める。",
+   "en": "Uly's gaze softens as she sees the\\nlooks on their faces.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "いらっしゃい。",
+   "en": "Come here.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "その言葉が合図だったかのように、\\n一斉に子供達がウルトの元へ駆け寄り、\\nしがみついてきた。",
+   "en": "As if on cue, all of the children run\\nand cling to Uly.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "く━━",
+   "en": "Ah--!",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "子供とはいえ、一斉にこの数に\\n押しよせられては、さすがに戸惑う。",
+   "en": "They may only be children, but having\\nso many rush toward you at once would\\nmake anyone worried.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "だが、ウルトはそんなことにも\\n動じることなくフワリと純白の翼を広げ、\\n包み込むように子供達をおおった。",
+   "en": "However, unfazed, Uly spreads her white\\nwings, which envelop the children in a\\ngiant embrace.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "むせび泣く子、甘えるように顔を埋める子、しがみついてくる子━━",
+   "en": "Some of them are crying, while others\\nare burying their faces against her,\\nand others still just cling to her...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "子によって様々だが、そのどれもがウルトに母親を重ねているのだろう。",
+   "en": "They each express their longing for\\ntheir mothers in different ways, and\\nUly is accepting them all.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "[私*わたくし]には‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "[私*わたくし]には夢というものがありませんでした。",
+   "en": "I did not have a dream of my own.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "まるで独り言のようにウルトが呟く。",
+   "en": "Uly is quietly mumbling, almost as\\nif she's talking to herself.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "決められ、[運命*さだめ]られた道を歩む…",
+   "en": "The path I walk was prescribed to me \\nby fate.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "それがオンカミヤムカイの[巫*カムナギ]として\\n生を受けた者の務め‥‥",
+   "en": "It is the duty of someone born as an \\nOnkamiyamukai kamunagi.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "疑う事も無しに、そう信じてきました‥‥",
+   "en": "That is what I believed. Without any \\ndoubt.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "でも、あの子が来てから小さな夢を\\n見るようになりました。",
+   "en": "But when Fumirul arrived, I began to have a little dream.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "小さな集落の‥‥小さな家。",
+   "en": "In a small village... in a small \\nhouse...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "[私*わたくし]はただの娘で、この腕の中には\\nあの子がいるんです。そして隣には‥‥",
+   "en": "I was just a girl, and... in my arms, \\nwas that child.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "こんな小さくて‥‥大きな夢を。",
+   "en": "This small... yet enormous dream.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "ウルト‥‥",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "ハクオロ様‥‥お願いがあります。",
+   "en": "Your Majesty... I have a request.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "ん？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "ここを‥‥[私*わたくし]に任せていただけませんか。",
+   "en": "Please... allow me to take charge of \\nthis orphanage.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "ここを？",
+   "en": "This one?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "むぅ、しかしな‥‥",
+   "en": "Uh, but...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "\\n確かに今、どこも人手が不足している。",
+   "en": "\\nCertainly. There's been a shortage\\nof manpower all over the country.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "ここも、満足に人を回せないのが現状だ。だがウルトは[國師*ヨモル]としてただでさえ多忙のはず。",
+   "en": "There aren't enough people to go around.\\nBut Uly, won't you be busy with your\\nyomoru duties?",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "幼子の世話がどれだけ大変か、ウルト自身よく知っているハズだが。",
+   "en": "You should know firsthand how difficult\\nit is to take care of an infant.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "‥‥いいえ、あの子と一緒にいて、幸せを感じたことはあっても、辛いとも大変とも\\n思ったことは、ありませんでしたから。",
+   "en": "...No. When I was with her, I was \\nhappy. I never once thought it was \\ndifficult or painful.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "そうか‥‥。",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "そうだったな。",
+   "en": "\\nAlright.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "判った、ウルトの好きなようにするといい。",
+   "en": "In that case, please do whatever\\nyou wish.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "ありがとうございます‥‥",
+   "en": "Thank you very much...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "気のせいだろうか。その言葉の最後に\\nウルトは『あなた』と‥‥\\nそう呟いたような気がした。",
+   "en": "Was I just imagining things,\\nor did Uly whisper \"darling\"\\nat the end of that?",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "file": "ScriptTextData_40_88_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "今だ、デリホウライЦ",
+   "en": "Now, Derihourai!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "うおおォォォォォォォォォォォォォォォォォォォォォォォォォォォォォォォ┻╋╋┳ЦЦ",
+   "en": "Aaahhhhhhhhhhhhhhhhhh--!!!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "か‥‥かる‥‥‥‥",
+   "en": "Ka... Karu...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "カル‥‥ラ‥‥‥",
+   "en": "Karu... lau...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ゴボッ━━",
+   "en": "*Cough*...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "スオンカス様が‥‥",
+   "en": "\"Lord Suonkasu has...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "う、うわあぁぁぁぁぁぁぁぁぁぁぁっЦ",
+   "en": "A-Ahhhhhhhhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "終ったか‥‥ム？",
+   "en": "Is it over?\\n...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "か‥‥",
+   "en": "Ka... ",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "る‥‥ら‥‥‥",
+   "en": "ru... lau...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "かる…ら‥‥",
+   "en": "Karu... lau...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "まだ生きていたか━━",
+   "en": "He's still alive--",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "待て。",
+   "en": "Wait.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "何故止めるか。",
+   "en": "Why are you stopping me?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "わた…しの‥‥",
+   "en": "My...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "私の‥‥カルラ‥‥",
+   "en": "My... Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "う‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "動くな。私達の出る幕ではない。",
+   "en": "Let's stay out of this. \\nIt doesn't concern us.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "カルラ‥‥",
+   "en": "Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "気高く‥‥うつく…しい‥‥私の[日天之神*ラヤナソムカミ]‥‥",
+   "en": "So dignified... and beautiful... \\nMy... Rayanasomukami...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "カ…ルラ‥‥",
+   "en": "K-Karu... lau...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あたしの‥‥‥‥",
+   "en": "My...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あたしだけの‥‥かる…ら‥‥",
+   "en": "Mine... alone...\\nKaru... lau...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "お‥‥ぉ‥‥‥",
+   "en": "Oh... oh...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "今この時だけ‥‥誰よりも愛してあげる。",
+   "en": "Just this once... I'll love you most.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "この胸に抱かれたまま‥‥おやすみなさい。",
+   "en": "Stay in my embrace... and sleep.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "さよなら‥‥",
+   "en": "Goodbye, Suonkasu...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "嫌いではありませんでしたわ。",
+   "en": "I didn't hate you.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

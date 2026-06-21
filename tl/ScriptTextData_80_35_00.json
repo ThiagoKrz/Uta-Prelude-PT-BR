@@ -1,0 +1,936 @@
+{
+ "file": "ScriptTextData_80_35_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "これで‥‥",
+   "en": "With this...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "クンネカムンが瓦解し、[戦*いくさ]を出来るだけの力を持った國はほとんど無くなった。",
+   "en": "Kunnekamun collapses, and almost all of \\nthe countries who could go to war have \\nbeen eliminated.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "度重なる[戦*いくさ]の疲弊によってもたらされた平和というわけか‥‥",
+   "en": "Was this peace brought on by the \\nexhaustion of endless war?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "皮肉な話だ。",
+   "en": "\\nHow ironic.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "だがそれでも、平和であることには違いない。",
+   "en": "But even so... there's no mistake. \\nIt is peace.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "後は‥‥",
+   "en": "All that's left is...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ただいま戻りました",
+   "en": "We have returned.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "どうだ、何か手がかりはつかめたか。",
+   "en": "How did it go? Did you find anything?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "それが…申し訳ありません。",
+   "en": "That's... we apologize.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "懸命に探していますが、依然手掛かりもつかめない状態で…",
+   "en": "We did our best, but we're still unable \\nto find any clues...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そうか‥‥",
+   "en": "I see... I'm sorry.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "御苦労だった。引き続き捜索を頼む。",
+   "en": "Good job. Please keep up the search.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "はいっ！",
+   "en": "Yes!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『バイバイ、もう一人のお父様』",
+   "en": "\"Bye-bye... other Father.\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "カミュ‥‥お前の身に何があった",
+   "en": "Camyu... what happened to you...?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あの姿は一体‥‥",
+   "en": "Why did you look like that...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "今…何処にいる‥‥",
+   "en": "Where are you... now...?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "雨‥‥か。",
+   "en": "Rain...?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "嫌な雨だな‥‥",
+   "en": "What moody weather...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "う～",
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ユズハの部屋に入ると、椅子に腰掛けているユズハと、代わりに退屈そうに寝床に\\nゴロゴロと転がるアルルゥがいる。",
+   "en": "I enter Yuzuha's room and see her \\nsitting in a chair while Aruruu rolls \\naround in her bed.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "どうだ、こう雨が降っては退屈じゃないか。",
+   "en": "Aren't you bored because of the rain?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "アルちゃんが一緒だから‥‥そんなことないです‥‥",
+   "en": "Aru is with me... so I'm not bored \\nat all...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "アルルゥは‥‥",
+   "en": "Aruruu is...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "んむ└┐",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ゴロゴロゴロ…",
+   "en": "*Roll* *roll* *roll*...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "いつもは姿を見ると抱き付いてくるアルルゥが、気の抜けた返事をして寝床の上を転がる。",
+   "en": "Aruruu usually hugs me when she sees me, \\nbut she's just rolling around on \\nYuzuha's bed listlessly.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "さすがに、この雨で外へ遊びに行く事も出来ず退屈なのだろう。",
+   "en": "She must be really bored because she \\ncan't play outside.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "だが、原因はそれだけではない。",
+   "en": "But that's not the only reason.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ごめんね‥‥アルちゃん‥‥",
+   "en": "I'm sorry, Aru...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "んう？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ユズハと一緒だと‥‥つまらないから‥‥",
+   "en": "It must be boring... to stay with me...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ん～ん、ユズっちと一緒、楽しい。\\nでも‥‥",
+   "en": "Nah. It's fun, but...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "でも、カミュち～も一緒だと、もっと楽しい。",
+   "en": "All together with Cammie's more fun.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "アルちゃん…",
+   "en": "Aru...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "やはりカミュのことが心配なのだな‥‥",
+   "en": "Everyone is really worried about Camyu, \\naren't they...?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "どれ、一つ本でも読んであげようか。",
+   "en": "Shall we read a book then?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "さて、どれにしようか‥‥",
+   "en": "Which one should I read...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "だが、本を手に取ろうとすると、二人は首を振る。",
+   "en": "But when I take a book, they both shake \\ntheir heads.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "カミュちゃんも…一緒の時がいいです‥‥",
+   "en": "We'll read when Camyu is with us \\nagain...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "なら、カミュを連れ戻してこないとな。",
+   "en": "Then we better bring her back home.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "本当‥‥ですか…？",
+   "en": "...Really?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ああ。探し出して、必ず連れ戻してくる。",
+   "en": "Yeah, we're looking. I promise she'll \\ncome back.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "だから、もう何の心配もない。",
+   "en": "Please... don't worry anymore.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "約束だ。",
+   "en": "I promise.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "はい‥‥",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "クイクイッ…",
+   "en": "*Tug*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ん？　どうした。",
+   "en": "Hm? What is it, Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "アルルゥも一緒。",
+   "en": "Me, too.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "一緒にカミュち～…探す。",
+   "en": "Look for Cammie... together.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥そうだったな。",
+   "en": "...That's right.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "一緒にカミュを連れ戻さないとな。",
+   "en": "We'll bring Camyu back together.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "やっと雨が止んだか‥‥",
+   "en": "The rain finally stopped.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ふッ、ふッ、ふッ、ふッ━━Ц",
+   "en": "Ha... ha... ha... ha--!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "力が込められた鋭い息遣い。",
+   "en": "Her breathing is sharp and forceful.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "そこにはトウカの素振りをしている姿が見える。",
+   "en": "I see Touka doing some practice swings.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "余程集中しているのか、近付いてくるこちらに気付く様子もなく、一心不乱に刀を振続けている。",
+   "en": "Perhaps it's because she's focused, \\nbut she doesn't seem to notice when \\nI approach. She continues swinging.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "雨の中でも素振りを続けていたらしく、\\n髪がへばり付き、服はビッショリと濡れている。",
+   "en": "Even with her hair and clothes wet from \\nthe rain, she's still swinging her blade.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥ん？",
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "待てッ！",
+   "en": "Wait!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "━━っЧ",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "聖上…",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "掌を見せてみろ。",
+   "en": "Show me your palms.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "は？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "掌を見せるんだ。",
+   "en": "The palm of your hands.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "いえ…その、別に[某*それがし]の手など見ても\\n楽しいものでは…",
+   "en": "Um... well, it is not very entertaining \\nto look upon my palms, but...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "いいから見せてみろ！",
+   "en": "Show me!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "トウカの腕を掴み半ば強引に開かせる。",
+   "en": "I grab her arms and force her palms \\nopen.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "っ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "余程長い時間、素振りをしていたのだろう。",
+   "en": "She must have been training for a \\nvery long time.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "開いたトウカの掌は、豆が出来るどころか、その豆すら破け、皮がずる[剥*む]けていた。",
+   "en": "Not only are her palms callused, \\nbut even the calluses are broken. \\nThe skin is badly torn.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "それはまるで、血で染めたボロ雑巾のようだった。",
+   "en": "Her hands are like ragged, bloodstained \\ncloths.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "そして腕は、振り続けていた為に鬱血し、紫色の痣となっていた。",
+   "en": "Her arms are bruised from swinging for \\nso long, resulting in purple blotches.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "いつから素振りしていた。",
+   "en": "How long have you been training for?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "それは…",
+   "en": "That...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "とりあえず酒で消毒する。そのまま動くな。",
+   "en": "I'll disinfect your wounds. Don't move.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "そ、そのようなこと‥‥\\n自分で出来ますゆえ、どうかお構いなく。",
+   "en": "I-I am perfectly capable of doing so \\nmyself. Please do not bother yourself \\nwith this.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "動くな。",
+   "en": "Don't move.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥‥‥はい。",
+   "en": "...Yes, sire.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "少し沁みるぞ。",
+   "en": "It will sting a little.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "[徳利*とっくり]を出し、トウカの手に傾ける。",
+   "en": "I take out some alcohol and pour it \\nover Touka's hands.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "懐から布巾を出し、それを包帯代わりに巻き付ける。",
+   "en": "I take a cloth from my robes and wrap it \\naround her hands as a makeshift bandage.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "馬鹿者が‥‥",
+   "en": "Don't be stupid...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "鍛錬は大切だが、それで[躰*からだ]を壊したら意味がないだろうに。",
+   "en": "Training is important, but it's \\npointless if you injure yourself.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "お前は戦力の要だ。軽はずみな行動は戦局を左右さえする。それを忘れるな。",
+   "en": "I need you in battle. Rash behavior \\ncould determine the outcome of a war.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "はい‥‥",
+   "en": "Yes, sire...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "呟くように返事をするトウカ。",
+   "en": "Touka mumbles in response.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "そして、しばらく[俯*うつむ]いていると、やがてボロボロと涙を[零*こぼ]し、嗚咽を漏らしはじめた。",
+   "en": "She looks down for a while before \\nstarting to tear up and sob.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "トウカ？",
+   "en": "Touka?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "動けませんでした‥‥",
+   "en": "I could not move...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "足が[竦*すく]んで‥‥動けませんでした‥‥",
+   "en": "I was frozen in shock... \\nI could not move...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "[某*それがし]は‥‥ただ見ていることしか‥‥",
+   "en": "I... could only watch...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "あまりに不甲斐なく‥‥\\nあまりに情けなく‥‥",
+   "en": "How shameful... and pathetic...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "エヴェンクルガ族の恥であります‥‥",
+   "en": "I am a disgrace to my tribe.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥それを言うのなら私だって同じだ。",
+   "en": "...If you say that, then I'm the same.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "結局‥‥何も出来なかった。",
+   "en": "In the end, I... couldn't do anything either.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "とにかく、今は[躰*からだ]を休めるんだ。",
+   "en": "Get some rest for now.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "近いうちに出陣する。その時には、\\nお前の力が必要だ。",
+   "en": "We'll be leaving soon. Your strength \\nis needed.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "はい…",
+   "en": "Yes, sire...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ふぅ…",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "えっと、次は‥‥",
+   "en": "Hm, next is...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "あっ、ハクオロさん。",
+   "en": "\\nOh, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "まだ…起きていたのか。",
+   "en": "Were you still awake?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "あ…ハイ。いくら方薬しても足りなくて。",
+   "en": "Oh... Yes, no matter how much I prepare, \\nthe medicine keeps running out.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ちょっと待ってて下さい。すぐに、お茶を煎れますから。",
+   "en": "Please wait. I'll brew some tea for you.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "いや、いい。",
+   "en": "No, I'm fine.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "そう…ですか。",
+   "en": "I... see.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "それより、ここ数日ろくに寝ていないのだろう。あまり顔色が良くないな。",
+   "en": "You haven't slept enough these past \\nfew days, right? You're looking pale.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "少し休め。",
+   "en": "Rest a little.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ハイ、これが終わったら…",
+   "en": "I will, once I finish...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "いいから休め。それで[躰*からだ]をこわしたらどうする。",
+   "en": "It's fine. You should rest. \\nWhat would you do if you got sick?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "クスッ‥‥ハクオロさん、いつもわたしが言ってることを言ってます。",
+   "en": "Heehee, now you're telling me what I \\ntell you all the time, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "そうか？",
+   "en": "Am I?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "ハイ。いつもはハクオロさんが遅くまで起きていて…",
+   "en": "Yes, you were always up late...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "そう‥‥だったな。",
+   "en": "You're right...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "それで━━",
+   "en": "Then--",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "とにかく、もう休め。",
+   "en": "Go to sleep already...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "あの━━",
+   "en": "Um--",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "どうした。",
+   "en": "\\nWhat is it?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "あの‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "わたし‥‥",
+   "en": "I... ",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "ハクオロさんに、何か‥‥‥\\nしましたか？",
+   "en": "Did I... offend you somehow, Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "‥‥何故‥‥‥そんなことを言う？",
+   "en": "...Why... would you ask that...?",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "だって‥‥‥",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "だってハクオロさん、最近わたしのこと\\n何か避けてる気がして‥‥‥",
+   "en": "Lately, it feels like you've been \\navoiding me...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "‥‥そんなことはない。",
+   "en": "...That's not it.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "そんなことはないよ。",
+   "en": "No, that's... not it, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "‥‥‥そう‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "ですか‥‥",
+   "en": "\\nI see.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "‥‥‥ごめんなさい、変なこと言って。",
+   "en": "I'm sorry for saying something so \\nstrange.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "いや‥‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "わたし、もう寝ますね‥‥",
+   "en": "I'll go to sleep now.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "ああ。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "お休みなさい‥‥",
+   "en": "Good night.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "おやすみ‥‥",
+   "en": "Good night...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

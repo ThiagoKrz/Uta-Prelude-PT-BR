@@ -1,0 +1,78 @@
+{
+ "file": "ScriptTextData_30_94_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "いかに騎兵といえどもこれだけの罠を受けては満足に戦えないはず。",
+   "en": "They should not be able to fight at full \\nstrength after so many traps, no matter \\nthe strength of their rakusharai.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どけえぇいっ！",
+   "en": "Out of our way!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "彼らは…死ぬ気なのですか。",
+   "en": "Do they... want to die?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "なぜだ…\\nこの者たちは命が惜しくないのか…？",
+   "en": "Why...? Don't these people value their\\nlives...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "覚悟おっЦ",
+   "en": "Prepare yourselves!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "むっ！",
+   "en": "Hrgh!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "これは…[死人*しびと]ですわね。",
+   "en": "They are... dead men.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[死人*しびと]だと？",
+   "en": "Dead men?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "彼らは既に死を受け入れていますの…即ち[死人*しびと]。だからどんな罠も恐れない、ひるまない、退かない。",
+   "en": "They have already embraced death...\\nhence the name. They don't fear traps,\\nnor will they stop or retreat.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "何が彼らをそこまで…",
+   "en": "What's driving them to do this...?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "大丈夫、彼らは私が[常世*コトゥアハムル]へと送ってさしあげますわ。",
+   "en": "Don't worry. I shall gladly send them\\nto Kotuahamuru.",
+   "pt": ""
+  }
+ ]
+}

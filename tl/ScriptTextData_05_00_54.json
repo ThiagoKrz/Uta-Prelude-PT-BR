@@ -1,0 +1,678 @@
+{
+ "file": "ScriptTextData_05_00_54.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ハクオロさま‥‥』",
+   "en": "\"Lord Hakuowlo...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ユズハ‥‥どうした、一人で外を出歩いたりして。",
+   "en": "Yuzuha... What are you doing, walking\\naround outside by yourself?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ハクオロさまの足音が‥‥聞こえた\\nから‥‥",
+   "en": "I heard... your footsteps...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "私の？",
+   "en": "My footsteps?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そうか。それで、どうかしたのか。",
+   "en": "OK... Anyway, is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いや、何か私に用事があるんじゃないのか？",
+   "en": "I thought you might have wanted to\\nask me something...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥あ…",
+   "en": "...Oh...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ごめんなさい‥‥",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "用事がないのに‥‥呼び止めてしまいました‥‥",
+   "en": "I wasn't looking for you... but when\\nI sensed you, I instinctively called\\nout...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いや、別に用事がなければ呼び止めてはいけないというわけではないんだが…",
+   "en": "Well, it's not like you aren't allowed\\nto stop me, even when you don't have\\nany reason to do so.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "それではユズハは‥‥部屋に戻ります‥‥",
+   "en": "In that case... I shall return\\nto my room...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そう言って微笑むと、ユズハはもと来た道をゆっくりと歩き出す。",
+   "en": "She smiles, then slowly walks back\\nthe way she came.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "少し…淋しそうな微笑みだな",
+   "en": "Her smile looked... somewhat lonely.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ユズハ。",
+   "en": "Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥はい？",
+   "en": "...Yes?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あ…その‥‥だな、部屋まで送ろう。",
+   "en": "Uh... well... why don't I escort\\nyou back?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ちょうど、後でユズハの所へ行くところだったんだ。",
+   "en": "I was going to head over to your\\nroom pretty soon anyway.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ぁ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そら、手に掴まるといい。",
+   "en": "Here, take my hand.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥はい。",
+   "en": "...All right.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ホイっと。",
+   "en": "Here we go.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ハハ、ユズハは軽いな。",
+   "en": "Haha, you're so light.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ん？　妙にユズハの頬が赤いような…",
+   "en": "Huh? Yuzuha's cheeks look much\\nredder than normal...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "まさか具合でも悪いのでは。熱は‥‥",
+   "en": "Is she sick? Could be a fever, or...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "　ヒタ━━",
+   "en": "*Touches forehead*...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ぁ‥‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "やはり熱っぽいな",
+   "en": "Yep, she's running a fever...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ユズハ、どこか具合でも悪いのか？",
+   "en": "Yuzuha, are you feeling unwell?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "（ふるふる‥‥）",
+   "en": "*Shakes head*...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "しかし‥‥顔も赤いし、せわしなく耳を動かして妙に落ち着きがない",
+   "en": "But... her face is red, and her ears\\nare fidgeting. It also seems like she\\ncan't calm down for some reason.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "一応、エルルゥに診せた方がいいか",
+   "en": "Should I have Eruruu take a look\\nat her, just in case?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "えと…",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "特にこれといって異常はないですけど。熱なんてありませんし。",
+   "en": "There's nothing really out of the \\nordinary about this. She doesn't have \\na fever or anything, either.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "熱がない？　しかし、さっきは確かに‥‥もう一度。",
+   "en": "Are you sure? She certainly felt...\\nCan you check her again?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "　ヒタ━━",
+   "en": "I press my forehead against Yuzuha's...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "（ピクン…）",
+   "en": "*Twitch!*",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "━━！",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥‥熱いな。",
+   "en": "...She's hot.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "やっぱり熱があるぞ。",
+   "en": "See? She's got a fever.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "どうした、変な顔して。",
+   "en": "...What's with the strange look?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ど、どうせわたしはヘンな顔ですЦ",
+   "en": "I-I'll show YOU a strange look!!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "は？　いきなり何を怒っているんだ。",
+   "en": "Huh? Why are you getting angry all\\nof a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "怒ってなんかいません！",
+   "en": "I'm not angry!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "お、怒ってるじゃないか…",
+   "en": "She says she's not angry...!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "それじゃあ、もう少し詳しく診ますから、ハクオロさんは席を外してください。",
+   "en": "Alright, I'll examine her a little \\nmore closely. Please take your leave, \\nHakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥何故だ？",
+   "en": "...Why?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "出てってください！",
+   "en": "Please get out!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "　ポイッ━━",
+   "en": "*Shove!*",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "お、おい、エルルゥ？",
+   "en": "H-Hey! Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "長いな‥‥まだか",
+   "en": "This is taking a while...\\nAre they still not done?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "お‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "どうだった？",
+   "en": "How'd it go?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "━━ハイЧ",
+   "en": "Yes!?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ん？　だから、ユズハの容態はどうだったんだ。",
+   "en": "Uh, I'm asking how Yuzuha's doing...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "え、えと‥‥その‥‥",
+   "en": "U-Uh... Um...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "その？",
+   "en": "\"Um\"?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ですから‥‥",
+   "en": "You see...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ですから？",
+   "en": "\"I see\"?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "何だ？　モゴモゴしてはっきりしないな",
+   "en": "What's going on? She's mumbling all\\nof her words all of a sudden...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "どうした。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "エルルゥ、どうしたんだ？\\n[膨*ふく]れっ[面*ツラ]なんかして。",
+   "en": "C'mon, Eruruu, what's wrong?\\nYou're pouting...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ぷにぷに…",
+   "en": "*Poke*...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ふくれたエルルゥの頬をつついてみる。",
+   "en": "I poke her pouting cheeks,\\nexpecting some kind of a reaction.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "ぷにぷにぷに…",
+   "en": "*Poke* *poke*...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "突然、エルルゥはその手を取ると━━",
+   "en": "Eruruu suddenly grabs my hand...!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "がぶッЦ",
+   "en": "*Chomp!*",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "あ゛┻╋╋┳ッЦ",
+   "en": "Ahhh!!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ふ～ッ、ふ～ッ、ふ～ッ━━な、何をするんだいきなり。",
+   "en": "*Pant* *pant* *pant*...\\nWhat was that for!?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ハクオロさんのせいです‥‥",
+   "en": "It's your fault, Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "‥‥は？",
+   "en": "...What is?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ぜんぶぜんぶぜ└─┐んぶ、ハクオロさんが悪いんです！",
+   "en": "Everything... everything... \\nEVERYTHING IS ALL YOUR FAULT!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "そう言い残すと、エルルゥはノシノシと歩いていってしまった。",
+   "en": "She storms off in a black mood...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "お、おい、エルルゥ━━",
+   "en": "H-Hey, Eruruu...!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "私が悪いって、何なんだ‥‥一体",
+   "en": "What does she mean, it's all my\\nfault...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ハクオロさま‥‥？",
+   "en": "Lord Hakuowlo...?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "もしかして、エルルゥと何かあったのか？",
+   "en": "Did something happen between you\\nand Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "エルルゥさまが…どうかしたの‥‥？",
+   "en": "Is something wrong...\\nwith Lady Eruruu...?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "ん？　ああ、いや‥‥そうだな。エルルゥと、どんな話をしてたんだ？",
+   "en": "Huh? Oh... yeah... What did you\\nand Eruruu talk about?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "エルルゥさまが‥胸がドキドキしたり‥‥\\n顔が火照ったりするか‥聞いてきました‥‥",
+   "en": "Lady Eruruu asked... if my heart was\\npounding, and... if my face felt hot...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "『する』と答えたら‥‥どんな時になるのか聞いてきて‥‥",
+   "en": "When I told her, \"Yes\"... she asked\\nwhen I started feeling like that...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ですから‥‥ハクオロさまが側にいてくれると‥‥頬が熱くなって‥‥手を繋いでくれると胸がドキドキして‥‥",
+   "en": "So, I said that when you're next to me,\\nmy cheeks feel hot... and when you take\\nmy hand... my heart starts pounding.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "抱っこしてくれると‥‥眠れなくなりますと‥‥いいました‥‥",
+   "en": "And that after you hug me...\\nI can't sleep...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "そ、そんな事を言ったのか…",
+   "en": "Y-You told her what...!?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "‥‥‥‥そ、それでエルルゥは何て言ったんだ。",
+   "en": "...A-And then, what did Eruruu say?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "女の子なら…誰でもなることだから‥‥心配ないって言ってました‥‥",
+   "en": "She said... that happens to all girls...\\nand that I shouldn't worry...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "そ、そうか。",
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "‥‥‥エルルゥさま？",
+   "en": "...Lady Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "　ガタッ━━",
+   "en": "*Crash!*",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "あわっЧ",
+   "en": "Whaa!?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "盗み聞きしてたのか…しょうがないな",
+   "en": "Was she eavesdropping...?\\nNo, she couldn't be...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "しかし‥‥\\nまあ‥‥何と言っていいのか‥‥",
+   "en": "But...\\nWell... what can I say?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "くすぐったいというか‥‥気恥ずかしいというか‥‥",
+   "en": "Hmm, I can't tell if I feel\\nembarrassed... or just incredibly\\nawkward...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "今も‥‥‥ドキドキしてます‥‥‥",
+   "en": "My heart... is pounding right now,\\ntoo...",
+   "pt": ""
+  }
+ ]
+}

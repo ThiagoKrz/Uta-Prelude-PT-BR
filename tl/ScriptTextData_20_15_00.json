@@ -1,0 +1,666 @@
+{
+ "file": "ScriptTextData_20_15_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "兄者、他の所に助力を求めるのは判るが、なにも兄者自ら動かなくても、いいんじゃないか？",
+   "en": "I know we want help from other villages,\\nbut you don't have to come in person, do you?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "こんなことは、俺かオヤジさんが行くか、何なら各[村長*むらおさ]に召集をかけたっていい。",
+   "en": "This stuff, you could leave to me and Teoro.\\nOr call the other chiefs to you.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "トゥスクル様の後継者である兄者の呼びかけとなれば、誰も無視出来ないはずだ。",
+   "en": "You are Lady Tuskur's successor.\\nThey wouldn't ignore your summons.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "いや‥‥戦乱に巻き込もうというんだ。\\nこちらから赴くのが、せめてもの礼儀だ。",
+   "en": "No... We're on the verge of war.\\nThe only courtesy we have to offer\\nis to face it right here.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "兄者らしいな。",
+   "en": "Spoken like a true leader.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "う…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "うく‥‥",
+   "en": "Unnn...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "エルルゥ、さっきから何をモゾモゾしてるんだ？",
+   "en": "Eruruu, why have you been squirming\\nthis whole time?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "えЧ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "どうかしたのか？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "い、いえ、別に━━",
+   "en": "I-It's nothing--",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "小便か？",
+   "en": "Gotta pee?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ここで待ってっから、その辺りで済ませてきたらどうだ。",
+   "en": "We'll wait here. Go and take care of \\nit over there.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ち、ちがいます！",
+   "en": "Th-That's not it!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "んぁ？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "んじゃ、デカイ方か？",
+   "en": "Ah... then is it... the other one?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "もぉ━━どうして、そうなるんですか！",
+   "en": "Ugh, do you have to be like this!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "いや、妙にソワソワしてっから、\\nてっきり‥‥なぁ。",
+   "en": "No, you were wriggly, so I thought, for sure, it was... y'know?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "違うってオヤジさん。",
+   "en": "I don't think that's correct, Teoro.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "きっと、長い時間[ウマ*ウォプタル]に乗ってたせいで、股や尾の根本が痛くなったんだろ。",
+   "en": "Surely, the base of her tail must hurt, \\ndue to riding on the woptor.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "こいつは馴れてないと結構辛いからな。\\n俺もガキの頃には経験した。",
+   "en": "If you're unaccustomed to it, it's \\nquite painful. I speak from personal \\nexperience.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そ、そそ、そんなこと━━",
+   "en": "Th-That's not--",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あ～、なるほどなぁ。",
+   "en": "Ohh... I see.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そ━━",
+   "en": "That's... ",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "もぅ、二人でヘンなこと言わないでくださいЦ",
+   "en": "Ugh, you two...\\nPlease stop saying weird things!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "何を‥‥ムキになってる。\\n別に恥ずかしがることでもないだろ。",
+   "en": "Why are you so irritated? It's nothing \\nto be embarrassed about.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "恥ずかしいんですってば！",
+   "en": "It's embarrassing!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "痛いのか？",
+   "en": "\\nDoes it hurt?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "えЧ　あ‥‥ぃ‥‥ぅ、いえ‥‥だから‥‥その‥‥",
+   "en": "Huh!? Ah, um, no... because... u-um...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ま━━確かに貴重な[ウマ*ウォプタル]を乗物として使うなんてのは滅多にねぇからな。",
+   "en": "Well, we'd never waste a precious woptor riding it around.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "だから━━",
+   "en": "It's because--",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "俺も得意とは言えんな。疲れはしないが、小回りがきかんし、あまり無理すると痔になったりするみたいだしな。",
+   "en": "I can't say I'm skilled, either. It's \\ndifficult to move well, and you could \\ndevelop hemorrhoids from the pain.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ギッ━━Ц",
+   "en": "*Stare!*",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "うっЧ",
+   "en": "Urgh...!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "それでは、この辺りで一休みにしようか。",
+   "en": "Alright, then, let's just take a break.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あ、あの━━違います、ホントに違いますから。",
+   "en": "U-Um, that's... really not it.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "いや‥‥まぁ、朝からずっとだし、疲れたろ。",
+   "en": "Well... we've been going all morning,\\nso you must be tired.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "う～‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "な、なぁにアルルゥ。",
+   "en": "What is it, Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ツン‥‥",
+   "en": "*Poke* *poke*...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あぐ━━！",
+   "en": "Ah--!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "こらぁ、アルル┻╋╋┳ッЦ",
+   "en": "H-Hey, Aruruu--!!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "う～っ、もぅ！",
+   "en": "Ahhh, ugh!!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "どうぞ、若様",
+   "en": "Here you go, young master.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "おう。",
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ふぅ‥‥そら、兄者。",
+   "en": "Ahh... Here you go, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ああ。",
+   "en": "Ah.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "オボロから水筒を受け取り、それを一気に流し込む。",
+   "en": "I take the flask from Oboro,\\nand wash it down in one gulp.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ふぅ‥‥で、親ッさん。目的地までは？",
+   "en": "Phew... Teoro, how much longer until\\nwe arrive?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "そうだなぁ。あと少ししたらこの森を抜けて‥‥そこから、もうちょっと行った所かい。",
+   "en": "Let's see... We'll clear the forest \\nsoon. From there, it's just a little \\nbit ahead.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "あと少しか…",
+   "en": "Just a little further...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "おと～さん、おと～さん",
+   "en": "Daaaddy, Daaaddy.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "どうした？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "アレ、なんかヘン。",
+   "en": "That. Sorta strange.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『アレ』？　変って何が━━…ん？",
+   "en": "\"That\"? \"Strange\"? What's--huh?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "何だ、あの煙‥‥",
+   "en": "There's smoke...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "アルルゥが指さす先から、もうもうと空へ煙が立ちのぼるのが見える。",
+   "en": "I see thick smoke rising into the sky\\nwhere Aruruu is pointing.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ありゃ、この先の集落の辺りからだな。\\nあんなモクモクと‥‥何、燃やしてんだ？",
+   "en": "Oh, that's around the village ahead. \\nThat thick smoke... Is it on fire?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "兄者、確かに何か‥‥変じゃないか？",
+   "en": "Big bro, isn't something... off?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "言われてみれば、煙の勢いが強すぎる",
+   "en": "Now that they mention it, it seems\\nlike there's too much smoke.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "まさか━━",
+   "en": "It can't be...!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "せやッЦ",
+   "en": "Hyah!!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "『お、おい、アンちゃん！』",
+   "en": "\"H-Hey, Brother!\"",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "これは‥‥",
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "何だってんだ…こりゃ‥‥一体何が！",
+   "en": "What's going on...? \\nWhat happened!?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『あ゛ぁぁぁぁぁぁぁぁぁぁぁぁ‥‥‥‥』",
+   "en": "\"Ahhhhhh...\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "━━Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "炎の中で、塊が[蠢*うごめ]いた。",
+   "en": "Something is writhing in the flames.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『ソレ』はゆっくりと立ち上がると、一歩、二歩とこちら側に歩み寄ってくる。",
+   "en": "It slowly rises to its feet and\\nstrides, step-by-step, toward us.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あ‥‥‥‥ぁ‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "何かを求めるようにさまよう二本の手。",
+   "en": "Its two outstretched hands wander\\nabout, as if begging for something.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "やがて『ソレ』は崩れるように倒れると‥‥そのまま動かなくなった。",
+   "en": "It then collapses to the ground...\\nand stops moving.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ク━━！",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あれは━━",
+   "en": "That was...!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "キサマ等┻╋╋┳ッЦ",
+   "en": "You bastards--!!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "待て‥‥",
+   "en": "Wait...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "止めるな兄者Ц　こいつ等━━",
+   "en": "Don't stop me, big bro! They--",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "待てと言ったぞ。",
+   "en": "I told you to wait.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ク━━",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "あなたが‥‥長ですか。",
+   "en": "Are you... the leader?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "私の名はベナウィ。これ以上の[戦*いくさ]を続ければ犠牲者を増やすだけです。",
+   "en": "My name is Benawi. If the rebellion goes \\non, it will only result in more \\ncasualties.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "武器を捨て、大人しく投降して下さい。",
+   "en": "Please throw down your weapons and \\nsurrender peacefully.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "[巫山戯*ふざけ]るな！　その犠牲者を出したのが、キサマ等だろうが！",
+   "en": "Don't joke around! Aren't you the ones \\nwho caused these \"casualties\"!?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ですが、あなた方が叛乱など起こさねば、こんなことにならなかったのも事実。",
+   "en": "The same could be said of you. Had you not rebelled, this would never have happened.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "今ならまだ間に合います。私の命に替えても、あなた方の安全を約束しましょう。",
+   "en": "It's still possible. I promise all of \\nyou your safety, even if I must give my \\nlife to do so.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "どうか、武器を捨ててもらえませんか。",
+   "en": "Please. Won't you surrender?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "その前に一つ聞きたい。これをやったのは‥‥お前たちか。",
+   "en": "Before that, I must ask you one thing...\\nDid you... do all this?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "おい、ちょっと待てや━━",
+   "en": "Hey, wait a minute--",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "━━大将？",
+   "en": "...General?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "だとしたら、どうだと言うのです？",
+   "en": "And if we did?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "そうか、残念だ‥‥",
+   "en": "I see... That's regrettable...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "そうですね。本当に‥‥残念です。",
+   "en": "It truly is... regrettable.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "大将、なに言ってんスか━━",
+   "en": "General, what are you saying--",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "エルルゥ、アルルゥを下がらせるんだ。",
+   "en": "Eruruu, take Aruruu somewhere safe.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ハ、ハイ！　アルル━━",
+   "en": "O-OK! Aruruu--",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "え？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "アルルゥ、アルルゥ━━何処Ч",
+   "en": "Aruruu! Aruruu, where are you!?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "行きます。",
+   "en": "Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "来るぞアンちゃん！",
+   "en": "Here they come!",
+   "pt": ""
+  }
+ ]
+}

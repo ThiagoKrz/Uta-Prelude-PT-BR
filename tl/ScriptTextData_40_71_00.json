@@ -1,0 +1,408 @@
+{
+ "file": "ScriptTextData_40_71_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "む…ぅ‥‥",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥う？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "あら、お目覚めですの？",
+   "en": "Oh, you're awake?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "な、何だ━━ぬ？",
+   "en": "Wh-What!? Huh?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "[躰*からだ]が動かな‥‥って、何故私が[簀巻*すま]きにされてるЧ",
+   "en": "I can't move...! Hey, why did you wrap\\nme up in a bamboo mat!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "さぁ、どうしてかしら━━っと。",
+   "en": "Hmm, I wonder why...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "待てこら、何処へ連れ出すつもりだ！",
+   "en": "Hey, wait! Where are you planning to\\ntake me?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "何処って、身も心も結ばれたのに、一緒に蜜月を過ごしてませんもの。しばらくの間、二人で蜜月の甘い旅に出るのですわ。",
+   "en": "Where, you ask? We're now bound to each\\nother, body and soul, yet we haven't\\neven taken our honeymoon, until now.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "[巫山戯*ふざけ]━━そうか、ナ・トゥンクへ━━モガ？",
+   "en": "Stop joking around! Oh, I get it!\\nYou're taking me to Na Tuunk--mmph!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "夜は静かにするものですわ。",
+   "en": "People should keep their voices down\\nat night.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "モガ┻╋┳ッЦ",
+   "en": "Mmph!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "落ち着け‥‥",
+   "en": "Calm down...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "よく考えてみれば、外へ出るには衛士の網の中を潜らなければならない",
+   "en": "Now that I think about it, she'll need\\nto slip by every guard in order to get\\noutside.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "いくらカルラが手練れとは言え、私を担いで抜けるのは難しいはず",
+   "en": "No matter how skilled Karulau may be,\\nit will be hard to carry me out on her\\nshoulders.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『クゴゴゴゴ└─┐…』",
+   "en": "\"*Snore*...\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『スピ└┐ピュルル└─┐…』",
+   "en": "\"*Snore*...\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ふふっ、エルルゥのお薬‥‥さすがによく効きますわ。",
+   "en": "Hehe, Eruruu's medicine... is potent\\nindeed.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "エルルゥ～‥‥頼むからこの女にそんなものを渡すな",
+   "en": "Eruruu...!? Why did you give this\\nwoman something like that...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥Ч",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "やはり、行くのですか。",
+   "en": "So you are on your way, after all.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ウルトリィ…",
+   "en": "Ulthury...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ウルト、いい所に来てくれた",
+   "en": "Uly, what luck! I'm glad you're here.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "得意のその妖しげな術で、この女の陰謀を阻止してくれ！",
+   "en": "Stop this woman with that mysterious\\nmagic you're so good at.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "気付いてましたのね。",
+   "en": "So, you noticed.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "はい。カルラのことですから。",
+   "en": "Yes, because it is you, Karulau.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "それで、どうするおつもり。",
+   "en": "OK, well, what do you plan on doing?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "[私*わたくし]はこのトゥスクルの[國師*ヨモル]です。判ってもらえますか。",
+   "en": "I am Tuskur's yomoru. Do you believe I\\nwould agree with your intentions?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥ふぅ、仕方ありませんわ。判りましたわ。",
+   "en": "*Sigh*... Very well. I understand.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そう言ってカルラは、諦めたように両手を上げる。",
+   "en": "Saying that, Karulau raises her hands\\nin defeat.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "でかしたぞ、ウルト。やれやれ、一時はどうなることかと…",
+   "en": "Way to go, Uly. Phew... I was worried\\nthere for a minute...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "では、支度をしてまいります。",
+   "en": "Well then, I must go make preparations.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥モガ？",
+   "en": "...Mmph?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "一体何を‥‥",
+   "en": "What in...?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "相変わらず強引ですわね",
+   "en": "Ah, I see you're as pushy as always.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "な‥‥",
+   "en": "Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "お待たせしました。",
+   "en": "Sorry to keep you waiting.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "あの、一体何が‥‥",
+   "en": "Um, what's going on here...?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "エルルゥ？　何故…",
+   "en": "Eruruu? Why...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "え、えと…ハクオロさん、何して…？",
+   "en": "U-Uh... What are you and Hakuowlo \\ndoing...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ふふっ、気にする事はありませんわ。",
+   "en": "Hehe, nothing to worry about, dear\\nchild.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "でも‥‥あの‥‥",
+   "en": "But... um...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "どうせですから、みなさんも御一緒にと思って。",
+   "en": "I had an epiphany. Why do we not all\\ngo together?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "旅は、多い方が楽しいものですから。",
+   "en": "When traveling, the more the merrier,\\nthey say.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ウ、ウルト～‥‥",
+   "en": "U-Uly...?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "にゃむ…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "アルルゥも行く└┐…",
+   "en": "I go, too...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『ヴォ└┐』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "どこに行くのかな。楽しみだね。",
+   "en": "Where are we going? I'm so excited!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ハイ…",
+   "en": "As am I...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "僭越ながら、御供させていただきます。",
+   "en": "By your leave, I shall accompany you.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "な、何故だ‥‥",
+   "en": "Wh-Why...?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "何故こんなことに‥‥",
+   "en": "Why is this happening...?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "二人きりの蜜月も捨てがたいけれど…道連れが多い方が楽しくなりますわね。",
+   "en": "Oh, how I wanted to have a private\\nhoneymoon... but as Ulthury said,\\nthe more the merrier.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ね、あるじ様。",
+   "en": "Right, Master?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ムゴ┻╋╋┳Ц",
+   "en": "Mmph...!!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ムゴ？",
+   "en": "Rrgh...?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ふふふ‥‥",
+   "en": "Heheh...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "な‥‥んだ‥‥世界が回って‥‥",
+   "en": "Wh-Whoa... The world's... spinning...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ま、まさか…私にも‥‥",
+   "en": "She couldn't have...to me too...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ふふふふ…",
+   "en": "Heheheh...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "待て‥‥",
+   "en": "Wait...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ま‥‥",
+   "en": "Wai...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  }
+ ]
+}

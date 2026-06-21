@@ -1,0 +1,222 @@
+{
+ "file": "ScriptTextData_10_71_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ンだと、テメェら！　\\nオレ様の命令が聞けねぇってのかЦ",
+   "en": "Hey!! Are you morons ignoring me!? Your \\nlord commands you!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どうしちゃったんだよ、ヌワンギ…",
+   "en": "Wh-What is it, Nuwangi?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "話があると言うから何かと思えば‥‥\\nずいぶんと偉くなったもんダニ。",
+   "en": "Ya said ya had somethin' to tell us, \\nso ah thought somethin' was up... Yer \\nhead's gotten real big, huh?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "うるせェ！　\\nテメェらは黙ってオレ様の命令に\\n従えばいいんだよ！",
+   "en": "Shut up! Just listen silently and do as \\nI say!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "アンちゃんに嫌がらせをして、\\nここから追い出せと言う話ダニか？",
+   "en": "Ya keep comin' around and buggin' \\nHakuowlo, so ah bet ya just want us to \\nthrow 'im out. Ain't that right?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ダメだよヌワンギ、そんなこと…",
+   "en": "Nuwangi, no... You can't do that...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "うるせえって言ってんだよ！",
+   "en": "I thought I told you to shut up!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "分かってんのか、\\nオレ様はもう昔のオレじゃねぇんだ。",
+   "en": "Isn't it obvious!? I'm no longer the \\nsame Nuwangi I used to be!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "お前さんが昔のままじゃないのは\\nよく分かったニ。",
+   "en": "We know better than anyone else that ya \\nain't the same kid.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "偉くなったついでに‥‥姑息になったダニ。",
+   "en": "It ain't just that yer full o' \\nyerself... Yer mean now, too.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "昔のお前、言わなかった。間違っても。",
+   "en": "The old you wouldn't have said something \\nlike this. Ever.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "なにィ…",
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "アンちゃんはもう、ここの男ダニ。",
+   "en": "Hakuowlo is one o' us now.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "お前さんも昔はここのモンだったなら、\\nこの意味が判るダニ。",
+   "en": "Ya used ta be too, so ya understand what \\nthat means, right?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "仲間、家族、守る。",
+   "en": "He is family. We will protect him.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "追い出す言うヌワンギ、\\nおまえもう、ここの男の資格ない。",
+   "en": "You want him gone? Nuwangi.\\nYou are not one of us.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "うく‥‥うぅ‥‥",
+   "en": "Ack... Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "テ、テメェら┻╋┳Ц",
+   "en": "Y-You--!! All of you--!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ワシらはもう帰るニ。",
+   "en": "Ah'm gonna head back now.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ヌワンギ、\\nもう一度[森の神さま*ヤーナゥン・カミ]と向き合ってみるダニ。",
+   "en": "...Nuwangi. Ya can't chase 'im out.\\nWhy don'tcha try facin' Yaanaun Kami\\none more time?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ま、待てよ‥‥",
+   "en": "W-Wait...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ヌワンギ‥‥‥",
+   "en": "Nuwangi...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "帰る。",
+   "en": "Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "う、うん…",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "待て━━待てって言ってんだ！",
+   "en": "W-Wait--\\nI told you to wait!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "う‥‥ぅ‥‥うぅ‥‥",
+   "en": "Urgh... gghh...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "クソッ、クソッ、クソが┻╋╋┳ッッЦ",
+   "en": "Shit, shit... SHIT--!!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何が‥‥",
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "何が[森の神さま*ヤーナゥン・カミ]だ‥‥[薄汚*うすぎたね]ぇただの[霊宿*タムヤ]じゃねえかЦ",
+   "en": "What is this \"Yaanaun Kami\" crap!? \\nIsn't it just a dirty shrine!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "こんな‥‥ンなモノがぁЦ",
+   "en": "This... thing!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ハァ、ハァ、ハァ‥‥",
+   "en": "*Pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ヘ‥‥ヘヘッ、ざまァみさらせ‥‥\\nオレ様に逆らったモンはこうなるんだよ‥‥",
+   "en": "Hah... Haha, this serves you right... \\nThis is what happens to those who defy \\nme...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そうだ‥‥オレ様は偉いんだ‥‥\\nオレ様は[皇*オゥルォ]になる男なんだ‥‥",
+   "en": "That's right... I'm the best... \\nI'm going to be owlo someday...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ヘヘッ‥‥ヘヘヘヘッ‥‥",
+   "en": "Haha... hahahaha...",
+   "pt": ""
+  }
+ ]
+}

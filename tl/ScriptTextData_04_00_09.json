@@ -1,0 +1,1230 @@
+{
+ "file": "ScriptTextData_04_00_09.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "アルちゃ└┐ん、こっちこっち！",
+   "en": "Aru, over here!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "はずむようなカミュの声。",
+   "en": "Camyu sounds cheerful.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "それを小走りで追い掛けるアルルゥ。",
+   "en": "Aruruu's trotting after her.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "少し離れた木陰にはユズハがムックルに寄り掛かり休んでいる。",
+   "en": "Yuzuha is resting on Mukkuru in the\\nshade of a tree a short distance away.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "みんなでじゃれ合っている…といった雰囲気だな",
+   "en": "It looks like they're all having\\nfun playing together.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "仲が良くていいことだ",
+   "en": "They're all really good friends now.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "えいっ！",
+   "en": "Hah!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "カミュが走ってきてアルルゥに抱き付く。",
+   "en": "Camyu runs up to Aruruu and wraps\\nher in a big hug.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "んふふふふふ～、アルちゃんって、いい香りがするね。お日様とハチミツの香りだ…",
+   "en": "Heheheh, you smell really nice, Aru! \\nLike sunshine mixed with honey!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そう言ってアルルゥに頬をすり寄せる。",
+   "en": "And with that, she rubs her face\\nagainst Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ん～？",
+   "en": "Mmm?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "アハッ、アハハッ。",
+   "en": "Ahaha... ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "とっても‥‥いい香りだよぉ。",
+   "en": "You smell... really nice.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それに‥‥",
+   "en": "And...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "おじ様の匂い‥‥",
+   "en": "Uncle's smell...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "まさか━━",
+   "en": "It couldn't be...!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "サクッ━━",
+   "en": "*Swoosh!*",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "んぅ？",
+   "en": "Ngh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ジュル…",
+   "en": "*Slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "チュウ、チュウ、ジュルッ━━",
+   "en": "*Slurp* *slurp* *slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "カミュがアルルゥの首筋に噛みついて血を啜っている！",
+   "en": "Camyu bit Aruruu on the side of her\\nneck and started sucking her blood!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "カミュ！",
+   "en": "Camyu!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ビクッ！",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "え？　あ、あれ…カミュ…一体‥‥",
+   "en": "Huh? Wh-What... what am I... doing...?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "た、大変、\\nアルちゃん‥‥血が‥‥出て‥‥",
+   "en": "O-Oh no! Aru...! You're... bleeding...!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "血が‥‥‥",
+   "en": "B-Blood...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "そ…んな‥‥",
+   "en": "That...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そんなの‥‥",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "自分のした事に気付いたのか、イヤイヤを\\nするように首を振るカミュ。",
+   "en": "She shakes her head in disbelief,\\nperhaps from finally realizing\\nwhat she has done.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ちがうよ‥‥ちがう‥‥カミュがやったんじゃ‥‥",
+   "en": "No... No... I didn't...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "カミュ、何処へ行くんだ！",
+   "en": "Camyu, where are you going!?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥カミュち～？",
+   "en": "Cammie?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『姫様～、姫様ぁ└┐Ц\\n何処に[御座*おわ]すのですかぁ└─┐Ц』",
+   "en": "\"Princess! Princess!! Where are you!?\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『お～い、姫さんや└┐い』",
+   "en": "\"Hey, Princeeess!\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "カミュ‥‥",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ハクオロさん。",
+   "en": "Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "どうだ、そっちは。",
+   "en": "See anything over there?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "それが‥‥",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "申し訳なさそうに首を振るエルルゥ。",
+   "en": "She shakes her head apologetically.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "そうか‥‥一体、何処へ行ったのか。",
+   "en": "I see... Where could she have gone?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "おと～さん、カミュち～は？",
+   "en": "Daddy, where's Cammie?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "大丈夫だ。きっと見つけるから、そんな顔をするな。",
+   "en": "Don't worry. I promise we'll find her,\\nso there's no need to make that face.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あっ━━アルルゥ、どこ行くのЧ",
+   "en": "Hey--\\nAruruu, where are you going!?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "カミュち～さがしに行く。ムックル、ガチャタラ。",
+   "en": "Looking for Cammie. \\nMukkuru, Gachatara...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo!\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『クルルルッ』",
+   "en": "\"Kulululu!\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "そろそろ肌寒くなってきた。ユズハは部屋へ戻った方がいい。エルルゥ。",
+   "en": "It's getting cold. Eruruu, can you\\ntake Yuzuha back to her room?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "はい。",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ふるふる…",
+   "en": "*Shakes head*...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ユズハ？",
+   "en": "Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "カミュちゃんが見つかるまで…待ってます‥‥",
+   "en": "I would like to wait... until we\\nfind Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "そうか。",
+   "en": "\\nAlright.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "そら、夜風は冷たいからな。",
+   "en": "Here, the evening winds bring a chill.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ハイ‥‥ありがとうございます‥‥",
+   "en": "OK... Thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "だが、これだけ探していないとなると、もうこの城内にはいないのかもしれない…",
+   "en": "Seeing as how we haven't been able to\\nfind her after all this searching, she\\nmay have left the castle...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "『ギィ…』",
+   "en": "\"Gii...\"",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "『ギィ、ギィィ…』",
+   "en": "\"Gii, gii...\"",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "何だ、この音？",
+   "en": "Where's that sound coming from?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "音？",
+   "en": "What sound?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『ギィィィ、ギギィ』",
+   "en": "\"Gii, giigii.\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "そら、この音‥‥何かの鳴声みたいな。",
+   "en": "That sound... It sounded like\\nsome kind of animal.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "そんな音‥‥ユズハちゃん、聞こえた？",
+   "en": "I don't hear anything... Do you, Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "今のが聞こえてない？",
+   "en": "Can they really not hear it?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『ギィィィィ…』",
+   "en": "\"Giiiiii...\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そこの物陰から…？",
+   "en": "Is it coming from the shadows over\\nthere...?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "音が聞えた物陰をそっと覗く。",
+   "en": "I casually glance over at the darkness\\nwhere I think the sound's coming from.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『ギギッ、ギギィィ』",
+   "en": "\"Gii, giigii.\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "なッЧ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "そこには[何*・][か*・]が‥‥[何*・][か*・]としか言いようがないものが、じっとこちらを見ていた。",
+   "en": "\"Something\" is definitely over there...\\nWhatever it is, it's looking in our\\ndirection.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "何だ‥‥あれはЧ",
+   "en": "What... is it!?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "『ギッ、ギッ、ギギッ』",
+   "en": "\"Gii, gii, giigii.\"",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "カサカサカサ…",
+   "en": "*Rustle* *rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "こちらと目が合うと、[そ*・][れ*・]は、こちらを何度も振り返りながら歩いてゆく。",
+   "en": "We lock eyes. Then that \"something\"\\nstarts walking away, keeping its\\ngaze transfixed on me...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "まるで、ついてこいと言わんばかりに。",
+   "en": "As if it's beckoning me to follow it.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "まさか、誘っているのか。",
+   "en": "Don't tell me it's trying to lure\\nme away.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "『ギィィィィッ』",
+   "en": "\"Giiiiii!\"",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ハクオロさん？",
+   "en": "Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "何処をどう歩いたのか…",
+   "en": "I don't know if it's because of where it goes or the way it walks...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "いつの間にか[何*・][か*・]を見失っていた。\\nふと気が付くと…",
+   "en": "...but somehow, I lose sight of it.\\nJust as I notice...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ここは…",
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "『ちがう…ちがうよ‥‥』",
+   "en": "\"No... No...\"",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "今の声‥‥",
+   "en": "That voice...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ゆめ‥‥",
+   "en": "A nightmare...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "これは夢なんだよ‥‥",
+   "en": "It has to be a nightmare...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "いつもと同じ‥‥夢だよ‥‥",
+   "en": "It's the same nightmare... as always...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "だから‥‥だからはやく覚めて‥‥",
+   "en": "That's why... that's why I'll wake up \\nsoon...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "カミュ、こんな所にいたのか",
+   "en": "So this is where Camyu was...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "カミュ‥‥",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "ビクッ━━！",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "‥‥‥‥おじ様。",
+   "en": "...Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ね‥‥これって夢なんだよね？",
+   "en": "Hey... this is just a nightmare, right?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "カミュ‥‥",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "おじ様、夢だって言って‥‥お願い‥‥",
+   "en": "Uncle... please tell me it's a \\nnightmare...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "それは…",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "夢だと一言いうのは簡単だ。だが‥‥",
+   "en": "It's easiest to chalk it up to being\\na dream, but...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "‥‥‥‥夢じゃ‥‥なかったんだ。",
+   "en": "So... I wasn't dreaming...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "アルちゃんにしたことも‥‥おじ様にしたことも‥‥",
+   "en": "I did this to Aru... and to you, too, \\nUncle...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "あれを憶えているのか。",
+   "en": "Do you remember?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "うん‥‥",
+   "en": "Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "あれも…ずっと夢だと思ってた。",
+   "en": "I always thought they were just \\nnightmares...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "ア、アハ━━どうりで感触とか生々しい夢だな～、なんて思ってたんだ。",
+   "en": "A-Ahaha... I thought it felt weirdly \\nreal for a nightmare...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "カミュ‥‥",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "カミュね‥‥みんなと違うんだ。",
+   "en": "I'm... different from everyone else.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "みんなが普通の翼をしてるのに、カミュだけこんな真っ黒な翼で…",
+   "en": "Everyone has normal wings, but I'm the \\nonly one with black ones...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "カミュ一人だけが…違うの。",
+   "en": "I'm... the only one that's different.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "お姉様の目にはいろんな[神様*オンカミ]が見えるんだって。",
+   "en": "Sis says she can see lots of different Onkami.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "でも、カミュにはそんなのよく見えない。",
+   "en": "But I can't see them too well.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "カミュが見えるのは、もっと別の‥‥このコ達。",
+   "en": "I see different things... These little \\nones...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "このコ？",
+   "en": "What little ones?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "カサッ‥‥",
+   "en": "*Rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "『ギィ、ギィィィィ』",
+   "en": "\"Gii, giiiiii...\"",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "ガサガサッ‥‥",
+   "en": "*Rustle* *rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "何だ、闇の中に何か‥‥居る？",
+   "en": "Huh? Is there something...\\nin the shadows?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "何かは判らない。目に見えない幾十もの気配が、取囲むようにして、じっとこちらを見つめている。そんな気がする。",
+   "en": "I don't know what they are, but I get a\\nfeeling like dozens of invisible things\\nare staring at me.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "みんなが[禍日神*ヌグィソムカミ]って呼んでいるコ達だよ。",
+   "en": "Everyone calls them Nugwisomkami.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "[禍日神*ヌグィソムカミ]‥‥人に疫病や災害など、凶事を起こすと言われる、忌み嫌われる神",
+   "en": "Nugwisomkami... are said to inflict misfortune, plagues, and disasters on people. They are universally detested.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "これが…",
+   "en": "But these are...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "カミュね…ホント言うと、ここに来るまでお友達いなかったんだ。",
+   "en": "To tell the truth... I didn't have any \\nfriends until I came here.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "この黒い翼ってね、偉大な始祖様の血を強く受継いでいる証なんだって。",
+   "en": "My people say that my wings are proof \\nof inheriting the blood of our great \\nancestors.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "それで何処でも特別視されて、みんな余所余所しくて…",
+   "en": "So everyone treated me specially and \\nkept their distance...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "こんな‥‥\\nこんな黒い翼なんかいらない‥‥",
+   "en": "I... I don't need these stupid black \\nwings...!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "カミュは、お姉様のような真っ白な翼がいい！",
+   "en": "I want white wings like Sis!",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "それなら、きっとあんなことしなかったよ！",
+   "en": "I know if I had white wings, I wouldn't \\nhave done something like that!",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "あんなコトして、きっとアルちゃんに嫌われちゃった。",
+   "en": "I'm sure Aru hates me now because of \\nwhat I did.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "ヤダ‥‥",
+   "en": "I don't...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "アルちゃんに嫌われたくない！",
+   "en": "I don't want Aru to hate me!",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "はじめての友達‥‥",
+   "en": "She's my first friend...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "ホントの‥‥初めての友達なの！",
+   "en": "She's... she's my first real friend!",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "カミュ、それ以上、自分を追い詰めるな。",
+   "en": "Camyu, don't worry yourself to death.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "大丈夫だ、アルルゥがそんなことを気にするはずが無いだろう。",
+   "en": "It's going to be OK. I doubt Aruruu\\nwill hold it against you.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "私には、カミュの気持ちを分かってやることは出来ない。",
+   "en": "Look, I can't imagine what you're\\nfeeling like right now...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "だが、カミュが何であれ、私は気にしない。もちろんアルルゥもだ。",
+   "en": "But I don't care what you are, and I'm\\nsure Aruruu feels the same way.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "アルルゥはな、カミュのことを心配して、今も一生懸命探している。",
+   "en": "Did you know that she's been looking\\nfor you this whole time, worried about\\nwhether you're alright?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "嫌いになった相手を、あんな泣きそうな顔で懸命に探したりはしない。",
+   "en": "If she hated you, she wouldn't still be\\nlooking for you, on the verge of crying.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "だから、もう気にするな。なにも心配ない。",
+   "en": "So, come on back with me. There's\\nnothing to worry about from us.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "おじ様‥‥",
+   "en": "Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "‥‥カミュち～？",
+   "en": "Cammie?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "ビクッ━━",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "ァ‥‥アルちゃん‥‥",
+   "en": "Oh... Aru...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "見つけた～",
+   "en": "I found you...!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "アルルゥはカミュの側へと駆け寄ると、嬉しそうにカミュの手を握る。",
+   "en": "Aruruu rushes over to Camyu and\\nhappily grabs hold of her hand.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "だが━━",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "突然のことで、まだ心の準備が出来ていない為だろう。カミュは反射的にその手を振り解いてしまう。",
+   "en": "Camyu instinctively pulls her hand\\nfree of Aruruu's grasp. I'm guessing\\nshe wasn't mentally prepared yet.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "アルルゥのこと‥‥キライ？",
+   "en": "Do you... hate me now?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "ち、違━━",
+   "en": "N-No--",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "トモダチ‥‥違う？",
+   "en": "Are we... not friends anymore?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "そ、そんなこと━━トモダチだよЦ",
+   "en": "Th-That's not--we ARE friends!!",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "ん～、トモダチ。",
+   "en": "Mmm, friends!",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "微笑み、再びカミュの手を握る。",
+   "en": "She smiles and holds Camyu's hand again.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "アルちゃん‥‥",
+   "en": "Aru...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "『そう、みんなお友達なんだから』",
+   "en": "\"Yes, we're all friends.\"",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "ねっ、ユズハちゃん。",
+   "en": "Right, Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "ハイ…ユズハもトモダチです…",
+   "en": "Yes... You are my friend, too...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "エルルゥ姉様…ユズっち…",
+   "en": "Eruruu... Yuzucchi...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "どうして…",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "簡単な事だ。みんなカミュのことが好きなんだ。",
+   "en": "Isn't it obvious? Everybody loves you, Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "結局、カミュは無用な心配で悩んでいたわけだ。",
+   "en": "It turns out, you were worried for\\nnothing.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "そうそう。大げさなんだから。",
+   "en": "That's right. You're making too big a \\ndeal out of this.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "カミュちゃん…",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "エルルゥに連れられ、ユズハはカミュに手を伸ばすと‥‥そっと手を握る。",
+   "en": "Thanks to Eruruu's help, Yuzuha\\ntenderly holds Camyu's other hand...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "ん～",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "う‥‥ぅ‥‥うわぁぁぁぁぁぁЦ",
+   "en": "Uuu... uuu... uuuwaaaaaaaaa!!",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "どこか‥‥痛い？",
+   "en": "Oh... Are you hurt?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "ひっく、ちが‥‥うあっ、うぅぅぅぅぅぅ‥‥",
+   "en": "N-No... Uuuwaaaaaaaaa...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "うぅ、痛いのとんでけ、痛いのとんでけ。",
+   "en": "Uwaaahhh... Pain, pain, go away.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "突然泣き出したカミュのことが心配なのだろう。アルルゥはベソをかきながらカミュの頬を舐める。",
+   "en": "Aruruu must think Camyu's crying from pain.\\nLicking the tears from Camyu's face,\\nshe looks about ready to cry herself.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "泣かないで…",
+   "en": "Don't cry...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "う‥‥ぅ‥‥‥",
+   "en": "*Sob*...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "カミュは三人にしがみつくように抱き付き、大声で泣いた。",
+   "en": "Camyu hugs all three of them in a tight embrace, clinging to them and wailing loudly.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "今までの悲しみを洗い流すように、大粒の涙をこぼしながら‥‥",
+   "en": "Tears are streaming down her cheeks.\\nIt's like she's trying to wash away\\nall of her pent-up sadness...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "どうやら、あの[娘*こ]達だけにしてあげた方が良さそうだ",
+   "en": "I get the feeling I should probably\\nleave so that these girls can have\\nsome privacy...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "はっ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "ウルト、こんな所で何を。カミュなら…ん？",
+   "en": "Oh, Uly, what are you doing here?\\nIf you're look--huh?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "頬が濡れて…そうか",
+   "en": "Her cheeks are wet, too... I see...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "聞いていたのか。",
+   "en": "Did you overhear them?",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "申し訳ありません。盗み聞きばかりか、こんな見苦しい姿を‥‥",
+   "en": "My apologies. Not only was I \\neavesdropping, but you also saw me in \\nsuch a shameful state...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "いや‥‥そんなことはない。",
+   "en": "No... that's not true.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "カミュは‥‥あの子は、本当の友達と出会えたのですね。",
+   "en": "Camyu... she's... she's made true \\nfriends, hasn't she?",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "本当のお友達に‥‥やっと‥‥",
+   "en": "Finally... she's made true friends...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "ウルト‥‥",
+   "en": "Uly...",
+   "pt": ""
+  }
+ ]
+}

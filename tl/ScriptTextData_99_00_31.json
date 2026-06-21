@@ -1,0 +1,126 @@
+{
+ "file": "ScriptTextData_99_00_31.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "聖上、トワモ、ペチャイキ、ハラツィナの集落から、今期の租を待っていただきたいとの愁文が届いております。",
+   "en": "Sire, the villages Towamo, Pecaiki, and\\nHaratsina have apologized and appealed\\nfor a delay on the rice tax.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？　どういう事だ。",
+   "en": "Huh? What's the meaning of this?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "新しく教え広めた農法で、収穫は何処もこれまでとは比べものにならないくらい上がったはずだが。",
+   "en": "They should have been able to produce \\nmore than ever now that the new method \\nof farming started spreading...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "それが、どうやらそれによってキママゥを呼び寄せてしまったらしく…",
+   "en": "Apparently, the new farming method has \\nattracted kimamaus...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥またか。",
+   "en": "...Again!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "また…とは？",
+   "en": "What do you mean by... \"again\", sire?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "いや、続けてくれ。",
+   "en": "No, uh, please continue.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "はい。収穫物の半数以上をキママゥに食い荒らされてしまったと。",
+   "en": "As you wish.\\nMore than half of the crops \\nhave been devoured by kimamaus.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "退治なり抵抗を試みたそうですが、返り討ちにあって負傷者も出てしまったようです。",
+   "en": "Apparently, they attempted to chase the \\nkimamaus away, but the beasts fought \\nback and injured some of the villagers.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ふぅ‥‥仕方がない。被害にあった集落の租は、今期に限り特別に緩和する。",
+   "en": "*Sigh*... I guess there's no way around it. Ease taxes for villages damaged by kimamaus this term.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "それと、幾人かの兵を派遣してキママゥの退治をさせてくれ。",
+   "en": "Also, dispatch a few soldiers to \\neliminate the kimamaus.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "それは難しいかと。何しろ今は何処も人手が不足している上に、他に優先すべき任が山ほどありますので。",
+   "en": "That may be difficult. There is a \\ngeneral lack of manpower, and other \\nresponsibilities take precedence.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そう、いま手が空いているのは聖上くらいなものでしょうか。",
+   "en": "I imagine the only one available for \\nassistance would be... Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ちょ、ちょっと待て！\\nこれは、散々働いた末にやっと手に入れた休みであってだな━━",
+   "en": "W-Wait a minute, this was supposed to \\nbe my break after all this work I've \\nbeen doing recently...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "聖上、聖上が惰眠をむさぼることと民の暮らし、どちらが大切か問われれば答えは言わずともお判りかと。",
+   "en": "Sire, between your wish to laze about \\nand the people's livelihood, it goes \\nwithout saying which is more important.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "くぅ‥‥",
+   "en": "Argh...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "行けばいいのだろう‥‥行けば。",
+   "en": "I should... go...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "御英断、さすがは我が聖上。不肖ながら、私めもお供させて頂きます。",
+   "en": "An excellent decision as always, Your \\nMajesty. Though I am unworthy of doing \\nso, I shall accompany you.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "頼むから来ないでくれ…",
+   "en": "Don't come, Benawi... I'm begging you...",
+   "pt": ""
+  }
+ ]
+}

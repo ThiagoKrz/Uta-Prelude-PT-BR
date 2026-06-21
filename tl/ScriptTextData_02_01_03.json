@@ -1,0 +1,78 @@
+{
+ "file": "ScriptTextData_02_01_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ああ、アルルゥか。",
+   "en": "Oh, Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "森の出来事以来、私達の仲は急接近だ",
+   "en": "She really warmed up to me after\\nwhat happened in the forest.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "もう、以前みたいに逃げ出すこともない",
+   "en": "She doesn't run away anymore like she used to.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "さぁ、私の胸に飛び込んでおいで～",
+   "en": "Now, she comes leaping into my arms...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "\\n......",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "飛び込んで‥‥",
+   "en": "Leaping into...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "何故‥‥逃げる？",
+   "en": "Huh? She ran away?",
+   "pt": ""
+  }
+ ]
+}

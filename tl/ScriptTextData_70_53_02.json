@@ -1,0 +1,66 @@
+{
+ "file": "ScriptTextData_70_53_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "このあいだは戦闘狂の老人で今度は巨人の兵士…この國にいるとホント退屈しませんわね。",
+   "en": "Last time, we were up against a grizzled \\nhunter. Now we're fighting giant \\nsoldiers. It sure doesn't get boring...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "これがクンネカムンを大國へと押し上げた…なんと禍々しい。",
+   "en": "So this is how Kunnekamun made\\nitself a great country...\\nHow ominous.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "こ、これ相手にするの？　…なんかいやだなぁ…",
+   "en": "W-We're fighting these things? \\nI don't wanna...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "まさに化物といったところか。だが、相手にとって不足無し！　いざ参るっЦ",
+   "en": "I suppose one can truly call these \\nmonsters... However! They are a \\nworthy opponent! Let us do battle!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "所詮でかいだけの大木！　俺の動きについてこれるわけがないっ！",
+   "en": "They're just large logs! There is no \\nway they'd be able to keep up with me!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "足止めが目的です。無理に倒す必要はありません！",
+   "en": "The goal is to keep them at bay! There \\nis no need to use that much strength!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "でけぇわ黒いわ…しまいにゃ火ィ吹くんじゃねぇだろうなЧ",
+   "en": "They're so big... They're not gonna \\nstart breathing fire, right!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "で、でかい…。しかし、鎧の隙間さえ狙えば動きくらい止められる筈っ！",
+   "en": "Th-They're huge, but... if we target \\nthe gaps in their armor, we should be \\nable to halt their advance!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "で、でかい…。しかし、鎧の隙間さえ狙えば動きくらい止められる筈っ！",
+   "en": "Th-They're huge, but... if we target \\nthe gaps in their armor, we should be \\nable to halt their advance!",
+   "pt": ""
+  }
+ ]
+}

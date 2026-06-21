@@ -1,0 +1,300 @@
+{
+ "file": "ScriptTextData_11_36_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "であッЦ",
+   "en": "Agh!!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "もう終わりにゃも？　口ほどにもないにゃもね。",
+   "en": "Over already, nyeh? Bah, you're all \\ntalk.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ハァ、ハァ、ハァ‥‥",
+   "en": "*Pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "それは‥‥こっちの台詞だ。もう少し歯応えのある奴を連れてきたらどうだ。",
+   "en": "\\nThat's... my line. Why don't you try bringing out men who can fight?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ぷヒヒヒ、その強がりがいつまで続くにゃもね～",
+   "en": "Nyeheheh, I wonder how much longer you \\ncan keep bluffing.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "おみゃあ等、見事この鼠を仕留めた者には褒美を与えるにゃも。",
+   "en": "All of you, nyeh! I'll reward whoever stomps this rat.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハハハ、こいつは俺がもらったЦ",
+   "en": "Hahaha, he's mine!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ク━━",
+   "en": "Agh--!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "グッ━━",
+   "en": "Gah--!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "死ねや┻╋┳！",
+   "en": "Die!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "おぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉッЦ",
+   "en": "Grrraaahhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ゼェ、ゼェ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ぷヒヒヒヒヒヒヒヒヒヒヒ。",
+   "en": "Nyeheheheheh.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "なら、これでどうにゃも？",
+   "en": "Then, how about this?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "にゃぷぷ、泣き叫んで命乞いをするにゃもよ。",
+   "en": "Nyeheheh, beg for your life. Cry for \\nit, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "にゃも？",
+   "en": "Hmm?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "御無事ですか、若様Ц",
+   "en": "Are you alright, young master!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お前たち、何故ここに‥‥",
+   "en": "Why are you all here...!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ッ、テメェ等、なんのつもりだЦ",
+   "en": "You! What do you want!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "この状況を理解できないほど‥‥お前は愚かなのか。",
+   "en": "Are you so dumb that you can't figure\\nit out?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "な‥‥なに？",
+   "en": "Wh-What?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "まさか‥‥テメェ等‥‥",
+   "en": "You can't mean... you...!?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "その『まさか』だ。オメェ達はな、絶対にやっちゃいけねぇ事をやっちまったんだよ。",
+   "en": "That's exactly what we mean. You did \\nsomething you should never have done.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ハッ‥‥あのババァがくたばったとでも言うのかЧ",
+   "en": "...Are you telling me that old hag \\nactually kicked the bucket?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥そうだ。",
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥あ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "トゥスクルさんは‥‥死んだ。",
+   "en": "Tuskur... died.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ヘ、ヘヘ‥‥ウソ…吐くんじゃねぇよ‥‥",
+   "en": "Heh...heh... Don't... lie...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ウソ吐くんじゃねェЦ",
+   "en": "Don't lie about that!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ウ…ウソだ‥‥あのババァが‥‥死ぬはずがねぇ‥‥",
+   "en": "Y-You're lying... There's no way... \\nThat old hag... can't die...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "Ч",
+   "en": "\\n...!?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "エ、エルル‥‥",
+   "en": "E-Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ち…違う‥‥",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "違うんだエルルゥ‥‥",
+   "en": "It's not what you think, Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "オレじゃねぇ‥‥オレがやったんじゃ‥‥",
+   "en": "It wasn't me... I didn't...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥‥‥‥‥‥‥目を‥‥さまさない‥‥",
+   "en": "...She won't... open her eyes...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "おば…ちゃ‥‥起きない‥‥‥‥",
+   "en": "Grandma... won't wake up...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "エ…エルル‥‥違う‥‥ちがう‥‥",
+   "en": "E-Eruruu... It's not... like that...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "何にゃも、あの死に損ないが、やっと死んだにゃもか。",
+   "en": "What, did that old hag finally die?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "あんな婆ァ一人の為に、こんな事をしでかしたにゃも。",
+   "en": "You're doing all of this for that little old hag, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "にゃぷぷぷぷぷ、お笑いにゃもよ。",
+   "en": "Nyeheheh, how funny.",
+   "pt": ""
+  }
+ ]
+}

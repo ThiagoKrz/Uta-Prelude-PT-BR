@@ -1,0 +1,245 @@
+{
+ "file": "ScriptTextData_50_12_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『おと～さん』",
+   "en": "\"Daaaddy.\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "アルルゥか。どうした。",
+   "en": "Aruruu, is that you? What is it?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "みんなに挨拶。",
+   "en": "Say hi.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "挨拶？",
+   "en": "Hi?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ガチャタラ。",
+   "en": "Gachatara.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "モゾッ━━",
+   "en": "*Rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "アルルゥがその名を呼ぶと、懐がもぞもぞと動き、中からガチャタラが顔を出す。",
+   "en": "Aruruu calls its name, and Gachatara \\nshows itself.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『クルル～』",
+   "en": "\"Kululu...!\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "懐の中から出てくるとアルルゥの肩や頭の上に乗り、頬擦りをするガチャタラ。",
+   "en": "Gachatara climbs onto Aruruu's shoulder \\nand rubs its cheek against hers.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ん～",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "アルルゥもそれに頬をすり返す。",
+   "en": "Aruruu nuzzles Gachatara.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "すっかり懐いているようだな",
+   "en": "It seems its completely attached to her.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "買わされた出費は手痛かったが、こんなに喜んでいるなら、その甲斐があったというものだ",
+   "en": "The price I was forced to pay was \\npainful, but since she's this happy... \\nI guess it was worth it.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ガチャタラ、おと～さんに挨拶。",
+   "en": "Gachatara, say hi.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『キュ？』",
+   "en": "\"Kyuu?\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "挨拶。",
+   "en": "Say hi.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "アルルゥに促されるとガチャタラはじっとこちらを見つめ、やがてベタリと腹を見せるように仰向けになった。",
+   "en": "Aruruu urges Gachatara, who stares \\nstraight at me. Finally, Gachatara \\nbares its stomach to me.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "服従の証。ガチャタラ、おと～さんに服従するっていってる。",
+   "en": "Gachatara says \"Obey\".",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "言葉が理解できるのか。賢いとは聞いていたが、これほどとはな",
+   "en": "Can it understand words? I heard they \\nwere clever, but for it to process \\nlanguage...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ためしに指先でガチャタラを撫でてみる。ガチャタラは甘えるようにして頬をすり寄せてきた。",
+   "en": "I try stroking Gachatara with my finger. \\nIt rubs its cheek against my finger like \\na fawn.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "なかなか可愛い奴じゃないか‥‥ん？",
+   "en": "It really is cute, isn't it...?\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "何だ、あんな所で不機嫌そうに",
+   "en": "Huh, Mukkuru's over there looking \\ngrumpy.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "アルルゥ、[あ*・][れ*・]は何してるんだ。",
+   "en": "Aruruu, what is he doing?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "アルルゥが振り向くと、慌てて身を潜め━━ているつもりらしい。",
+   "en": "Aruruu looks over. Mukkuru scrambles to hide... or at least he tries to. ",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あれで隠れているつもりらしいが、あの図体では、まるわかりだ。",
+   "en": "However, he's so big, everyone can see him...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "待ってるって言ったのに、ついてくる。",
+   "en": "I said wait.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『キュ～』",
+   "en": "\"Kyuu...!!\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『ヴォルルルルルル…』",
+   "en": "\"Grr...\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ガチャタラがアルルゥに頬ずりすると、\\nムックルは更に不機嫌そうに顔をゆがめる。",
+   "en": "Gachatara rubs its cheek against Aruruu \\nagain. Mukkuru looks displeased.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "不機嫌を通り越して、ピリピリとした\\n殺意に近い。",
+   "en": "It exceeds displeasure. It's closer to \\nhostility.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ああ‥‥\\nヤキモチを妬いているというわけか",
+   "en": "Ah, so he's jealous of Gachatara, huh?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "みんなにも挨拶してくる。",
+   "en": "Gonna say hi now.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ああ。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "トコトコと歩いてゆくアルルゥの後を、\\nムックルが地面にへばり付くようにして\\n付いてゆく。",
+   "en": "Mukkuru stays close to the ground and \\nfollows Aruruu as she skips away.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "[『主』*ムティカパ]としての威厳もヘッタクレもないな‥‥あれは",
+   "en": "Any trace of dignity he had as\\nMutikapa's son is gone...\\njust like that...",
+   "pt": ""
+  }
+ ]
+}

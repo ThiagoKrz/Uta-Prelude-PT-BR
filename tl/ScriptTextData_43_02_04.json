@@ -1,0 +1,66 @@
+{
+ "file": "ScriptTextData_43_02_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "まさか、キママゥがここまでヒトに従順になるとは。",
+   "en": "To think a kimamau would be this \\nobedient to a human...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ギギャーッ、ギギャ┻╋┳ッЦ",
+   "en": "Giyaaaaa, giyaaaaaa--!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "なるほど。どうやら貴方の前でキママゥの言葉は禁句のようですね。",
+   "en": "I see. It appears that the word \\n\"kimamau\" offends you.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "フンハッ、フンハッハ～Ц",
+   "en": "Hoowaahhh, hooohwaaa!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "わЧ　わぁぁッ、た、助けて若様Ц\\n何か腰をカクカクさせながら\\n迫ってきます～Ц",
+   "en": "Wha--!? Whoaaa, h-help me, \\nyoung master!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "アッギググ～Ц",
+   "en": "Agiiigyuu!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "フンハッ、フンハッハ～Ц",
+   "en": "Hoowaahhh, hooohwaaa!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "わЧ　わぁぁッ、た、助けて若様Ц\\n何か腰をカクカクさせながら\\n迫ってきます～Ц",
+   "en": "Wha--!? Whoaaa, h-help me, \\nyoung master!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "アッギググ～Ц",
+   "en": "Agiiigyuu!!",
+   "pt": ""
+  }
+ ]
+}

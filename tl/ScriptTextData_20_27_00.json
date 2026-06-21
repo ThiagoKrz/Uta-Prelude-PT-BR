@@ -1,0 +1,150 @@
+{
+ "file": "ScriptTextData_20_27_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "クク‥‥",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "クックックックック‥‥",
+   "en": "Hahahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "遂に手に入れたぜ、俺様の‥‥俺様だけの軍をよ。",
+   "en": "I've finally gotten it. My... my own \\narmy.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "もう誰にも邪魔させねぇ。",
+   "en": "Now I won't let anyone get in my way.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "誰にも‥‥",
+   "en": "Anyone...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "報告します",
+   "en": "We have a report.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "敵の進軍を確認。\\nその数、[凡*およ]そ千二百Ц",
+   "en": "Confirmation of the enemy's advance. \\nThe number is about 1,200.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "千二百‥‥",
+   "en": "1,200...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『ザワザワザワ‥‥』",
+   "en": "*Mutter* *mutter* *mutter*...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "全軍で一気に俺達を叩き崩す気か。",
+   "en": "Are they trying to destroy us all at \\nonce with the entire army?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あちらさん、ついに痺れを切らしたってワケかい。",
+   "en": "They can't wait any longer, huh?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "しかし、一度に全軍を動かすとは、思いきった真似を。",
+   "en": "Hmm, sending the entire army together\\nis an extreme measure.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ベナウィと言ったか、あの男‥‥\\nもっと慎重な男と思っていたが。",
+   "en": "That man, Benawi, was it...?\\nI thought he was more cautious.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いえ、敵将はヌワンギです。",
+   "en": "No, the enemy general is Nuwangi.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "！",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あんニャロか…アンちゃん、どうするつもりだ。",
+   "en": "That bastard again, huh...? \\nWhat are you gonna do, Brother?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "大軍で一気にというのは単純ではあるが案外悪くない策だ。特に、数の差が歴然であれば効果は大きい",
+   "en": "Sending the entire army is a simple,\\nyet effective, strategy. Especially\\nif you have overwhelming numbers...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "だが、少しばかり遅すぎたことと、使う場所を間違えたな",
+   "en": "But not if they arrive late and\\nat the wrong location.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "第一から第六群、西門より迂回して、\\n奴等の背後を叩く。",
+   "en": "First, the sixth group, maneuver from\\nthe west gate, and attack them from\\nbehind.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "[弓衆*ペリエライ]は左右より援護。",
+   "en": "The perierai will lend support from the\\nleft and right.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "敵を挟むまでの間、本隊が城門を死守する。",
+   "en": "The main force will defend the main\\ngate with everything they have until\\nwe have the enemy surrounded.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "[出陣*で]るぞ。",
+   "en": "Let's go...",
+   "pt": ""
+  }
+ ]
+}

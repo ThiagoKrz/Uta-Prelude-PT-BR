@@ -1,0 +1,60 @@
+{
+ "file": "ScriptTextData_99_00_61.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "報告します",
+   "en": "Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "最近[國境*くにざかい]で頻繁に出没する賊達の足取りが掴めました",
+   "en": "We've caught the trail of the bandits that have recently been appearing on the outskirts of the country.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そうか‥‥よし、[出陣*で]るぞ。",
+   "en": "I see... Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "兄者？　賊相手に何も兄者自らが出なくとも…",
+   "en": "Big bro? You don't have to deal with them personally...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "少し、気になることがある。大したことじゃないが、この目で確かめておきたい。",
+   "en": "I'm a little concerned about this. \\nIt's nothing big, but I would like \\nto see for myself.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そうか。兄者がそう言うなら、俺は一緒に行くまでだ。",
+   "en": "I see... Well, if you insist, \\nthen I'll just have to go with you.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "行くぞ、ドリィ、グラァ。",
+   "en": "Dorry, Guraa. Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハイ、若様",
+   "en": "Yes, young master!",
+   "pt": ""
+  }
+ ]
+}

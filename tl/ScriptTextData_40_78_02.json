@@ -1,0 +1,36 @@
+{
+ "file": "ScriptTextData_40_78_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "新手か？　邪魔をするなっ！",
+   "en": "Reinforcements!? Don't interfere!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "それは出来ない。その男を死なせるわけにはいかないからな。",
+   "en": "We have to. We can't let that\\nmany perish.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "やつ以外にギリヤギナだとЧ　まさか…",
+   "en": "Another Giriyaginan!? \\nYou couldn't be...!?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "あなた、詳しいですわね。それじゃあ…\\n死んでいただきますわ。",
+   "en": "Hmm, you've got a keen intellect.\\nOK, then. You're going to have to die.",
+   "pt": ""
+  }
+ ]
+}

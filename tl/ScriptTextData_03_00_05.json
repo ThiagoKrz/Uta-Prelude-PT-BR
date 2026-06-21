@@ -1,0 +1,174 @@
+{
+ "file": "ScriptTextData_03_00_05.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ウルト、いいか？",
+   "en": "Uly, do you have a moment?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "うおっЧ　す、すまない！",
+   "en": "Oh! S-Sorry!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『ハクオロ様、どうぞお入り下さい』",
+   "en": "\"Your Majesty, please enter.\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "い？　しかし‥‥",
+   "en": "Huh? But...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『はい？』",
+   "en": "\"Yes?\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あ～、いや‥‥それでは失礼するぞ。",
+   "en": "Oh, um... I'm coming in.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "んく、んく‥‥",
+   "en": "Ngh, ngh...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥ウルト、一つ聞きたいんだが。",
+   "en": "...Uly, may I ask you something?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "はい、何でしょうか。",
+   "en": "Yes, what is it?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "その‥‥だ。何をしているんだ？",
+   "en": "Um... OK, uh, what are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "まさか、母乳を飲ませている‥‥とか？",
+   "en": "Please don't tell me you're trying to\\ndo something like... breastfeeding...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そうなら良いのですけど、[私*わたくし]には乳を出すことは出来ませんから。",
+   "en": "I wish I could, but I am unable to \\nproduce milk.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "でも、こうしてあげるとこの子、とっても落ち着くみたいなんです。",
+   "en": "But this seems to calm her down.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ん…ん～…",
+   "en": "Mmm... Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ですから、時々こうしてあげるんです。",
+   "en": "That is all.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そうか…",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "その姿は神々しいまでに美しく、優しかった。",
+   "en": "Ulthury is so beautiful and kind,\\nshe's practically an angel.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "そういえば‥‥",
+   "en": "By the way...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "何か用事があったのではないのですか？",
+   "en": "Didn't you need something?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "い、いや、用事というか、特にたいした用事ではないんだ。",
+   "en": "N-No, in fact, there are some things\\nI know I definitely didn't need...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そうですか？",
+   "en": "Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あ～と、邪魔したな。",
+   "en": "Yeah, well, sorry for intruding.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ふぅ、焦った‥‥",
+   "en": "Phew... That was awkward...",
+   "pt": ""
+  }
+ ]
+}

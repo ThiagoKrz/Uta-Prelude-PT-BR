@@ -1,0 +1,180 @@
+{
+ "file": "ScriptTextData_40_74_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ぬっЧ",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "待ち伏せだと？　何故ここが‥‥",
+   "en": "Were we ambushed!? Why are they here...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ふん、いいだろう。\\nならば一人残らず叩き潰すまで。",
+   "en": "Hmph, either way, it shouldn't be a \\nproblem. Defeat them all. Don't let \\neven one survive.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "行くぞ貴様等。俺について来い！",
+   "en": "Let's go. Follow me!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ぬ？",
+   "en": "Argh...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『う、うわぁぁぁぁぁぁぁぁぁぁぁっЦ』",
+   "en": "\"Ahhhhhhhhhhhhhhhh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "待て貴様等、何処へ行くか！",
+   "en": "Wait, where do you think you're all \\ngoing!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "臆病者めが‥‥",
+   "en": "Tch, cowards...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "━━Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "こ、これでいいのだろう。\\n約束通り、妻と子に会わせてくれ。",
+   "en": "Th-That's enough, right? Y-You \\npromised... Please let me see my wife \\nand child!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そうか‥‥そういう事か‥‥",
+   "en": "I see. So that's what happened...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "貴様ァァァァァァァァァЦ",
+   "en": "You... bastard!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ、あ、あんたに‥‥\\nあんたに俺の気持ちが判ってたまるか！",
+   "en": "A-A-As if you could ever understand how \\nI feel!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "弱い者の気持ちなど、あんたに━━",
+   "en": "As if you could understand the \\nmotivations of the weak--",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "グアЦ",
+   "en": "Agh!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "な‥‥ぁ‥‥？",
+   "en": "Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "だ‥‥騙した‥‥のか‥‥",
+   "en": "Y-You... lied to me...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "いいや、約束通り会わせてやる。\\n[常世*コトゥアハムル]で待ってる妻と子にな。",
+   "en": "No, I didn't. You're gonna see them, \\njust like I promised. They're waiting \\nfor you in Kotuahamuru.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "は‥‥‥は‥‥‥‥",
+   "en": "Ha... Ha...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "うおぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁッЦ",
+   "en": "AHHHHHHHHHHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "デリホウライ様、ここは一旦お下がりを。",
+   "en": "Lord Derihourai, please retreat for now.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "今ならまだ間に合います。",
+   "en": "You can still escape at this time.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "退かぬ！",
+   "en": "I will not retreat!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ギリヤギナに、敵に向ける背など無い！",
+   "en": "Giriyaginans do not turn their backs to \\nenemies!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "逃げたくば貴様等だけで逃げろ。",
+   "en": "If you want to run away, then run!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "俺達にそんな真似が‥‥",
+   "en": "We will not behave in such a way...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "来るぞ━━Ц",
+   "en": "Here they come--!!",
+   "pt": ""
+  }
+ ]
+}

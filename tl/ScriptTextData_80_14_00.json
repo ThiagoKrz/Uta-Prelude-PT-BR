@@ -1,0 +1,174 @@
+{
+ "file": "ScriptTextData_80_14_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "うぅ‥‥この臭い。",
+   "en": "Ugh... This smell...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "この卵の腐ったような臭い。\\n硫黄泉の臭いか",
+   "en": "It smells like rotten eggs... \\nIs there a sulfur spring around...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "こんな所にお父様が…",
+   "en": "My father's in a place like this...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "う～、くさい。誰かオナラした。",
+   "en": "Ugh, stinky.\\nWhose fault?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『クシュ、クシュ━━、クキュ└┐』",
+   "en": "\"Kyu... Kyu... Kyuuu...\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "臭いに堪り兼ねたように\\nアルルゥの懐に潜り込むガチャタラ。",
+   "en": "Gachatara hides in Aruruu's clothes, \\nunable to bear the smell.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『ヴォフ、バフッ━━、ヴォ～』",
+   "en": "\"Awr... aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "グイ、グイ━━",
+   "en": "*Push*...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "続いてアルルゥの懐に頭を押付けるムックル。",
+   "en": "Mukkuru pushes his head against Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ムックルはムリ。",
+   "en": "Mukkuru doesn't like it, too.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『ヒュ└┐ン…』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "おと～さん、ここイヤ。いたくない。\\nこの子たちもイヤがってる。",
+   "en": "Daddy, we don't like it here. \\nI wanna go home.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "アルルゥの言う通り、\\nここにはあまり長くいない方がいいです。",
+   "en": "Aruruu's right. We shouldn't stay here \\nfor too long.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ハクオロさん、\\nここにはあまり長くいない方がいいです。",
+   "en": "Hakuowlo... We shouldn't stay here for \\ntoo long, OK?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "この臭い、もしかしたら…",
+   "en": "If this smell is what I think it is...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ああ、判ってる。",
+   "en": "Yeah, I understand.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "だとすれば致死性の毒素が\\n漂っている可能性がある。\\nあまり長居はできない",
+   "en": "It's possible there are toxins in the \\nair. We cannot stay long.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "[賢大僧正*オルヤンクル]が囚われているのは、\\nおそらくは一番奥になるでしょう。",
+   "en": "The Oruyankuru is most likely being \\nheld in the very depths of this place.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "お父様‥‥",
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "カミュ、大丈夫です。\\n御父様は、きっと無事ですから。",
+   "en": "Do not worry, Camyu. \\nFather must be safe.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お姉様…",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ね？",
+   "en": "Right?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "うん！",
+   "en": "Yeah!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "お気を付けを。ここはヒトが住めぬ所の為、獄司が居りませぬ。",
+   "en": "Take care. There are no guards because \\nthis place is uninhabitable.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "その代わりに妖しげな試みで失敗したモノを、投棄しているとの噂。",
+   "en": "It is rumored that there was a \\nstrange experiment that was abandoned \\nhere after its failure.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "何が出てくるかは[某*それがし]にも判りませぬ故。",
+   "en": "Even I do not know what will appear.",
+   "pt": ""
+  }
+ ]
+}

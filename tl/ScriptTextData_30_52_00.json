@@ -1,0 +1,84 @@
+{
+ "file": "ScriptTextData_30_52_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロ皇、恐るるに値せず。",
+   "en": "There's no reason to fear their \\nEmperor Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "我等に平伏するのも時間の問題で\\nありましょう。",
+   "en": "It's only a matter of time until he \\nbends his knee.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥‥‥[戯*たわ]けが。",
+   "en": "...Fools.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ガハハハ、まったくでありますな。",
+   "en": "Gahahaha, exactly!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥ふん、無能共め。",
+   "en": "...Hmph, you worthless fools.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "は？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "クッカッカッカ、それにしても尻尾を見せぬか‥‥なかなか面白い男のようだ。",
+   "en": "Hahahaha, even then, he was calm and \\ncollected. He interests me.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[其奴*そやつ]‥‥‥飼い慣らせぬな。",
+   "en": "That man... is untamable.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "全軍に伝えよ！　これより出陣するЦ",
+   "en": "Call the army! Prepare to move out!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ハ？　ハハーッЦ",
+   "en": "Huh? U-Uh--!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "飼い慣らせぬ[狗*イヌ]は必要ない。ならば精々、ワシを楽しませてもらおうか。",
+   "en": "We have no need for dogs that cannot be \\ntamed. As such, they should at least \\nentertain me before their deaths.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "クククク‥‥\\nクカカカカカカカカカ┻╋╋┳ッЦ",
+   "en": "Hehehehe... Hahahahahahahaha--!!",
+   "pt": ""
+  }
+ ]
+}

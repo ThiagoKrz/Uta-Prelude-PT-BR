@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_11_37_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "オボロ、突っ込みすぎだ！　一旦下がれ。",
+   "en": "Oboro, you've gone too far! Fall back\\nfor now.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ほっといてくれ！\\nあいつらだけはこの俺の手で…",
+   "en": "Let me be! I must... By my hand... \\nthey must...!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "オボロ、もうこれは一対一の喧嘩じゃない…[戦*いくさ]なんだ。",
+   "en": "Oboro, this isn't a duel... it's a\\nbattle.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "クッ━━",
+   "en": "Urgh--",
+   "pt": ""
+  }
+ ]
+}

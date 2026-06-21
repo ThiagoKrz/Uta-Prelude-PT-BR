@@ -1,0 +1,444 @@
+{
+ "file": "ScriptTextData_03_00_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん？　エルルゥとウルトリィが何かしてるな",
+   "en": "Huh? Eruruu and Ulthury are doing\\nsomething together.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "そこを、半分に折ってください。",
+   "en": "Fold it in half.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "こうですか？",
+   "en": "Like this?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "はい、そうしたらもう二回巻いて…",
+   "en": "Yes, then you wrap it around twice...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "二回巻いて…",
+   "en": "Wrap it around twice...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "なるほど、赤ちゃんのオシメを替えているのか",
+   "en": "I see, they're changing the baby.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "最後に留具をして出来上がりです。",
+   "en": "Finally, fold it in so it holds in \\nplace.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "こうですね。",
+   "en": "Like this, yes?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ふふっ、出来ました。",
+   "en": "Heheh, it's done!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ、ハクオロさん。",
+   "en": "Oh, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ふぇ…ふえぇぇぇ‥‥",
+   "en": "Wah... Waaah...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あ‥‥お腹がすいたのですね？",
+   "en": "Ah, are you hungry?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "待ってて下さい、すぐにお乳をあげますから。",
+   "en": "Please wait. I'll bring your food at \\nonce.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ウルト、少しやつれたように見えないか？",
+   "en": "Does Uly look worn out to you?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それは‥‥きっと寝不足なんです。",
+   "en": "That's... probably due to a lack of \\nsleep.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "寝不足？",
+   "en": "Lack of sleep?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "赤ちゃんには昼も夜も関係なくて、寝ていてもすぐに泣き声で起こされるんです。",
+   "en": "Even when she's sleeping... she'll wake \\nup whenever the baby cries, whether \\nit's day or night.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ただでさえ[國師*ヨモル]として忙しいのに、赤ちゃんの世話までして‥‥",
+   "en": "Even though she's busy with her yomoru \\nduties, she's committed herself so \\nfully to this...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "そんなことをして[躰*からだ]はもつのか。",
+   "en": "Can she handle all of that?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "わたしもそれが心配で何度か交代しようとしたんですけど、大丈夫って‥‥",
+   "en": "I'm worried about it, too, so I tried to \\nrelieve her a few times. I'm not sure \\nshe's really OK...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥そうか。",
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "はい、おくびを出しましょうね。",
+   "en": "Alright, it's time to be burped.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ポンポンポン━━",
+   "en": "*Pat* *pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "けぷ…",
+   "en": "*Burp!*",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "あまり無茶をしなければいいが…",
+   "en": "She shouldn't need to do this much,\\nbut...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "やっぱりウルトリィ様は素晴らしい方です。",
+   "en": "Princess Ulthury really is a wonderful \\nperson.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "赤ちゃんの世話をするのって、ものすごく大変なんです。",
+   "en": "Caring for a baby is a very difficult \\njob.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "それを自分の子供のように、あんなに愛情を込めるなんて‥‥そう出来ることではないのに。",
+   "en": "She loves her as if she were her own... \\nIt's not something everyone's capable \\nof.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "そうだな…",
+   "en": "You're right...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "でも…どうかしたのか？",
+   "en": "Huh? Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あ‥‥い、いえ、何でもないです。",
+   "en": "Oh... N-No, it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "それでは、わたしはもう行きます。",
+   "en": "I'll be going now.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ああ、すまなかったな。",
+   "en": "OK, sorry for intruding.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あの━━",
+   "en": "Um--",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ウルトリィ様に、これ以上あの子に‥‥",
+   "en": "About Princess Ulthury and the baby...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あの子に？",
+   "en": "Uh-huh...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ぁ‥‥‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "やっぱり…何でもないです‥‥",
+   "en": "N-Never mind...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "エルルゥ？",
+   "en": "Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "今、何を言いかけたんだ",
+   "en": "What was she going to ask?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ほらフミルィル、御父様ですよ。",
+   "en": "Look, Fumirul. It's your father.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ウ、ウルト…？",
+   "en": "U-Uly...?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ふふっ、御父様、この子を抱いてあげて下さいませ。",
+   "en": "Heheh, Father, won't you hold your \\nchild?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ぅ‥‥しかし、私なんかが抱いたら泣きはしないか？",
+   "en": "Uh... but won't that make her cry?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "大丈夫です。さぁ…",
+   "en": "It'll be fine. Come now...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "あ…ああ‥‥",
+   "en": "Uh... OK...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "参ったな…赤ん坊の抱き方なんか知らないぞ",
+   "en": "Man... I don't know how to hold a baby.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "とにかく、優しく、そっと━━",
+   "en": "I just need to be gentle and caring...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "あ～ぅ～…",
+   "en": "Ooagh...!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "頼むから泣かないでくれよ…",
+   "en": "I'm begging you, please don't start\\ncrying...!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "あ～、あぅ～、きゃお└┐",
+   "en": "Ah, aaah, gaaahhh...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "そっと抱き上げると、フミルィルは嬉しそうに笑いながら顔をペチペチ叩いてきた。",
+   "en": "I lift Fumirul up in my arms.\\nShe joyfully laughs as she\\nweakly slaps at my face.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "お‥‥？",
+   "en": "Oh...?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "あ～だ～…",
+   "en": "Ah-gah...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ぺちぺちぺち…",
+   "en": "*Slap* *slap* *slap*...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ふふっ、こんなに喜んで‥‥この子、御父様が好きなのですね。",
+   "en": "Heheh, she's very happy. This child \\nloves her father.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "そ、そう…か？",
+   "en": "I-Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "やっぱり、御父様だってわかるのですね。",
+   "en": "She can identify her father, after all.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "う‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ふふふふっ…",
+   "en": "Heheheheh...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "しかし、可愛いものだな‥‥",
+   "en": "She's so darn cute...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "あ～、あぅ～～",
+   "en": "Ah...! Eeehehe...!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "子供が出来たら、こんな感じなのか‥‥",
+   "en": "If I had a child, would it feel\\njust like this...?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "━━Ч",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "どうかしましたか？",
+   "en": "Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "あ‥‥‥‥いや‥‥",
+   "en": "Oh... no...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "今のは一体‥‥",
+   "en": "What was that just now...?",
+   "pt": ""
+  }
+ ]
+}

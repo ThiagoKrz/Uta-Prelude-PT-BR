@@ -1,0 +1,516 @@
+{
+ "file": "ScriptTextData_20_50_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahaha! ",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "まったく、\\n役にたたんグズ共ばかりにゃも‥‥",
+   "en": "Good grief, what a bunch\\nof good-for-nothing brats...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "誰ぞ、誰ぞある。",
+   "en": "Anyone. Is anyone there, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "誰ぞある。",
+   "en": "Anyone.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "どうしたにゃも。\\nどうして誰も出てこないにゃも？",
+   "en": "What happened, nyeh? Why isn't anyone \\ncoming?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "誰ぞ、誰ぞおらんにゃもЧ",
+   "en": "Attend to me! Is no one there, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "聖上、お迎えに参りました。",
+   "en": "Your Majesty. I've come for you.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "おおベナウィ、待ってたにゃもよ。",
+   "en": "Oh, Benawi! I've been waiting, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そちこそ、家臣の鑑。\\nそれで、戦況はどうなってるにゃもЧ",
+   "en": "You are the paragon of retainers, \\nnyeh... Oh, how is the situation!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "もちろん、[朕*ちん]の軍の勝利にゃも？",
+   "en": "Of course our army has won, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "いえ、遺憾ながら私達の敗北です。",
+   "en": "No, I'm sorry to say we were defeated.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥‥‥にゃも？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "もはやこの戦況、[覆*くつがえ]すことは\\n不可能でしょう。",
+   "en": "It appears impossible for the tides to \\nturn.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "彼らがここに押し寄せてくるのも\\n時間の問題です。",
+   "en": "It is only a matter of time until they \\ndescend upon us.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "だ‥‥だったら何を落ちついてるにゃも。",
+   "en": "I-If so, you seem awfully calm, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "す、すぐに、すぐに[朕*ちん]を護るにゃもよ。\\n他にはどうした、誰もいないにゃもЦ",
+   "en": "Protect me i-immediately! Immediately! \\nWhat happened to the others, nyeh!? \\nThere's no one else here!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "他の者は皆、投降しました。",
+   "en": "Everyone else has surrendered.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ここに残ってますのは\\n聖上‥‥あなたと私だけです。",
+   "en": "All that remains is just you and I... \\nYour Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "あ、あいつら、裏切ったにゃもかЦ",
+   "en": "Th-They betrayed us, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ヒッЧ",
+   "en": "Eeeeeekk!!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ハ、ハ、ハヒッ‥‥に、にげ…",
+   "en": "Nyaahhh.... E-Escape...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "そうにゃも、\\nならば急いで[朕*ちん]を連れて逃げるにゃもЦ",
+   "en": "Yes, yes! Escort me out of here \\nimmediately, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "何処へお逃げになるのです。\\nもう取り囲まれて、逃げることは\\n不可能です。",
+   "en": "Where would we run to? We are already \\nsurrounded. Escape is impossible.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "にゃも‥‥にゃも‥‥[朕*ちん]はどうなる‥‥",
+   "en": "What... what will become of me, nyeh...?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "おそらく、[磔*はりつけ]の上に\\nさらし首になるかと。",
+   "en": "I suspect that your decapitated head \\nwill be displayed after your \\ncrucifixion.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ヒッ━━",
+   "en": "Eek--",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "おみゃあ、おみゃあ━━\\n何を落ち着いてるにゃも！",
+   "en": "You... You--!\\nWhy are you so calm, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "[朕*ちん]がどうなってもいいにゃもかЦ",
+   "en": "Do you not care what becomes of me!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥‥‥聖上。",
+   "en": "...Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "聖上は…いえ、あなた方は\\nあまりに好き勝手にやりすぎました。",
+   "en": "Your Majesty was... No. You were all \\ntoo selfish.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "もう十分ではありませんか。",
+   "en": "Have you not had enough?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "にゃも━━",
+   "en": "What--!?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "とはいえ、その様な死にざまは[皇*オゥルォ]としての誇りが許さないでしょう。",
+   "en": "The owlo's pride will not permit such \\na death.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "割腹なされるとよろしいかと。僭越ながら私が介錯を務めさせていただきます。",
+   "en": "What of harakiri? With your permission, \\nI will serve as your second.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "お、おみゃあは、忠義を誓ったこの[朕*ちん]を、\\nみみみ見捨てると…言うのかЦ",
+   "en": "Y-Y-You'd abandon me in our hour of \\nneed!? Y-You!? Who pledged loyalty to \\nme, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "いえ、私が忠義を尽くしてきたのは\\n聖上にではありません。",
+   "en": "No, it was not Your Majesty to whom I \\npledged my loyalty.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥にゃ、にゃも？",
+   "en": "...Wh-What?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "私が尽くしてきたのは、この國そのもの。",
+   "en": "I pledged my loyalty to this country.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "この國に平和と繁栄を。\\nそれが私の願いであり使命だと\\n自負してきた為。",
+   "en": "To the peace and prosperity of this \\ncountry. That was my wish and the \\nmission I took pride in.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "聖上に従ってきたのも、\\n仮初めながらも平和を維持するのに\\n不可欠だったからです。",
+   "en": "I followed Your Majesty's orders because it was essential to maintain even a fragile peace.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そして叛軍の鎮圧行動も、\\nこの國の戦乱を鎮め、\\n多くの犠牲を出したくなかったから。",
+   "en": "I helped suppress the rebel army, tried to quell the strife, because I did not want this country to suffer the ravages of war.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ですが今なら、\\n彼らはこの國を良き方へ導いてくれると\\n確信しています。",
+   "en": "However, I now believe they will guide this country in the right direction.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "そして我々は、\\nこの國に巣くう蟲だということも‥‥",
+   "en": "And that we have been the pests plaguing this country...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "さぁ、この國の明日の為、\\n人々の幸せのため、\\n我々は消えるといたしましょう。",
+   "en": "Now, for the sake of this country's\\nfuture... for the people's happiness...\\nlet us vanish.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "イ、イヤにゃも‥‥",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "[朕*ちん]はまだ死にたくない‥‥死にたくにゃい。",
+   "en": "I don't... I don't want to die, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "美味いものをもっと食べて、\\n美しいおなごともっと遊ぶにゃも。",
+   "en": "I want to eat more delicious things...\\nI want to enjoy myself with more\\nbeautiful women, nyeh...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "だいたい、どうして[朕*ちん]が\\nこんな目にあわなければならないにゃも。",
+   "en": "Why did this happen to us in the first \\nplace, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "[朕*ちん]は悪くない、何も悪くないにゃもよЦ",
+   "en": "I'm not bad! I didn't do anything \\nwrong, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "だからこの國は滅びたことに、\\nまだ気付きませんか。",
+   "en": "That is why you still haven't realized \\nthis country has already fallen.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "今となっては既に手遅れですが‥‥",
+   "en": "It's already too late, but...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "イヤにゃも‥‥イヤにゃも┻╋╋┳Ц",
+   "en": "No... No--!!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "聖上、\\nお見苦しい真似はそのくらいで\\nいいでしょう。",
+   "en": "Your Majesty, don't you think that's \\nenough indecent behavior?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "[皇*オゥルォ]たる者、\\n最後は潔く果てるべきではありませんか。",
+   "en": "Shouldn't the great owlo meet his end \\nvaliantly?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "イヤにゃもイヤにゃもイヤにゃも\\nイヤにゃも┻╋╋┳っЦЪ",
+   "en": "No, no, no, no--!!!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥‥‥仕方ありません。",
+   "en": "...There's no other way.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ならば、この手でお送りすることを、\\n最後の御務めとさせていただきます。",
+   "en": "My final act of service will be to send \\nyou off by my hand.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ヒッЦЦ",
+   "en": "Eeek!!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ご安心を。一瞬のことですので。",
+   "en": "Fear not. It will be over in an instant.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ギャァァァァァァァァァァァァァァッЦЪ",
+   "en": "Nyaaaaaaaaaaaahhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "これは‥‥",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ごらんの通り聖上は崩御なされました。",
+   "en": "As you can see, it is the demise of the \\nowlo.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "お前‥‥",
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ハクオロ殿、\\nこの國を‥‥後のことは、\\nよろしくお頼みします。",
+   "en": "Hakuowlo, this country... its future...\\nI'm counting on you.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ッ━━！",
+   "en": "Umph--!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "死なせてはくれないのですか。",
+   "en": "Will you not let me die?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "勝手に逃げる気か。\\nお前には最後まで見届ける責任があるはずだ。",
+   "en": "Do you think you can selfishly run away?\\nIt is your duty to see this through to\\nthe end.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "私に‥‥生き恥をさらせと。",
+   "en": "Are you saying... Live? In dishonor?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "そうだ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥‥‥判りました。",
+   "en": "...I understand.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "貴方がそう[仰*おっしゃ]るのでしたら。",
+   "en": "If you say so, then--",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "おと～さん。",
+   "en": "Daaaddy.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "やっと終ったか。\\n二人とも、辛い思いをさせたな。",
+   "en": "It's finally over. I'm sorry for all\\nthe hardships you've had to endure.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "だが、これでやっと帰れる。一緒に帰ろう。",
+   "en": "But now, we can finally go back--go\\nhome, together.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "‥‥ハイ。",
+   "en": "...OK.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "兄者、外でみんなが待っている。\\nみんなにこのことを知らせてやってくれ。",
+   "en": "Big bro, everyone is waiting outside.\\nPlease let them know what happened.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ん‥‥ああ。\\nじゃあ、ちょっと行って来る。",
+   "en": "*Sigh*... OK...\\nI'll be right back.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ハイ。",
+   "en": "Alright.",
+   "pt": ""
+  }
+ ]
+}

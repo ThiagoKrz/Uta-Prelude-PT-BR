@@ -1,0 +1,300 @@
+{
+ "file": "ScriptTextData_20_10_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "お呼びにございますか、聖上。",
+   "en": "Your Majesty. Did you call for me?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "おみゃ～の呼ばれた理由、\\nもうわかっとるにゃも～",
+   "en": "You already know the reason I called \\nyou here, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "叛乱の件に…ございますか。",
+   "en": "Is this related to the rebellion?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "にゃもЦ",
+   "en": "Nyaha, yes!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "これからすぐに、\\nやつらを討伐してくるにゃもЦ",
+   "en": "Subdue them immediately!!!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "女、子供とて容赦はいらん。\\n一人残らず皆殺しにゃもよЦ",
+   "en": "No need to show mercy to women and \\nchildren, nyeh. Kill them all!! Leave \\nno survivors, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "聖上、おそれながら進言いたします。",
+   "en": "Your Majesty, with all due respect, I \\nhave a proposal.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "彼らにも何かしらの言い分はあるはず。\\nまずは、その者達と\\n話し合いをなさるべきかと。",
+   "en": "They must have an explanation. I would \\nlike to hear their explanation first.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "処分は、その上でお決めになっても、\\nよろしいのでは。",
+   "en": "And afterwards, decide their punishment. \\nWould this be agreeable to you?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Bah!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "話し合い？",
+   "en": "A discussion, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "[巫山戯*ふざけ]るにゃもЦ",
+   "en": "You must be joking!!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あいつらは‥‥\\n[朕*ちん]の、[朕*ちん]の弟を殺したにゃもよ。",
+   "en": "They... killed... my... \\nyounger... brother, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "八ッ裂きにしても収まらんにゃもЦ",
+   "en": "Even if they were torn limb from limb, \\ntheir debt would not be settled.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ですが。",
+   "en": "However--",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "くどいにゃもЦ",
+   "en": "Silence, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "聖上、御髪のお手入れ時間で～す。",
+   "en": "Your Majesty, it's time to tend to \\nyour hair~!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "にゃむ～ん。\\n例のブツは手に入ったにゃも？",
+   "en": "Hmm? Did you acquire the object in \\nquestion, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "は～い。特製の養毛剤に御座いま～す。",
+   "en": "Yes, this is the exclusive hair-growth \\ntonic~!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "これで、聖上の御髪は更にフサフサ～",
+   "en": "With this, Your Majesty's hair will be \\neven thicker and more luxurious~!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "にゃぷぷぷ。この髪の為なら金に糸目はつけないにゃもよ。",
+   "en": "Nyahaha, it doesn't matter how high the \\ncost is. Our hair deserves the best.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "聖上、これ以上の散財はお控えになったほうがよろしいのでは。",
+   "en": "Your Majesty, would it not be better to \\nrefrain from excessive expenses?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "構わんにゃも。なんならもう少し租をあげればいいだけにゃも。",
+   "en": "It does not matter. Nyaha, if \\nnecessary, raise the taxes.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "聖上、民あっての國です。\\nその民を[蔑*ないがし]ろにするような真似は━━",
+   "en": "Your Majesty, the country is for the \\npeople. To make light of their hard \\nwork--",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "にゃも┻╋╋┳Ц",
+   "en": "Silence, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "おみゃ～、\\n臣下の分際で[朕*ちん]に意見するにゃもかЦ",
+   "en": "You... Are you giving me advice, nyeh!?\\nYou, a mere retainer!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "民あっての國ではない。\\n國あっての民にゃもЦ",
+   "en": "The country isn't for the people, nyeh! \\nIt is the people for the country!!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "そして、國は[朕*ちん]自身にゃもЦ",
+   "en": "And the country, nyeh, is me!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "[朕*ちん]が何をしようと[朕*ちん]の勝手にゃもЦ",
+   "en": "I do whatever I want, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "出過ぎた真似を‥‥お許し下さい。",
+   "en": "Please forgive me... for being too \\nforward.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ぷふん、おみゃ～の下らん話で\\n気分がそがれたにゃも。",
+   "en": "Nyaha, your foolish talk has dampened \\nmy spirits.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "宴にゃも、宴の用意をするにゃもよ！",
+   "en": "A feast! Prepare a feast, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "......",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "大将、出陣の準備が出来やしたぜ。",
+   "en": "General, we're done with the \\npreparations for departure.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "大将━━その傷…",
+   "en": "General, that gash--",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ただのかすり傷です。心配いりません。",
+   "en": "It is only a scratch. There is no need \\nto worry.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "大将…",
+   "en": "General...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "[戦*いくさ]になれば、それだけ人々は\\n貧困に喘ぐことになります。\\nしかし‥‥",
+   "en": "If it comes to war, many will suffer. \\nHowever...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "腐敗していると理解しつつ、\\nこんな國を護ろうとする‥‥\\n護ることしか出来ないとは",
+   "en": "Even if I understand the origins of \\ncorruption, I must protect this \\ncountry. All I can do... is protect.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "所詮この私も、\\nその腐った果実に寄生する一匹の蟲‥‥",
+   "en": "After all... I, too, am a parasite that \\ninfests this rotten fruit.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "出陣しますЦ",
+   "en": "Let's depart!!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ういっスЦ",
+   "en": "Yes, sir!!",
+   "pt": ""
+  }
+ ]
+}

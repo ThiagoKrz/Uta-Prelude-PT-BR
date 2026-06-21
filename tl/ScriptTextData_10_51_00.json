@@ -1,0 +1,570 @@
+{
+ "file": "ScriptTextData_10_51_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "コソッ‥‥",
+   "en": "*Sneak*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "視界の隅で何かが横切る。",
+   "en": "Something zooms across my field of\\nvision.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そちらに視線を移すと、\\nその何かは慌てて物陰に引っ込む。",
+   "en": "As I turn my head to get a better view,\\nthat something panics and retreats into\\nthe shadows.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何かと思ったら‥‥本人は隠れてるつもりなんだろうが、バレバレだな。シッポがはみ出てる",
+   "en": "Just as I thought... Even though she's trying to hide, her tail is sticking out.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "アルルゥ。",
+   "en": "Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ビクッ━━！",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "物陰の主の名前を告げると、\\nはみ出ていたシッポが一気に逆立つ。",
+   "en": "I name the owner of the shadow, and the protruding tail instantly ruffles.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "何を隠れてるんだ。おいで。",
+   "en": "Why are you hiding? Come over here.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "おいで。",
+   "en": "Come on.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "どうした？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ん～？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥さん‥‥",
+   "en": "...Da...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "アルルゥがボソリと何か呟いた。",
+   "en": "Aruruu whispers something.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "しかし、声が小さくて何を呟いたのか\\n良く聞き取れなかった。",
+   "en": "But it was so faint, I couldn't make\\nout what it was.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "何か…言ったか？",
+   "en": "Did you... say something?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥と…さん‥‥",
+   "en": "...Da... ddy...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "Ш",
+   "en": "??",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "すまないアルルゥ、よく聞こえないんだ。",
+   "en": "Sorry, Aruruu, I couldn't quite hear\\nyou.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "おと‥‥さん‥‥",
+   "en": "Da... ddy...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥おとさん？",
+   "en": "...Did she say \"Da-D\"?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "何だ、『おとさん』って。\\nおとさん‥‥おとさん‥‥\\nおと…さん━━",
+   "en": "Why did she call me \"Da-D\"?\\nDa-D... Dady...\\nDa... ddy--?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あ━━",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『お父さん』‥‥",
+   "en": "\"Daddy\"...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『お父さんの服を着た時に気付いたんですけど、ハクオロさんの後ろ姿って、お父さんにそっくりなんです』",
+   "en": "\"I realized it when you were wearing\\nyour clothes, but you look a lot like\\nour dad from behind.\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "お父さん‥‥か",
+   "en": "Their dad... huh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "そうだな‥‥",
+   "en": "Right...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "何だい、アルルゥ。",
+   "en": "What is it, Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ぁ‥‥‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "お…とう‥‥さん？",
+   "en": "D... ad... dy...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ああ。どうしたアルルゥ。",
+   "en": "Yes, Aruruu. What is it?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "おとうさん‥‥",
+   "en": "Daddy...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "おと～さん！",
+   "en": "Daaaddy!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "おと～さん、\\nおと～さん、\\nおと～さん━━",
+   "en": "Daaaddy, Daaaddy, Daaaddy!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『お父さん』━━何度もそう言いながら、嬉しそうに私の周りを駆け回る。そして、胸に思いっきり抱きついてきた。",
+   "en": "She happily runs circles around me,\\nsaying \"Daddy\" over and over. Then,\\nshe hugs me with all her might.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "っと━━Ч",
+   "en": "Oomph!!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "やっぱり…おと～さんだ‥‥",
+   "en": "It really is... Daaaddy...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "頬を擦りよせ、\\n夢見心地な感じでそう呟く。",
+   "en": "She dreamily whispers that while\\npressing her cheeks against me.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ア、アルルゥ？",
+   "en": "A-Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ん└┐\\n",
+   "en": "Mmm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "（スリスリ‥‥）",
+   "en": "*Rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "気持ちは嬉しいが、\\nここまでされるとかなり恥ずかしいぞ",
+   "en": "I'm happy she feels this way,\\nbut this is kind of embarrassing.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "スリスリ‥‥",
+   "en": "*Rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "あ…ああ、エルルゥか。",
+   "en": "O-Oh, Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "あの‥‥どうしたんですか、これ。",
+   "en": "Um... What's going on here?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "いや‥‥何て言ったらいいか。",
+   "en": "Uh... I don't know how to explain\\nthis...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "おとうさん‥‥\\n",
+   "en": "Daddy...\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "（スリスリ‥‥）",
+   "en": "*Rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "『おとうさん』？",
+   "en": "\"Daddy\"?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "エルルゥは目を丸くして、\\n私とアルルゥを交互に見つめる。",
+   "en": "Eruruu's eyes go wide as she looks back\\nand forth between us in disbelief.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "いや…まぁ…",
+   "en": "Uh... Well...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "スリスリスリスリ‥‥",
+   "en": "*Rub* *rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あ…",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "納得したように苦笑する。",
+   "en": "She stifles a smile as she figures out what's happening.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "アルルゥ、\\nハクオロさんが困ってるから、\\nそのくらいにしなさい。",
+   "en": "Aruruu, that's enough, OK? Stop \\nbothering Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "おと～さん…\\n",
+   "en": "Daaaddy...\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "（スリスリ‥‥）",
+   "en": "*Rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "アルルゥ、ハクオロさんに迷惑だから。",
+   "en": "Aruruu, enough bothering him.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "スリスリ‥‥",
+   "en": "*Rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "アルルゥ！",
+   "en": "Aruruu!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ん└─┐\\n",
+   "en": "Mmm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "（スリスリスリスリ‥‥）",
+   "en": "*Rub* *rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "おとうさん‥‥いいニオイ‥‥",
+   "en": "Daddy... smells good...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "む～‥‥‥‥‥アルルゥ！　\\nいい加減にするのЦ",
+   "en": "Ugh... Aruruu! That's enough!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ヤ！",
+   "en": "Nooo!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ギュ└┐ッ！",
+   "en": "*Squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "両手両足でしがみついてくる。",
+   "en": "Aruruu clings to me with her arms and\\nlegs.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "アルルゥЦ",
+   "en": "Aruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "エルルゥがそれを[剥*は]がそうとすると、\\n更に強くしがみついてくる。",
+   "en": "As Eruruu tries to pry her off,\\nAruruu squeezes me even tighter.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "グェッ━━す、凄い力だ‥‥",
+   "en": "Urgh...! She's stronger than she\\nlooks...!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ヤダ┻╋┳、\\nおとうさん、おとうさんЦ",
+   "en": "Nooo!\\nDaddy! Daddy!!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ま、まあ、いいじゃないか。\\n自分なら別に構わないから。",
+   "en": "U-Urgh! It's OK!\\nI really don't mind!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "でも━━",
+   "en": "But--",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "しばらく好きにさせてあげよう。",
+   "en": "Let's just let her have her way for\\na while.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "それに、もし父親なら‥‥こんな時くらいは黙って抱きしめてあげてもいいような‥‥そんな気がするんだ。",
+   "en": "Besides, I feel like... if I was her father, she would want me to hold her every now and then...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "アルルゥの頭をそっと撫でる。",
+   "en": "I softly stroke Aruruu's hair.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "手櫛で髪を流し、\\n耳をくすぐると気持ちよさそうに咽を鳴らす。",
+   "en": "As I'm combing my fingers through it,\\nand tickling her ears, she starts\\npurring.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "う～！",
+   "en": "\\nUgh...!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "もういいです！",
+   "en": "Forget it!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "そう言うとエルルゥは、\\nノシノシと荒い足取りで出ていってしまった。",
+   "en": "After saying that, Eruruu stomps off\\nin a huff.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "何を‥‥怒ってるんだ？",
+   "en": "Why... was she mad?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ん～？",
+   "en": "Mmm...?",
+   "pt": ""
+  }
+ ]
+}

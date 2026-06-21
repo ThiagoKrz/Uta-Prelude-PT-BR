@@ -1,0 +1,18 @@
+{
+ "file": "ScriptTextData_99_00_42.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "総大将、また奴等を厳しく鍛えてやってもらえやせんか。",
+   "en": "Your Majesty, could you train my men a \\nlittle harder again?",
+   "pt": ""
+  }
+ ]
+}

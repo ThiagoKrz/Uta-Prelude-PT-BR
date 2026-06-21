@@ -1,0 +1,84 @@
+{
+ "file": "ScriptTextData_90_16_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ォォォォォォォォン、\\nオォォォォォォォォォォォ┻╋╋┳ン』",
+   "en": "\"Ooohh... oooooohhhhhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あ、逃げる。",
+   "en": "It's running.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あの声、何だか泣いてるみたい‥‥",
+   "en": "That voice... \\nIt sounds like it's crying...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "死ぬことも出来ず、未来永劫彷徨い続ける‥‥哀れですわね。",
+   "en": "Wandering for all eternity... \\nunable to die... how pitiful...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何故‥‥あのような姿に。",
+   "en": "Why... did they take that form?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "聖上、この辺りで一旦、陣を布いては。",
+   "en": "Your Majesty, how about briefly \\nsetting up camp here?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ああ、そうだな。",
+   "en": "Yeah, that's fine.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "兄者、なんか覇気がないな。\\nどうかしたのか？",
+   "en": "You seem distracted, big bro.\\nWhat's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "いや‥‥\\nその事はお前達に任せる。警戒は怠るな。",
+   "en": "N-Nothing's wrong. I'll leave it up to the rest of you. Don't... Just don't let your guard down.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "A-Alright...",
+   "pt": ""
+  }
+ ]
+}

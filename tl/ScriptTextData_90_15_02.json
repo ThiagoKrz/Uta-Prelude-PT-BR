@@ -1,0 +1,96 @@
+{
+ "file": "ScriptTextData_90_15_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "私の姿を真似た代償…高くつきますわよ！",
+   "en": "You'll pay a heavy price for \\nmimicking me!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "これが…報い…だとしたらなんて残酷なっ！",
+   "en": "Is this retribution...? \\nIf so, how cruel!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "例え何者であろうと、自分自身であろうと[某*それがし]の道を遮る者は命無いものと思え！",
+   "en": "No matter who or what it is, even if it \\nbears my face... if you block my path, \\nconsider your fate sealed!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "くそっ、なめた真似を…。だが所詮は偽物、軽くひねってやる！",
+   "en": "Damn, it's like they're looking down on \\nus... But they are only pale imitations. \\nWe'll make short work of them!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "邪魔です。おどきなさい！",
+   "en": "Nuisance. Stand aside!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "おもしれぇ事してくれるじゃねえか…本気で行くぜぇっ！",
+   "en": "Now, that's interesting...\\nI'm gonna really let loose!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "グラァ？　…いや僕だっ！",
+   "en": "Guraa? ...No, it's me!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ドリィ？　…いや僕だっ！",
+   "en": "Dorry? ...No, it's me!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "これ…わたしЧ",
+   "en": "Is this... ME!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "エルルゥ！　うかつに近づくな！",
+   "en": "Eruruu! Don't just approach it!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "え？　え？　キャアッ！",
+   "en": "Huh? Huh? Aaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ムックル！　ガチャタラ！",
+   "en": "Mukkuru! Gachatara!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『グルルルッ』",
+   "en": "\"Grr...\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『キュウッ』",
+   "en": "\"Kyuu...!\"",
+   "pt": ""
+  }
+ ]
+}

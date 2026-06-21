@@ -1,0 +1,354 @@
+{
+ "file": "ScriptTextData_00_01_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん？　何の音だ",
+   "en": "Huh? What was that sound?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "んむ。そしてそこに『ケスパゥ』と『アマム・ウチュ』を加える。",
+   "en": "Mmm. Then add kesupau and amamu-uchu.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "はい。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "トゥスクルの言葉に真剣な面持ちで頷くエルルゥ。",
+   "en": "Eruruu responds to Tuskur with\\na serious expression on her face.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "エルルゥは傍らに置いた壺の中から[乾涸*ひか]らびた『何か』を抓み取る。",
+   "en": "She pulls out something dried\\nfrom the vase next to her.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そして、それを中央の[窪*くぼ]んだ平たい石に置くと、手にした石で[擂*す]り潰し始めた。",
+   "en": "She then places it in the concave\\npart of a stone and begins grinding\\nit with a separate stone.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "薬を調合しているのか。なるほど、ああやってやるのか",
+   "en": "She must be preparing medicine...\\nSo that's how you do it...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あ、ハクオロさ━━",
+   "en": "Oh, Hakuowlo--",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ビシッ！",
+   "en": "*Thwack!*",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "アウッ━━",
+   "en": "Ouch...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "余所見をするでないよ！",
+   "en": "Don't get distracted!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "な━━Ч",
+   "en": "Wha--?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "一瞬、信じられないモノを見た気がした。",
+   "en": "For a split second, I can't believe my eyes.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あの優しいトゥスクルが、すごい剣幕でエルルゥの手を叩いたのだ。",
+   "en": "I just saw the kind and loving Tuskur\\nsmack Eruruu's hand and give her such\\na threatening look...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そしてギロリとこちらを睨み付ける。",
+   "en": "Then, Tuskur glares at me.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ハクオロ、邪魔をするでないよ！",
+   "en": "Don't interfere, Hakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "え…あ…す、すみません。",
+   "en": "Oh, right... Sorry.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "なんて‥‥迫力してるんだ、この婆さんは",
+   "en": "My goodness...\\nI've never seen her so intense.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "さあ、続けるんじゃ。",
+   "en": "Now, keep going.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "はい…",
+   "en": "Yes, ma'am...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ここからが肝心じゃ。それにひとつまみの『ネコン』を加える‥‥分かるの？",
+   "en": "This is the important part. Add\\na pinch of nekon... You understand?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "え…と、これだけ‥‥？",
+   "en": "Um... This much...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ビシッ！",
+   "en": "*Thwack!*",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "うぅ…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そんなに入れて、相手を殺す気かぇЧ",
+   "en": "Are you trying to kill your patient!?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "で、でも、摘んだだけで、そんな細かなのを量るなんて無理よ。",
+   "en": "B-But, you said a pinch... I can't\\nmeasure a small amount like that.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ビシッ！",
+   "en": "*Thwack!*",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あうっЧ",
+   "en": "Owww...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "モノによっては、その『細かな量』でも相手を死に追いやったり廃人にしたりすることも可能。",
+   "en": "Depending on the ingredient, a\\n\"small amount\" can permanently\\ndisable or even kill someone.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そうなった時、その親兄弟の前で同じ事を言えるかぇ？",
+   "en": "And if that happens, do you think your excuse will mean anything to their mourning family?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "でもどうして…薬サジとか[秤*はかり]を使っちゃダメなの？",
+   "en": "But then... why aren't we allowed to \\nuse tools to measure the ingredients?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "薬草は質が変わりやすいからの。日によって使用する量も変わってしまう。じゃから、それを指先で判断するんじゃ。",
+   "en": "The quality of medicinal herbs and the\\namount used may change daily. That's\\nwhy you judge with your fingers.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "第一、そんなのんびり量っとったら間に合うもんも間にあわんて。",
+   "en": "But most importantly, if you take\\nthis long to get the correct amount,\\nyou may not save them in time.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥やっぱり…出来ないよ。",
+   "en": "I... I can't do this...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そんな、おばあちゃんみたいな事‥‥",
+   "en": "I can't do it like you can, Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ホ、ホ、ホ、当たり前じゃて。そんなこと、簡単に出来るはずなかろう。",
+   "en": "Ohoho, of course you can't.\\nIt's not that easy.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ワシとて、それが出来るようになるまで散々叱られたモンじゃよ。",
+   "en": "Even I was yelled at endlessly\\nuntil I could do it.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "おばあちゃんが？",
+   "en": "You were?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あぁ。優しい姉様じゃったが、こん時や悪戯した時ばかりは怖くての。",
+   "en": "Yes. My older sister was very kind,\\nbut she was scary when I messed up or\\nwhen I was being mischievous.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "こっちも頭きて、悪口言うたら\\n[擂粉木*スリコギ]振り回しながら凄い形相で追いかけてきたもんさぇ。",
+   "en": "If I became angry and started \\ncomplaining, she'd chase me while \\nswinging around a wooden pestle.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "プ…",
+   "en": "Pfff...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "アハハ━━、おばあちゃんが？",
+   "en": "Ahaha... That happened to you?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥そう、肩の力を抜いてな。",
+   "en": "...Yes. Now just relax.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "焦らんでええ。ゆっくり少しずつ、[躰*からだ]で感じるんじゃ。",
+   "en": "There's no need to hurry. Just let your body learn to feel it, little by little.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あ‥‥",
+   "en": "Ahhh...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "うん。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "うむ。",
+   "en": "Mmhmm.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "さて、それでは気を取り直してビシビシやるぞぇ。",
+   "en": "Now, calm down and focus on the\\ntask at hand.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "お、おばあちゃん、なにか言ってること違う…",
+   "en": "B-But you just said--",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "それはそれ。これはこれじゃ。",
+   "en": "That was then, and this is now.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "う～。",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "邪魔をしない方がいいだろうな、うん",
+   "en": "Looks like I better not interfere.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "行くか‥‥",
+   "en": "I'm gonna go...",
+   "pt": ""
+  }
+ ]
+}

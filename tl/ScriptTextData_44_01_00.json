@@ -1,0 +1,486 @@
+{
+ "file": "ScriptTextData_44_01_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "誰も‥‥いないみたいですね。",
+   "en": "It looks like... no one's here.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "もしかして、本当に\\n逃げてしまったんでしょうか。",
+   "en": "Is it possible they've already escaped?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "大将‥‥",
+   "en": "General...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "クソッ、何処にいるЦ\\n出てこ┻╋╋┳いッЦ",
+   "en": "Dammit, where are you!? Show yourself!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "若様、すごく怒ってるね。",
+   "en": "The young master is very angry...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そりゃあ、あんな事されたら。",
+   "en": "I can imagine, after going through such \\nan ordeal.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "騒がしいやなぁ、いったい何処を\\n捜しているのさぇ。",
+   "en": "How noisy! Where are you looking around \\nfor us?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "チッ‥‥",
+   "en": "Tch...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そこかーッЦ",
+   "en": "There you are!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "遅かったやないかぇ。いつまで経っても\\n来ぃへんから待ちくたびれてしもうたぇ。",
+   "en": "Aren't you late? We waited and waited, \\nbut you never came. I'm tired of \\nwaiting.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "てっきり、逃げたのかと思ったわいや。",
+   "en": "I thought all of you ran away.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "それはこっちの台詞だ！\\n誰が貴様ら相手に逃げたりするかッ！",
+   "en": "We should be saying that! As if \\nwe'd let you escape so easily!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そんなこと言うてられるのも、\\nいまのうちさぇ。",
+   "en": "Tch, say things like that while you can.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ノポン！",
+   "en": "Nopon!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "お任せ下さい、お嬢様。",
+   "en": "Please leave it to me, Princess!!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ポチッとな。",
+   "en": "Switch on!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "う、うわっЧ",
+   "en": "Wh-Whoa!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "何だッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ぬっふっふっふ。これはこんな事も\\nあろうかと思ってボクちんが開発した\\n自走デグカパだよん。",
+   "en": "Mmmheheh, I thought something like this \\nmight happen, so meet my creation--\\nmy self-propelled degukapa!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "こいつぁ、また‥‥",
+   "en": "These things again...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ハッ、こんな張りぼてに何が出来る。",
+   "en": "Hah, what can these toys of yours do?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ぬ～ふふふふふふ、これをタダのデグカパだと思ったら大間違いなんだからね。",
+   "en": "Mmmheheheheh, if you think this is \\njust an ordinary degukapa, you are \\ngravely mistaken!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ならば、その身をもって試してみるか？",
+   "en": "Then, shall we see for ourselves!?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥お待ちなさい。",
+   "en": "...Wait a moment.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "チッ、何故止める！",
+   "en": "Tch, why are you stopping me!?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "カムチャタール様、\\nもう一度、考え直していただけませんか。",
+   "en": "Princess Kamuchataal, may I ask you to \\nplease reconsider once more?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "さて、何を考えなおすのかぇ？",
+   "en": "Well, what should I reconsider, Benawi?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "貴女は、御身の今のお立場を\\n判っておいでか？",
+   "en": "Do you understand your current position?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "大将？",
+   "en": "General?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "このトゥスクルは、安定してきたとはいえ、いまだ奥底には朝廷に叛意を持つ不穏分子が残っております。",
+   "en": "Although Tuskur is now stable, \\ndissidents who wish to overthrow the \\nimperial court still remain.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "才もなく、努力もせず、没落した後も\\nかつての栄華に囚われ、その幻想を\\n追い求める者達が。",
+   "en": "They are incompetent and lazy. \\nEven after the collapse, they only \\nseek the luxury of their former glory.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "そんな者達にとって、貴女は格好の旗印となるでしょう。",
+   "en": "For those people, you are likely to be \\nthe symbol of those days.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "言わば貴女様の存在は、このトゥスクルにとって災いの種。",
+   "en": "In a manner of speaking, your existence \\nis a potential seed of destruction for \\nTuskur.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥それは、結構なことやなぁ。",
+   "en": "...I'm so sorry for existing.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥故に今、私の心は非常に揺れています。",
+   "en": "...That is why I am very uncertain.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "このまま貴女を捕らえるべきか、\\nそれとも‥‥",
+   "en": "Should we arrest you, or...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "それとも、存在そのものを闇に葬るべきか。",
+   "en": "...should we extinguish the flame \\nbefore it becomes a raging fire?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "っ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "うぬ└─┐、黙って聞いちゃっていれば\\nお嬢様に何て事をЦ\\nボクちん本気で怒っちゃうぞ～Ц",
+   "en": "Argggghhh...!!!! Just standing here and \\nlistening to what you're saying to the \\nprincess... really pisses me off!!!!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ギーッ、アギギーッЦ",
+   "en": "Gii, agii, gii!!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "黙りやЦ",
+   "en": "Silence!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "お、お言葉ですが、お嬢様～‥‥",
+   "en": "B-Begging your pardon, Princess...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "私には、後戻りすることは\\n許されておりません。",
+   "en": "I cannot undo the things I have done.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "そう、貴女の父君であり、我が主であったインカラ皇をお送りしたその時から…",
+   "en": "Ever since I sent off your father, my \\nformer master...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "父上を‥‥？",
+   "en": "My father?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "どうか‥‥",
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "どうかこれ以上‥‥\\n私の心を揺るがせないようお願い致します。",
+   "en": "I beg of you... Please do not make me\\nquestion my actions any more.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "お前さんが父上を‥‥",
+   "en": "My father... you...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "\\nそうなのかい、クロウ？",
+   "en": "\\nIs that true, Kurou?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "そうかえ。ベナウィ、お前さんが父上を\\n送ったのかえ。",
+   "en": "I see. Benawi, you killed my father, \\nhuh?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "姫さん、悪いことは言わねえ。\\nここは引いてくれ。親を手にかけられた\\n恨みがあるってのは判るが…",
+   "en": "I am saying this for your own good. \\nWithdraw now. I understand your grudge \\nagainst us for killing him, but...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "何か勘違いしてないかぇ？",
+   "en": "You're mistaken, Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "今の世、下克上など珍しくもないやな。\\n父上もそうして成り上がり、そして\\n蹴落とされただけのこと。",
+   "en": "It isn't uncommon for servants to \\noverthrow their lords. That's how my \\nfather rose, and that's how he fell.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "それを防げなかったのは、それだけの\\n才がなかった‥‥ただそれだけのことさぇ。",
+   "en": "He wasn't skilled enough to escape that \\nfate... That's all it is, Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "それに、あちしは父上から離反し\\n袂を分ってたからなぁ。\\n仇を討つ筋合いもないさね。",
+   "en": "Also... I am estranged from my father, \\nyou see. I have no reason to avenge \\nhis death.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "んじゃ━━",
+   "en": "Then--",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥とはいえ、愉快な話ではないことには変わりないがねぇ。",
+   "en": "...Although, this does not change the \\nfact that this is not joyful news.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "姫さん‥‥さっきまでは加減できやしたが、この先は間違いなく[命*タマ]の奪い合いになる。",
+   "en": "Princess... we've been able to cut you \\nsome slack, but it's a fight to the \\ndeath from this point on...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "正直、姫さんとはこれ以上戦いたくねぇ。ですから、頼みやす‥‥",
+   "en": "Honestly, I... I don't want to fight \\nyou anymore. So, please...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "戦いたくないとは、あんさんらしくないなぁ。",
+   "en": "...Not wanting to fight isn't like you \\nat all.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『[武人*もののふ]は戦う時にこそ自分の\\n生き様を感じる』そう言うてたのは、\\nあんさんじゃないかえ？",
+   "en": "Weren't you the one who said that \\nmononofus only feel alive when \\nthey fight or something?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "姫さん‥‥",
+   "en": "Princess...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "でも、そうかい‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "あんさんがそう頼むのなら‥‥ねぇ。",
+   "en": "If you ask me to, then...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "あ‥‥あぁ、助かりやすぜ。",
+   "en": "Y-Yeah... Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "あんさんがそう頼むのなら‥‥\\n尚更引けないさね。",
+   "en": "If you ask me to, then...\\nI really can't do it.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "━━姫さんЦ",
+   "en": "Princess--!!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ノポン、ゴムタ。",
+   "en": "Nopon, Gomuta.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ぬふふふ、了解ですよ、お嬢様。",
+   "en": "Mmmheheh, understood, Princess.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "グギギーッЦ",
+   "en": "Uuugigi--!!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そうですか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ならば‥‥もはや何も言いますまい。",
+   "en": "Then... I shall say no more.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "その首、頂戴します。",
+   "en": "Your head is mine.",
+   "pt": ""
+  }
+ ]
+}

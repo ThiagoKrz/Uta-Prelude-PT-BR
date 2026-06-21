@@ -1,0 +1,102 @@
+{
+ "file": "ScriptTextData_20_16_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "もう一度言います。…降伏する気はありませんか？",
+   "en": "I'll say it once more. Will you not \\nsurrender?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "済まないがそういう訳にもいかない。",
+   "en": "Sorry, but I can't do that.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "でしょうね…",
+   "en": "...As I thought.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "お前は俺が倒すっ！",
+   "en": "I will defeat you!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あなた程度の腕でですか？　…甘いですね。",
+   "en": "At your level? ...Too weak.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "甘いかどうか…確かめてみろっ！",
+   "en": "We'll see... if I'm weak or not!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "どけっ、デクの棒！",
+   "en": "Get out of my way, birdbrain!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "なんだと鳥ガラがっ！",
+   "en": "What's that, chicken bones!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "なにいぃЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "お嬢さん、お下がりなさい！",
+   "en": "Young lady, please step down!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "や。",
+   "en": "Nuh-uh.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ムティカパだけを狙う…それしかないようですね。",
+   "en": "There appears to be no other choice... \\nOnly aim for Mutikapa!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ったく、子供が相手かい…",
+   "en": "Geez, fighting a kid...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『グルルル…』",
+   "en": "\"Arooroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ええい、どうにでもなれってんだ！",
+   "en": "Hey, whatever happens, happens!",
+   "pt": ""
+  }
+ ]
+}

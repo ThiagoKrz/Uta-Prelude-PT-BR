@@ -1,0 +1,306 @@
+{
+ "file": "ScriptTextData_07_00_10.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『失礼[仕*つかまつ]ります』",
+   "en": "\"Please pardon the interruption.\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "トウカか。入れ。",
+   "en": "Oh, Touka, come in.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "どうした。",
+   "en": "Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ハッ、聖上にお願いしたき儀があり、\\n参上いたしました。",
+   "en": "Your Majesty, I come to you now with a \\nrequest.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "どうした改まって。言ってみろ。",
+   "en": "What's with all the formality?\\nJust tell me what you want.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ハッ、[僭越*せんえつ]ながら申し上げます。",
+   "en": "It is presumptuous of me to propose\\nthis, but...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "どうか[某*それがし]に聖上の御側付を命じていただきたいのです。",
+   "en": "I would like the opportunity to serve \\nas your aide and remain by Your \\nMajesty's side.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "御側付…",
+   "en": "Serve by my side...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『御側付』か。\\n常に主君の側に控え、\\n補佐や護衛を担う者…",
+   "en": "An aide, huh? Someone who's always\\nby their master's side, tasked with\\nprotecting and advising them...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "以前、御側付の話はあったが、身の回りのことはエルルゥがやってくれていたということもあり……",
+   "en": "There was talk of me having an aide\\nin the past, but since Eruruu takes\\ncare of my everyday needs...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "特に必要と感じていなかったので、\\n結局は不要ということになったが……",
+   "en": "...in the end, we decided it wasn't\\nreally necessary, but...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "補佐をする者なら間に合っているが。",
+   "en": "If you're talking about becoming an\\nassistant, I already have enough.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "御側付と補佐は別物であります。\\n御側付とは言わば盾であり刀であり影。",
+   "en": "There is a difference between the two \\npositions. An aide is your sword, \\nshield, and shadow, so to speak.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "聖上の身に降りかかる危険を、\\n[如何*いか]なるものを犠牲にしても排除する者。",
+   "en": "They would sacrifice everything in \\norder to eliminate any danger that \\nmight befall you, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "恐れながら、エルルゥ殿に、\\nそのような真似はさせられませぬ。",
+   "en": "I could never allow Lady Eruruu to put \\nherself in harm's way.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それはそうだが、\\nトウカにもそんな命を捨てるような真似は\\nさせられんぞ。",
+   "en": "You're right, but, I can't allow you\\nto put your life at risk, either.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "聖上の御心遣い、痛み入りまする。\\nですが[某*それがし]はエヴェンクルガ。それで散るのならば本懐であり誇りに御座います。",
+   "en": "I am greatly touched by Your Majesty's \\nconcern, but I am an Evenkurugan. I \\nwould be honored to die a noble death.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "むぅ、しかしな‥‥",
+   "en": "Hmm, but...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "八回に御座います。",
+   "en": "Eight opportunities.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "[某*それがし]がここに立ち、確実に八回\\n‥‥聖上の首を刎ねることが出来ました。",
+   "en": "I had eight opportunities to behead you \\nwhile we were speaking.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "聖上はあまりに無防備。それが聖上の御人柄であり、ゆえに民から愛されているのだと感じております。",
+   "en": "Your Majesty, you are far too \\nunguarded. It is your nature, and I \\nbelieve it is why the people love you.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "だからこそ、聖上を御守する為の御側付なのであります。",
+   "en": "That is why I should guard you,\\nYour Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "[某*それがし]は敵対していた身。\\n未だに信用おけぬ者とお思いかもしれませぬ。",
+   "en": "I know you may still consider me \\nuntrustworthy, as we were adversaries \\nonce.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ですが、この御恩義に報いる為‥‥\\nその信頼を得る機を‥‥",
+   "en": "In order for me to repay this debt of \\ngratitude... please give me the \\nopportunity to earn your trust.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "どうか[某*それがし]に御側付の役目、命じ下さい。",
+   "en": "I beg of you. Please allow me to be \\nyour aide.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "むぅ…",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "困ったな。さすがにここまで頭を下げられると…",
+   "en": "How can I refuse her when she bows her head so low?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "判った。\\nそこまで言うのであれば、\\nお前に側付の任を与える。",
+   "en": "I understand. If you really insist,\\nthen I shall grant you the position\\nof being my aide.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "以後、頼むぞ。",
+   "en": "I'm counting on you from now on.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "聖上‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "御意に！　\\nこれより御側付の任に入りまする！",
+   "en": "Of course! I shall begin immediately.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そう言うとトウカは、\\n控えるように側に立つ。",
+   "en": "With that, Touka stands right next\\nto me.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "同時に周囲の気配を探るような\\nピリピリとした緊張感というか圧迫感が\\n伝わってきた。",
+   "en": "I feel an uneasy tension, like she's\\nscanning the room for any hint of an\\nunwelcome presence.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "殺気とは違うが、息苦しくなるほどの雰囲気。",
+   "en": "The atmosphere is so highly-charged,\\nit's almost suffocating. However,\\nI don't really sense any hostility.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ト、トウカ、\\nもう少し楽にしても‥‥いいんだぞ。",
+   "en": "T-Touka, I'm sure you can ease up...\\na little.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "というか、楽にしてくれ。\\n息が詰まりそうだ",
+   "en": "Should I order her to relax?\\nShe looks like she's on the\\nverge of suffocating...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "いえ、聖上をお守りするには、\\nこれでも足りませぬ。",
+   "en": "I shan't. This is not sufficient for \\nYour Majesty's protection.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "聖上、定時報告に‥‥っЩ\\n",
+   "en": "Your Majesty, I'm here to deliver the periodic report--!!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "（ビクッ━━）",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "声が小さい。",
+   "en": "Speak up.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ハ、ハッЦ　\\n定時報告に参上したでありますЦ",
+   "en": "Y-Yes! I'm here to deliver the periodic \\nreport!!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "うむ、ご苦労。下がって良し。",
+   "en": "Well done. You may leave.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ハッЦ",
+   "en": "Yes, ma'am!!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "カクカクと緊張した足取りで退出してゆく。",
+   "en": "The messenger nervously backs away.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "報告書に御座います。",
+   "en": "Here is the report, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "Th-Thanks...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "早くも後悔という文字が頭の中を\\nグルグルと駆巡っているような気がするのは、\\n気のせいだろうか‥‥",
+   "en": "It may just be my imagination, but it\\nalmost feels like the word \"regret\" is\\nfloating above my head...",
+   "pt": ""
+  }
+ ]
+}

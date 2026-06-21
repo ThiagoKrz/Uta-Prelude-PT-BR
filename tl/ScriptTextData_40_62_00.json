@@ -1,0 +1,90 @@
+{
+ "file": "ScriptTextData_40_62_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "総大将、戻りやした。",
+   "en": "I'm back, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "で、ナ・トゥンクの様子はどうだった。",
+   "en": "So, what's the situation like in\\nNa Tuunk?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "正直、叛軍の旗色はかなり悪いですぜ。",
+   "en": "Honestly... the rebel army's in a real \\ntough bind.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "初めは勢いで圧してたようですが徐々に巻き返されて、今ではほとんど敗走状態です。",
+   "en": "They had good momentum initially, but \\nthey were slowly repelled. They're \\nnearly routed now.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "森の奥に立て籠もっているようですが、\\n潰されるのも時間の問題じゃないですかね。",
+   "en": "They're holed up deep in the forest, \\nbut it's probably only a matter of time \\nbefore they get crushed.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ご苦労だった。下がってゆっくり疲れを癒してくれ。",
+   "en": "Good job. Stand down, and make sure\\nto get plenty of rest.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ウイッス。",
+   "en": "Yes, sir.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥聴いてのとおりだ。",
+   "en": "...It's just as you heard.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "判っているとは思うが、私に出来るのはここまでだ。約束通り支援は続けるが、これ以上の介入は━━",
+   "en": "I'm sure you understand that this is all\\nI can do. As promised, we're providing\\nsupplies, but any intervention--",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ええ‥‥判ってますわ。",
+   "en": "Yes... I understand.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "同じ立場だったとはいえ、叛軍に協力するためあそこまでしたんだ。余程、思うところがあるのだろうが‥‥",
+   "en": "I know she was in the same situation\\nthey are, but given the pact she made to\\nhelp the rebels... that can't have been all.",
+   "pt": ""
+  }
+ ]
+}

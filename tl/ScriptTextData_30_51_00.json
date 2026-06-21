@@ -1,0 +1,456 @@
+{
+ "file": "ScriptTextData_30_51_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロ様、シケリペチムより使者を名乗る方が参りまして、お目通り願いたいとのことです。",
+   "en": "Your Majesty, a person who identifies \\nhimself as an emissary from \\nShikeripechim requests an audience.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "シケリペチムからの使者？",
+   "en": "An emissary from Shikeripechim?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "シケリペチムといえば、確か西に位置する大國‥‥",
+   "en": "Speaking of Shikeripechim, if I\\nremember correctly, that's a large\\ncountry in the southwest...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "それが、こんな辺境の小國に何の用だ",
+   "en": "What would they want with a small backwater country like ours?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『あ、あのっ、まだ来られては困ります』",
+   "en": "\"U-Um, I'm sorry, but please don't \\nenter just yet.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "何だ、外が騒々しいな。",
+   "en": "What's going on? It's noisy out there.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "[退*の]けィ、小娘！",
+   "en": "Get out of my way, girl!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "キャッ！",
+   "en": "Aaah!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "[武人*もののふ]らしき男達がズカズカと入り込むと、止めようとするエルルゥを突き飛ばす。",
+   "en": "Men who look like mononofus barge in.\\nEruruu tries to stop them, but they\\npush her aside.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ちょい待ちな。",
+   "en": "Hold up.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "使者だか何だか知らねぇが、ウチの姐さんを突き飛ばすたぁ、いい度胸じゃねえか。",
+   "en": "I dunno who you think you are, but you \\nsure got guts to push our Lady Eruruu \\naround.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "少しでも動いたら、ブッスリいくぜ。",
+   "en": "If you move even an inch, I'll rip out \\nyour guts.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ほう？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ククッ━━ガハハハハハハЦ",
+   "en": "Hahaha... Bahahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "この村娘が姫君か。さすがは辺境の國よ、笑わせてくれる。",
+   "en": "This country girl is royalty? \\nAs expected from a place like this. \\nDon't make me laugh.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "聞けィЦ　我等が天子たる\\nニウェの御言葉であるЦ",
+   "en": "Listen up! We've come with a \\ndeclaration from our owlo, Niwe!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "これより、この地は天子ニウェが統括することとなったЦ",
+   "en": "From here on out, this land shall be \\nhis!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "天子ニウェに従い、絶対の忠誠を誓えЦ",
+   "en": "Obey our owlo, and pledge absolute \\nallegiance to him!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "この命に背き時、天子の名をもって汝らを駆除してくれんЦ",
+   "en": "If you disobey, we will destroy you in \\nhis name!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "何だと、[巫山戯*ふざけ]んじゃねぇぞ。",
+   "en": "What? You gotta be kidding me.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "降伏勧告‥‥か。しかも何の前触れもなく、ここまで一方的とは随分と舐められたものだな",
+   "en": "A summons to surrender... huh?\\nAnd without any forewarning...\\nThey're greatly underestimating us.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "御託はそれで終わりか。",
+   "en": "Have you finished?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "無断でここまで乗り込み、数々の暴言と振舞い‥‥まさか、無事に出られると思ってはないだろうな。",
+   "en": "You barge in here unannounced, make \\nunreasonable demands, and behave rudely. \\nYou think you'll escape unscathed?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ガハハハハハ、威勢のいい[小童*こわっぱ]よ。",
+   "en": "Hahaha, you energetic kid.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "よかろう、やれるものならやってみるがいい。",
+   "en": "Fine, if you want to do something about \\nit, then do it!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "やれるものならな。",
+   "en": "If you really want.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何ィ…",
+   "en": "What--!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "控えよ、オボロ！",
+   "en": "Stand down, Oboro!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "兄者Ч",
+   "en": "Big bro!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "愚弟の暴言の数々、お許しいただきたい。天子ニウェの御言葉、確かに頂戴[仕*つかまつ]りました。",
+   "en": "Please forgive my foolish friend's rash\\nremarks. We hereby acknowledge receipt\\nof Emperor Niwe's declaration.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ほほぅ？",
+   "en": "Oho?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "私共は天子たるニウェに刃向かうほど愚かではありません。従えと[仰*おっしゃ]るのなら、その御言葉に従いましょう。",
+   "en": "We are not so foolish as to defy Emperor\\nNiwe. If he decrees for us to follow\\nhim, then we shall abide by his words.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ですが、何分急なこと。詳しい話は後程と言うことで、本日は宴でも楽しんでいって下さい。",
+   "en": "However, given the suddenness of this\\nrequest, we must discuss the details\\nlater. For today, please enjoy a feast.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "すぐに宴を用意させます故、お受け頂けましょうや。",
+   "en": "We will prepare it in your honor right\\naway, should you accept our invitation.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ガハハハハハハハハ、判っておるではないか。よかろう、案内いたせ。",
+   "en": "Hahahaha, it's good to see you understand.\\nFine, show us to this feast.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "見損なったぞ、兄者！　あそこまでされて何故━━",
+   "en": "I'm disappointed in you, big bro!\\nAfter their behavior, how--",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "そうして、わざわざシケリペチムに攻め込む口実を与えるつもりですか。",
+   "en": "Are you going out of your way to provide \\nShikeripechim with an excuse \\nfor invasion?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "クッ…",
+   "en": "...Dammit.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "エルルゥ、怪我はないか。",
+   "en": "Eruruu, did they hurt you?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あ…はい。",
+   "en": "Oh, I'm alright...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "すまなかった…",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "え？",
+   "en": "Huh? ",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "　あ、いえ‥‥‥",
+   "en": "Oh, please don't worry...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "チキナロ、いるな？",
+   "en": "Chikinaro, are you here?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "お呼びで御座いますか、ハイ。",
+   "en": "You summoned me, yes?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "シケリペチムに関する知りうることを教えてくれ。",
+   "en": "Please give me all the information\\nyou have on Shikeripechim.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『シケリペチム。南方に位置する大國でありますです、ハイ』",
+   "en": "\"Shikeripechim is a large nation to the \\nsouthwest, yes.\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『そして、統治するのは\\nシケリペチムの[皇*オゥルォ]「ニウェ」』",
+   "en": "\"The owlo of Shikeripechim is Niwe.\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『元々は狩猟部族で知られるヒタンウンタ族の長で、知と武を兼ね備えた[皇*オゥルォ]として知られておりますです、ハイ』",
+   "en": "\"He was originally the leader of the \\nHitan-unta hunting tribe, and he is \\nfamed for both wits and strength.\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『わずか一代で、無数に散らばっていた部族を一つに統括し、その後、自ら天子を名乗り、全土統一を目論む野心家であります』",
+   "en": "\"In a generation's time, he has unified \\ncountless tribes and proclaimed himself \\nowlo, intending to dominate over all.\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "我が國との國力差は？",
+   "en": "And how do they compare in terms of\\npower against our country?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『國土はここの三倍。\\n兵力は十倍といった所でしょうか、ハイ』",
+   "en": "\"Their country is three times as large \\nas ours, yes, and their military \\nstrength ten times as great.\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "十倍‥‥",
+   "en": "Ten times...?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "更に詳しい事をお望みでありましたら、\\n別料金となりますが‥‥[如何*いかが]致します？",
+   "en": "If you would like more information, it \\nwill cost extra, yes... How about it?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "早急に頼む。",
+   "en": "Please go ahead.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "毎度御利用、ありがとう御座いますです、ハイ。",
+   "en": "As always, thank you very, very much \\nfor your business.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "服従せよ‥‥か。",
+   "en": "Obey them... huh?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "樹立して間もない、まだ基盤の安定していないこの時を狙ってきたのでしょう。",
+   "en": "Our country is newly established. Our \\nfoundation is still unstable. Did they \\nset out with these intentions?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "一方的に降伏勧告か‥‥武力行使するまでもないとは、随分と甘く見られたものだ。",
+   "en": "An unconditional decree to surrender...\\nTo not even use military force, they\\nmust be underestimating us.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "現状の戦力差からすれば、当然といえるかもしれません。",
+   "en": "It might be said that this is to be \\nexpected, considering the difference \\nin military strength.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "[巫山戯*ふざけ]るな、そんなものは戦ってみなければ判らないだろう！",
+   "en": "Dammit, we can't know that for sure \\nwhen we haven't even met them in \\nbattle.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "いや、戦うまでもなく、この戦力差は歴然としている。",
+   "en": "No, even without a fight, the\\ndifference in our military power\\nis obvious.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "兄者まで。",
+   "en": "You believe this as well?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "だが、相手が天子を名乗る以上、この要求を突っぱねれば間違いなく攻めてくる。",
+   "en": "As long as our opponent calls himself\\nan owlo, there's no doubt we'll be\\nattacked if we refuse his request.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "まさか…本気で降伏するつもりなのか。",
+   "en": "Don't tell me... you intend to \\nsurrender?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "それで全てが円満に片付くのなら、それもいいが‥‥",
+   "en": "If that would resolve the situation\\npeacefully, it would be fine, but...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "兄者！",
+   "en": "Big bro!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "だが、事はそう単純ではない。",
+   "en": "However... things aren't that simple.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "とにかく今は出来るだけ時間を稼ぎ、その間に何らかの策を講じるしかない。",
+   "en": "For now, we'll stall them as long as\\nwe can. In the meantime, we must come\\nup with a suitable plan.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "さて、どうするか…",
+   "en": "So, what should we do...?",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "file": "ScriptTextData_80_27_21.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "叩き割られた仮面の下から現れたもの。\\nそれは…",
+   "en": "Beneath the broken masks were...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ハクオロさん、この人達って…",
+   "en": "Hakuowlo, these people...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "クンネカムンの民なのか。それも兵などではなく、ただ普通の…",
+   "en": "They were citizens of Kunnekamun, huh? \\nAnd not soldiers... just ordinary \\ncitizens...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そればかりか、中には女や老人、子供までもが…",
+   "en": "To make matters worse, there were \\nwomen, the elderly, and even \\nchildren among them...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ゲンジマル、[こ*・][れ*・]は‥‥何だЦ",
+   "en": "Genjimaru, what is this...!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "我がクンネカムンの、民に御座います。",
+   "en": "They are fellow citizens of Kunnekamun.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ムン！",
+   "en": "Mmph!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "[躊躇*ためら]いは無用‥‥この者達は、もはや死人。楽にしてやることが、せめてもの情けに御座いますれば。",
+   "en": "There is no room for hesitation. They \\nhave already departed. We show mercy by \\nputting them out of their misery.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "今度こそ、何があったか話してもらえるな。",
+   "en": "Can you tell me what's going on now?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ゲンジマル。",
+   "en": "Genjimaru.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥多くを語ることは出来ませぬ。ですが━━",
+   "en": "I cannot say much, however--",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ッ━━Ч",
+   "en": "Ack--!?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ヌ━━？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "いや‥‥何でもない。",
+   "en": "No, it's... nothing.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "何だ、この頭痛は…",
+   "en": "What's with this headache...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "頭が‥‥割れそうだ‥‥",
+   "en": "My head... feels like it's about to \\nsplit in two...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "来ましたか…",
+   "en": "So he's arrived...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "来た？",
+   "en": "Arrived?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "あの男━━！",
+   "en": "That man--",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ディー…？",
+   "en": "Dii...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "やはり早急すぎたか‥‥",
+   "en": "I was too hasty.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "一世代での急激な変化に、肉体も精神も、その負荷に耐えられなかった。",
+   "en": "They could not bear the burden of a \\ntransformation that should have taken \\nan entire generation...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『あ゛‥‥あ゛ぅ‥‥お゛‥‥』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "その苦しみ…私が覚えていよう。だから安らかに眠るがいい。",
+   "en": "I shall remember... thy pain.\\nPlease, rest in peace.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『{W8}あ゛{W8}～{W8}‥{W8}‥{W8}‥{W8}‥{W8}』",
+   "en": "\"{W8}Uuugghh{W8}...{W8}...\\n{W8}...{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "待てっ！",
+   "en": "Wait!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "これは‥‥貴様がしでかしたのか！",
+   "en": "This... \\nWas all this your doing!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そうだ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "な━━",
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "このようなやり方は不本意ではあるがな。",
+   "en": "Although it was not my intention to \\nemploy such methods.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "こんな真似をして、言うことはそれだけ\\nかЦ",
+   "en": "That's all you have to say for \\nyourself!?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "これはこの者達が望んだこと。略奪され、命を奪われ、辱めを受けた者達の悲痛な願い。",
+   "en": "This is what they wished for. The dying \\nwish of those who suffered the \\nhumiliation of invasion...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "私はその望みを叶えただけにすぎない。",
+   "en": "I merely granted their wish.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ディー…",
+   "en": "Dii...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "やっぱりディーなんでしょ？",
+   "en": "It's really you, right?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "どう‥‥しちゃったの、昔のディーはそんなのじゃなかったのに。",
+   "en": "What... what happened to you? \\nThe old you wasn't like this at all!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "いけませんカミュ。",
+   "en": "Stop, Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "お、お姉様？",
+   "en": "S-Sis?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "その者は‥‥ディーではありません。",
+   "en": "This man... is not Dii.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ディーじゃないって‥‥でも、ディーだよ？",
+   "en": "He's not Dii? But... it's gotta be him, \\nright!?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "グ━━ゲンジマル、あの男は…",
+   "en": "G-Genjimaru, that man...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ぬぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉ\\nぉぉぉぉぉぉぉッЦЪ",
+   "en": "Aaaaaaaaahhhh!!!!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ゲンジマルЦ",
+   "en": "Genjimaru!!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ぬ‥‥ぅ‥‥ぅ‥‥ぅ‥‥",
+   "en": "Nghh...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ッ‥‥ク‥‥ぬぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉッЦЪ",
+   "en": "GAAAAAAAAAHHHH!!!!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "何だこれは。老いて腑抜けたか、ゲンジマル…",
+   "en": "What was that? Hast thou grown frail in thine old age, Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ヌグ━━",
+   "en": "Nghh--",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "良かろう。ならば少しだけ相手となろう。",
+   "en": "Very well. I shall engage thee in battle for a time.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『あ゛└─┐…』",
+   "en": "\"Graaahh...\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ノセシェチカのカンホルダリ皇‥‥\\n彼が何故‥‥",
+   "en": "The owlo of Noseshechika...?\\nWhy is he...?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "[痛*ツ]ゥ‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ハクオロさん、大丈夫ですか…",
+   "en": "Are you OK, Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "いや、何でもない。それより気をつけろ、来るぞ。",
+   "en": "I-It's nothing. Hey, more importantly, \\nlook out. Here they come.",
+   "pt": ""
+  }
+ ]
+}

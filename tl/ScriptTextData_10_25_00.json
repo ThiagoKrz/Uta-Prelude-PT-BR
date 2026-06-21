@@ -1,0 +1,132 @@
+{
+ "file": "ScriptTextData_10_25_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ふぁ‥‥何だ、今の物音は",
+   "en": "*Yawn*... What was that noise just now?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "扉の音‥‥？",
+   "en": "The door...?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "誰だ、こんな真夜中に…",
+   "en": "Who would be leaving in the middle\\nof the night...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "外から話し声‥‥\\nこの声はトゥスクルさんか？",
+   "en": "I hear voices outside...\\nIs that Tuskur?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "こんな夜更けに誰と…",
+   "en": "But at this hour, who...?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "そっと窓の隙間を覗いてみる。",
+   "en": "I quietly peek out the window.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "誰もいない‥‥\\n妙だな、確かにあの辺りから‥‥",
+   "en": "No one's there... That's strange.\\nI'm sure they had to be right there...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "もう中へ戻ったか",
+   "en": "Did they come back inside already?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『くぅ～…くぅ～…』",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『すぅ‥‥すぅ‥‥』",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "トゥスクルさんの姿がない‥‥",
+   "en": "There's no sign of Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "まさか、\\nこんな真夜中にどこかへ出かけたのか",
+   "en": "Did she really sneak off somewhere in\\nthe middle of the night?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "まあ、騒ぎ立てる程のことでもないか。\\nどうやら自分で出ていったみたいだしな",
+   "en": "Well, I guess there's no need to make a\\nbig deal out of it. I'm sure she knows\\nwhat she's doing.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "それに、こんなことで心配するような年でもないというか━━ン十年も前に過ぎ去ってるか",
+   "en": "And I'm sure she's been denying for\\nover a decade that she's at an age\\nwhere we should be worrying about her.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "本人の前で言ったら\\n殺されそうだが",
+   "en": "However, if she heard me say that,\\nshe'd probably kill me.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ふぁ‥‥寝るか‥‥‥‥",
+   "en": "*Yawn*... I better get back to sleep...",
+   "pt": ""
+  }
+ ]
+}

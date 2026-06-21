@@ -1,0 +1,432 @@
+{
+ "file": "ScriptTextData_02_01_06.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『キュ～、キョフ～』",
+   "en": "\"Mra, mrawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "コロコロコロ～",
+   "en": "*Roll, roll, roll*...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "[『主』*ムティカパ]の子供が\\nアルルゥの転がす布の玉を追いかけ、\\n懸命にじゃれつく。",
+   "en": "The Mutikapa cub chases after the ball\\nAruruu made out of cloth and pounces on\\nit.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ひとしきり戯れると、\\n今度はそれをくわえ、\\nアルルゥの所に駆け戻る。",
+   "en": "It plays with it for a while, then grabs\\nthe ball in its mouth, and rushes to\\nbring it back to Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ん～、いい子いい子。",
+   "en": "Mmm, good kitty.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "撫でられ、甘えた声をあげている。",
+   "en": "She pets it as it mewls contentedly.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "随分と懐いてるんだな。",
+   "en": "It's really gotten attached to you.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "もともと懐っこい性格みたいですけど、\\nアルルゥを親だと思ってるみたいです。",
+   "en": "It has a pretty affectionate nature to \\nbegin with, but it really thinks of \\nAruruu as a mother.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "どんな時もアルルゥから離れたがらなくて。",
+   "en": "It never wants to leave her side.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そう言われれば、最近ずっと一緒だな。",
+   "en": "Now that you mention it, they've been\\ninseparable lately.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "遊ぶ時はもとより、\\nご飯を食べる時も寝る時も、ずっと一緒だ。",
+   "en": "They've been playing together, eating\\ntogether, and even sleeping together.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そういえば、\\nその子の名前はまだ決まらないのか。",
+   "en": "By the way, have you picked out a\\nname yet?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "え？　えと…それは‥‥",
+   "en": "Huh? Well...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ムックル！",
+   "en": "Mukkuru!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ムックル？",
+   "en": "Mukkuru?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "だから、もっと違う名前にしましょって。",
+   "en": "I've told you, let's name it something \\nelse.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ね、ムックル。",
+   "en": "You like it, right, Mukkuru?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『ウォ？』",
+   "en": "\"Rawr?\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ムックルも、ムックルがいいって。",
+   "en": "See? Mukkuru says Mukkuru is good!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "う～…",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "どうやら、\\nムックルで憶えてしまったみたいだな。",
+   "en": "It seems like it somehow learned\\nto respond to the name Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "もっと可愛い名前がよかったのに。",
+   "en": "It should have a cuter name...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "しかし、\\nこれなら心配いらないかもしれないな…",
+   "en": "At least it looks like we don't have\\nto worry about this one anymore...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "でも、やっぱり不安です。みんなにあんなことを言っちゃいましたけど、この子が大きくなったらどうなるかなって…",
+   "en": "I'm still worried... I know what I said in front of everyone, but what will happen when it's all grown up...?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "おいで、ムックル。",
+   "en": "Mukkuru... Come here.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そう言ってエルルゥは駆け寄ってきたムックルを抱き上げる。ムックルは嬉しそうにその頬をペロペロと舐める。",
+   "en": "Mukkuru rushes over at Eruruu's\\nbeckoning. She picks it up, and\\nit happily licks her cheek.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『ウォフ～』",
+   "en": "\"Mrawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あはっ、くすぐったい。",
+   "en": "Ahaha... that tickles.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "心配いらない。きっと大丈夫だ。",
+   "en": "There's no need to worry.\\nI'm sure it'll be okay.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "きっと‥‥",
+   "en": "Yup, real sure...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "あっ…ちょっと━━",
+   "en": "Ah... Wait--",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "見ると、ムックルが\\nエルルゥの懐の中に\\n潜り込もうと[藻掻*もが]いている。",
+   "en": "When I look over, I see that Mukkuru has climbed inside Eruruu's clothing, trying to snuggle.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ムックル、おなかすいたって。",
+   "en": "Mukkuru says, \"Hungry.\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "くすぐった‥‥\\nひぁЧ　\\nダ、ダメ、そこは。",
+   "en": "That tickles... Ah!? H-Hey!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "お腹空いた？　\\nと、いうことは…おいおい、どこを…",
+   "en": "Hungry? Th-That means...\\nWhoa, hey, where's...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "チューチュー、チュパチュパ…",
+   "en": "*Suck* *suck* *suck* *suck*...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "あうЧ　やっ…だめ‥‥",
+   "en": "Ah!? H-Hey! Stop it!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "チュー、ピチャ、チュルル～…",
+   "en": "*Suck* *drip* *slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ムックル‥‥ダメってば‥‥くふん。",
+   "en": "Mukkuru! I said stop!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "な、何て声をあげてるんだ…",
+   "en": "Wh-Why did her voice suddenly go up...?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "━━が、",
+   "en": "...But...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥え？",
+   "en": "H-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『キュフ～ン…』",
+   "en": "\"Mraaawwwr...\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "すぐに情けない声をあげ、\\n心底ガッカリした感じで這い出てくる。",
+   "en": "After letting out an anguished meow,\\nit came crawling out, utterly defeated.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そして悲しそうな目つきでエルルゥを見た。",
+   "en": "It then looked up at Eruruu with\\nsadness in its eyes.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ど、どうしたの？",
+   "en": "Wh-What is it?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ムックル、可哀想って…",
+   "en": "Mukkuru says, \"How sad...\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "かわ━━",
+   "en": "S-Sad--",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ムックル、おいで。",
+   "en": "Come here, Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『ウォフ～』",
+   "en": "\"Rawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "アルルゥが手を広げると、\\n喜びその懐の中に潜り込む。",
+   "en": "Aruruu extends her hand and Mukkuru\\nhappily climbs into her clothing.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "チューチュー、チュパチュパ…",
+   "en": "*Suck* *suck* *suck* *suck*...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "そして、今度はアルルゥの[そ*・][れ*・]に\\nしゃぶり付いたらしい。",
+   "en": "This time, it seems to have latched\\non \"there\".",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "エルルゥ同様、出るはずがないのだが、\\nそれでもムックルは\\n音を立てて吸い続けている。",
+   "en": "Like with Eruruu, there's no chance anything will come out, but Mukkuru keeps sucking nonetheless.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "むふ～",
+   "en": "Ahhh...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ヒクッ━━",
+   "en": "*Twitch!*",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "『ウォ～…』",
+   "en": "\"Rawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "懐の中から顔を出すと、\\n再び悲しそうな目つきでエルルゥを見る。",
+   "en": "It pokes its head out from her clothing,\\nand once again, it looks over at Eruruu\\nwith sadness in its eyes.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "いや、あれは悲しみというより‥‥\\n哀れみの目か。",
+   "en": "No, that's more than just sadness...\\nthat's pity.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ビキッЦ",
+   "en": "*Glare!*",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ビクッ━━Ц",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『ヒャウ～』\\n",
+   "en": "\"Rawr...\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ガタガタブルブルブル～‥‥",
+   "en": "*Shake* *shake* *tremble*...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "何かが切れたような、割れたような音。",
+   "en": "There's an awful sound somewhere between a snap and a crack.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "そして突然脅え出すアルルゥとムックル。",
+   "en": "Which startles Aruruu and Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "『ヒャウ～ンЦ』",
+   "en": "\"Mraaawwwr!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "し、心配いらない。\\n既に絶対な上下関係が位置づけされてる…",
+   "en": "Th-There's no need to worry. We can all\\ntell who is obviously in charge here...",
+   "pt": ""
+  }
+ ]
+}

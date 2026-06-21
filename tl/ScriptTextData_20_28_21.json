@@ -1,0 +1,198 @@
+{
+ "file": "ScriptTextData_20_28_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "クッケッケ、案外しぶといじゃねえか。だが、それももうすぐ…",
+   "en": "Hehehe, you're tougher than I expected, \\nbut soon, that won't matter...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ハクオロさん、あれ！",
+   "en": "Hakuowlo! Look!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "間に合ったか！",
+   "en": "They made it!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何だぁ、コイツ等━━",
+   "en": "What's with all of these--",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "大変です、我々は包囲されております。",
+   "en": "It's terrible! We're surrounded!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "見りゃ判るんだよ、この糞がЦ",
+   "en": "I can see for myself, you idiot!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "で、ですが…",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "うるせぇ！",
+   "en": "Shut up!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "チッ━━仕方ねぇ。こうなったら一旦後退して態勢の立て直しだ。",
+   "en": "Hmph, there's no other choice. We'll \\nretreat for now to prepare again.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ど、どこへ逃げるんですか。",
+   "en": "Wh-Where should we flee to?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "逃げるんじゃねえ！　態勢を立て直す為に、後ろを一気に突破するんだよ！",
+   "en": "We're not fleeing! We'll break through \\nthe back in one go. To collect \\nour bearings.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "今そんなことをすれば被害が…",
+   "en": "But if we do that, the damage...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ここにいたら余計に被害が\\n出るじゃねえか！",
+   "en": "There will be even more the longer \\nwe're here!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "行きやがれー、一気に突き崩せЦ",
+   "en": "Go! Break through in one blow!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥鋼の陣Ц",
+   "en": "...Swordsmen!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ぬな…",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "槍の陣。",
+   "en": "Spearmen.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ま━━、テ、テメェ等何処行きやがるЦ",
+   "en": "Wai--! Wh-Where do you think you're all \\ngoing, dammit!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ま、待て‥‥",
+   "en": "W-Wait...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ぅ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ううっ。",
+   "en": "Aghh....",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "エ、エルルゥ‥‥",
+   "en": "E-Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "エル‥‥",
+   "en": "Eru...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "└─┐ッЦ",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "テメェが‥‥テメェがいたせいで‥‥",
+   "en": "You... It's because of you...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "殺してやるぞ、テメェだけは何があっても殺してやるЦ",
+   "en": "I'll kill you! I'll kill you, no matter \\nwhat!!",
+   "pt": ""
+  }
+ ]
+}

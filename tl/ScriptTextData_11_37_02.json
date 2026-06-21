@@ -1,0 +1,84 @@
+{
+ "file": "ScriptTextData_11_37_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "エルルゥ、お前とは戦いたくねぇんだ！",
+   "en": "Eruruu, I don't want to fight you!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "だめ…もう戻れないよ…",
+   "en": "It's no use, Nuwangi... We can't go \\nback.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "くそっ！　なんでこんな事になっちまったんだЧ",
+   "en": "Dammit! Why did it have to come to \\nthis!?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "テメェか…まさかここまでやるとは思わなかったぜ。",
+   "en": "You... I didn't think you would get \\nthis far.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ああ、だがきっかけを作ったのは貴様だ。覚悟は出来ているんだろうな。",
+   "en": "Yes, well, you're the one who started this.\\nI hope you're ready for the consequences.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "何だとЧ　お、脅すんじゃねぇよ…",
+   "en": "What!? Don't threaten me...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "脅しなどではないぞ！",
+   "en": "It wasn't a threat!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "お前が首謀者にゃもか？　ワシに逆らってただで済むと思ってるにゃも？",
+   "en": "So you're the one in charge, nyeh? \\nDo you think there won't be \\nconsequences for defying me?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "わかっている。しかしこうなった以上、\\n退く訳にはいかない。",
+   "en": "I know there will be, but we've long\\npassed the point of no return.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "にゃぷーっЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ヌワンギ、今度こそ逃がさんっ！",
+   "en": "Nuwangi, you won't get away this time!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "クズがっ、調子にのるんじゃねぇ！",
+   "en": "Don't get carried away, fool!",
+   "pt": ""
+  }
+ ]
+}

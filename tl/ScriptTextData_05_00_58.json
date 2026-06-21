@@ -1,0 +1,684 @@
+{
+ "file": "ScriptTextData_05_00_58.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふう",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "こんなに早く政務が終わったのは久しぶりだな",
+   "en": "It's been a while since I finished all\\nmy governmental duties this early.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あ…",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "エルルゥか",
+   "en": "Eruruu, is that you?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ん？　その手に持ってるのは薬か？",
+   "en": "Huh? Is that medicine you're holding?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ、はい。",
+   "en": "U-Um, yes.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "これからユズハちゃんのお薬の時間なんです。",
+   "en": "It's time for Yuzuha to take her \\nmedicine...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "そうか。…私も一緒に行っていいか？",
+   "en": "I see... Can I come with you?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "はい、どうぞ。皆もいますから。",
+   "en": "Yes, that's fine. Everyone else is \\nthere, too.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ハイ、ユズハちゃん。",
+   "en": "Here you go, Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "エルルゥが方薬した薬をユズハに渡す。",
+   "en": "Eruruu gives Yuzuha the medicine\\nshe made just for her.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "いかにも苦そうというか不味そうな色をしてるな",
+   "en": "It looks extremely bitter... and the\\ncolor doesn't make it seem any more\\nappetizing.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ありがとうございます…",
+   "en": "Thank you very much...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ユズハはそのドロリとした液体を受け取ると、[躊躇*ためら]うことなく飲み干した。",
+   "en": "Yuzuha takes the liquid from Eruruu\\nand drinks it all without hesitating.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥‥‥おいしい？",
+   "en": "...Is it... tasty?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "おいしいです…",
+   "en": "It is...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "その言葉に物欲しそうな表情をするアルルゥ。",
+   "en": "A gluttonous expression flashes across\\nAruruu's face when she hears what\\nYuzuha said.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "おね～ちゃん。",
+   "en": "Big Sis.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ダ～メ、これはユズハちゃんのお薬なんだから。それにこれ、苦くて美味しくないんだから。",
+   "en": "No. It's Yuzuha's medicine. It has a \\nbitter taste and isn't yummy at all.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お姉ちゃんのウソツキ。",
+   "en": "Liar.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "う━━アルルゥ、嘘吐きってどういう意味。",
+   "en": "Ugh, what do you mean, Aruruu!?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ユズっち、美味しいって言った。",
+   "en": "Yuzucchi said it's tasty.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "そうだけど、それは…",
+   "en": "She did say that, but--",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ウソツキ、ウソツキ、ウソツキツキツキ～",
+   "en": "Liar, liar, liar liar liar...!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あのね、お姉ちゃんは嘘なんか吐いてないの。",
+   "en": "Listen here! I'm not lying!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "じゃあケチンボ。",
+   "en": "Then you're a miser.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ケチンボ、ケチンボ、ケチンボチンボチンボ～",
+   "en": "Miser, miser, miser miser miser...!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "チ━━",
+   "en": "Tch--",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "何だ、今の何か切れるような音は？",
+   "en": "I swear I heard something snap just\\nnow...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ハイ、そんなに言うなら舐めてみたら。",
+   "en": "Fine, if you don't believe me, then you \\ncan try some for yourself.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "きゃっほう。あ～ん━━",
+   "en": "Yippee! Ahh...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ペロッ…",
+   "en": "*Lick*...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "うぎゅ└─┐ッ、ペッペッペッ！",
+   "en": "Uggghhh!! *Spit, spit, spit!*",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ほ～ら、アルルゥ！",
+   "en": "See, Aruruu!? ",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "　だから言ったのに。",
+   "en": "I told you so!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "お水ぅ└─┐",
+   "en": "Water...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "アハハッ、はい、アルちゃん。",
+   "en": "Ahaha, here you go, Aru.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ぷは～…",
+   "en": "Gah...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "でも、ユズっちは美味しいって言ったのに、おいしくないの？",
+   "en": "But Yuzucchi did say it was good...\\nIs it bad?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "苦くておいしいです…",
+   "en": "It's bitter and yummy...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ユズハちゃんは苦いのが好きだから。",
+   "en": "Yuzuha likes bitter things.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あ～、そっか…",
+   "en": "Ohh, I see...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "う～‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "でもこれ、そんなに苦いの？",
+   "en": "But... is it really thaaat bitter?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "カミュちゃんも、ちょっと舐めてみる？",
+   "en": "Do you want to try it, too, Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "う、うん…それじゃ、ちょっとだけ。",
+   "en": "Y-Yeah... I'll just have a little.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ペロッ…",
+   "en": "*Lick*...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ンゥ└─┐ッЦ　な゛、何ごれ…",
+   "en": "Ngh--\\nWh-What's in this!?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "に゛がい゛└┐",
+   "en": "It's so bitter...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "本当に苦そうだな。",
+   "en": "It looks super bitter.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ハクオロさんも舐めてみますか？",
+   "en": "Do you want to try some, Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "う～",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "う～",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥いや、やめておこう。",
+   "en": "...No, I'm fine.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "おじ様ズルい～…",
+   "en": "Uncle, that's not fair...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "いや、ズルイと言われてもな。",
+   "en": "I don't care if you think it isn't fair.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "クスッ…",
+   "en": "Hee hee...!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "あふ‥‥",
+   "en": "*Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ユズハが大あくびをするなんて珍しいな",
+   "en": "Yuzuha doesn't usually yawn that loudly.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "お薬が効いてきたみたい。",
+   "en": "It looks like the medicine's working.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ハイ…少し眠たく‥‥なりました‥‥",
+   "en": "Yes... I'm getting... quite sleepy...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "それじゃあ、そろそろ横になった方がいいですね。",
+   "en": "You should lay down and try to get some \\nrest soon.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "はい…",
+   "en": "Very well...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "それじゃ、みんな出ましょ。",
+   "en": "Alright, then. Let's go, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ユズっちと一緒に寝る。",
+   "en": "I wanna sleep with Yuzucchi.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ダ～メ。",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "う～",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "クスッ…お休みなさい…アルちゃん。",
+   "en": "Hee hee... Good night... Aru.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ん。あした～",
+   "en": "OK. Till tomorrow...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "それじゃ、また明日ね。",
+   "en": "See you tomorrow, Yuzucchi...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "はい…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "何だ今の音‥‥",
+   "en": "What's that sound...?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "今の音‥‥",
+   "en": "That sound...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥まさか！",
+   "en": "...It can't be!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ユズっちЧ",
+   "en": "Yuzucchi!?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ユズハ…ッ━━すごい熱だ。\\nエルルゥ、薬を！",
+   "en": "Yuzuha...! She's really hot!\\nEruruu, give her medicine!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "は、はい！",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "すぅ‥‥すぅ‥‥すぅ‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "もう‥‥大丈夫なの？",
+   "en": "Is she... OK now?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "うん、もう大丈夫。",
+   "en": "Yes, she's fine now.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ふぅ、よかった～…。もうビックリしちゃったよ。",
+   "en": "Phew, thank goodness... That was scary.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "大丈夫だ、アルルゥ。",
+   "en": "She's fine now, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "‥‥でも。",
+   "en": "...But...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "大丈夫、大丈夫だ。",
+   "en": "Look, she's fine.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ん‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥‥しかし、今期に入って、これで三度目の発作だ",
+   "en": "...That was her third seizure this period.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "発作が起きるまでの期間が段々と短くなってゆく気がする",
+   "en": "It seems like they're happening\\ncloser and closer together...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "エルルゥも、そのことに気付いているか…",
+   "en": "Has Eruruu noticed that, too...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "すぅ‥‥すぅ‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "寝言‥‥か。",
+   "en": "Is she... talking in her sleep?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "さぁ、ここはハクオロさんに任せて、二人とも出ましょ。",
+   "en": "OK, let's go. We'll leave this to \\nHakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "え？　でも…",
+   "en": "Huh? But...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "さぁ。",
+   "en": "Come on.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "う、うん…",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "アルルゥも。",
+   "en": "Aruruu. You, too.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "う～",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "それじゃ、後はお願いします。",
+   "en": "We'll leave her in your care, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ん…ああ、わかった。",
+   "en": "Ah... right, understood.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "すぅ‥‥すぅ‥‥すぅ‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha...",
+   "pt": ""
+  }
+ ]
+}

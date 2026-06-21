@@ -1,0 +1,24 @@
+{
+ "file": "ScriptTextData_98_98_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "「戦闘指南」は用語辞典の１項目で、戦闘に関する様々な情報や用語解説を見ることができます。",
+   "en": "You can read various battle-related information and descriptions of in-game terms in the tutorial.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "戦闘準備画面や戦闘中のコマンドメニュー「戦闘指南」、または「用語辞典」からも確認できますので活用してください。",
+   "en": "The tutorial and the glossary can be \\nfound in the Battle Preparation Menu \\nand the Command Menu during battle.",
+   "pt": ""
+  }
+ ]
+}

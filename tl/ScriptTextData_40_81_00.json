@@ -1,0 +1,1080 @@
+{
+ "file": "ScriptTextData_40_81_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "では、これで、しばらくは戦況を\\n維持できると。",
+   "en": "Well, we should be able to maintain the \\nsituation for now.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "はい、その間に態勢を立て直すのが\\n良いかと。",
+   "en": "Yes. We've got to regroup first.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そうか‥‥そんなやり方もあるのか。",
+   "en": "I see...\\nYes, that's a good idea.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふむ、カルラに[伸*の]されたのが余程堪えたのか、随分と素直になったというか…",
+   "en": "Hmm. I wonder if he's accepted his\\ndefeat by Karulau. Or maybe he's\\nbecome complacent?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ん？　あそこにいるのはエルルゥと‥‥\\nこの間の[娘*こ]か",
+   "en": "Huh? That's Eruruu...\\nand that girl from earlier?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "さぁ…",
+   "en": "Go on...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "エルルゥが恥ずかしがっている少女の背を押してる。二人して何して‥‥",
+   "en": "Eruruu's pushing the shy one ahead.\\nWhat are they up to...?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "デ、デリ様‥‥あの…お茶を‥‥",
+   "en": "Lord Derihourai... Um, here is some tea.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ん？　ああ‥‥すまぬ。",
+   "en": "Hm? Ah, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "い、いえ！　そんな‥‥こちらこそ‥‥",
+   "en": "N-No! Please, I am the one who... \\nshould be thankful...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ほぅ‥‥こいつは",
+   "en": "Huh. She's...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ハクオロさんも、どうぞ。",
+   "en": "Have some tea, too, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ああ、ありが━━",
+   "en": "Oh, thank y--",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ただいま～",
+   "en": "I'm back!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "━━Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "戻ったか。",
+   "en": "Welcome back.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あふ～、疲れましたわ～",
+   "en": "Whew. I'm beat.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "もにゅ。",
+   "en": "Up I go!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ぐ…こら、重いから乗っかるな。",
+   "en": "Guh... You're heavy, you know that?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ん～",
+   "en": "Mm!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "└─┐",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "頬をすり寄せるな。",
+   "en": "Quit rubbing your cheeks on me!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ふぅ～、かぷっ。",
+   "en": "Hoo... *Nibble*...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ЦЦЪ",
+   "en": "!!!!!!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ぅいЧ",
+   "en": "Hey!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "い、息を吹きかけるな[耳朶*みみたぶ]噛むな！",
+   "en": "D-Don't blow air on me, and definitely\\ndon't bite my ears!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "でしたら、何をしたらいいんですの？",
+   "en": "Fine. What would you have me do, then?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何もしないでくれ、頼むから…",
+   "en": "Can't you just sit still and do nothing?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "エ、エルルゥ‥‥お茶を‥‥",
+   "en": "Eruruu... The tea...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "スタスタスタスタ‥‥",
+   "en": "*Stomp* *stomp* *stomp*...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "お、おい。",
+   "en": "H-Hey.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "つ、疲れただろう。茶でもどうだ。",
+   "en": "Y-You must be tired. \\nPlease, have some tea.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "な？\\nお、おい、そのお茶は、その[娘*こ]が━━",
+   "en": "Huh? W-Wait. The tea the girl worked...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あら、いただきますわ。",
+   "en": "Oh. Don't mind if I do.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "む└─┐！",
+   "en": "Grrr!!!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ぐ‥‥背中の視線が‥‥",
+   "en": "Guh...I'm being watched by prying eyes...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "こんな所にいたのか。",
+   "en": "So this is where you were.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "みんなで蟲の声を聴いてたの。",
+   "en": "We were listening to the bugs chirping!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "こんな所で寒くはないか。",
+   "en": "You're not cold at all?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ムックルさんが温かいから‥‥大丈夫です‥‥",
+   "en": "I'm okay... Mukkuru is nice and warm...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『ヴォフ』",
+   "en": "\"Aroo!\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そうか。",
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "く└┐‥‥すぅ└┐‥‥",
+   "en": "*Snore*...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "静かだと思ったら、寝てるのか。",
+   "en": "She was just settling down,\\nbut I guess she was just sleepy.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "後で何か羽織るものを持ってこよう。\\nみんなで一緒に居てやってくれ。",
+   "en": "I'll bring you all something to keep\\nyou warm. I'll be back in a bit.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "うん。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ハイ‥‥",
+   "en": "All right...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "さて‥‥",
+   "en": "Now then...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ここにいたのか。",
+   "en": "There you are.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "貴様にどうしても聞きたいことが‥‥\\nいや、頼みがある。",
+   "en": "There's something I have to ask you--\\nNo, I have a request to make.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "何だ━━ですか？",
+   "en": "Wh-What...is it?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "じ、じつは‥‥だな。\\nその‥‥あ、あの女はお前の女か。",
+   "en": "First, u-um... that... is that woman... \\nuh... your woman?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "あの女？　ああ、カルラのことか",
+   "en": "My... woman? Oh, you mean Karulau?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "違━━",
+   "en": "No--",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ゾクッ━━",
+   "en": "*Shiver!*",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "「━━う」と言おうとした瞬間、\\n凍るような視線が突き刺さる。",
+   "en": "As I'm about to speak, I feel a\\nsharp gaze pierce me like an icicle.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "うぐ、むこうの茂みの中に爛々と\\nかがやく目が…",
+   "en": "Grgh... I'm being watched by someone\\nhiding in the bushes over there.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "あ‥‥ああ、そう…だな…です。",
+   "en": "Oh, yeah--yes, I mean. Yes, she is.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "そ、そうか…",
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "それが何か？",
+   "en": "Why do you ask?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "あ、ああ…",
+   "en": "Y-Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "あ、あの女‥‥カルラを俺に譲ってくれ！",
+   "en": "D-Do you think you could convince her \\nto stay here?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ぶ┻╋╋┳ッЧ",
+   "en": "Wh-What!?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "頼む！　この[戦*いくさ]が終ったら、望みのものは何でも譲ろう！　この通りだ！",
+   "en": "Please! After this is all over, I'll \\ngive you whatever you want! \\nLike these!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ああ、そこまで言うなら遠慮無く\\n持ってって━━",
+   "en": "Well, if you really care that much,\\nthen I guess I have no choice--",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ゾクゾクッ━━",
+   "en": "*Shiver* *shiver*...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "何故か、この間のカルラが暴れている光景を思い出す。",
+   "en": "I don't know why, but I recall the\\nsight of Karulau going berserk.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "男達を千切っては投げ千切っては投げる\\nカルラ。",
+   "en": "Tearing the men apart, one by one,\\ntossing them aside like nothing.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "違うのは、何故か千切っては投げられる男達がすべて自分の顔をしていたことだ。",
+   "en": "But it's different now. Now, the men\\nwho were tossed aside have my face.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "い、いや、そういった、物でどうこう出来る問題ではない━━ですから。",
+   "en": "A-Actually, we shouldn't settle this\\nover a bunch of \"stuff\", you know?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "とはいえ、物でどうこうしたんだよな、\\n自分は‥‥",
+   "en": "Pay no heed that I pay for her\\nservices with \"stuff.\"",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥‥‥そうか。",
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "しかし何故、そんなことを。",
+   "en": "I'm curious to know why you want\\nthis so badly.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "俺は‥‥ずっと独りだった。",
+   "en": "I've... always been alone.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "誰も俺を理解してくれなかった。あのカトゥマウですら…",
+   "en": "No one understands me. Even Katumau...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "だが、あんな風に殴られたのは初めてだ。",
+   "en": "But that's the first time I've ever \\nbeen defeated so soundly.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "それに、名前が似ているからかも\\nしれないが、どことなく雰囲気が生き別れた姉上に似ているのだ。",
+   "en": "It might be because their names are \\nsimilar but... she reminds me of my \\nolder sister, who I lost long ago.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "まるで正反対なのにな。",
+   "en": "Even though they seem like complete \\nopposites.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "だから、その姉上本人だ",
+   "en": "Well, yeah, that's because she's her...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "聞かせてほしいんですが、その姉上とは、どんな[女性*ひと]だったんです。",
+   "en": "If you don't mind my asking,\\nwhat was your sister like?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "姉上か…",
+   "en": "My sister...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "姉上は美しく、しとやかで、優しくて‥‥可憐な‥‥",
+   "en": "She was beautiful, lady-like and... \\nshe was very kind.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "嘘はいかんぞ{W75}‥‥ガッЧ",
+   "en": "Are you sure about that? ...Ack!",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "どうした。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "└─┐ッ、い、いえ…",
+   "en": "Whew. N-Nothing.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "何処からともなく拳大の石が‥‥",
+   "en": "A fist-sized rock flew from nowhere...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "姉上は俺の理想であり憧れだ。\\n姉上以上の女性など、これまでに見た事が\\nない。",
+   "en": "My older sister is my inspiration. I've \\nalways looked up to her. I've never met \\nanyone more accomplished.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "それは美化しすぎ‥‥",
+   "en": "Well, that's probably an overstatement.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "グホッ！",
+   "en": "\\nAck!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "これから、どうなさるおつもりですか。",
+   "en": "Moving forward, what do you intend \\nto do?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "さて…どうしたらいいものか。",
+   "en": "Well... What should we do?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "皆さん‥‥もう随分と疲れています。",
+   "en": "Everyone... is already exhausted.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "ああ、もうこれ以上は保たないだろうな。",
+   "en": "Yeah. There's only so much more\\nthey can endure.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "なんとか戦況を盛り返すだけの決め手が\\nほしいところだが…",
+   "en": "It's a golden moment to change the tide\\nof this war in our favor...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "こんな場合、直接親玉の首を狙うのが\\n手っ取り早いんだがな。",
+   "en": "Right now, the best thing we can do\\nis target their leader directly.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "城に忍び込めるわけでもなし‥‥\\nそう簡単にはいかんだろう。",
+   "en": "But we can't just stroll into the\\ncastle. That'd be too convenient.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "忍び込めますわよ。",
+   "en": "But we can.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "‥‥‥‥なに？",
+   "en": "...We can?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "城への抜け道なら知ってますもの。",
+   "en": "I know of a hidden passage that\\nleads straight into the castle.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "あの城はね、地下の湖から大量の水を汲み上げてるの。そこの水路からなら忍び込めますわ。",
+   "en": "There's an aqueduct that draws water\\nfrom an underground lake.\\nThat's our way in.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "本当か！　なら、何故もっと早く知らせなかった。",
+   "en": "Really!?\\nWhy didn't you mention it earlier?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "こちらにも色々とありますのよ。",
+   "en": "My secrets are my own.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "色々？",
+   "en": "Secrets...?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "色々は色々ですわ。",
+   "en": "A magician never exposes her secrets.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "‥‥まぁいい。しかし、その話が本当なら、形勢逆転どころの話ではないぞ。",
+   "en": "...Fine. But if this is all true,\\nwe should be moving, not talking.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "でも、幾つか問題がありますの。",
+   "en": "But it's not all sunshine and rainbows.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "狭い水路を通るから、少人数でしか\\n行けないこと。",
+   "en": "The aqueduct is pretty narrow.\\nOnly a few people can fit at once.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "出る場所は敵の中。\\nこれをどうにかしないと取り囲まれて終わり。",
+   "en": "Also, it'd drop us off right in the\\ncenter of enemy forces. We'd just be\\nsurrounded before we even start.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "ならば総攻撃を仕掛け、これを囮として城内が手薄になったところを、送り込んだ精鋭で将の首を取ればいい。",
+   "en": "Why don't we mount an all-out offensive \\nattack as a decoy? We'll send elite \\nfighters to ambush the unmanned castle.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "デリホウライ…",
+   "en": "Derihourai...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ですが、そのような戦術は一度しか使えません。",
+   "en": "But we'll only get one try at that plan.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "総攻撃を仕掛けたとなれば、その被害はかなりのもの。策に失敗すれば陣の立て直しは出来ず、そのまま総崩れになるでしょう。",
+   "en": "We won't get away with a head-on assault\\nscratch-free. If we fail, it's over.\\nWe wouldn't be able to mobilize.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "もし、自棄になっての玉砕覚悟なら、考え直した方がいいでしょうな。",
+   "en": "If we're so desperate as to accept\\nsacrifice as a plausible solution,\\nthen maybe we need to rethink it.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "違う！",
+   "en": "You're wrong!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "もう皆の体力も限界に来ている。\\nもうこれ以上は保たないだろう。",
+   "en": "Everyone's already at their limit. I \\ndoubt we can keep up much longer.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "そしてこの勝機！\\n逃してしまえば、もはや我等に勝目はない！",
+   "en": "If we let this opportunity slip by, we \\nmay not get another chance!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "辛く‥‥苦しい戦いになるだろう。",
+   "en": "It might become a painful... and \\ndifficult battle.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "だが、これで最後だ。\\nこれに勝利し、我等は自由を手に入れる！",
+   "en": "But this could end it! If we win, we'll \\ngain our freedom!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "皆が求めている自由をЦ",
+   "en": "The freedom everyone here wants!!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "いい顔になったな。",
+   "en": "That wasn't half bad.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "ならば、もう何も言う事はない。\\nお前は自分の信じる道を行くがいい。",
+   "en": "You don't have to explain yourself.\\nJust follow what you believe in.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "ハクオロ‥‥貴様は‥‥",
+   "en": "Hakuowlo... you...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "貴様は…一体‥‥",
+   "en": "Who in the world... are you...?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "私は私だ。それ以外、何者でもない。",
+   "en": "I'm me. There's nothing more to it.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "本当に‥‥本当に申し訳ありません。",
+   "en": "I'm truly... truly sorry.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "気にするな。そら、これを持っていけ。\\n中に食糧と、わずかばかりだが路銀が入っている。",
+   "en": "Don't be. Here, this is for you.\\nIt's got some rations and some\\nspending cash for your travels.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "ここからずっと先のトゥスクルという國へ行きなさい。そこなら、あなた達を受け入れてくれますわ。",
+   "en": "Travel straight from here to a country\\ncalled Tuskur. The kind people there\\nare sure to show you hospitality.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ありがとうございます。この御恩、決して忘れません。",
+   "en": "Thank you very much. I will never \\nforget your kindness.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ほら、お前もお礼を言いなさい。",
+   "en": "Hey, you should thank them.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "ありがとう、お姉ちゃん、おじちゃん。",
+   "en": "Thank you, big sis!! Thank you, Uncle!!",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "おじ‥‥",
+   "en": "Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "ふふふふっ‥‥",
+   "en": "Hehehe...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "さぁ、早く行きなさい。",
+   "en": "Go on, hurry along now!",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "すみません、すみません！",
+   "en": "Thank you! Thank you!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "‥‥‥‥無事に辿り着くといいがな。",
+   "en": "...I'll pray for their safe travels.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "さて、これで全員か。",
+   "en": "OK, was that everyone?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "何故‥‥逃がした。",
+   "en": "Why... did you let them leave?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "今は一人でも多くの戦力が必要。\\nそう言ったのは貴様だが。",
+   "en": "Didn't you say we need as many warriors \\nas we can get?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "理由なんか、いりますの？",
+   "en": "Helping people shouldn't\\ncome at a price.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "ぬ‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "言われた通り、兵糧を全部出しました。",
+   "en": "I've brought out all the food supplies, \\njust as you've requested.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "何だと、どういうつもりだ。",
+   "en": "What do you mean? What are you \\ngoing to do?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "これから、宴を開くに決まってますわ。",
+   "en": "It's for the banquet, of course.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "みんな、デリホウライ様が、みんなの為、明日の為に振舞って下された。",
+   "en": "Everyone! Lord Derihourai has graciously offered to host a feast for you all tonight, to our victory tomorrow!",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "さぁ、呑め、食え、歌って踊るぞ。",
+   "en": "Join us! Drink, eat, sing, dance!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "『おぉ┻╋╋┳っ！』",
+   "en": "\"Yeah!!\"",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "カミュ、[楽*がく]を鳴らします。ユズハ様は歌を。",
+   "en": "Camyu, play some music. \\nLady Yuzuha, please sing for us.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "はい",
+   "en": "Yes!",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "━━っと、アルルゥ、お料理を運ぶの\\n手伝って。",
+   "en": "Oh, Aruruu! Help me carry the food.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "ん。",
+   "en": "'K.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "あ…と、[某*それがし]は何をしたら…",
+   "en": "...What should I...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "では、一緒に踊りましょ。",
+   "en": "How about we have a dance?",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "い、いや、[某*それがし]は…",
+   "en": "N-No, I...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "さぁ、行きますわよ。",
+   "en": "Oh, come on.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "うわわわわっ！",
+   "en": "Ahh!",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "何故だ‥‥",
+   "en": "Why...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "少し前まで怯え啜り泣いていた連中が、\\n死ぬかもしれない[戦*いくさ]を前に何故こうも楽しげにしていられる。",
+   "en": "These soldiers were just crying from \\nfright... How can they be this cheerful \\nbefore a battle where they might die?",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "覚悟を決めた後に悩んでも意味がない。\\nそういうことだ。",
+   "en": "They believe in what they're fighting\\nfor. There's no hesitation.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "俺は‥‥今まで何を‥‥",
+   "en": "What have I been doing all this time...?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "そら、グッといけ。",
+   "en": "Hey. Drink up.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "デリホウライに盃を投げ渡す。",
+   "en": "I hand a cup to Derihourai.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "しばらく[躊躇*ためら]っていたデリホウライだが、\\nそれを一息に飲み干すと、何か吹っ切れた\\nように微笑んだ。",
+   "en": "Derihourai hesitates, but he drinks\\nit in a single go, smiling while\\nenjoying the momentary respite.",
+   "pt": ""
+  }
+ ]
+}

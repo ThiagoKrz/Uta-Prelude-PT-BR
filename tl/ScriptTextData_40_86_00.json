@@ -1,0 +1,1200 @@
+{
+ "file": "ScriptTextData_40_86_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "人は‥‥いないようだな。",
+   "en": "It seems like... no one is here.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "何だか‥‥静かですね。",
+   "en": "It's... strangely quiet.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "守りが手薄になっているからでは、というわけではなさそうですね。",
+   "en": "I suspect it is not because they\\nlack for guards.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ああ、これは限りなく臭うな。",
+   "en": "Yeah, this is pretty suspicious.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "みんな、行っちゃったのかな。",
+   "en": "I wonder if everyone's gone...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "いや、いくら手薄になったとしても、皇居に守りがないのはおかしい。",
+   "en": "No. No matter how undermanned the palace\\nis, it's odd for there not to be any guards at all.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "罠…でありますか？",
+   "en": "Could it be... a trap?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "判らん。だが…",
+   "en": "I don't know, but...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ふッ、ふッ、ふッ━━",
+   "en": "*Sniff* *sniff* *sniff*...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ヤな臭い‥‥肉の腐った臭いする。",
+   "en": "Stinky... Smells rotten...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "腐った臭い…？",
+   "en": "A rotten smell?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "カルラ、待て。",
+   "en": "Karulau, wait.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "このお花‥‥",
+   "en": "This flower...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "美しい…花ですね。普通の花にしては美しすぎる気がしますが。",
+   "en": "How beautiful... I feel as if they \\ntranscend the beauty of ordinary \\nflowers...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "この花がどうかしましたか。",
+   "en": "Is there something unusual about them?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "お姉様‥‥このコ、泣いてるよ。",
+   "en": "Sis... She's crying.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ええ…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥このコ、泣いてる。",
+   "en": "...She's crying.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "泣いている？",
+   "en": "Crying?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "見えてないのなら、そのほうがいいと思う。こんなの…悲しすぎるよ。",
+   "en": "It might be better if you can't see. It's just... too sad.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "この[娘*こ]の目には、何か見えているのか…",
+   "en": "Can Camyu see something...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "これ、これもしかして‥‥ぁ‥‥でもそんなわけ‥‥",
+   "en": "This... Could this be...? Ah, but... it \\ncan't be...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "間違っては、いませんわよ。",
+   "en": "You're not wrong.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "エルルゥの予想通り。",
+   "en": "It is exactly what you think, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "で、でも、あのお花って、動物の骸を苗床に‥‥",
+   "en": "But these flowers only grow on\\nanimal carcasses...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "中でも生きながらにしてヒトを苗床にしたものが、一番美しい花を咲かせるそうですわ。",
+   "en": "It's said they bloom most beautifully\\nwhen planted on sentient beings that\\nare still alive.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "それじゃ‥‥",
+   "en": "Then...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "それじゃあ…これ‥‥全部‥‥",
+   "en": "Then that means... they're all...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『お気に召してもらえて？』",
+   "en": "\"Are these to your liking?\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "！",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "あなたの為に丹誠を凝らして育てましたのよ、カルラ。",
+   "en": "I've put a lot of effort into \\ngrowing these flowers just for you, \\nKarulau.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "それとも‥‥カルラゥアツゥレイと呼んだ方がいいかしら？",
+   "en": "Or should I call you... Karulawaturei?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "カルラゥアツゥレイ━━！",
+   "en": "Karulawaturei--!!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それではやはり‥‥",
+   "en": "That means... she's...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥相変わらず悪趣味ですわね、スオンカス。",
+   "en": "...You have such poor taste as always,\\nSuonkasu.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "久しぶりというのに、つれないお言葉ね。",
+   "en": "It's been so long, and yet you greet me \\nwith such harsh words.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "久しぶり？",
+   "en": "So long?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あなたが消えてからというもの、まるで心に穴が開いたように毎日がどんなに淋しく退屈な日々だったか。",
+   "en": "It was like a hole opened in my heart \\nthe day you disappeared. Do you even \\nknow how lonely it's been for me?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "でも‥‥やっと私の所へ帰ってきてくれたわ。",
+   "en": "But now... you've finally returned \\nto me.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "この日が来ることを、どれだけ待ち焦がれたか。",
+   "en": "Do you have any idea of how much I've \\nlonged for this day when we would be \\nreunited?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "残念ですけど、帰ってきたつもりはありませんわよ。",
+   "en": "Well, unfortunately for you, I have \\nno intention of returning.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ふふふ…あなたは帰ってきたのよ。",
+   "en": "Heheheh, but you HAVE returned.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "そう…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "この叛乱、最初から仕組まれていたということね。",
+   "en": "...You set this rebellion up from \\nthe very beginning.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "何━━",
+   "en": "What--",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "丁度いいところに、最高の餌がありましたもの。使わない手はないでしょう？",
+   "en": "The ideal bait came along at the \\nperfect time. Not using it would be \\na waste, wouldn't it?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "餌‥‥？",
+   "en": "Bait...!?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "餌とはまさか、俺のことか！",
+   "en": "You don't mean... me!!?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "お黙りなさい。餌なんかの出る幕ではないの。",
+   "en": "Be silent now. I have no wish to deal \\nwith lowly bait such as you.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "貴様━━",
+   "en": "You--",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ここまで手こずらせてくれるなんて、すこし誤算でしたけど‥‥でも、これで今度こそ私のものになるのね。",
+   "en": "I made a slight miscalculation in \\nallowing you to slip through my fingers \\nbefore, but now... I'll make you mine.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "まだ懲りてませんのね。",
+   "en": "You still haven't learned your lesson.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "言ったはずですわ。私を所有できるのは、私自身が認めた漢だけって。",
+   "en": "I've already told you. Only the man \\nI deem worthy can make me his.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "それ以上踏み込もうとする者は、相応の酬いを受けること‥‥もう忘れまして？",
+   "en": "Anyone else who tries will receive a \\nfitting punishment. Have you already \\nforgotten?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "それとも‥‥男を失っただけでは、まだ物足りなくて？",
+   "en": "Or... have you not had enough after \\nlosing your manhood?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ぐ‥‥",
+   "en": "Grk...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "う゛‥‥",
+   "en": "Ack...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "な、なんと恐ろしい真似を‥‥",
+   "en": "H-How terrifying...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ふっふふふふふ‥‥そのことなら、むしろ感謝してるくらいですわ。",
+   "en": "Hahahahahaha... I'm actually grateful \\nto you, my dear.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "おかげで、不浄な雄の呪縛から解き放たれたんですもの。",
+   "en": "Thanks to you, I'm freed from living as \\npathetic an existence as the other men \\nin your company.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "さぁ、カルラ。あたしの所へ戻ってらっしゃい。",
+   "en": "Come now, Karulau. Come back to me.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ラルマニオヌの皇宮と同じ暮らしを‥‥\\nいいえ、もっと贅沢な暮らしをさせてあげる。",
+   "en": "We can live as you did in the palace of\\nLarmanionu... or even more luxuriously,\\nif that is your preference.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ふふふふふ‥‥判ってませんのね。",
+   "en": "Heheheh... You don't understand at all.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "あんな生活、[窮屈*きゅうくつ]な上に退屈なだけですわ。",
+   "en": "Besides being rigid and constraining, \\nthat kind of life is too boring.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ヒトはその日生きていけるだけの糧と、蟲達の[子守歌*ユカウラ]を聞きながら大地の寝床に横たわれれば、それで十分。",
+   "en": "People only need food to live and to \\nsleep on the ground while listening to \\nthe insects sing.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "そして、いくさ場を駆け、猛者と戦い、気心の知れた友と酒を交わし、愛しい漢に身を委ねる。",
+   "en": "They only need to fight alongside their \\nbrethren in war, to drink with friends, \\nand devote themselves to loved ones.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "それが本当の贅沢というものではなくて？",
+   "en": "Are those not the true luxuries of life?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "そう言うと思ってたわ。何者にも縛られない、あなたらしい言葉ね。",
+   "en": "I thought you would say that. It sounds \\njust like you, the life of a woman who \\nisn't bound to anything.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "だからこそ‥‥手に入らないからこそ、あなたは美しい。",
+   "en": "It is precisely because of your \\nunattainability that you are \\nso beautiful, Karulau.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "それなら‥‥",
+   "en": "But in that case...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あなた方の命と引き替えになら、どう？",
+   "en": "What about in exchange for your lives?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ふふっ、私に脅しは無駄ですわよ。",
+   "en": "Heh, I am not afraid of threats.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ホホホホッ、そうかしらね？",
+   "en": "Hohoho, is that so...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "確かにあなたは、自分のことなら、どんな苦にも耐えられるでしょう。",
+   "en": "You may be able to endure any amount of \\nsuffering inflicted upon your \\nperson...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "でも‥‥それが他人の苦しみならどうかしら？",
+   "en": "But what if it were the suffering of \\nothers?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "カルラ、あなたはね、自分が思っているより、ずっとずっと甘ちゃんなの。",
+   "en": "You are much, much more sentimental \\nthan you believe yourself to be, \\nKarulau.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "非情になりきれない。自分の辛さには耐えられても、他人の辛さには耐えられないの。",
+   "en": "You are not completely detached. Even\\nif you can endure your own pain, you\\ncannot bear to see that of another.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "こうしてここに現れたのが何よりの証拠。",
+   "en": "That you are here now is proof enough.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "さぁ、もう一度返事を聞かせていただこうかしら。",
+   "en": "Will you reconsider now, Karulau?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "断りますわ。",
+   "en": "I will not.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ヒクッ━━",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "何故って、私は既に‥‥",
+   "en": "After all, I've already...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "この御方の[も*・][の*・]ですもの。",
+   "en": "...become his.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "な━━",
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ЦЦЪ",
+   "en": "!!!!!!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "そう言うとカルラは、こちらの手を掴んで一方を胸に、一方を下腹部にそえた。",
+   "en": "Saying that, Karulau grabs my hands \\nand forces me to embrace her.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "カルラ、こんな時に何を\\n[巫山戯*ふざけ]て━━ぐ？",
+   "en": "Karulau, what are you fooling around \\nat a time like this for--agh!?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "う、動かん",
+   "en": "I-I can't move.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "握られたカルラの手が、ものすごい力で固定されている",
+   "en": "Karulau is holding my hand in place \\nwith such force...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "んっ‥‥いけませんわ、こんな時にそんな‥‥",
+   "en": "Hmm, this won't do... At this time \\nand place...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "何を言って…放せ━━",
+   "en": "What are you saying...!? \\nLet me go--!",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "い゛ッ。",
+   "en": "Ack--",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ああん、いけませんわ、そんなに[動いたら*・・・・・]。",
+   "en": "Aaahh, this won't do...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "い゛┻╋┳だだだだッЦ",
+   "en": "Ow--!! Ow, ow, ow, ow!!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "て、手が紫色に‥‥",
+   "en": "M-My hand is turning purple...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "そ、それは暗に、抵抗したら握り潰すと言う意味か？　そうなのかぁ━━Ч",
+   "en": "Is she hinting that if I resist, \\nshe'll crush my hand!? Is that what \\nshe means--!?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "カルラが認めた男‥‥？",
+   "en": "A man you've deemed worthy...?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "そんなもの…そんなものデタラメに決まってるわЦ",
+   "en": "That's... That's obviously nonsense!!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "うむ、まったくもって、その通り…",
+   "en": "Yes. As a matter of fact, that's\\nexactly what it is.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "い゛┻╋┳ッ！",
+   "en": "Oww--!!",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "こ、こら、まだ何も言ってないだろう。",
+   "en": "H-Hey, I still haven't said anything, \\nhave I!?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "あら、そうですの？",
+   "en": "Hmm, is that so...?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "ギリッ━━Ц",
+   "en": "Grr--!!",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "あたしのカルラと‥‥\\nあんなに親しげに‥‥",
+   "en": "To be so intimate with my dear \\nKarulau...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "[こ*・][れ*・]の、何処がそう見える。お前達も、黙って見てないで何とかしてくれ。",
+   "en": "How does this look anything like \\nintimacy? Don't just stand there, \\neveryone... Help me...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "トウカ。",
+   "en": "Touka...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "ハッЧ",
+   "en": "\\nHuh!?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "も、申し訳ありませぬ、ただちに━━",
+   "en": "M-My apologies, at once--",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "やめぬかカルラ！　聖上がお困りであるぞ。",
+   "en": "Why will you not cease this, Karulau? \\nHis Majesty is troubled.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "あら、もしかして妬いてますの？",
+   "en": "Oh, are you jealous?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "なЧ　なな、何を━━",
+   "en": "Wha-Wh-Wh... What--",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "顔にそう書いてありますもの。",
+   "en": "It's written all over your face.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "顔に━━Ч",
+   "en": "On my face--!?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "ハッЧ",
+   "en": "\\nHuh!?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "顔にそんなものが書いてある筈が━━",
+   "en": "It is impossible for such things to be \\nwritten on my face as you claim--",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "ふふっ。",
+   "en": "Hehe.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "な、何だ。その笑いはどういう意味だ！",
+   "en": "Wh-What? Why are you laughing!?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "指をくわえて見てないで、御一緒に愛されればよろしいのに。",
+   "en": "Don't just stand there. You can share \\nin his love.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "そのような‥‥[某*それがし]はそのような‥‥",
+   "en": "Something such as that... \\nSomething such as that, I...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "そのような？",
+   "en": "Something such as...?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "む‥‥く‥‥は、破廉恥なЦ　恥を知れ、恥をЦ",
+   "en": "Ack!! Y-You're shameless!! Shame... \\nshame on you!!",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "破廉恥？",
+   "en": "Shameless?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "ふふふっ、この意味も知らず、それを破廉恥と侮蔑するようなことこそ、不躾とお思いになりませんこと？",
+   "en": "Hehe, don't you think it's a little too \\nmuch to call me shameless when you don't \\neven know what we're doing?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "く‥‥く‥‥",
+   "en": "Ack...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "クキ┻╋┳ッЦ",
+   "en": "Gaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "駄目だ‥‥",
+   "en": "It's useless...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "カミュは━━",
+   "en": "Camyu--",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "うわ‥‥",
+   "en": "Whoa...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "カミュ？",
+   "en": "Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "そんなトコを‥‥そんなして‥‥そんなコトまでЧ",
+   "en": "Doing something like that... \\nGoing so far!?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "カミュ。",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ふぁ…そうやってやるんだ…",
+   "en": "Huh... so, that's how you do it...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "うわ‥‥うわ‥‥うわぉ‥‥",
+   "en": "Wow... wooow...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "何か駄目っぽい‥‥",
+   "en": "Somehow, I don't think she'd be \\nmuch help.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "そうだ、ウルト。",
+   "en": "OK... Uh, Uly...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "はい、お呼びでございますか。",
+   "en": "Yes, you called?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "これを何とかしてくれ。",
+   "en": "Please do something about this...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "これ‥‥と、[仰*おっしゃ]られますと？",
+   "en": "What do you mean \"about this\"...?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "‥‥何？",
+   "en": "...Wh--",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "見て判らないか、このカルラをどうにかしてくれ。",
+   "en": "Can't you see for yourself? \\nPlease do something about Karulau.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "カルラを？",
+   "en": "About Karulau?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "カルラを‥‥",
+   "en": "About Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "ウルト？",
+   "en": "Uly?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "まさか、この状況を理解していない‥‥のか？",
+   "en": "Don't tell me she doesn't know \\nwhat's going on?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "ああ。",
+   "en": "\\nYes.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "そういうことでしたか。申し訳ありません、そこまで考えが及びませんでした。",
+   "en": "Is that what you meant? My apologies, \\nI... could never have imagined...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "カルラ、それはおやめなさい。",
+   "en": "Karulau, please stop that.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "ふぅ、判ってくれたか",
+   "en": "Phew, does she finally get it?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "右手と左手の位置が逆です。",
+   "en": "The placement of your right and left \\nhands should be swapped.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "‥‥‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "それは、殿方の左手を左胸に。右手を腹部へもってゆくのが基本です。",
+   "en": "Gentlemen should put their left hand on \\nthe left side of the chest and their \\nright hand on the waist.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "あら‥‥そう言われれば、逆でしたわね。",
+   "en": "Oh, now that you've mentioned it, \\nhe did the exact opposite...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "あ゛┻╋┳ッ、やめ━━人の関節は、そんな方向には…あ゛┻╋┳Ц",
+   "en": "Ah--stop, stop, stop!! People's joints \\ndon't bend that way!! Ahh--!!",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "これでよろしいですね。",
+   "en": "It should be fine now.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "だ、駄目だ、判ってない…",
+   "en": "I-It's useless... She doesn't get it...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "アルルゥは━━",
+   "en": "Aruruu--",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "う～",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "むぉ？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "アルルゥが[躰*からだ]を割り込ませるようにグイグイと押してくる。",
+   "en": "Aruruu hugs me.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "　グイッ、グイッ━━",
+   "en": "*Squeeze* *squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "アルルゥ、何をして…",
+   "en": "Aruruu, what--?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "　グイッ、グイッ、グイッ━━",
+   "en": "*Squeeze* *squeeze* *squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "ふふっ、アルルゥも一緒に愛されたいのですわ。",
+   "en": "Hehe, Aruruu wants to hug you as well.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "ん！",
+   "en": "Yeah!",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "『ん』って…",
+   "en": "\"Yeah\"...?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "　グイッ、グイッ━━",
+   "en": "*Squeeze* *squeeze*...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "なでなで。",
+   "en": "Pat.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "なでなでする。",
+   "en": "Pat!",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "こ、こうか？",
+   "en": "L-Like this?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "なでりなでり…",
+   "en": "I stroke her head.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "んふ└─┐",
+   "en": "Mmhm.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "‥‥‥‥‥‥駄目だ",
+   "en": "...It's hopeless.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "そうだ、エルルゥは━━",
+   "en": "OK, Eruruu--",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "エルルゥ？",
+   "en": "Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "プイッ━━",
+   "en": "*Looks away*...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "うぁ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "あ‥‥ぅ‥‥‥‥",
+   "en": "Ah... ugh...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "‥‥てやる‥‥",
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "殺してやるわぁぁぁぁぁぁЦ",
+   "en": "I'll kill youuuuuu!!",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "いえ、そんなことでは生温いわ。",
+   "en": "No, that's going too easy on you.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "苗床にして、死にたくても死ねないようにしてやるぅぅぅЦ",
+   "en": "I'll use you as living compost for the\\nflowers! Alive and aware, even\\nwhen you beg me for death!",
+   "pt": ""
+  }
+ ]
+}

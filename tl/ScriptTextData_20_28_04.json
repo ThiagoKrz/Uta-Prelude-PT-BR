@@ -1,0 +1,72 @@
+{
+ "file": "ScriptTextData_20_28_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "テメェが…テメェさえいなければ…",
+   "en": "You... If only you weren't here...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "勝負はついた。もうあきらめろ。",
+   "en": "The battle has been decided.\\nGive up already.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "うるせえっ！　俺に…俺に命令するなっЦ",
+   "en": "Shut up! Don't order me around!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "エ、エルルゥ…",
+   "en": "E-Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ちくしょうっ！",
+   "en": "Dammit!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "どけっ、ガキンチョ！　どかねぇとブッ殺すぞЦ",
+   "en": "Move it, brat! If you don't, I'll kill \\nyou!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "だめ…ムックル！",
+   "en": "Don't...! Mukkuru!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『グルルル…』",
+   "en": "\"Arooroo...!\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ひいっ！",
+   "en": "Ah!",
+   "pt": ""
+  }
+ ]
+}

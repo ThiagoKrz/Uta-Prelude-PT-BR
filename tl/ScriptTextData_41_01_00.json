@@ -1,0 +1,3522 @@
+{
+ "file": "ScriptTextData_41_01_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロさん、お茶がはいりました。",
+   "en": "I brought you some tea, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ああ、ありがとう。\\nでは少し休ませてもらうとするか。",
+   "en": "Ah, thanks. I'll take a break.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ふぅ‥‥美味い‥‥。\\n身体に染み入るな‥‥",
+   "en": "Phew... Delicious. \\nIt really warms me up.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "　コキッ、コキッ━━",
+   "en": "*Crack* *crack*...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ぬ‥‥く、しかし肩がガチガチだ",
+   "en": "Ngh... ah, but my shoulders are so \\nstiff.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ここ何日か、ずっと机の前に[齧*かじ]り付いていたからな",
+   "en": "Is it because I've been stuck at my \\ndesk these past few days?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あ、あの、ハクオロさん。",
+   "en": "U-Um, Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "その‥‥よかったら、\\n肩をお揉みしましょうか？",
+   "en": "Well... if it's alright with you, would \\nyou like me to rub your shoulders?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ああ、そうだな。お願いしようか。",
+   "en": "Ah, yes. If you don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "はいっ。",
+   "en": "Of course not.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "それじゃあ、失礼しますね。",
+   "en": "A-Allow me.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "　モミ、モミ、モミ‥‥",
+   "en": "*Rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "う‥‥あぁぁ‥‥気持ちいい‥‥",
+   "en": "Oh, that feels great...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "わ‥‥ハクオロさん、すごいガチガチ\\nですよ。",
+   "en": "Wow... Hakuowlo, you're really stiff.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "っ‥‥そうか。まぁここ数日‥‥ずっと\\n机に[齧*かじ]り付いていたからな。",
+   "en": "Ah, really? Well, I've been stuck \\nat my desk...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "じゃあ、いっぱい[解*ほぐ]さないといけませんね。",
+   "en": "Then I'll just have to work out \\nthe knots.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "　モミ、モミ、モミ、モミ‥‥",
+   "en": "*Rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "う‥‥くぅ‥‥。強すぎず弱すぎず、\\n何とも絶妙な力加減‥‥",
+   "en": "Phew... It's not too strong or too \\nweak... It's really just right.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "どうですか？　よくおばあちゃんの肩を\\n揉んでいたから結構自信あるんですよ。",
+   "en": "How do you feel? I used to rub \\nGrandma's shoulders a lot, so \\nI'm quite confident about my skills.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ああ、いい感じだ。そのまま続けて\\nくれないか。",
+   "en": "Yeah, it feels great. Could you keep \\ngoing?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "はい。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "　モミ、モミ、モミ、モミ‥‥",
+   "en": "*Rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "はぁぁ‥‥生き返る‥‥",
+   "en": "Phew... She's really bringing me \\nback to life.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "にしてもベナウィめ、[附*つ]けが溜まってた\\nとはいえ、ここまで容赦なくこき使うとは",
+   "en": "Still... Benawi's pushing me so hard \\nbecause the paperwork's piled up...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "私に恨みでもあるのか？",
+   "en": "Is he mad at me?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "無いとでも思っているのですか？",
+   "en": "\\nDid you think there would be no resentful feelings?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ぬくЧ",
+   "en": "Ack!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "な、何も言ってないのに、何故判った",
+   "en": "H-How did he know even though I didn't \\nsay anything?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そのように恨みがましい目で見つめられて、気付かないとでもお思いですか。",
+   "en": "You thought I would not notice your \\nspiteful looks?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ぐ‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "[政*まつりごと]を全て私達に押し付け、御自身は[物見遊山*ものみゆさん]の旅へ出たのです。\\n恨まれて当然かと。",
+   "en": "You pushed all matters of state onto us \\nand left for your own amusement. It is \\nonly natural to feel resentful.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "いや、それは‥‥",
+   "en": "No, that was--",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "聖上は[物見遊山*ものみゆさん]の旅をしていたのです。",
+   "en": "Your Majesty, you left on a trip for \\nyour own amusement.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "何処かの國に荷担したのでもなければ、\\nましてや正面を切っていくさ場に身を投じたなどということは断じてありません。",
+   "en": "It is unthinkable that you would \\ninterfere in another country's affairs \\nand throw yourself into battle.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥違いますか？",
+   "en": "...Am I wrong?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "う‥‥ぐ‥‥まぁ‥‥そうなるか。",
+   "en": "Gah... uh... it's... as you say?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "では、聖上。あまりゆっくりしておられては、終わるものも終わらなくなりますので。",
+   "en": "Well then, Your Majesty. If you remain \\nprudent, what needs to be finished \\nwill be finished.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ふぅ、判った。判ったから[止*とど]めを刺すな。",
+   "en": "*Sigh*... I get it, I get it...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "あ、あはは‥‥",
+   "en": "A-Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "やれやれ‥‥",
+   "en": "Good grief...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ん？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ふむ‥‥‥ベナウィ、この報告書は。",
+   "en": "Hm... Benawi, this report...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "そちらは、聖上が不在なされていた間の\\nものとなります。",
+   "en": "Your Majesty was absent when we \\nreceived it.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ほぅ‥‥‥",
+   "en": "Oh... ",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "例の件、片がついていたか。\\n何やら、一波瀾あったようだが。",
+   "en": "Has the matter in question been settled? It seemed somewhat troublesome.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥少々。",
+   "en": "...Somewhat. ",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "波瀾、と言うほどのものでは\\nありませんが。",
+   "en": "However, I would not go so far as to call it troublesome.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ふむ‥‥",
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ハクオロさん、どうかしたんですか？",
+   "en": "What's wrong, Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "詳しく聞かせてもらおう。\\nなかなか面白そうだ。",
+   "en": "Benawi, could you give us the details?\\nIt seems pretty interesting.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "さほど面白いとは思えませんが。",
+   "en": "Though I do not find it particularly of note... ",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "\\nそうですね、あれは聖上が任を投げ出し、\\n[物見遊山*ものみゆさん]へと出た三日後のことです。",
+   "en": "Yes, it was three days after Your Majesty went on vacation.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "だから‥‥",
+   "en": "I'm telling you...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "まぁいい。続けてくれ。",
+   "en": "\\nAh, fine... Continue.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "では‥‥",
+   "en": "It was like this, you see...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "よう、どうした。もう上がりだってのに、こんな所でくすぶってるなんて珍しいじゃ\\nねえか。",
+   "en": "What's going on? It's rare to see you \\nthree holed up in a place like this, \\neven though we're done for the day.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あ、クロウさん。",
+   "en": "Oh, it's Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "お疲れ様です。",
+   "en": "Welcome back, Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥[五月蠅*うるさ]い、余計なお世話だ。",
+   "en": "...Shut up. It's none of your business.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "何だ何だ？　随分と御機嫌斜めだな。",
+   "en": "Huh? You look like you're in a real bad \\nmood.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ははぁ、なるほどね。妹さんが居ねえから、イライラしてるってワケかい。",
+   "en": "Ohh, I see. Your sister ain't here, so \\nyou're getting antsy worrying about her.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "おいおい、その物騒なエモノを仕舞えって。",
+   "en": "Hey, hey, put that thing away.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "妹さんのことなら心配すんな。",
+   "en": "Don't worry about her.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "総大将や姐さんが一緒なんだ。\\nここで留守番しているより、はるかにいいってもんだ。",
+   "en": "She's with His Majesty and Karulau. \\nIt's a lot better than staying here.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥貴様に、何が判る。",
+   "en": "...What in the world do you know about \\nher circumstances?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ま、判らねぇな。でもよ、オメェさん。\\n総大将にすべてを[委*ゆだ]ねたんじゃねえのか？",
+   "en": "Nothing at all, but didn't you entrust \\nher life to His Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "なのにそんなに[狼狽*うろた]えてるってことは、\\n総大将を信用してねえのか？",
+   "en": "And still, you look so troubled... \\nDoes that mean... you don't trust him?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ッ━━貴様、言っていいことと悪いことがあるぞЦ",
+   "en": "You bastard! There are things you can \\nsay and things you can't!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "んだったら、無事に帰ってくるって信じ、待っててやるこった。",
+   "en": "Then, you should wait quietly and \\nbelieve that they'll get back safe.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "第一、心配してた所で、どうにかなるモノでもあるめえ？",
+   "en": "It's not like worrying's gonna do \\nanything to help them, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ク‥‥",
+   "en": "Kgh...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "クロウさん、それ以上はお控え下さい。",
+   "en": "Kurou, we'd like it if you watched \\nyour mouth.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "でないと、身体に無数の穴が開くことに\\nなります。",
+   "en": "Otherwise... you might find yourself \\nfull of extra holes.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "っとと、判ってるって。こっちだって、\\nンな事を言いに来たんじゃねぇんだからよ。",
+   "en": "Alright, alright, I got it. That's not \\nwhat I came here for, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "まぁ、それは置いといて、オメェさん\\n暇だろ？",
+   "en": "You're free now, right?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "だったらどうした。わざわざそんな事を\\n言う為に来たのか。",
+   "en": "So what if I am? Did you come here \\njust to ask if I have time to spare!?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "なに、折角だ。一杯どうだって思ってな。",
+   "en": "Well, I was just thinking... \\nit's a perfect time to have a drink.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "そして口元でクイッと盃を傾ける仕草。",
+   "en": "Kurou mimed drinking from a cup.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "‥‥そんな気分じゃない。",
+   "en": "...I don't feel like it.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "あぁ‥‥そういやオメェさん、酒はあまり強い方じゃなかったか。",
+   "en": "Come to think of it... you don't handle \\nyour alcohol well, huh?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "じゃあ、仕方ねえ。\\n誘っちまって悪かったな。",
+   "en": "I guess it's too bad. \\nSorry for asking you.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "━━ッ、どういう意味だ。",
+   "en": "What are you implying!?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "そんな突っかかるなって。別に深い意味はねえんだからよ。",
+   "en": "Don't get so mad. I didn't mean \\nanything by it.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "しっかし参ったね。総大将がいねえと、\\nここまで呑む相手に不自由するたぁ\\n思ってもみなかった。",
+   "en": "Gah, but this really sucks. I never \\nthought it'd be so hard to find a \\ndrinking buddy when His Majesty's gone.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "そうなんですか？",
+   "en": "Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "そうなんだよなぁ。総大将はもとより、\\nあの姉ちゃん達も意外とイケル口だからよ。",
+   "en": "Yeah, that's right. His Majesty can \\ndrink a lot, but the women also have a \\nreally high tolerance for alcohol, too.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "んだから、大抵誰かと呑んだりするわけよ。",
+   "en": "I usually end up drinking with someone.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "他の人は居ないんですか？",
+   "en": "Isn't there anyone else you could ask?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "クロウさんの所のヒトとか、お酒好きに\\n見えますけど。",
+   "en": "The people you're normally around seem \\nto like sake.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "あいつらなぁ。確かに酒好きの連中だが、毎日怒鳴ってしごいてくる奴と一緒に呑んでちゃ、気の休まる暇が無えだろう？",
+   "en": "Well, they do like sake, but I can't \\nrelax with people who lecture me \\nevery day, y'know?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "へぇ‥‥",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "前から思ってたんですけど、\\nクロウさんって見かけによらず気配りって\\n言うか、思いやりがあるんですね。",
+   "en": "I've thought this for a while, but \\nyou're more caring than you look. \\nPerhaps even... \"considerate\".",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "おいおい、見かけによらずたぁヒデェな。それを言うなら『見かけ通り』、だろ。",
+   "en": "Hey... that's mean. You could've said, \\n\"You're really considerate, Kurou\".",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "アハハ。",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "まぁ、そんなワケで一緒に呑める奴を\\n捜してたんだがな。",
+   "en": "Anyway, that's why I'm looking for a \\ndrinking buddy.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "酒が苦手じゃ仕方ねェか。仕方ねえ、\\n今日も一人で呑むとするか。",
+   "en": "It's too bad you don't agree with \\nalcohol. I'll just drink alone today.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "待て。",
+   "en": "\\nWait.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "あん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "そこまで言うなら付き合ってやる。",
+   "en": "If you insist, then I'll drink \\nwith you.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "ああ？　無理すんなって。",
+   "en": "Huh? You don't gotta force yourself to.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "弱え奴を無理に誘うってのは、酒呑みの\\n義に反するからな。",
+   "en": "Making someone drink when he can't hold \\nhis liquor goes against the spirit of \\ndrinking.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "第一、あんな[美味*うめ]ぇものを[不味*まず]そうに\\n呑まれちゃたまんねぇし、勿体ねぇ。",
+   "en": "It's a waste to drink something so good \\nlike it's something disgusting.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "━━ッ、さっきから黙って聞いていれば\\n弱いだの苦手だの、聞き捨てならん！",
+   "en": "I can't just let you continue saying \\nthese things about me! That I'm... that \\nI'm weak to alcohol!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "俺が弱いだと？",
+   "en": "I'm weak to it?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "そんなことをほざくのは、それを確かめて\\nからにするんだな。",
+   "en": "You can say that after you see for \\nyourself!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "いや、あのよ‥‥",
+   "en": "Hey, uh... you know...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "何をしている、行くならさっさと行くぞ。",
+   "en": "What are you doing!? Hurry up! Let's go!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "やれやれ、何をムキになってんだか。\\n別にンなつもりは無かったんだがねぇ‥‥",
+   "en": "Oh, man... Why are you getting so mad? \\nThis wasn't what I meant...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "若様、負けず嫌いですから‥‥",
+   "en": "Ah, our young master is a sore loser, \\nafter all...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "多分この間の事を、気になさってるんじゃないかと思います。",
+   "en": "Perhaps he may still be upset about \\nwhat happened last time...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "この間？",
+   "en": "The last time?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "この間、兄者様達と盃を交わした翌日、\\nひどい二日酔いになってエルルゥ様の所へ\\n薬をもらいに行ったら。",
+   "en": "The day after he had a few drinks with \\nHis Majesty and the others, he sought \\nLady Eruruu's help for his hangover.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "一緒に呑んでいたエルルゥ様から、何も\\nなかったように平然とした顔で、弱い\\nから呑みすぎないようにと注意されたんです。",
+   "en": "She was there as well, and she was \\ncompletely fine. She told him to drink \\nless because he's weak to alcohol.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "あ～、成程な。",
+   "en": "Ah, I see...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "まぁ、気持ちは判らんでもねぇけどよ。\\nそれで不甲斐なく思う必要はねえんだが。",
+   "en": "Well, it's not like I don't get how he \\nfeels, but there's no need to feel \\nashamed of it.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "何しろあの姐さん、あれでも結構な\\n口だからな。",
+   "en": "After all, Eruruu can drink a lot.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "え、そうなんですか？",
+   "en": "Oh? Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "でも、エルルゥ様って弱いように思えるんですけど。",
+   "en": "But... I always thought that Lady \\nEruruu seemed weak to alcohol.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "そう見えるだろ？\\nだがな、姐さんは呑むとすぐに酔っぱらうが、そこから潰れたりしねえんだよ。",
+   "en": "That's how it seems, right? But even \\nthough she gets drunk pretty fast, she \\ndoesn't collapse right then and there.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "二日酔いで苦しんでる姿も見たこともねぇしよ。",
+   "en": "I've never seen her get a hangover, \\neither.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "へぇ‥‥",
+   "en": "Huh...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "何をしている。行くのか、行かないのかЧ",
+   "en": "What are you doing!? Are we drinking \\nor not!?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "あっ、待って下さい若様",
+   "en": "Oh, p-please wait, young master.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ヘィヘィっと。",
+   "en": "Yeah, yeah.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "ちょっと待て。",
+   "en": "\\nStop right there.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "あん？　どうかしたか？",
+   "en": "Huh? What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "何処へ行くつもりだ。",
+   "en": "Where do you think you're taking me?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "何処へも何も、呑みに行くに決まってる\\nだろが。",
+   "en": "...To drink, obviously.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "ならば、何でこんな所に来る必要がある。",
+   "en": "Well, why do we need to come to a \\nplace like this?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "『お兄さ～ん、よってってくださいな～』",
+   "en": "\"Hey, you! Why don't you stop by?\"",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "『さぁさぁ、いらっしゃいませ。\\n極上の酒を取り揃え、可愛いあの[娘*こ]がお待ちしております』",
+   "en": "\"Welcome, welcome! We have a large \\nassortment of first-rate sake and cute \\ngirls waiting for you!\"",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "『[如何*いかが]です？　ちょうど今の時間、半額にてご案内しておりますよ。\\n団体様ですと更に割り引かせて頂きます』",
+   "en": "\"What do you say? We're offering all of \\nthat at half the price! We'll discount \\nfor groups!\"",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "おいおい、呑む前から酔っぱらったコト\\n言ってんなって。呑むからに決まってんだろ。",
+   "en": "Don't say something so stupid before \\nyou even take a sip.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "だったらこんな所へ来なくても、控え間\\nあたりでいいだろう。",
+   "en": "We didn't need to come all this way. \\nWe could have stayed where we were.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "若様の言うとおりです。",
+   "en": "It's as our young master says.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "いけませんクロウさん、\\nこんないかがわしい場所。",
+   "en": "We shouldn't have come to such a \\nquestionable place, Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "まぁいいじゃねぇか。\\n最近独りでチビチビとやってたんだから、\\nたまには華やかな所で呑んだってよ。",
+   "en": "It's fine. I've been drinking alone \\nlately, so it's OK if we drink at a \\nflashy place like this once in a while.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "[巫山戯*ふざけ]るな！　何故こんな所へ来なければならん。",
+   "en": "You fool! Why do we have to come here!?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "もしかしてオメェさん、こういった所へ\\n来るのは初めてか？",
+   "en": "Oh, is this your first time here?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "だ、だったら何だ！\\nそんなこと関係ない筈だ。",
+   "en": "S-So what if it is!? That has nothing \\nto do with anything!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "クッ、こんな場所を放置するなど兄者は何をやってるんだ。即刻潰すべきじゃないのか。",
+   "en": "Dammit, what is big bro doing, leaving a place like this intact... Shouldn't he destroy it immediately?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "おいおい、なに言ってやがる。ここを作り、仕切ってるのは、その総大将だぜ。",
+   "en": "Hey, hey, what are ya saying? It's His\\nMajesty himself who built and set this \\nplace up.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "あ、兄者がЧ",
+   "en": "H-He did what!?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "いい加減なこと言うな！",
+   "en": "That's enough rubbish from you!",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "や～っぱり総大将の話、\\n聞いてなかったのか。",
+   "en": "So you weren't listening to anything His Majesty said, huh?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "まぁオメェさん、方針について言葉が\\nある時、居ない方が多いからな。",
+   "en": "Well, you're not always there when we \\ntalk about policies...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "んな大事な席にサボってばかりいっから、知らなかったりするんだ。",
+   "en": "I suppose you wouldn't know, \\nsince you're always skipping out \\non important meetings like those.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "ッ、そんなこと今は関係ない。\\nそれより、どうして兄者がこんなモノをと\\n聞いているんだ。",
+   "en": "Tch, that has nothing to do with this.\\nI'm asking why big bro built such a place.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "やれやれ、判っちゃいないねぇ。\\nヒトってのは空腹さえしのげれば、\\nそれでいいってワケじゃねぇんだ。",
+   "en": "Sheesh, you really just don't get it. \\nPeople need more than just trying \\nnot to starve, ya know.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "少し生活が豊かになれば、あれもやりてぇ、これもやりてぇと思うようになってくる。",
+   "en": "When their lives become more \\ncomfortable, they start wanting \\nto do this and try that...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "そして、そういった心の飢えを満たす為に、こういった娯楽の場が現れる。\\n総大将がやらなくたってな。",
+   "en": "They get hungry in a different way, so \\nthere need to be places like this to \\nentertain them. It's necessary.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "んで、そういったモノには大抵良からぬ\\n[輩*やから]がはびこり、そいつらのすることってのは、\\nまぁお決まりだ。",
+   "en": "But scummy people start infesting those \\nplaces, and... well, you can imagine \\nwhat those bastards usually do.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "役人、官僚等に賄賂を渡して目こぼししてもらい、挙げ句には手を結んで横領や偽証\\nなどの汚職‥‥と。",
+   "en": "Bribing government officials to turn a \\nblind eye and working together to \\nembezzle funds...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "前が、そうだったようにな。",
+   "en": "Just like how it used to be.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "ああいうのは厄介でね。\\nいくら取り締まっても目を潜り抜けて\\nジワジワと広がっちまう。",
+   "en": "That kind of thing is really \\ntroublesome, yeah? It just spreads where \\nyou can't see if you try to stop it.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "だから総大将はやったのさ。ならば、\\nそれら全てを掌握しちまえばいいってな。",
+   "en": "That's why His Majesty had to do it. He \\nsays it's the best way to keep an eye \\non them.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "そうすりゃ[其奴等*そいつら]を排斥出来るだけじゃねぇ、そこから出るデカイ利も國の倉へと流れる\\nことにならぁ。",
+   "en": "We get to keep the real scum out, and\\nthe national treasury sure doesn't complain.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "更に、ここをデカくすることで、外から\\nこの國へ[物見遊山*ものみゆさん]にやって来る奴等が増える。",
+   "en": "If this place gets bigger, more people \\nwill travel to our country for fun.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "ヒトが動けば金が動く。\\n金が動けばヒトが集まる‥‥ってな。",
+   "en": "Money will follow the people, but when \\nwe invest money in something nice, \\nthe people will gather there.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "ま、全部総大将の受け売りなワケだが、\\n他に何か質問あるか？",
+   "en": "...That's all according to His Majesty, \\nanyway. Any other questions?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "ああっЧ　若様の頭から煙が━━",
+   "en": "Aah!? S-Smoke is coming out of the young \\nmaster's h-head!?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "若様、しっかり！",
+   "en": "S-Stay strong, young master!!",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "しっかし、言うは易く行うは難し。\\nやろうと思ったって、そう簡単に実行できるワケがねぇんだが━━",
+   "en": "That's easier said than done. Even if we \\nwant to do it, it's hard to actually \\nimplement.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "そいつをあの総大将は、いとも簡単に\\nやっちまった。",
+   "en": "But... His Majesty did it so easily.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "混乱に乗じて暗躍する奴等の行動を逆手に取り、逆に掌握しちまったんだからな‥‥",
+   "en": "He took advantage of the ongoing chaos \\nto counteract their plans and gain \\ncontrol instead.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "一体、あのヒトは何者なんだか‥‥時々、恐ろしくならぁ。",
+   "en": "Sometimes, I'm a little scared of him... \\nWhat in the world is he made of?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "若大将、判ってんのか？　そんな漢を\\nオメェさんは兄と呼んでいるんだぜ？",
+   "en": "You get it now, Young General? That's \\nthe guy you've been looking up to so \\nmuch, you know?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "若様！　若様～ッЧ",
+   "en": "Y-Young master, young master!!!",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "　ガクガクガクガク━━",
+   "en": "*Plonk*...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "‥‥っと、まあそれはおいといてだ。",
+   "en": "...Well, let's just leave it at that.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "あっ、そこのお兄さん。いかがですか～？",
+   "en": "Heeey! You there! Would you like some?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "う‥‥うわっЧ　な、何だЧ",
+   "en": "H-Huh!? Wh-What!?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "お兄さんに、いっぱいご奉仕させて\\nくださ～い。",
+   "en": "I'll give you some real good service, \\nheehee.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "い、いや、俺は別に‥‥",
+   "en": "N-No, thank you. I'm fine...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "いえ。",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "間に合ってますから。",
+   "en": "We're covered.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "あれ？　お兄さん、どこかで見たこと‥‥",
+   "en": "Huh? I think I've seen you around \\nbefore...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "‥‥‥ああっЦ",
+   "en": "...Oh!!",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "も、もしかして‥‥",
+   "en": "A-Are you...? ",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "もしかして\\n[侍大将*オムツィケル]のオボロ様ですかЧ",
+   "en": "\\nAre you that samurai general... Lord Oboro!?",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "え？　あ‥‥まぁ‥‥",
+   "en": "Huh? Uh... yes...",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "違います",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "え？　でも‥‥",
+   "en": "What--? But...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "ヒト違いです",
+   "en": "You've mistaken him for someone else.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "お前等、何を‥‥？",
+   "en": "What are you two doing...?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "バレては仕方がねぇな。\\nそう、この方があの[侍大将*オムツィケル]のオボロ殿だ。",
+   "en": "It's no use if she's figured it out. \\nYeah, he's the samurai general, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "ク、クロウさん！",
+   "en": "L-Lord Kurou!",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "まぁまぁ、任せな。",
+   "en": "It's fine. Leave this to me.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "キャ～、やっぱりですかЧ",
+   "en": "Wow!! I was right!?",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "ねぇ、みんなみんな～！　あのオボロ様が遊びに来てくれたよ～！",
+   "en": "Hey, hey! Everyone, Lord Oboro came here \\nto have some fun!!",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "なに？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "何を騒いで‥‥えЧ　オ、オボロ様Ч",
+   "en": "What are you yelling about--huh!? \\nL-Lord Oboro!?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "わぁ、ホントだ。ホンモノですヨ。",
+   "en": "Whoa, you weren't lying. It's really \\nhim!",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "あ、あの、オボロ様、\\nよくお越し下さいました。",
+   "en": "U-Um, our warmest welcome, Lord Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "ちょ━━Ч",
+   "en": "W-Wait--!!",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "よくお越し下さいました。\\nささっ、どうぞ遠慮なさらず。",
+   "en": "Thanks for coming all this way. \\nCome, come, don't hold back!",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "いや、俺は‥‥",
+   "en": "Well, I...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "んフフ、エイッ！",
+   "en": "Heheh...!",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "　ギュッ、スリスリ━━",
+   "en": "*Grab* *drag*...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "ああっЧ",
+   "en": "Wh-Whaaa--!?",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "お、おい‥‥",
+   "en": "H-Hey...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "オボロサマ、可愛がっテくれますカ？",
+   "en": "Lord Oboro, will you treat me well?",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "いЧ　だ、だから‥‥",
+   "en": "E-Eh!? I-I said wait...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "ではでは、こちらへ～",
+   "en": "OK, OK, this way, please!",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "そ、その‥‥だな‥‥",
+   "en": "U-Um... Right...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "ref_ja": "‥‥若様、不潔です。",
+   "en": "...How filthy, young master.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "ref_ja": "不潔です。",
+   "en": "Filthy.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "ref_ja": "何でそうなる！",
+   "en": "Wh-Why are you calling me filthy!?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "ref_ja": "『お前達、何を騒いでおるの？』",
+   "en": "\"What are you gals makin' such a fuss \\nover?\"",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "ref_ja": "あっ、お姉様。",
+   "en": "Oh, B-Big Sis.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "ref_ja": "お客人の前で大声を出したりして、\\nはしたない真似はおよしと言っておるだろう。",
+   "en": "Talkin' so loudly in front of\\ncustomers... are you saying that kinda\\nbehavior is acceptable here!?",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "ref_ja": "すみません、お姉様。私がいながら…",
+   "en": "I'm sorry, Big Sis. I shouldn't have \\nbeen so loud.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "ref_ja": "ご、ごめんなさ～い。",
+   "en": "S-Sorry...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "ref_ja": "申し訳ありまへんな。\\n妹たちが、ご迷惑おかけしてもうて。",
+   "en": "I'm sooo sorry. These younger girls can \\nbe so bothersome.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "ref_ja": "いや‥‥まぁ‥‥",
+   "en": "Uh... Well...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "ref_ja": "気にしちゃいねぇから構わんさ。\\n可愛げがあってイイじゃねえか。",
+   "en": "We don't really mind. That kind of \\nenergy's cute, so it's fine, ain't it?",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "ref_ja": "おおきになぁ。\\nそちら様も、よい漢でありま",
+   "en": "Thank you so very, very much. \\nYou're a great man.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "ref_ja": "‥‥‥‥",
+   "en": "\\n...",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "ref_ja": "\\nにゃもЩ",
+   "en": "Nyaaahhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "ref_ja": "にゃも？",
+   "en": "...Nyah?",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "ref_ja": "い、い、いえ、別に。\\nただの独り言でありますぇ。",
+   "en": "O-O-Oh, it's nothing! I was simply... \\nsimply speakin' to myself!",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "ref_ja": "それより、お騒がせしたおわびに是非寄っていって下されや。タダでとか言えまへんが、目一杯お持てなしさせていただきますに。",
+   "en": "Please stop in as an apology for causin' \\nsuch a ruckus. I can't promise it'll be \\nfree, but we'll offer our best services.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "ref_ja": "ほぅ、そうかい。\\nそうだな、店も決まっていなかったし、\\nほんじゃここに寄らせてもらおうかい。",
+   "en": "Hmm, I see. Well, we hadn't picked a \\nplace yet, so I guess we can stop by.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "ref_ja": "おおきになぁ。それではこちらへ。",
+   "en": "Thank you sooo much. \\nPlease come this way!",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "ref_ja": "お前達、ご案内差し上げなさい。",
+   "en": "Gals, please show them the way.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "ref_ja": "ハイ、お姉様。",
+   "en": "Yes, Big Sis.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "ref_ja": "それでは、こちらですよ～",
+   "en": "This way please!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "ref_ja": "ンふふ、一緒にコッチ。",
+   "en": "Heehee, come along!",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "ref_ja": "ちょ、こら、俺は別に━━",
+   "en": "Hey, wait! I don't really--",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "ref_ja": "さぁさ、こちらへ。",
+   "en": "C'mon, this way.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "ref_ja": "おぅ、悪いね。",
+   "en": "Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "ref_ja": "若様‥‥‥‥",
+   "en": "Young master...",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "ref_ja": "‥‥‥‥不潔です。",
+   "en": "...How filthy.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "ref_ja": "さぁさ、どう～ぞ。",
+   "en": "Come on in!",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "ref_ja": "ドウゾ、お[寛*くつろ]ぎ下さイ。",
+   "en": "Here, make yourselves at home!",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "ref_ja": "ほぅ、いい感じじゃねえか。",
+   "en": "Oh, this feels great.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "ref_ja": "エヘヘ、あリがとう御座いまス。",
+   "en": "Heehee, thanks so much for your \\nnice words!",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "ref_ja": "んふ～、そう思いますよね？",
+   "en": "Hmm, you think so?",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "ref_ja": "こう言ってはなんですけど、ウチと同じ\\nくらいのお店は、この界隈ではちょっと\\nありませんよ～？",
+   "en": "It's a little weird to say it like this, \\nbut there's no other place like ours in \\nthe neighborhood, you know!",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "ref_ja": "どうした、キョロキョロして。落ち着きねぇなあ。",
+   "en": "Why are you so nervous? Calm down.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "ref_ja": "べ、別にキョロキョロなど…",
+   "en": "I-I'm not nervous...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "ref_ja": "お待たせいたしました。どうぞ、まずは一献。",
+   "en": "Thanks for waiting! Please, have a cup \\nof sake.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "ref_ja": "どうぞ～",
+   "en": "Here you go!",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "ref_ja": "それでは若様、お注ぎします",
+   "en": "Young master, we have poured a cup of \\nsake for you.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "ref_ja": "あ、ああ…スマンな。",
+   "en": "O-Oh, thank you...",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "ref_ja": "あ、僕達のことでしたら、\\nどうぞお構いなく。",
+   "en": "Oh, please don't mind us.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "ref_ja": "若様は僕達がお世話させていただくことになってますので。",
+   "en": "It is our duty to care for the young \\nmaster.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "ref_ja": "いえ、お客様にそのような事をさせるなど、そんなことは出来ません。",
+   "en": "No, we can't allow our customers to do \\nthat sort of thing here.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "ref_ja": "そうですよ。ご奉仕するのが、わたし達のお務めですし～",
+   "en": "She's right. It's our duty to care for \\nour customers.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "ref_ja": "さぁ、オボロ様",
+   "en": "Here you go, Lord Oboro!",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "ref_ja": "とととと━━Ч",
+   "en": "Wh-Wh-Whoa!!",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "ref_ja": "若様、どうぞ！",
+   "en": "Here you are, young master!",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "ref_ja": "お、おう。",
+   "en": "Th-Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "ref_ja": "‥‥‥‥‥‥ふぅ。",
+   "en": "...Phew.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "ref_ja": "オボロ様、こちらもお呑みになって。",
+   "en": "Please drink this one, too, Lord Oboro!",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "ref_ja": "あ、ああ。",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "ref_ja": "‥‥‥‥ふぅぅ。",
+   "en": "...Phew.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "ref_ja": "さぁさ、もう一献。",
+   "en": "Here, here, one more cup!",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "ref_ja": "う‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "ref_ja": "っ‥‥‥‥くはァ！",
+   "en": "...Gah!",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "ref_ja": "オボロサマ～",
+   "en": "Lord Oborooo...",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "ref_ja": "い、いや、ちょっと‥‥",
+   "en": "N-No, wait...",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "ref_ja": "さぁ、若様。",
+   "en": "Here, young master.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "ref_ja": "どうぞ、盃を。",
+   "en": "Your cup, young master.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "ref_ja": "ちょ、ちょっと待て、\\nそんな急かされてもな。",
+   "en": "W-Wait, rushing me won't help.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "ref_ja": "わ、若様‥‥",
+   "en": "Y-Young master...",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "ref_ja": "僕達では‥‥お役に立てませんか？",
+   "en": "Are we... unneeded!?",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "ref_ja": "ぅぐ‥‥う‥‥ぅ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "ref_ja": "ええぃ。",
+   "en": "\\nDammit...",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "ref_ja": "━━ぷはァァ！　そら、どうした空だぞ。",
+   "en": "Gaaah! There, I finished it.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "ref_ja": "若様‥‥‥‥ハイッ",
+   "en": "Well done, young master!",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "ref_ja": "ム‥‥",
+   "en": "Mnngh...",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "ref_ja": "むむぅ‥‥",
+   "en": "Grr...",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "ref_ja": "コイツ等‥‥やってくれる‥‥",
+   "en": "They've... really done it.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "ref_ja": "オボロ様、私達ではご不満ですか？",
+   "en": "Lord Oboro, are you dissatisfied with \\nour service!?",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "ref_ja": "オボロ様ぁ‥‥",
+   "en": "Lord Oborooo...",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "ref_ja": "うぅ‥‥べ、別にそんなことは‥‥",
+   "en": "U-Uh... N-Not at all...",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "ref_ja": "えへへ、ありがとうございます！\\nそれでは頑張ってご奉仕させて\\nいただきますね。",
+   "en": "Heheh, thank you sooo much!! Please let \\nus continue to serve you well!!",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "ref_ja": "あらっ、盃が汚れてしまってますわ。\\n新しいのに取り替えますね。",
+   "en": "Oh, no, the cup is dirty. I'll get you \\na new one!",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "ref_ja": "　ヒョイ━━",
+   "en": "*Whoosh!*",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "ref_ja": "ああっЧ",
+   "en": "Aaah!?",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "ref_ja": "心を込めテ、おつぎしまス。",
+   "en": "Here's another cup! Poured with \\ndedication!",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "Th-Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "ref_ja": "若様、どうぞ！",
+   "en": "Here, young master!",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "ref_ja": "ちょ━━Ч",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "ref_ja": "どうぞ！",
+   "en": "Here!",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "ref_ja": "オボロ様～",
+   "en": "Lord Oborooo...",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "ref_ja": "盃が満ちたままですよ。",
+   "en": "Your cup is still full...",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "ref_ja": "デスヨ。",
+   "en": "It's still full...!",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "ref_ja": "お、おい、お前等‥‥？",
+   "en": "H-Hey...",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "ref_ja": "さぁ",
+   "en": "Here!",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "ref_ja": "さぁ",
+   "en": "Here!!",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "ref_ja": "さぁ！",
+   "en": "Here!!!",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "ref_ja": "さぁ！",
+   "en": "Here!!!!",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "ref_ja": "むご‥‥ぐばっ‥‥ぅぶぁЧ",
+   "en": "Gulp... Gah... Bah!!",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "ref_ja": "なかなか繁盛しているみたいだねぇ。",
+   "en": "This place seems to be doing pretty \\nwell.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "ref_ja": "お褒めにあずかり光栄やなぁ。",
+   "en": "I'm honored to receive such praise.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "ref_ja": "ん？　あんたはさっきの…",
+   "en": "Hm? Oh, you're the woman from earlier.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "ref_ja": "ここの女将をやらせてもろうております。",
+   "en": "I'm the owner of this establishment.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "ref_ja": "お客人、先程のおわびも込めて、あちしがお相手しますぇ。",
+   "en": "Esteemed customer, I'll personally keep \\nyou company in addition to my apology \\nfrom earlier.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "ref_ja": "ほほぅ、女将自らがかい。",
+   "en": "The owner herself?",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "ref_ja": "あちしでは、ご不満？",
+   "en": "Am I not acceptable?",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "ref_ja": "いいや、光栄だねぇ。",
+   "en": "No, it's an honor, actually.",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "ref_ja": "ふふっ、お上手。それではクロウ様、\\nまずは一献。",
+   "en": "Heehee, you flatter me. Here, Lord \\nKurou... have a cup.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "ref_ja": "俺を知ってるのかい。",
+   "en": "You know who I am?",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "ref_ja": "もちろんですぇ。元々この朝廷に対する\\n者でありながら、その腕と勇猛さを買われ、将にまで取り立てられた歴戦の[武人*もののふ]。",
+   "en": "'Course I do. You opposed the last \\nimperial court... You made it to the \\nrank of general after so many battles.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "ref_ja": "知らない者など、おりませぬわい。",
+   "en": "You gained recognition for your skill \\nand daring nature. There's not a soul \\nalive who doesn't know who you are.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "ref_ja": "嬉しいこと言ってくれるね。",
+   "en": "You really know how to make a guy happy.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "ref_ja": "ささ、盃が乾いてしまいますに。\\nお呑み下さり。",
+   "en": "C'mon. Drink until your cup is empty!",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "ref_ja": "おう。",
+   "en": "Alright.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "ref_ja": "‥‥‥‥ふぅ。",
+   "en": "...Phew.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "ref_ja": "ん～、いい酒だねぇ。",
+   "en": "Mmm, that's great sake.",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "ref_ja": "最上のものを取り揃えておりますに。",
+   "en": "We only stock the best of the best!",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "ref_ja": "お待たせしました。",
+   "en": "Thanks for waiting.",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "ref_ja": "八珍を用意させましたえ、\\n舌鼓を打っておくんなし。",
+   "en": "We prepared some real rare delicacies \\nfor you today. Please eat it all up!",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "ref_ja": "‥‥むぉЧ　こいつぁ[美味*うめ]ぇな。",
+   "en": "...Whoa, this is delicious!",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "ref_ja": "若大将、オメェさんも食ってみろ。\\n[美味*うめ]ぇぞ。",
+   "en": "Young General, you should try this, too. \\nIt's good.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "ref_ja": "オボロさまぁ。",
+   "en": "Lord Oboro...",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "ref_ja": "ムグ‥‥がほッ‥‥Ц",
+   "en": "Ngh... Gah...!!",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "ref_ja": "さぁさ、若様～。もう一献",
+   "en": "Here, here, young master. One more cup.",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "ref_ja": "ごぶッ‥‥くぼほッ‥‥Ц",
+   "en": "Gu... Guh...",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "ref_ja": "取り込み中かい。",
+   "en": "\\nHe's still drinking...",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "ref_ja": "ところで、前にこの辺りをぶらついた時\\nには見なかったが、ここに店を出したのは\\n最近かい？",
+   "en": "By the way, I didn't see this place \\naround last time I was here. Did you \\nopen shop recently?",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "ref_ja": "ここに店を構えたのは、三月ほど前\\nですかなぁ。",
+   "en": "Weeeeeell, I guess I opened up shop \\nhere about three months ago.",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "ref_ja": "その前はアララカの都で小さな店を営んでましてなぁ。そこでここの噂を聞いて、一旗あげる為に来たんですわいや。",
+   "en": "Before that, I managed a small place in \\nAraraka. I heard about this place, so \\nI came here to make a name for myself.",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "ref_ja": "ほ～う。",
+   "en": "Ohh...",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "ref_ja": "野暮な話は抜きにして、さぁさもう一献。",
+   "en": "Enough with these boooring stories. \\nC'mon now, have another cup.",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "ref_ja": "おぅ。",
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "ref_ja": "‥‥‥‥ふぅぅ、[美味*うめ]ぇ。",
+   "en": "...Phew, delicious.",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "ref_ja": "さすがは、惚れ惚れする飲みっぷりやわぁ。",
+   "en": "What a cute way of drinkin' you got \\nthere. It's real charmin'.",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "ref_ja": "女将も一献どうだい。",
+   "en": "Why don't you have one, too?",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "ref_ja": "それでは、少しだけいただきますぇ。",
+   "en": "I'll just drink a little bit.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "ref_ja": "‥‥‥‥はァ。",
+   "en": "...Ah.",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "ref_ja": "いいねぇ。そっちこそ惚れ惚れする飲みっぷりだ。",
+   "en": "Nice. The way you drink is pretty \\ncharming, too.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "ref_ja": "いややわぁ、からかいになって。",
+   "en": "Oh, please. You tease me too much, \\nheehee.",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "ref_ja": "それにしても、[武人*もののふ]として名高いあの\\nクロウ様がいらして下はるとは、思うても\\nみまへんでしたわぁ。",
+   "en": "But even so, I never thought a famous\\nmononofu like Lord Kurou would come to\\nmy li'l establishment.",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "ref_ja": "先陣を切っていくさ場を駆け巡り、あげた武勲は数知れず。そしてあの[皇*オゥルォ]にも信頼が厚いと、都の娘達の噂になってますぇ。",
+   "en": "You lead your men in battle. The owlo \\ntrusts you so much. You're a real hot \\ntopic among the gals in the capital.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "ref_ja": "そいつぁ、こそばゆいね。",
+   "en": "Man, you flatter me too much.",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "ref_ja": "御國を護る為とはいえ大変でありましょうに。",
+   "en": "It must be reeeaal difficult to protect \\nthe country, heehee.",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "ref_ja": "[武人*もののふ]ともなればいくさ場へ赴くのはもとより、更に過酷な命を申し付けられるのでありましょう？",
+   "en": "You're a mononofu, so you hafta go into \\nbattle, but don't you get even harsher \\norders?",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "ref_ja": "さぁてねぇ。確かに楽なわけじゃ無えが、大変だって感じたこともあまり無えなぁ。",
+   "en": "Hm... It's definitely not easy, \\nbut I've rarely felt troubled.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "ref_ja": "何しろ、それだけ己の腕を買われたって事もあるが、そこには腕に覚えのある奴等が\\nごまんといる。",
+   "en": "After all, it means that my skills are \\nbeing recognized, and there are a lot of \\nskilled guys out there.",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "ref_ja": "そんな強ぇ奴等と戦えるんだ。\\n心躍りこそすれ、大変などと感じる暇は\\n無いねぇ。",
+   "en": "I get to fight those guys, so I've only \\nfelt excitement. There's no time or room \\nto feel troubled.",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "ref_ja": "[武人*もののふ]ってのは、そんなもんさ。",
+   "en": "That's what being a mononofu feels like.",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "ref_ja": "[武人*もののふ]の生き様、というものかいや。漢やなぁ。",
+   "en": "Is that the mononofu's creed or somethin'? Heehee, how manly of you.",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "ref_ja": "そんな大層なモンじゃねぇさ…",
+   "en": "It's not such a big deal, really...",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "ref_ja": "とはいえ、ここ最近は別の意味で『大変』ってヤツかもしれねぇなぁ。",
+   "en": "But with that said, I might have been \\ntroubled by something else...",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "ref_ja": "おや、クロウ様らしくありまへんなぁ。\\n何かありましたのかえ？",
+   "en": "Ohh, that doesn't sound like you, \\nLord Kurou... Did somethin' happen?",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "ref_ja": "ここ最近、情勢が安定してきてな。退屈な都の見回りばかりで腕を揮う機会がねぇのさ。",
+   "en": "Things have started to calm down \\nrecently, so I haven't gotten \\nthe chance to test my skills.",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "ref_ja": "まぁ、いいことではあるんだが、\\nこれじゃあ身体が鈍っちまう。",
+   "en": "Peace is a good thing, but my body's \\ngonna forget how to fight at this rate.",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "ref_ja": "ふふっ、何かと思えばそういう事でしたかぇ。",
+   "en": "Hehe, I just wondered what it might be, \\nthat's all.",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "ref_ja": "おっとと━━",
+   "en": "Oh, that's enough sake.",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "ref_ja": "しかも、ワケの判らん正体不明の賊が\\n出没しているみたいだしなぁ。",
+   "en": "*Sigh*... And it looks like some people have been sneaking around lately...",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "ref_ja": "━━っと、いやいや何でもねぇ。",
+   "en": "Oh, it's nothing. Don't mind me.",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "ref_ja": "何やら面白そうな話やなぁ。\\nなぁクロウ様、その話、是非聞かせて\\nもらえまへんかぇ？",
+   "en": "That sounds sooo interesting. I would love \\nto hear about that, Lord Kurou!",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "ref_ja": "いや、そうしてやりてえがコイツは\\n極秘でな。ちっと勘弁してくれや。",
+   "en": "Well, I'd like to tell you, but it's \\nconfidential. Let me off the hook for \\nthis one, alright?",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "ref_ja": "あら、そうですかぇ。残念やねぇ。",
+   "en": "Oh, is that so? What a pity.",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "ref_ja": "んぐっ‥‥ゴキュ‥‥ぷはっ‥‥んがぼっ‥‥",
+   "en": "Ngh... Gahh... Ohh...",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "ref_ja": "オボロ様、わたしのも飲んでください～",
+   "en": "Lord Oboro, please have some of mine.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "ref_ja": "ワタシのモ～",
+   "en": "Mine, toooooo!",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "ref_ja": "ごぼぼッ‥‥んぐッ‥‥ばはッ‥‥",
+   "en": "Ghh... Ngh... Bah...",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "ref_ja": "どうぞ若様～",
+   "en": "Here you go, young master!",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "ref_ja": "ちょ‥‥ま‥‥ごぼふッ‥‥んごッ‥‥\\nがぼぼッ‥‥",
+   "en": "W-Wait... Guhh... Ngh... Gahh...",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "ref_ja": "さぁさ、盃が乾いてしまいますわぇ。",
+   "en": "Now, now, be sure to drink every last \\ndrop!",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "ref_ja": "おっとっと‥‥ヒック‥‥",
+   "en": "That's enough... *Hiccup!*",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "ref_ja": "ぷはぁぁぁ～、[美味*うめ]ぇ…",
+   "en": "Gaaahh... That's good...",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "ref_ja": "なぁ、クロウ様。さっきの話やけど‥‥",
+   "en": "Lord Kurou, about that story earlier...",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "ref_ja": "んぁ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "ref_ja": "その得体の知れない賊が出るという話。\\nちょっとだけでも聞かせて\\nもらえまへんかなぁ。",
+   "en": "The story about that mysterious thief,\\ncouldja tell me a li'l about it?",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "ref_ja": "ウチには若い娘が多いし、\\n何かあったらと心配やわ。",
+   "en": "There are a lotta gals in my care, so \\nI'm worried about somethin' happenin'.",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "ref_ja": "しかし…ヒック…なぁ‥‥",
+   "en": "But... *Hiccup!* You know...",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "ref_ja": "聞いたことは誰にも喋ったりはせぇへんに、お願いしますぇ。",
+   "en": "Please, oh, please. I won't tell anyone.",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "ref_ja": "クロウ様でなければ、こんな事はお願い\\nできへんわぁ。",
+   "en": "I can't ask aaanyone else, Lord Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "ref_ja": "そうかい‥‥？　ヒック‥‥\\nそこまで頼られちゃ仕方ねぇ、ヒック‥‥",
+   "en": "Really? *Hiccup!* Well, if you insist... *Hiccup!*",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "ref_ja": "ほんまかや？　クロウ様おおきにぃ。",
+   "en": "Oh, really, really? Thank you sooo much, \\nLord Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "ref_ja": "っとと、ヒック‥‥まぁ、いいってことさ。",
+   "en": "That's enough sake... *Hiccup!* I guess... it's fine.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "ref_ja": "実は‥‥ヒック、\\nここだけの話だけどなぁ━━",
+   "en": "Actually... *Hiccup!* Just between us...",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "ref_ja": "最近、富豪や豪族の倉の中のモノが、\\nいつの間にか盗まれていたヒック‥‥\\nなんてことが多発しててなぁ。",
+   "en": "A lot of rich and noble households have \\nbeen stolen from recently...",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "ref_ja": "まぁ‥‥",
+   "en": "Ohh...",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "ref_ja": "んで、ついには城の倉もやられてな、\\nヒック‥‥",
+   "en": "A storehouse in the castle was also raided... *Hiccup!*",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "ref_ja": "だが城の倉には寝ずの番がいるし、\\nウチの総大将が考案した頑丈な錠が\\n取り付けてある…",
+   "en": "But it's got guards... and His Majesty \\ninstalled a sturdy lock on it...",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "ref_ja": "他はともかく、城の倉を破るなんて芸当、そこらのコソ泥にゃあ、ヒック‥‥\\nまず不可能‥‥",
+   "en": "Forget the others. Breaking into the castle warehouse is... *Hiccup!* ...impossible for an ordinary burglar.",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "ref_ja": "しかも、ヒック‥‥\\n強引に扉をこじ開けた形跡もねぇ。\\n誰も[其奴等*そいつら]を見たことがねぇ‥‥",
+   "en": "And... *Hiccup!* There were no signs of the door being forced open, and no one saw the thief...",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "ref_ja": "ヒック‥‥普通に考えて、ンなことはまずあり得ねェ…",
+   "en": "*Hiccup!* When you think about it, it's impossible...",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "ref_ja": "まぁ、取りあえずは、ここの娘さん達の\\n身に危険があるような類じゃねぇから、\\nヒック‥‥安心してくれや。",
+   "en": "Well, you can rest easy. *Hiccup!*\\nYour girls aren't in any danger for now.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "ref_ja": "それにもうすぐ‥‥ヒック、\\n解決するしな‥‥",
+   "en": "*Hiccup!* I'll take care of it soon.",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "ref_ja": "解決？",
+   "en": "Take care of?",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "ref_ja": "おぅ‥‥おそらくアレだ。\\nその賊の中に術法を使う奴がいる…",
+   "en": "Yeah... It's most likely, you know... \\nthat one of the thieves knows how to use \\nthaumaturgy...",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "ref_ja": "それもオンカミヤムカイ、[阿闍梨*アジャリ]並のなぁ。でなけりゃ‥‥ヒック\\n‥‥あんなのぁ説明がつかねぇ。",
+   "en": "It's gotta be the same level as an ajari from Onkamiyamukai. *Hiccup!* There's no other explanation for it.",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "ref_ja": "んぁ？　ヒック‥‥どうかしたか？",
+   "en": "Huh? *Hiccup!* What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "ref_ja": "い、いややわぁ、つい聞き入って\\nしまいましたぇ。",
+   "en": "N-No, no, it's nothin'. I was just \\nsooo engrossed in what you were sayin'.",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "ref_ja": "おっとっと━━ヒック。んだから今度‥‥こっちも術法を使って、結界を張った\\n罠を仕掛ける…",
+   "en": "That's enough... *Hiccup!* This time... we're gonna use our own magic to set up a trap...",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "ref_ja": "いくら腕の立つ奴でも、オンカミヤムカイの[巫*カムナギ]であるウルトの姐さんの結界にゃあ、\\nヒック‥‥歯がたたねぇさ。",
+   "en": "No matter how skilled this guy is, he \\nwon't stand a chance against a barrier \\nset up by a kamunagi from Onkamiyamukai.",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "ref_ja": "へ、へぇ‥‥",
+   "en": "O-Oh...",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "ref_ja": "そのウルトの姐さんも、早ければ明日には帰ってくる。そしたら‥‥",
+   "en": "Uly's gonna be back as early as tomorrow... Then... *Hiccup!*",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "ref_ja": "そいつらを一網打尽‥‥ヒック‥‥",
+   "en": "We'll round 'em all up at once... *Hiccup!*",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "ref_ja": "できっから‥‥ヒック‥‥",
+   "en": "If we can...",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "ref_ja": "さすがクロウ様やわぁ。\\nさぁさ、盃が空になっておりますぇ。",
+   "en": "As expected of Lord Kurou, heehee. \\nNow, have some more, have some more!",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "ref_ja": "っととと━━",
+   "en": "Enough, enough.",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "ref_ja": "今宵は始まったばかり。\\nまだまだいけますやろ？",
+   "en": "The evenin' has just begun! You can \\nhandle a lot more, can'tcha?",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "ref_ja": "おぅ、じゃんじゃん持ってきてくんな。",
+   "en": "Yeah, keep it coming.",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "ref_ja": "そうこなくては。",
+   "en": "Now, that's what I like to hear.",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "ref_ja": "ふぁ└┐っ‥‥しかし‥‥今日は妙に‥‥回るのが‥‥はぇぇ‥‥",
+   "en": "*Yawn*... But man... it's strangely...\\nspinny... today...",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "ref_ja": "おやぁ、大丈夫でありますかぇ？",
+   "en": "Ohh, are you OK?",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "ref_ja": "なぁに‥‥こんくらいたいしたこと‥‥",
+   "en": "Huh...? This is nothing...",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "ref_ja": "こと‥‥は‥‥ぐ‥‥",
+   "en": "At... all...",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "ref_ja": "ぐぉぉぉ～、ぐごごご～‥‥",
+   "en": "*Snooore...*",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "ref_ja": "おや、もしもし？",
+   "en": "Ohh, hello?",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "ref_ja": "あれ、クロウさん？",
+   "en": "Huh? Kurou?",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "ref_ja": "ふ、ふふふ‥‥",
+   "en": "Heh... heheheh...",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "ref_ja": "あっはははは、偉そうなことを\\n言っておきながら先に潰れるとは\\n情けないかぎりだな、クロウ。",
+   "en": "Ahahahahahaha... you talked... big,\\nbut you got wasted first...\\nHow very, very pathetic, Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "ref_ja": "若様、すごく嬉しそうですね。",
+   "en": "You look very happy, young master.",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "ref_ja": "アハハハハハハ‥‥ハ‥‥",
+   "en": "Ahahahahahaha... ha...",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "ref_ja": "え？　あ、若様ーЧ",
+   "en": "Huh? Oh, young master--!?",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "ref_ja": "おやまぁ、お二人とも潰れてしまいましたかぇ。これは困りましたなぁ。",
+   "en": "Oh, my! Did both of them drink themselves \\nunder? Oh, goodness me, whatever shall \\nwe do?",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "ref_ja": "若様、若様？",
+   "en": "Young master? Young master?",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "ref_ja": "グコ└┐‥‥グカ└┐‥‥",
+   "en": "*Snore* *snore*...",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "ref_ja": "どうしよう…",
+   "en": "What should we do...?",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "ref_ja": "でしたら、店の奥は宿も兼ねておりますぇ、そこで休んでらしてはいかがですかぇ？",
+   "en": "In that case, we have an inn at the back \\nof the establishment. How about \\nrestin' there?",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "ref_ja": "そうです、そうなさって下さい。",
+   "en": "That's right. Please do!",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "ref_ja": "じゃあオボロ様ハ、私がお世話スルよ。",
+   "en": "I'll take care of Lord Oboro!",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "ref_ja": "あ、オボロ様はあたしがするする～",
+   "en": "Oh, I wanna be the one taking care of \\nhiiiiiim...",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "ref_ja": "ぐ‥‥うぅぅ‥‥",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "ref_ja": "‥‥いえ、僕達帰りますから",
+   "en": "...No. We'll be taking them home.",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "ref_ja": "うぅ、重い‥‥ドリィ、\\nちょっとしたら交代だからね。",
+   "en": "Ugh, he's heavy... Dorry, let's exchange \\nfor a bit.",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "ref_ja": "ええーっ、ジャンケン勝負で\\n決まったのに…",
+   "en": "Whaaat? We already decided this over \\nrock-paper-scissors...",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "ref_ja": "そうだけど、僕だって若様を‥‥",
+   "en": "That may be true, but he's heavy...",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "ref_ja": "はぁ、\\nクロウさんだけでも置いてくればよかったかなぁ。",
+   "en": "\\n*Sigh*... We should have just left Lord Kurou there.",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "ref_ja": "おいおい、そんな押し付け合わなくたっていいだろ。",
+   "en": "Hey, hey, you don't have to push me \\naround like that...",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "ref_ja": "うわわっ━━ク、クロウさんЧ",
+   "en": "Waaaaaa--L-Lord Kurou!?",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "ref_ja": "さて‥‥と。",
+   "en": "Alright... There.",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "ref_ja": "　ムクリ━━",
+   "en": "*Rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "ref_ja": "あ…えと‥‥",
+   "en": "Oh... Um...",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "ref_ja": "ふぅ～、結構肩がこるもんだな…",
+   "en": "Phew, my shoulders are pretty stiff \\nafter all that...",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "ref_ja": "　コキッ、コキッ━━",
+   "en": "*Crack* *crack*...",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "ref_ja": "悪かったな、ここまで運んでもらってよ。",
+   "en": "Thanks for carrying me all the way here.",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "ref_ja": "クロウさん、酔い潰れたんじゃ\\nなかったんですか？",
+   "en": "Lord Kurou, weren't you drunk? \\n...And unconscious?",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "ref_ja": "潰れたフリをしてただけだ。\\nまぁ、ちっとばかりヤバかったがね。",
+   "en": "I was only pretending to be wasted. \\nWell, I was getting pretty close.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "ref_ja": "何しろ、一服盛られてたんだからよ。",
+   "en": "The stuff they served us was spiked.",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "ref_ja": "オメェさん達は何も飲み食いしてなかったから平気なんだろうが、酒かあるいは\\n料理にか、舌を軽くする類の[薬*ヤク]がな。",
+   "en": "You guys didn't eat or drink anything,\\nso you're both fine, but they used a\\ndrug that loosens the tongue.",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "ref_ja": "こんな事も有ろうかと、姐さんに解毒薬を作っておいてもらって助かったぜ。",
+   "en": "I thought this might happen, so I had \\nEruruu make me some antidote earlier, \\nwhich helped.",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "ref_ja": "そいつが無かったら、間違いなく堕ちてた。",
+   "en": "Without that, I definitely would have \\ngone down.",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "ref_ja": "えと‥‥一服って、どうして。",
+   "en": "Um... why would they do this?",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "ref_ja": "そいつは後から話すとして…だ。\\nまずは若大将を起こさねぇとな。",
+   "en": "We'll talk about it later... \\nWe gotta wake the young general first.",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "ref_ja": "あっ、じゃあ若様も━━Ч",
+   "en": "Oh, the young master as well--!?",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "ref_ja": "いんや、そっちの場合は\\nただ酔い潰れただけだ。",
+   "en": "Nah, he's just wasted.",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "ref_ja": "オメェら、無茶させすぎだぜ。\\n若大将が酒に弱いのは判ってたろうに。",
+   "en": "You guys pushed him way too far, even \\nthough you knew he couldn't handle his \\nalcohol.",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "ref_ja": "だって‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "ref_ja": "あのヒト達が‥‥",
+   "en": "Those people...",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "ref_ja": "━━まぁいいさ。それよりホレ、起きろ。",
+   "en": "It's fine. Anyway, time to wake up.",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "ref_ja": "う‥‥うぅ‥‥",
+   "en": "U-Ughh...",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "ref_ja": "仕方ねぇ。ホレ、この酔い覚ましを飲ませてやんな。姐さん特製の強力なヤツだから、跳び起きるように目を覚ますだろ。",
+   "en": "Here, give him this to sober up. Eruruu \\nmade it specially, so it's pretty potent. \\nIt'll wake him up fast.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "ref_ja": "いいんですか？",
+   "en": "Is that really alright?",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "ref_ja": "あん？　いいも何も、飲ませねえと朝まで潰れたままだろ。あんま、のんびりは\\nしてられねえんだがな。",
+   "en": "Huh? 'Course it is. If we don't make him \\ndrink it, he'll be out cold all night. \\nWe can't waste that much time.",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "ref_ja": "それもそうですよねЧ",
+   "en": "...Haha, that's true!",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "ref_ja": "遠慮なんていりませんよねЧ",
+   "en": "We can't just leave him like this, \\nright!? Even if it tastes awful! \\nHahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "Y-Yeah...?",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "ref_ja": "まぁ、キッツイやつだから味の方は━━",
+   "en": "Well, it's a little strong on the taste, \\nbut--",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "ref_ja": "んっ━━",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "ref_ja": "む‥‥グム━━Ч",
+   "en": "Mm... Ghh--!?",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "ref_ja": "ふは‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "ref_ja": "って、お前ら‥‥",
+   "en": "You guys just...",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "ref_ja": "んくっ‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "ref_ja": "ご‥‥ムゴッ━━",
+   "en": "G-Ghh...",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "ref_ja": "そんなニゲエのよく平気で‥‥いや‥‥まぁいいけどよ‥‥",
+   "en": "Giving him something that bitter without \\na second thought... Uh... \\nnever mind...",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "ref_ja": "ぐほぁЧ",
+   "en": "Gaaahh!?",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "ref_ja": "ぐぉええッ、ニ、苦い‥‥う‥‥っ‥‥\\n何だ‥‥頭がガンガン‥‥うぐぇ‥‥",
+   "en": "Geeehh... So bitter... Ugh... what \\nhappened...? My head hurts... Ugghh...",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "ref_ja": "若様‥‥",
+   "en": "Young master...",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "ref_ja": "ひどいです‥‥",
+   "en": "Lady Eruruu's hard work...",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "ref_ja": "うぇっ‥‥な、何だ‥‥？",
+   "en": "Urgh... Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "ref_ja": "目が覚めたか？",
+   "en": "You up yet?",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "ref_ja": "ぅ‥‥あ？　ここは‥‥",
+   "en": "Ugh... Huh? Where...?",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "ref_ja": "いつまでも寝惚けてんな。ホレ、急ぐぞ。",
+   "en": "Get a hold of yourself. C'mon, let's go.",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "ref_ja": "ま、待て。何のことかさっぱり判らんぞ。",
+   "en": "W-Wait, I have no idea what is going on.",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "ref_ja": "そうですよ。",
+   "en": "That's right.",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "ref_ja": "どういうことなのか、まだ何の説明も\\n受けてませんし。",
+   "en": "You haven't given us an explanation for \\nyour behavior.",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "ref_ja": "そうだな、詳しく説明している暇はねぇ。歩きながら話すぞ。",
+   "en": "Right, I don't have the time to explain \\nevery last detail. We'll talk about it \\nas we're walking.",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "ref_ja": "さっき俺が、あの女将にした話、聞いていたか？",
+   "en": "Were you listening to what the owner and \\nI were talking about?",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "ref_ja": "最近都に賊が出るって話か。",
+   "en": "About the recent string of thefts in the \\ncapital?",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "ref_ja": "ほほぅ、あの状態で聞いてたか。\\nさすがだねぇ。",
+   "en": "Oohh, so you were paying attention even \\nin that kind of state. I'm impressed.",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "ref_ja": "僕達の若様ですから",
+   "en": "He's our young master, after all.",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "ref_ja": "茶化すな。それで？",
+   "en": "Enough. So?",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "ref_ja": "その話に戻すがな、オメェさんは管轄外だから知らなかったと思うが、以前から賊が出没してるんじゃないかって噂されていたんだ。",
+   "en": "You wouldn't have known since it's \\noutside your jurisdiction, but there \\nwere rumors about thieves even before.",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "ref_ja": "そう、最初は噂だった。何しろ不審者を見たり、誰かが押し入ったって形跡が無かったからな、誰も気が付かなかったワケだ。",
+   "en": "Just rumors at first. They couldn't find \\nany signs of intruders or forced \\nentries. That's why no one noticed.",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "ref_ja": "んで、後の照合で大計帳と食い違ってる\\nのが発覚してな。戦具に宝珠に食料に、他にいくつか禁制の品も無くなってやがった。",
+   "en": "But when we checked later, we realized \\nweapons, equipment, food rations, and \\neven a few forbidden items were missing.",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "ref_ja": "コイツはってことで調べたんだが、\\nさっき言った通り盗まれ方が普通じゃねえ。",
+   "en": "We did some digging, and like I said \\nearlier, the thieves' methods weren't \\nnormal at all.",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "ref_ja": "何しろ、何の痕跡も残していねえんだからな。なぁ、そういったことは可能なのか？",
+   "en": "There wasn't a single trace of them. \\nDo you think that's possible?",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "ref_ja": "‥‥難しいだろうな。大きな倉になれば\\n錠もかかっているだろうし、大抵見張りがいる。",
+   "en": "...I imagine it would be difficult. \\nThere were guards posted and a lock \\ninstalled on the door.",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "ref_ja": "そいつらにまったく気付かれず倉を破る\\nなんてのはまず無理だろうし━━",
+   "en": "It would be almost impossible to break \\ninto the warehouse without alerting \\nthe guards at all.",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "ref_ja": "眠らせるなりしても、その時点で\\n賊に入られたことがばれる筈だ。",
+   "en": "If they had been put to sleep, it would \\nhave given away the fact that a thief \\nwas present at least.",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "ref_ja": "しかも時間との勝負。多少強引にでも錠をこじ開けるべきだが、それでは痕跡が残る。",
+   "en": "And the race against time, as well... \\nThey would have needed to force the lock \\nopen, but it should have left a trace.",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "ref_ja": "特に城の倉は、兄者が俺達の意見を\\n取り入れて考案したもの。",
+   "en": "Especially the one on the castle warehouse. Big bro created it after consulting us.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "ref_ja": "忍び込むのはもとより、\\n誰にも気付かれずにあれを破るなど、\\nそれこそ不可能だ。",
+   "en": "Forget about breaching the warehouse. \\nEven breaking the lock without anyone \\nrealizing would surely be impossible.",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "ref_ja": "だろうな。んで、こりゃ普通じゃねえってことで、何か特別な術を使ったんじゃないかって考えになってな。",
+   "en": "Yeah, so we started wondering if it \\nwasn't just a normal burglary, and if \\nthey were using some kind of magic.",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "ref_ja": "それで、オンカミヤリューですか？",
+   "en": "Is that why you suspected the \\nOnkamiyaryu?",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "ref_ja": "あぁ。修行次第では俺達にも\\n使えるんだろうが、強力なモノとなれば\\n奴等の領分だ。",
+   "en": "Yeah. We can use thaumaturgy if we get \\nthe training, but they've got the strong \\nones.",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "ref_ja": "でも、あの方々には厳しい戒律があるって聞きますよ。",
+   "en": "But I hear they have strict rules.",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "ref_ja": "なのに、そんなコトするでしょうか？",
+   "en": "Would they do such a thing in spite of that?",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "ref_ja": "何事にも例外ってモンはあるさ。中には、それから抜けたはぐれもいるって話だしな。",
+   "en": "There's an exception to everything. Even \\namong them, there are rumors about a few \\nwho strayed from the tribe.",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "ref_ja": "ンで、そんな怪しいヤツがいねえか\\n探りを入れてみたら…",
+   "en": "So when we went looking for suspicious \\npeople like that...",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "ref_ja": "この辺りじゃオンカミヤリューは珍しいのが幸いしてか、そんな奴等が出入りしているキナ臭い酒場を見つけたワケだ。",
+   "en": "We were lucky that it's still rare for \\nOnkamiyaryu to be here. We found this \\nplace because we saw them hang around.",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "ref_ja": "そこって、もしかして…",
+   "en": "And that's why...",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "ref_ja": "ああ。だから、ちょいとばかり偵察にな。",
+   "en": "Yeah, that's why I was doing some \\nreconnaissance in there.",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "ref_ja": "でも、若様やクロウさんでは偵察とかにはならないのでは。",
+   "en": "But neither you nor the young master are \\nsuited for reconnaissance.",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "ref_ja": "武将である若様やクロウさんを知らない\\nヒトなんてこの都にはいないでしょうし、\\nげんに知ってましたし。",
+   "en": "There isn't anyone in the capital who \\ndoes not know the two of you. They also \\nknew from the beginning.",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "ref_ja": "ああ、だからわざとさ。",
+   "en": "Yeah, that's why I did it on purpose.",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "ref_ja": "わざと？",
+   "en": "On purpose?",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "ref_ja": "おぅ。目星を付けたはいいが、\\n[彼奴等*あいつら]なかなかシッポを出さねぇんでな。\\nだからちっと揺さぶりをかけてやったのさ。",
+   "en": "Yeah. We found their location, but they \\nwouldn't come out of hiding, so we had \\nto shake things up a little.",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "ref_ja": "そしたら、上手い具合に引っ掛かって\\nくれやがった。",
+   "en": "Things fell into place pretty much \\nexactly according to plan.",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "ref_ja": "おそらく女将も一味なんだろ。\\n美味しそうな餌をチラつかせたら、\\nソイツを聞き出そうと一服盛ってくれたよ。",
+   "en": "It's most likely the owner and the \\ngirls. They spiked the stuff they served \\nto get information out of us.",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "ref_ja": "色々と狂言かましてやったからな、\\n今頃何かしら行動を起こしてるハズだ。",
+   "en": "I said lots of nonsense, so they should \\nbe making a move any time now.",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "ref_ja": "す、すごい‥‥クロウさんが\\nクロウさんじゃないみたいです",
+   "en": "Th-That's incredible... It's almost as \\nif you're not Lord Kurou...",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "ref_ja": "言い方がちっと引っ掛かるが、見直したか。ま、これが俺のホントの実力ってことだな。",
+   "en": "I'm a bit bothered by the phrasing, but \\nI hope you see me in a different light \\nnow. These are my true skills.",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "ref_ja": "はい、すごいです",
+   "en": "Yes, we're impressed!",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "ref_ja": "‥‥待て。",
+   "en": "...Wait.",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "ref_ja": "あん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "ref_ja": "その話、俺は聞いていないぞ。",
+   "en": "...I never heard a thing about this.",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "ref_ja": "そうか？　また居眠りでもしてたんだろ。",
+   "en": "Really? You might have been half-asleep \\nor something.",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "ref_ja": "惚けるな！　何故最初から、\\nそのことを教えなかった！",
+   "en": "Don't play coy with me! Why didn't you \\ntell me earlier!?",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "ref_ja": "まぁ、あまり細けえことは気にすんな。",
+   "en": "C'mon, don't worry about the small \\nthings.",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "ref_ja": "それのどこが細かい！",
+   "en": "How is this small!?",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "ref_ja": "やれやれ、仕方ねえな。\\nこの二人はともかく、オメェさん、\\nそういった腹芸は苦手だろ。",
+   "en": "Oh, geez. You really should learn to \\nread between the lines, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "ref_ja": "んな下手なこと話して、\\n相手に気取られたらどうすんだ。",
+   "en": "You're too blunt. If you give it away, \\nwhat are you gonna do if they realize \\nwhat we're up to?",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "ref_ja": "ぐ‥‥",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "ref_ja": "そういうワケだ。そう睨むなって、\\n悪いたぁ思ってたんだからよ。",
+   "en": "That's what I meant. Don't look at me like \\nthat. I knew you'd get upset.",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "ref_ja": "っ‥‥それで、これから何をするつもりだ。その女はどうしている。",
+   "en": "Ugh... Well, what do you intend to do \\nnow? What are her plans?",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "ref_ja": "さ～て、どうしているのやら。",
+   "en": "Hmm, I wonder...",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "ref_ja": "まさか、その女を見失ったんじゃ\\nないだろうなЧ",
+   "en": "Don't tell me you've lost sight of her!?",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "ref_ja": "なぁに、そこんとこは抜かりねぇさ。\\n何てったって━━",
+   "en": "C'mon, I wouldn't mess up like that. \\nAfter all--",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "ref_ja": "『クロウ、首尾はどうですか』",
+   "en": "\"Kurou, how did it go?\"",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "ref_ja": "ベナウィЧ",
+   "en": "B-Benawi!?",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "ref_ja": "ういっス、指示通り蟲を付けておきやした。",
+   "en": "Yes, sir. I planted the bug according \\nto your orders.",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "ref_ja": "そうですか。皆さん、ご苦労様です。",
+   "en": "I see. Everyone, well done.",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "ref_ja": "細工は流々。\\n何てったって、この策を仕組んだのは\\nウチの大将だからな。",
+   "en": "See? I know what I'm doing. It was the \\ngeneral who planned this, after all.",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "ref_ja": "な━━Ч",
+   "en": "Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "ref_ja": "ついでに言うと、オメェさんには\\n黙ってるようにと言ったのも大将だ。",
+   "en": "Oh, he's also the one who told me to keep \\nyou in the dark about it.",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "ref_ja": "ッ━━ベナウィ、どういうつもりだ！",
+   "en": "Tch... Benawi, what were you thinking!?",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "ref_ja": "二人とも、お静かに。そんなに大声では\\n相手方に気取られてしまいます。",
+   "en": "Silence. If the two of you continue \\nspeaking so loudly, our target will \\nsuspect something.",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "ref_ja": "━━っと、失礼しやした。",
+   "en": "Oops, my bad.",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "ref_ja": "どういうつもりだと聞いてるんだ！",
+   "en": "I asked you a question, Benawi!",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "ref_ja": "お静かに。文句でしたら後で伺います。",
+   "en": "Silence. I will hear your complaints \\nat a later time.",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "ref_ja": "うく‥‥",
+   "en": "Urk...",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "ref_ja": "若様、可哀想‥‥",
+   "en": "Poor young master...",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "ref_ja": "‥‥そんな目で見るな。",
+   "en": "Don't look at me like that.",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "ref_ja": "では、後はこの蟲に案内して\\nもらいましょう。",
+   "en": "All that remains is for this bug to \\nguide us there.",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "ref_ja": "　キュポッ━━",
+   "en": "*Pop!*",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "ref_ja": "ベナウィが腰にぶら下げていた筒の\\n栓を外すと、中から小指の爪大の甲虫が現れ、軽い音を立てて飛んでいった。",
+   "en": "Benawi removes the stopper of a tube\\nhanging from his belt. A small insect\\nappears and makes a quiet sound.",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "ref_ja": "　ブ└┐ン…",
+   "en": "*Buzz*...",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "ref_ja": "ツガイ蟲か…",
+   "en": "Is that a tsugai bug...?",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "ref_ja": "ツガイ蟲とはその名の通り、\\n一度ツガイを決めるとその生涯を終えるまで同じ相手と過ごすという━━",
+   "en": "Once mated, tsugai bugs remain with the \\nsame mate for the rest of their lives.",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "ref_ja": "蟲としてはきわめて珍しい習性を持つ\\n甲蟲である。",
+   "en": "An extremely rare trait among insects.",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "ref_ja": "またその雄は、どんな遠くに雌と離されても、そのツガイの元へ帰る為、この蟲を夫婦の絆の象徴とする地方もあるという。",
+   "en": "No matter how far away the female goes,\\nthe male will find it. In some regions, these\\ninsects are symbols of marriage.",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "ref_ja": "しかし、何故貴様が直々に出てくる。\\nただの賊ならば、俺達が出る程の件でも\\nないだろう。",
+   "en": "But why must we apprehend them \\nourselves? Isn't all this too much \\nfor mere thieves?",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "ref_ja": "そうかもしれません。ですが、城の倉を\\n破られたとなれば話は別です。",
+   "en": "You may be right. However, it is \\nanother matter for the castle's \\nstockroom to have been infiltrated.",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "ref_ja": "一つは、國の威信が傷つけられるという\\nこと。",
+   "en": "It hurts the country's reputation, \\nand...",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "ref_ja": "そしてもう一つ。武具を盗んでいったと\\nいうことは、最悪の場合この國に叛意を持つ者の仕業とも考えられるからです。",
+   "en": "If they are stealing weapons, it could \\nbe the handiwork of someone who \\nintends to start a rebellion.",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "ref_ja": "だとすれば、まだ芽の小さな内に\\n確実に潰さなくてはなりません。",
+   "en": "If this is the case, we must nip this \\nin the bud before it begins to sprout.",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "ref_ja": "とはいえ相手の規模も正確に判っていない状況です。",
+   "en": "Although... we do not know with any \\ndegree of certainty our enemies' \\nnumbers...",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "ref_ja": "[成*な]る[可*べ]くなら多勢で取り押さえたいところですが、それでは相手に気取られてしまい\\nます。",
+   "en": "If possible, I would have liked to use \\nmore manpower to pursue them, but it \\nwould draw their suspicions.",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "ref_ja": "だから俺達ってわけさ。\\n最小であり、最大の戦力のな。",
+   "en": "That is why we are here. Though we are \\nsmall in number, we are the strongest \\nforce available.",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "ref_ja": "そうだったんですか。",
+   "en": "So that's why...",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "ref_ja": "ぁ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "ref_ja": "若様、あれを‥‥",
+   "en": "Young master, look over there...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "file": "ScriptTextData_98_32_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "な、なに？　どうしてまた…",
+   "en": "Wh-What? Why are they here again...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "うわっЧ　またさっきのが来た。",
+   "en": "Whoa!? Those creatures from before \\nare here again...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "うわっЧ　さっきのがまた━━",
+   "en": "Whoa!? It's those things from before--",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "クッ、こいつら。血の匂いに誘われて来たのかЧ",
+   "en": "Dammit, it's these things again. \\nWere they drawn to the smell of \\nblood here!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "っ‥‥邪魔‥‥あっちいけ‥‥どっかいっちゃえЦ",
+   "en": "Go away... GO AWAY!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "また、現れましたか。",
+   "en": "They've appeared again?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ですが‥‥今はあなた方の出る幕ではない！",
+   "en": "You are not wanted here!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "下がれЦ",
+   "en": "Withdraw, I say!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "チッ、こんな時にまた厄介な連中が来やがったか。邪魔だテメェ等┻╋┳ッЦ",
+   "en": "Tch, these things again!? At a time \\nlike this!? Get outta the way--!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あら、またいらっしゃったの。",
+   "en": "Oh, my... they're here again.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "仕方ありませんわね。あるじ様の眠りを妨げるおつもりなら、何度でも叩き潰して差し上げますわ。",
+   "en": "If they're trying to disturb his \\nrest, then I'll gladly crush them, \\nno matter how many times it takes.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そうですか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あなた方もオンカミにいだかれ、共に永久の眠りにつきたいのですね。",
+   "en": "You wish to return to the embrace of the Onkami and rest as well.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ですが、それは永劫に叶わぬ夢…",
+   "en": "However, that is a futile dream...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "どうか、お下がりください。",
+   "en": "I beg of you to step down.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ゴメンね‥‥カミュには、どうもしてあげられないの。",
+   "en": "I'm sorry I can't do anything for you.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "今度また遊んであげるから、だから今は邪魔しないで。",
+   "en": "I'll play with you some other time, \\nso don't get in our way anymore, OK?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "クッ、こんな所にまで‥‥",
+   "en": "They are here as well...!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あなた方が何人であろうと関係ない。聖上の‥‥我が主の安らかなる眠り、邪魔しないでいただこうЦ",
+   "en": "It does not matter what you may be. \\nI shall not permit you to disturb \\nHis Majesty's rest!",
+   "pt": ""
+  }
+ ]
+}

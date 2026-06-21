@@ -1,0 +1,210 @@
+{
+ "file": "ScriptTextData_31_02_22.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "グッ、おのれ！",
+   "en": "Guh... Curse you!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "何故、何の関係もない者たちを巻込んだ！",
+   "en": "Why did you drag innocent people into\\nthis!?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "[其方*そなた]が[皇*オゥルォ]であれば、國の民全てに罪がある。大義は我にあり。",
+   "en": "You are owlo. Therefore, the people \\nof your country share your crimes. \\nI am on the side of justice.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "[戦*いくさ]にそんな綺麗事は存在しない！",
+   "en": "Idealistic words like that have no\\nplace on the battlefield!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "なるほど、[其方*そなた]らしい言い様だ。",
+   "en": "I see. What familiar words.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ッ━━何だ！",
+   "en": "...What!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "おお、来てくれたか！",
+   "en": "Ah, you've arrived!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[某*それがし]が名はトウカ。",
+   "en": "My name is Touka.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "義により、オリカカン殿に助太刀する。",
+   "en": "On my honor, I shall come to the owlo of \\nKucca Kecca's aid!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そんな‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "まさかあの御方は‥‥",
+   "en": "It can't be... That person is...?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "エヴェンクルガЦ",
+   "en": "Evenkurugan!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "エヴェンクルガ？　確か何処かで‥‥",
+   "en": "Evenkurugan? Where have I--?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そうか、あの漢と同じ━━",
+   "en": "Oh, that's right. That man is also...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "まさか、あいつ‥‥エヴェンクルガか！",
+   "en": "Don't tell me that warrior... is an \\nEvenkurugan!?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "エヴェンクルガ？　確か何処かで‥‥",
+   "en": "Evenkurugan? Where have I--?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうか、あの漢と同じ━━",
+   "en": "Oh, that's right. That man is also...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥エヴェンクルガ族。",
+   "en": "The Evenkuruga tribe.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "エヴェンクルガ？　確か何処かで‥‥",
+   "en": "Evenkuruga? Where have I--?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そうか、あの漢と同じ━━",
+   "en": "Oh, that's right. That man is also...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "おいおい、\\nエヴェンクルガが来るなんて‥‥\\n聞いてませんぜ。",
+   "en": "Aw, man, no one told me an Evenkurugan \\nwas gonna be here... Give me a break...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "エヴェンクルガ？　確か何処かで‥‥",
+   "en": "Evenkuruga? Where have I--?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そうか、あの漢と同じ━━",
+   "en": "Oh, that's right. That man is also...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あの姿‥‥何処かで",
+   "en": "Those features... Where have I...?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そうか、あの漢と同じ━━",
+   "en": "Oh, that's right. That man also had...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "オリカカン殿は後ろへ。後は[某*それがし]めが引き受けました。",
+   "en": "Your Majesty, please fall back. I will \\ntake over the rest.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "悪漢ラクシャインよ。エヴェンクルガの名において‥‥",
+   "en": "Rakshain, you villain! In the name of the\\nEvenkuruga...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "斬るЦ",
+   "en": "\\nI shall slay you!!",
+   "pt": ""
+  }
+ ]
+}

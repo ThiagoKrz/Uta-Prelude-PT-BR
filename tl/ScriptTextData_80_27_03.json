@@ -1,0 +1,84 @@
+{
+ "file": "ScriptTextData_80_27_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "…",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "…遠慮はいらんぞ。",
+   "en": "...There is no need to hold back.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "…参る！",
+   "en": "...Here I come!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "…あなたは…何者なのです？",
+   "en": "Who... are you...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "…",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "いえ、例え誰であってもなすべき事は同じ…そうでしたね…ディー",
+   "en": "No... I cannot stray from the path I have \\nchosen, regardless of who you are. \\nIs that not right... Dii?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "…来るか。",
+   "en": "...Thou wouldst face me?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ねえ、ディーなんでしょ？　なんで…どうして…？",
+   "en": "Dii...? You're Dii, right? \\nWhy... why did you...?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "…",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "答えてよ！　お願いっЦ",
+   "en": "Answer me! Please!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "カミュ、しっかりするんだ！",
+   "en": "Camyu, get a hold of yourself!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "お、おじ様…でも…",
+   "en": "B-But Uncle...",
+   "pt": ""
+  }
+ ]
+}

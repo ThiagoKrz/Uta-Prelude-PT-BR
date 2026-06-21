@@ -1,0 +1,221 @@
+{
+ "file": "ScriptTextData_31_13_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ウッ‥‥",
+   "en": "*Huff* *huff*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "[某*それがし]が‥‥負けたというのか。",
+   "en": "How could this be...? I lost?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "認めたくはないが、認めねばならない‥‥",
+   "en": "I do not want to accept it, but I \\nmust...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "だがЦ",
+   "en": "However...!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "これで終ったわけではない。",
+   "en": "This does not mean it is over.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "例えこの命が尽きようと、これより先は\\n一歩たりとも進ません！",
+   "en": "Even if it means my life has come to an \\nend, I will not allow you to take \\neven one step more.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "来い！　我等エヴェンクルガの散り様がどういうものか、見せてくれるЦ",
+   "en": "Come! Show me what noble death awaits \\nthis Evenkurugan!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "どうした、来いЦ",
+   "en": "What is wrong? Come!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "た、退却だ、下がれ┻╋┳ッЦ",
+   "en": "E-Everyone, fall back--!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "な━━待てッ、逃げるかЦ",
+   "en": "Wha--wait, are you retreating!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "[某*それがし]の覚悟に恐れをなしたな、臆病者め。",
+   "en": "So you are afraid of my resolve!? \\nCowards!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "情けない、たかが一人を相手に逃げ出すとは。",
+   "en": "How pathetic, running from a single foe.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "いや、それだけ[某*それがし]の気迫が勝っていたということか‥‥",
+   "en": "No... Was it perhaps that my zeal \\nexceeded their expectations?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥{W60}ハ？",
+   "en": "...{W60}Huh?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ハああぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ━━‥‥",
+   "en": "Haaaaaaaahhhhhhhhhhhhh--!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ゼェ、ゼェ、ゼェ‥‥し、死ぬかと‥‥",
+   "en": "*Pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "こんなのはエヴェンクルガの死に様には入って‥‥なっЧ",
+   "en": "That was not an honorable--what!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "しまった、[某*それがし]としたことが！",
+   "en": "Dammit! What have I done!? I have no \\nluck today!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "クッ、おのれ、橋を落とすとはなんと卑怯な！　恥を知れ恥をЦ",
+   "en": "...! You! How cowardly of you to cut \\nthe bridge down! Shame on you! Shame, I \\nsay!!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "いや、橋を落としたのは‥‥",
+   "en": "No, the one who cut the bridge was...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "かくなる上は‥‥ラクシャイン、\\n貴様に一騎打ちを申し込む！",
+   "en": "Since it has now come to this... \\nRakshain, I propose we duel in single \\ncombat!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "さぁ、いざ尋常に勝負せよЦ",
+   "en": "Come now! You must fight honorably!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "な、何をする、放せ！\\n[某*それがし]と一騎打ちを━━",
+   "en": "Wh-What are you doing!? Unhand me! Duel \\nme in single combat--",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "一騎打ちを┻╋┳Ц",
+   "en": "Single combat--!!!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "何だったんだろうな‥‥[あ*・][れ*・]は。",
+   "en": "What... was... that?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "何だったんで‥‥しょうね。",
+   "en": "Hmm... I wonder...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "しかし、結局橋が落ちてしまったか。",
+   "en": "Well, in the end, we dropped the bridge.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そうですね。でも、これで一応は目的をはたしました。",
+   "en": "Yes. At least... in a way, we achieved \\nour goal.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "やれやれ、良しとするしかないか…",
+   "en": "*Sigh*... I guess that'll have to do...",
+   "pt": ""
+  }
+ ]
+}

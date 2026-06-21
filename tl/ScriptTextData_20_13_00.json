@@ -1,0 +1,617 @@
+{
+ "file": "ScriptTextData_20_13_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "妙だな‥‥倉の計算が合わない",
+   "en": "That's strange... The food storehouse numbers aren't adding up.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "消費量がこうだから、兵糧の残りは‥‥\\nむぅ、やはり計算した値より大幅に\\n減っている",
+   "en": "This is how much was consumed, and this\\nis how much is left... As I thought,\\nit's much lower than the calculation.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "どうなってるんだ",
+   "en": "What's going on?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "お茶が入りました。",
+   "en": "The tea is ready.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ああ、ありがとう。そこに置いといてくれ。",
+   "en": "Ah, thank you. Please put it over there.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ハイ。",
+   "en": "Alright.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "う‥‥む‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "さっきから首を傾げてばかりですけど、\\nどうしたんですか？",
+   "en": "You've been like that for a while. Is \\neverything alright?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ん…いや、どうも倉の計算が合わないんだ。",
+   "en": "Huh? Oh, the food storehouse calculations are off for some reason.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "何度やっても計算に間違いはないし‥‥",
+   "en": "No matter how many times I've checked,\\nI can't find a mistake with the\\narithmetic...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ちょっと様子を見てくるか。",
+   "en": "Want to come with me to check it out?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あっ、わたしも行きます。",
+   "en": "Yes, I'll go.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "さて‥‥ん？",
+   "en": "Now, then... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "あ‥‥‥‥",
+   "en": "Ah...!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "アルルゥ…こんなところで何をしてるんだ。",
+   "en": "Aruruu...? What are you doing here?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "う～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "何だ、ソワソワして落ち着きのない",
+   "en": "What's the matter? She can't seem to\\ncalm down.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "アルルゥ？",
+   "en": "Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ボリボリ、モリモリモリ…",
+   "en": "*Munch* *munch* *crunch* *crunch*\\n*crunch*...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "うん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "クチャクチャ、バリモリモリモリ…",
+   "en": "*Crunch* *crunch* *rip* *munch*\\n*munch*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥何だ、この音？",
+   "en": "...What's making that sound?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "奥の方から何か聞こえる",
+   "en": "Sounds like it's coming from inside...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ダメ‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "駄目って‥‥アルルゥ？",
+   "en": "\"No\"...? Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ふるふるふる…",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "奥を覗こうとすると、通せんぼうするように邪魔をする。",
+   "en": "I try to look inside, but she gets in\\nmy way, like she's trying to block me.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ん└─┐？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "薄暗くてよく分からないが、アルルゥの後ろで何かが‥‥",
+   "en": "It's kind of dark, so I can't tell\\nwhat it is, but something is\\ndefinitely behind Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "巨大な塊がモゾモゾと‥‥\\n動いてるような‥‥",
+   "en": "And whatever it is, it seems to be very\\nlarge... and it's creeping about...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ねぇ、アルルゥ…その後ろの‥‥ナニ？",
+   "en": "Hey, Aruruu... What's that behind you?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ふるふる…",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "アルルゥは何もないと言うように首を振り、懸命に背中の『塊』を隠そうとする。",
+   "en": "Aruruu shakes her head, as if saying\\nit's nothing, and tries to hide\\nwhatever's behind her.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "だが、アルルゥの数倍はあろう[そ*・][れ*・]を隠すのは不可能だ。",
+   "en": "But, he being several times larger than her, that isn't going to happen.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "闇に目が慣れ、その塊が徐々に浮かび上がってくる。",
+   "en": "As our eyes begin to adjust to the\\ndarkness, the mysterious shape comes\\ninto focus.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ねぇ、アルルゥ。どうしてここにムックルがいるの？",
+   "en": "Hey, Aruruu... Why is Mukkuru here?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ムックル？　ムックルってあのムティカパの赤ちゃんの？",
+   "en": "Mukkuru? Mutikapa's cub, Mukkuru?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "モリモリモリモリ‥‥",
+   "en": "*Munch* *munch* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『ヴオ？』",
+   "en": "\"Aroo?\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ぶッЧ",
+   "en": "Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ま、ま、まさか、これがあのムティカパの赤ん坊Ч",
+   "en": "D-D-Don't tell me... Is that really\\nMutikapa's cub?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "いつの間に、こんな━━",
+   "en": "When in the world did it get--?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "モリモリ、モキュモキュ、バリボリボリ‥‥",
+   "en": "*Crunch* *crunch* *munch* *crunch*\\n*munch*...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "って…ちょっと待て！　何を食ってるЦ",
+   "en": "Hey... wait a minute! What are you\\neating!?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "まさか、倉の減りが早いのは‥‥",
+   "en": "This must be why our food stores are being depleted so quickly...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "う～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "アルルゥ！",
+   "en": "Aruruu!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ビクッ━━",
+   "en": "*Twitch!*",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥ゴハン…食べさせてたの。",
+   "en": "...I let him... eat food.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ムックル、おなかすいたって‥‥",
+   "en": "Mukkuru said he's hungry...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『ゲフゥ～…』",
+   "en": "\"Aroo-urp...!\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "何だ？　今の糸が切れたような音…",
+   "en": "What was that? It sounded like a\\nthread was cut...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "あ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "あなたってコは━━",
+   "en": "And you!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『ヴ？』",
+   "en": "\"Aroo?\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "何てことするの┻╋╋┳ッЦ",
+   "en": "What do you think you're doing!?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "━━Ч",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "突然、エルルゥは大きく振りかぶったかと思うと、手刀をムックルの鼻面に叩きつけた！",
+   "en": "Eruruu swiftly smacks Mukkuru on the\\nsnout with her hand.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『キャフ～ンЦ』",
+   "en": "\"*Whine!!*\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "図体に似合わない情けない声をあげ、逃げるようにアルルゥの背後で小さくなるムックル。",
+   "en": "With a pitiful whine--that doesn't\\nmatch his size--Mukkuru ducks behind\\nAruruu, seeking protection.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "エ、エルル‥‥ゥ？",
+   "en": "E-Eruruu...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ダ、ダメ…",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ムックルを[庇*かば]うようにしてフルフルと首を振るアルルゥ。",
+   "en": "Aruruu shakes her head back and forth\\nas she tries to shield Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "アルルゥも！",
+   "en": "Aruruu, too!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "食べ物がどんなに大切か、アルルゥだってよく判ってるでしょ！",
+   "en": "Don't you understand just how important \\nfood is!?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "なのに、どうしてこんな勝手なコトするの！",
+   "en": "How could you do something so selfish!?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "だ…だって‥‥",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "だってじゃないのЦ",
+   "en": "No buts!!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "う～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『ヴ…ヴルルル‥‥』",
+   "en": "\"A-Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "叱られているアルルゥを守ろうとしたのだろう。ムックルがエルルゥに唸り声をあげる。",
+   "en": "Now that Aruruu's being scolded, Mukkuru\\ndefends her by growling at Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ギッ━━",
+   "en": "*Glare!*",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『キュ└┐ン‥‥』",
+   "en": "\"Mrawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "しかしエルルゥに睨まれると、またシオシオと[蹲*うずくま]ってしまう。",
+   "en": "However, Eruruu's glare sends him\\ncowering again.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "『辺境の女ってやつは、どうも歳食う度に肝っ玉が太くなってなぁ』",
+   "en": "\"The women on the outskirts... They get \\nbolder with age.\"",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "何故か親ッさんの言葉が走馬燈のように脳裏を駈け巡る。",
+   "en": "For some reason, Teoro's words flash\\nthrough my mind.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ま、まぁ…そのくらいでいいんじゃないか？　十分…反省してるだろ。",
+   "en": "O-OK, that should be enough, right?\\nI'm sure she's learned her lesson.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "っと？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "エルルゥが目を離した瞬間、アルルゥが隠れるように背後に回り込んできた。",
+   "en": "The instant Eruruu takes her eyes off\\nAruruu, she tries to hide behind me.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ムックルも慌ててそれに続く。",
+   "en": "And she is quickly followed by a\\npanicked Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "━━て、こ、こら、何でこっちに来るんだ",
+   "en": "Huh!? H-Hey, why are they coming\\ntoward me!?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "アルルゥ、ハクオロさんの後ろなんかに\\n隠れないで出てらっしゃい！",
+   "en": "Aruruu, don't hide behind Hakuowlo! Get \\nout here!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ギュッ━━",
+   "en": "*Squeeze!*",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "アルルゥ！",
+   "en": "Aruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "む└┐、ハクオロさんЦ",
+   "en": "Hmph... Grr... Hakuowlo!!",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "う…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "い、いや…その‥‥",
+   "en": "N-No... Um....",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "アルルゥが後ろにいるおかげで、アルルゥを[庇*かば]うようにエルルゥとアルルゥの板挟み状態になってしまった。",
+   "en": "Because Aruruu's behind me, it's like\\nI'm protecting her, and now I'm caught\\nbetween them.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ま、まぁ‥‥そのくらいで…いいじゃないか‥‥‥‥",
+   "en": "W-Well... I'm sure that's... enough...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "と、思うのですよ？",
+   "en": "\\nProbably...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ハクオロさんはアルルゥを\\n甘やかしすぎです。",
+   "en": "Hakuowlo, you...! You baby Aruruu too \\nmuch!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "わたしだって‥‥わたしだって好きで怒ってるんじゃないのに…",
+   "en": "It's not like I enjoy scolding her, you \\nknow!",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "いや、そう言われても‥‥",
+   "en": "But, I can't help it... ",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ですね。",
+   "en": "You know...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "な‥‥何でこんな事に‥‥",
+   "en": "H-How did this even happen...?",
+   "pt": ""
+  }
+ ]
+}

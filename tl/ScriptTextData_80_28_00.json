@@ -1,0 +1,264 @@
+{
+ "file": "ScriptTextData_80_28_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ァ‥‥ガ‥‥頭が‥‥頭が割れる‥‥",
+   "en": "Ah... Agh, my head... \\nmy head is splitting...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "兄者Ч",
+   "en": "Big bro!?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ッ━━ベナウィ、クロウ！",
+   "en": "Tch--\\nBenawi! Kurou!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ハァッЦ",
+   "en": "Hyaaa!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "りぁゃЦ",
+   "en": "Hiii... yaaaaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "グ‥‥",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハクオロさん、どうしたんですかЧ",
+   "en": "What's wrong, Hakuowlo!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ、ハァ、ハァ、ハァ、ハァ、ハァ、ハァ、━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "苦しい‥‥胸が‥‥裂ける‥‥",
+   "en": "Pain... my chest... feels like... \\nI'm being... split open...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[躰*からだ]が‥‥灼けル‥‥",
+   "en": "My body... is on... fire...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "殺セ━━",
+   "en": "Kill--",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "殺す？　誰ヲ‥‥",
+   "en": "Kill? Who...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "殺セ━━",
+   "en": "Kill--",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そうダ‥‥奴を‥‥",
+   "en": "Yes... him...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "奴ヲ‥‥",
+   "en": "Him...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "殺セЦЪ",
+   "en": "Kill him...!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ハクオロさん、どうしたんですか、\\nしっかりしてくださいЦ",
+   "en": "Hakuowlo!? What's wrong!!? \\nPlease hold on!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "あぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ\\nぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ\\nぁぁぁぁぁぁぁぁぁぁぁぁッЦЪ",
+   "en": "Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh\\nhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh\\nhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh!!!!!!!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ひゃЩ",
+   "en": "Aaahh!!!!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "カァァァァァァァァЦЪ",
+   "en": "Haaaaaaaaaaaaaaaaaaaaaaaaahhhhh!!!!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ヌ‥‥ゥ。",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "あ、兄者？",
+   "en": "B-Big bro?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "スゲェ‥‥",
+   "en": "Wow...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あれが‥‥聖上？　あれではまるで‥‥",
+   "en": "Is that... His Majesty? \\nIt is almost as if...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "カハァァァァァァァァァァァ━━",
+   "en": "Ahhhhhhhhhhhhhhhhhh--!!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "近付きすぎたか‥‥迂闊だったな。",
+   "en": "I came too close. How foolish of me.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "━━ハッЧ",
+   "en": "Huh--!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "私は…一体何を‥‥",
+   "en": "What in the world... was I doing...?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "少しは気が晴れたか。",
+   "en": "Feelest thou better now?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "何ィ━━",
+   "en": "What--",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "本来、我等が争うは御法度なのだがな…",
+   "en": "We are prohibited from fighting \\neach other...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そこまでして、あの者を輪から外したいか、ゲンジマル。",
+   "en": "Wouldst thou keep that one at remove from this matter, Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "だが、契約は絶対だ。",
+   "en": "A pact is absolute.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "その役目、ここに果たしてもらうぞ。",
+   "en": "Fulfill thy duty, here and now.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "え‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ここって‥‥え？　だって今‥‥あれ？\\nさっきまで‥‥え？　え？",
+   "en": "Huh? But we were just... Wait... \\nWeren't we just...!? HUH!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "この人数を何の苦もなく‥‥",
+   "en": "To teleport such a large group of people \\nwith such ease...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そうか、ここが‥‥",
+   "en": "I see, this is...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "クンネカムンの皇城、開陽殿外廷。",
+   "en": "The imperial castle of Kunnekamun... \\nKaiyoden Gaitei.",
+   "pt": ""
+  }
+ ]
+}

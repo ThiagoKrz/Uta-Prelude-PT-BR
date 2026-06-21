@@ -1,0 +1,534 @@
+{
+ "file": "ScriptTextData_32_18_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "失礼します。トウカさんをお連れしました。",
+   "en": "Excuse me, I've brought Touka here.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "中央まで歩み寄り、そこに正座をすると、\\nトウカは静かにこちらを見つめる。",
+   "en": "Touka walks to the center of the path,\\nfaces me, kneels, and silently waits\\nfor my response.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "これまでのような\\n敵意のこもった視線ではない。\\nただ静かな…そして少し哀しげな瞳。",
+   "en": "I no longer see any animosity in her eyes.\\nShe's just... silently watching me,\\nwith a hint of sadness.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "事の次第、耳にしております。",
+   "en": "I have heard about what transpired.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "全ては誤解から始まった事であると…",
+   "en": "I am well aware of my numerous, \\nunpardonable transgressions against you \\nand your country.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "[某*それがし]のしてきた数々の無礼、\\n許されざる事と重々承知しております。",
+   "en": "Everything stemmed from a \\nmisunderstanding...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "その話‥‥信じるのか。",
+   "en": "Do you... believe what you've heard?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "この御二方の目を‥‥信じまする。",
+   "en": "Their eyes... do not lie.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あのような真剣な目で見詰められては、信じぬわけにはいきませぬから‥‥",
+   "en": "Looking into their earnest eyes, I have \\nno choice but to believe them...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "既に覚悟は出来ております故、\\nどうか御随意に。",
+   "en": "Do as you wish. I am already prepared.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そうか。",
+   "en": "\\nI see. ",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ならばこれ以上、何も言うことはないな。",
+   "en": "Then I have nothing further to say.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "放免だ。何処へ行くなり好きにするがいい。",
+   "en": "I release you. You are free to go\\nwherever you please.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "は？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お待ちを。放免とは何故に━━",
+   "en": "Please wait. Why are you releasing me--?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "不服か？",
+   "en": "Do you have any objections?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "い、いえ‥‥",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "いえ‥‥はい、不服に御座います！",
+   "en": "No... Yes, I have an objection!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "[某*それがし]のしてきたことは、そちらにとって許されざること。",
+   "en": "What I have done to you and yours is \\nunforgivable.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "切捨てた者の数も、\\n十や二十ではありませぬ。",
+   "en": "The number of those I've slain is \\nfar greater than twenty...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "どうか、[某*それがし]に償いを。",
+   "en": "Please let me atone.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "さすがはエヴェンクルガ族の者と言うべきか。その潔白さは敬意に値する",
+   "en": "As I expected from an Evenkurugan.\\nHer integrity demands respect.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "もう[戦*いくさ]は終わった。\\nならばわざわざ死に急ぐことはない。",
+   "en": "The war is over. There is no need to\\nrush to your death.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "今回のことは、\\nある意味お前も被害者なのだ。\\nそして、あのクッチャ・ケッチャ皇もな。",
+   "en": "You were a victim of this ruse,\\nas was the owlo of Kucca Kecca.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "だから、お前のしたことを\\n問うつもりはない。以上だ。",
+   "en": "That is why I don't intend to prosecute\\nyou any further. That's all.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ですが━━",
+   "en": "However--",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "そんなに罪の意識を感じるのなら、死んで償うより生きて償うべきだ。",
+   "en": "If you still feel guilty for your\\nactions, instead of dying, you\\nshould atone by living.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "━━Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "お前はただ、死ぬ事で罪の意識から逃げたいだけだ。",
+   "en": "You simply wanted to die to escape\\nyour feelings of guilt.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "違うか？",
+   "en": "Am I wrong?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "そ、そのようなことは━━",
+   "en": "Th-That's--!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ならば死ぬ必要などないな。",
+   "en": "If so, then you don't need to die.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "それは…",
+   "en": "That is...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "なれば‥‥",
+   "en": "Then...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "なれば[某*それがし]を、その末席に加えて\\nいただけませぬか！",
+   "en": "Then please allow me to join the lowest \\nof your ranks!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そう言うと、トウカは\\n床に額をぶつけるくらい深々と土下座する。",
+   "en": "Touka prostrates herself, almost to\\nthe point of planting her face against\\nthe ground.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "[厠*かわや]の掃除でも何でもやります。",
+   "en": "I will do anything, even clean the \\nlatrines!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "そして、この罪を償いたいのです。",
+   "en": "To make amends for my crimes!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "どうか、どうか━━！",
+   "en": "Please, I beg of you!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "いや、それは…",
+   "en": "Uh, that's...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "エヴェンクルガの[武人*もののふ]に[下廻*したまわ]りのような真似などさせたら、無能な[皇*オゥルォ]と笑い者にされてしまう",
+   "en": "If I force an Evenkurugan mononofu to\\ndo menial labor, I'll be a laughing\\nstock of an owlo.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "確かにお前のような[武人*もののふ]がいれば、こちらも心強い。だが、しかし…",
+   "en": "There's no denying that we would love\\nto have a mononofu of your caliber on\\nour side. However...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "そうで‥‥ありますか‥‥",
+   "en": "Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "なればやはり、この命を捧げるしかありませぬ。",
+   "en": "If that is the case, then I must offer my life.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "何…？",
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "どうか、我が[璽*しるし]をお受け取り下さい。",
+   "en": "Please, accept this demonstration of my remorse.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そう言うとトウカは刀を抜き、\\nそのまま刃を己の首に押し当てる。\\nそして━━",
+   "en": "Having said that, Touka draws her sword,\\nand puts it to her own neck. Then...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ま━━待てЦ",
+   "en": "W-Wait!!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "動きが止まる。",
+   "en": "She pauses.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "トウカの首筋から、\\n血の雫がツゥ━━と滴る。",
+   "en": "Blood trickles from her neck.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あ、危なかった…",
+   "en": "Th-That was close...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "まさか何の[躊躇*ためら]いもなくやろうとするとは",
+   "en": "She wasn't even going to hesitate...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "今のを止めなかったら、\\n間違いなくトウカの首は\\n転がり落ちていた",
+   "en": "If I hadn't stopped her just now,\\nher head would already be rolling.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "止めてくださるな。\\nやはりこうするしか、[某*それがし]に償う方法は\\n思い浮かびませぬ。",
+   "en": "Please do not stop me. I cannot think \\nof any other method to atone for my \\nactions.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ば、馬鹿言うな！　どうしてそう考え方が極端なんだ。",
+   "en": "Don't be a fool! Why does your way\\nalways have to be so extreme!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "こうなったら…",
+   "en": "Looks like it's come to this...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "だからといって、\\n目の前で首をゴロゴロと転がされては敵わんぞ。",
+   "en": "Anyway, I couldn't bear to see your\\nhead rolling on the ground.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "判りました…",
+   "en": "Understood...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ふぅ、判ってくれたか。",
+   "en": "Phew, you finally understand...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "[某*それがし]としたことが、やはりここは割腹するべきでありましたか。",
+   "en": "For my actions... I should commit \\nharakiri after all, yes?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "全然判ってない…",
+   "en": "She still doesn't get it...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "では━━",
+   "en": "Then--",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "待て待て待て待てЦ\\n判った、配下に加える！\\nだから、頼むからそれだけは止めてくれ！",
+   "en": "Wait, wait, wait!! I've got a better\\nidea. Come work for me! I'm begging\\nyou! Just please... stop!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "本当でありますかЧ",
+   "en": "Do you truly mean that!?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "有難き御言葉！　この恩は一生忘れませぬ。",
+   "en": "Such gracious words! I shall remember \\nyour kindness as long as I live.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "では早速、[厠*かわや]の掃除をしてまいります。",
+   "en": "Now, I shall clean the latrines at \\nonce.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "いや、それはいいから…",
+   "en": "Uh, thanks, but we've already got a guy...\\nHe does a good job...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "あの～…",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "何か…ドッと疲れた…",
+   "en": "For some reason... I'm exhausted...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あ、あはは…",
+   "en": "Ah... haha...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "でも良かったです。",
+   "en": "I'm glad though.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ああ、何にせよ思い留まって良かった。",
+   "en": "Yeah, I'm glad I somehow got her to\\nstop.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "いえ。あのヒト…とっても救われたような顔してましたから。",
+   "en": "No, she... looked like she was finally \\nfree.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "思い詰めた…とっても辛そうな顔をしていたんです。だから…",
+   "en": "She looked troubled before... and \\nvery sad. So...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "‥‥‥‥そうか。",
+   "en": "...I see.",
+   "pt": ""
+  }
+ ]
+}

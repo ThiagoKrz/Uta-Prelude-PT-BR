@@ -1,0 +1,54 @@
+{
+ "file": "ScriptTextData_98_98_05.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "「協撃」の使用について。",
+   "en": "[About Co-op Chains]",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "特定の条件が満たされた場合、定められた２、または３ユニットによる「協撃」を行うことが可能となります。",
+   "en": "When certain conditions are met, you \\nwill be able to carry out a Co-op Chain \\nwith 2 or 3 set units.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "協撃を発動させるには、まず効果範囲を指定する必要があります。",
+   "en": "To activate a Co-op Chain, you must \\nfirst designate the area of effect.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "範囲を決定したら開始確認画面となります。\\n○ボタンで協撃を開始します。",
+   "en": "Once you have done so, you will be \\nprompted to confirm. Press {g0}\\nto begin the Co-op Chain.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "「薬術」の使用について。",
+   "en": "[About Healing Arts]",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "「薬術」は、味方ユニットの状態異常の回復や敵ユニットへの状態異常の付与など回復や補助の役割を持った技です。",
+   "en": "Healing Arts are support abilities that \\ncan heal ally units and inflict Status \\nAilments on enemy units.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "薬術にはそれぞれ使用回数があり、０になるとその戦闘中は使用不可となります。",
+   "en": "Each Healing Art has a use limit. Once \\nit reaches 0, it will no longer be \\nusable in battle.",
+   "pt": ""
+  }
+ ]
+}

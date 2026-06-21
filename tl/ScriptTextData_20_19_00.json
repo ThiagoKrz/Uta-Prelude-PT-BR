@@ -1,0 +1,378 @@
+{
+ "file": "ScriptTextData_20_19_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ベナウィЦ　ベナウィはおるにゃもЦ",
+   "en": "Nyeh, Benawi!! Are you there, Benawi!?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "はい、ここに。",
+   "en": "Yes, here I am.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahaha! ",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "\\nおみゃあ、叛軍討伐に一度ならず、\\nまた失敗したというのは本当にゃもЧ",
+   "en": "You! Is it true, nyeh!?\\nYou failed not once, but twice in suppressing the rebellion!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "はい、我が力及ばず、申し訳ございません。",
+   "en": "Yes, I apologize. I was not strong \\nenough.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ぬうぅぅぅ、やはり本当にゃもかЦ",
+   "en": "Nyargghhhhh!!! It really is true!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "\\n申し訳ないですむ問題ではないにゃもよ！",
+   "en": "\\nYour apologies mean nothing, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "おみゃあがシッポを巻いて逃げ出すから、\\n[朕*ちん]が愚民共にナメられるにゃもよ！",
+   "en": "When you run away with your tail between your legs, I am looked down upon by the ignorant masses, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahaha!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "\\n愚民の分際で[朕*ちん]に刃向かいおって。",
+   "en": "\\nThose lowly peasants dare oppose us, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "にゃも、\\n今頃は[朕*ちん]の偉大さと恐ろしさを知って、\\n恐怖にふるえているにゃもよ。",
+   "en": "Nyeheh, now that they've been shown my magnificence they must be trembling with vulgar fear.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "━━？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "やはりあれは…",
+   "en": "Actually, it's...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "何故、あのようなことを‥‥\\n彼らは何の関係も罪もない、\\nこの國を支える民だというのに。",
+   "en": "Why did you do something like that? They \\nwere innocents... Merely citizens who \\nsupported the country.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "フン、\\n[朕*ちん]に刃向かうとどうなるかの\\n見せしめにゃもよ。",
+   "en": "Hmph, I wanted to show them what \\nhappens when someone defies me, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahaha!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "\\nたかが集落の一つや二つ、何だというにゃも。",
+   "en": "\\nSo what's one or two villages, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "大体、おみゃ～が不甲斐ないから[朕*ちん]が苦労するにゃも。[朕*ちん]の髪にもしものことがあったらどうするにゃもよ！",
+   "en": "I suffer because of your cowardice! \\nIf something happened to my hair, \\nwhat would you do, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ぷふん。\\nおみゃ～、いつまでもそんなことを\\n言ってられないにゃも。",
+   "en": "Nyahaha. You can't avoid it forever, \\nnyeh.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ヌワンギ、ヌワンギはおるにゃも。",
+   "en": "Nuwangi. Nuwangi, are you there, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "おう、呼んだか伯父貴。",
+   "en": "You called, Uncle?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "このヌワンギに、\\nおみゃ～と同じ[侍大将*オムツィケル]を任せるにゃも。",
+   "en": "I confer the title of samurai general to Nuwangi, nyeh. The same as you, Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "これ以上[朕*ちん]に意見したらどうなるか…",
+   "en": "If you ever dare to advise me again, \\nthen...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "おみゃ～は\\n[朕*ちん]の言うことに従っておればいいにゃもよ！",
+   "en": "Well... you should obey orders, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥‥御意。",
+   "en": "...As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ククッ…",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "クックックックック‥‥",
+   "en": "Hahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "よぅ、ベナウィさんよ。",
+   "en": "Hey, Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "私に何か？",
+   "en": "Yes? What is it?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ヘヘッ…なぁにね。\\n噂によると、あんたともあろう人が、\\nずいぶん苦戦しているそうじゃないか。",
+   "en": "Haha... What, indeed. I heard the Great \\nBenawi had a hard time in battle \\nrecently.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "さすがのアンタも、\\nそろそろ焼きが回ってきたかい？",
+   "en": "I saw it coming... Did you lose your \\ntouch?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "あ━━？　何か言ったか。",
+   "en": "Huh!? What did you say!?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "グェ‥‥な、何だ、この手はよ？",
+   "en": "Ack... Wh-What are you--!?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "こ、こ、腰巾着の分際が\\n[侍大将*オムツィケル]様に手をあげようってのか？",
+   "en": "Y-You fly, are you threatening a \\nsamurai general!?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それがどうした？",
+   "en": "So what?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "何なら、このまま気持ちよく\\n見送ってやろうか‥‥あ？",
+   "en": "If you want, I can send you off \\ncomfortably like this... huh?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "やめなさい、クロウ。",
+   "en": "Stop this, Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ゲホッ、ゲホッ、ゲホッ…",
+   "en": "*Cough* *cough* *cough*...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "テ、テメェ…\\nこんな事をして、タダですむと思ってるのか。",
+   "en": "Y-You... Don't think you won't be \\npunished for this!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "部下が大変失礼しました。\\nどうも私の部下は子供じみた悪戯が\\n過ぎるようです。",
+   "en": "I offer my sincerest apologies for my \\nsubordinate's behavior. It seems his \\nchildish prank went too far.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "まさか[侍大将*オムツィケル]ともあろう者が、あの程度の戯事にムキになるとは思いませんが‥‥\\nどうか許してやって下さい。",
+   "en": "I didn't think you of all people would take a practical joke seriously, samurai general, but... please, forgive me.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ぐ━━",
+   "en": "Arghh--!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ケッ、\\nせいぜい足元をすくわれないよう気を付けな。",
+   "en": "Hmph, you better make sure you stay out \\nof my way.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ご忠告、感謝します。",
+   "en": "Thank you for your... warning.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "チッ━━",
+   "en": "Tch--",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あのチンピラに毛が生えたような男が\\n[侍大将*オムツィケル]？",
+   "en": "That punk's become a samurai general?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "せいぜい足軽頭がいいとこですぜ。",
+   "en": "Tch, he's fit to be head of the foot \\nsoldiers at best.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "さて、どうでしょうか…",
+   "en": "Well, I am not sure...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "まさか大将は、奴が[侍大将*オムツィケル]の器だと？",
+   "en": "Don't tell me you think he's got the \\nskills of a samurai general.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "いえ‥‥ですが、クロウは彼をチンピラと言いましたが、そういった人種は追いつめられれば何をするか判らないものです。",
+   "en": "Well, no, but... you said he was a punk. \\nIf you corner a person like that, you \\ncannot know how they will behave.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "あの瞳の奥の影‥‥気になります。",
+   "en": "The darkness in his eyes... bothers me.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "影‥‥ねぇ、そんなの大将の考え過ぎですって。",
+   "en": "Darkness? Hey, you're overthinking \\nthings, General.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "あの集落に手をかけたのが、彼だとしても？",
+   "en": "Do you think he's the one who did that \\nto the village?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "まさか…",
+   "en": "There's no way...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ですがそれは、憶測にすぎません。",
+   "en": "Well, I am merely speculating.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "それより、今の我々には他にやらねばならない事があります。",
+   "en": "More importantly, we have something \\nelse we must do right now.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "クロウ、戦況の報告を。",
+   "en": "Kurou, a report on the situation.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ういっス！",
+   "en": "Yes, sir!",
+   "pt": ""
+  }
+ ]
+}

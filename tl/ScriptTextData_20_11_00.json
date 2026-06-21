@@ -1,0 +1,1254 @@
+{
+ "file": "ScriptTextData_20_11_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "状況はどうだ。",
+   "en": "What's the current situation?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "次にオヤジさん達が戻れば、配置がほぼ終わる。これが組の編成表だ。後で目を通しておいてくれ。",
+   "en": "Once they return, the arrangements will \\nalmost be complete. This is the group's \\nformation. Please take a look later.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ただ、先の戦いで損傷した箇所━━\\n特に正門の修復に時間がかかりそうだ。",
+   "en": "As for the damage from the previous battle...\\nthe repairs will take time, especially for\\nthe front gate.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "すまない‥‥\\n俺が不覚を取りさえしなければ。",
+   "en": "I am sorry. If only I hadn't been \\ndefeated...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "過ぎたことだ。そう自分を責めるな。",
+   "en": "What's done is done. Don't blame\\nyourself.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "兄者‥‥",
+   "en": "Big bro...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "しかし‥‥ここまで風通しがいいのは、さすがに不味いか。",
+   "en": "I appreciate a nice breeze, but the walls really ought to be keeping it out.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "早ければ、二日後には敵が来る。ここの修復は最優先で終わらせないとな。",
+   "en": "The enemy will arrive in two days,\\nat the earliest. We need to prioritize\\nthese repairs.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "わかった。",
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『おと～さん』",
+   "en": "\"Daaaddy!\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "おっと。",
+   "en": "Hup.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "みなさんへのお弁当配り、終わりました。",
+   "en": "We finished handing out lunch to \\neveryone.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ああ、ありがとう。",
+   "en": "Ah, thank you.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "はい。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "おと～さん、アルルゥも一緒にくばった。",
+   "en": "Daaaddy, Aruruu helped hand them out.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そうか、ありがとな。",
+   "en": "You did? Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "なでりなでり…",
+   "en": "*Pet* *pet*...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ん～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "さて‥‥エルルゥ、それにアルルゥ。",
+   "en": "OK... Eruruu and Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "はい。",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "んぅ？",
+   "en": "Mmm?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "もうすぐここは、いくさ場となる。二人はもう戻った方がいい。",
+   "en": "This will soon become a battlefield.\\nYou two should go back home.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "わかってくれるな？",
+   "en": "You understand that, right?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥イヤです。",
+   "en": "I don't want to.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そうか、わかって‥‥",
+   "en": "Good, you understand...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "は？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "イヤです！",
+   "en": "I don't want to!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "な━━だから、ここは危なくなるから…",
+   "en": "But--I'm telling you, it's going to be\\ndangerous...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "イヤですЦ",
+   "en": "I said I don't want to!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "う‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ア、アルルゥは戻るだろ？",
+   "en": "A-Aruruu, you're gonna go back, right?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "プイッ━━",
+   "en": "*Turns around*...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ア、アルルゥ…",
+   "en": "A-Aruruu...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "いい[娘*こ]だから‥‥な？",
+   "en": "Come on, be a good girl... OK?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "おと～さんと一緒。",
+   "en": "Stay with Daaaddy.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ぅ‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "こ、困ったな…",
+   "en": "This is not good...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "いいんじゃないか。側にいたいって言うなら好きにさせてやったら。",
+   "en": "Isn't it fine? If they want to be by \\nyour side, why not allow them to do \\nwhat they want?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "オボロ‥‥無責任なことを言うな。お前だってユズハを連れてきたりはしないだろう。",
+   "en": "Oboro... you shouldn't say such\\nirresponsible things. You wouldn't\\nbring Yuzuha here, would you?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "それと同じだ━━",
+   "en": "This is the same thi--",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ああ、ユズハなら連れてきた。よかったら後で声を聞かせてやってくれ。あいつも喜ぶ。",
+   "en": "Oh, I did bring Yuzuha. Please greet her \\nif you can. It would make her happy.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "なЧ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ちょっと待て！　連れてきたって…なんだってこんな場所に。",
+   "en": "Wait a minute! You brought her here...?\\nWhy would you bring her to a place like\\nthis?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あいつは、兄者に委ねたんだ。兄者の側へ置いておくのは当然だろ。",
+   "en": "I entrusted her to you. It makes sense \\nfor her to be by your side.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "お、お前な、委ねたって‥‥\\n第一、その兄者ってのは何だ。",
+   "en": "You entrusted--? And while we're at it, what's with you calling me big bro all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "命を救われ、全てを委ねるんだ。兄と呼ぶのは当然だろう。",
+   "en": "You saved my life. I entrusted everything to you. It's only natural for me to call you family.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "それに、あいつが一緒に行きたいって言ったんでな。",
+   "en": "That aside, she said she wanted to go \\nwith you.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥初めてなんだ、あいつがワガママを言ったのは。",
+   "en": "...That was the first time she's ever made a selfish request.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "はじめは俺も駄目だと言った‥‥",
+   "en": "I also said no, at first.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "だが、いつもは大人しく言うことを聞くユズハが、今回ばかりは引き下がらなかった。",
+   "en": "But Yuzuha wouldn't back down, even \\nthough she has never talked back before.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ユズハが自分の気持ちを口にしたんだ。\\n今まで自分の気持ちを口にしたことがなかったユズハが。",
+   "en": "Yuzuha expressed her feelings. \\nShe's never done that before.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ユズハがオレの手から羽ばたこうとしている。",
+   "en": "She is trying to spread her wings \\nand leave the nest.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "だったら‥‥俺はあいつの好きにさせてやりたい。",
+   "en": "I want her to do what she wants.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "もし足手まといになるようなら、捨てても構わない。それはあいつも覚悟の上だ。",
+   "en": "If she becomes a burden, it's fine if \\nyou leave. She's aware of that as well.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "だから、あいつの好きにさせてやってくれ。",
+   "en": "I'm going to let her do as she wants.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "む…ぅ‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "わ、わたしだって━━はじめてワガママ言うんですから！",
+   "en": "M-Me, too! I... I'm saying something \\nselfish for the first time, so...!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "はぁ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "んぅ？",
+   "en": "\\nMmm?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "は、はじめてなの！",
+   "en": "Th-The first time!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "それに、ええと━━わたし達が帰ったら、ご飯がおいしくなくなって洗濯物が汚れて辺りが臭くなっちゃいます！",
+   "en": "Besides, u-um--if we go back, your food won't be as delicious! And your clothes will be dirty and smell bad!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "プッ━━ククク、そりゃいい。",
+   "en": "Pfft--hahaha, that was good. ",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "困ったな兄者、メシが不味いと士気が下がるぜ。",
+   "en": "That is a difficult decision, big bro. Morale will fall if the food isn't good.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "あのな‥‥",
+   "en": "Uh, but...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "う└─┐",
+   "en": "*Holds breath*...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "まいったな‥‥",
+   "en": "They got me...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "兄者の負けだな。",
+   "en": "You've lost, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "グ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "やれやれ、仕方ないな‥‥",
+   "en": "*Sigh*... I guess there's no getting\\nout of this...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "それじゃあ…",
+   "en": "Well...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ああ、自分の負けだ。好きにすればいい。",
+   "en": "Alright, I give up. Do whatever you\\nwant.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ハイ、好きにします！",
+   "en": "Yes! I will!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ん～",
+   "en": "Mmm...!!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ただし、いざとなったらすぐに逃げるんだ。それだけは約束してくれ。",
+   "en": "But, promise me one thing... The moment\\nyou're in danger, run away immediately.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "はい。",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "あ└─┐‥‥\\nトゥスクルさんに、何て詫びればいいんだ",
+   "en": "*Sigh*... I feel like I need to beg\\nTuskur for forgiveness.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ふぅ、こんなに人が多いと、洗濯物を干すのだけでも大変。",
+   "en": "Phew, even laundry is a lot of work with \\nthis many people here...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ん～‥‥それにしても、いいお天気。\\n今日は絶好の洗濯[日和*びより]になりそう。",
+   "en": "Mmm~ Even so, the weather is great. It's \\na good time for doing laundry.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "お空がこんなに青くて、風も気持ちよくて‥‥",
+   "en": "The sky is so blue, and the wind feels \\nso nice...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "なんだか…[戦*いくさ]をしてるなんて嘘みたい‥‥",
+   "en": "Somehow... what happened feels like a \\nbad dream.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ダメダメ━━落ち込んでちゃダメったら。",
+   "en": "No, no--like I said earlier, it's no \\ntime to feel down.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "頑張らなくちゃ。",
+   "en": "We have to do our best.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "♪└─┐♪└┐",
+   "en": "♪~ ♪~ ... ♪~ ♪~ ...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "お姉ちゃん、これで終わり。",
+   "en": "Sis, that's all of it.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "うん、ありがと。それじゃ、これ干すからそっちの方を持ってね。",
+   "en": "Thank you. Alright, it's time to dry it, \\nso hold that end.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "『て、敵襲━━━━ッЦ』",
+   "en": "\"Enemy attack--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "何ッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "『敵[騎兵衆*ラクシャライ]、数━━八！　こちらに向かってきます』",
+   "en": "\"Rakusharai units--eight of them! \\nHeaded this way!\"",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "馬鹿な、まだ早すぎる！",
+   "en": "Don't be ridiculous, it's still too\\nearly!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "[弓衆*ペリエライ]、奴等の足を止めろ！　絶対に中へ入れるなЦ",
+   "en": "Perierai, stop their advance! Do not let \\nthem in!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "ダメです、速すぎますЦ",
+   "en": "It's no good! They're too fast for our \\narrows!!",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "クッ！",
+   "en": "Dammit!",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "二人は奥へ下がるんだ。",
+   "en": "You two, retreat further inside.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "え‥‥ぁ‥‥",
+   "en": "Um... Um...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "何してる、下がれЦ",
+   "en": "What are you doing!? Get back!!",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "ハ┻╋┳ッ！",
+   "en": "Hyaah!",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "クッ━━Ц",
+   "en": "Agh!!",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ッ━━Ц",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "兄者ッЦ",
+   "en": "Big bro!!",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "だっしゃ┻╋╋┳ッЦ",
+   "en": "Charge--!!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "グッЦ",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "セッ！",
+   "en": "There!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "オオッЦ",
+   "en": "Oh!!",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "この男━━強い！",
+   "en": "This guy's... strong!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "しまった━━",
+   "en": "Damn!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "お覚悟…",
+   "en": "Prepare yourself...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "[殺*や]られる━━━━",
+   "en": "I'm done for...!",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "兄者┻╋┳ッЦ",
+   "en": "Big bro!!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "ガァァァァッ、[退*ど]け┻╋╋┳ッЦ",
+   "en": "Aghhh, get out of my way--!!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ウオォォォォォォォォォォォォッЦ",
+   "en": "Gaaaaahhhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "ハ┻╋┳ッ、ハハハ┻╋┳ッЦ",
+   "en": "Haaah, hahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "\\nその程度でウチの大将に挑もうってのか。",
+   "en": "\\nAre you trying to go after my general!? With your skills!?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "十年早ェ┻╋╋┳ッЦ",
+   "en": "You're ten years too early!!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "オラオラオラオラ┻╋╋┳ッЦ",
+   "en": "Hey, hey, hey--!!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "グゥゥゥゥゥゥゥゥゥゥゥゥゥゥゥゥЦ",
+   "en": "Arghhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "どうしたあ、脚が笑ってるぜ。",
+   "en": "What's wrong, huh? You scared?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "ア…アルルゥЧ",
+   "en": "A-Aruruu...!!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "エルル━━やめろ、二人とも下がれ！",
+   "en": "Eruruu--stop! Both of you, run!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "[退*ど]きなさい。無益な殺生は好みません。",
+   "en": "Step aside. I do not like the wanton \\ndestruction of life.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "『でりぁぁぁぁぁぁぁぁぁぁぁッЦ』",
+   "en": "\"Graaaaaahhhhhhhh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "━━ッЧ",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "危機一髪、ってとこだな。助けに来たぜ、アンちゃん！",
+   "en": "Just holding on, huh? We've come to \\nrescue you, brother.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "親ッさん！",
+   "en": "Teoro!",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "総員、撤退します。",
+   "en": "Everyone, withdraw.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "了解、",
+   "en": "Understood. ",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "そらよッとЦ",
+   "en": "Here you go!!",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "グッ━━",
+   "en": "Agh--",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "ま、待て━━逃げる気かЦ",
+   "en": "W-Wait!! Are you retreating!?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "追うな！",
+   "en": "Don't chase them!",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "何故だ！",
+   "en": "Why not!?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "ッ━━あの速さでは追いつけん。",
+   "en": "...! You won't be able to catch up to\\nthem.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "しかし！",
+   "en": "But!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "頭を冷やせ。奴等━━かなりの手練れだ。",
+   "en": "Calm down. They are... really skilled.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "当然…二手三手、先を読んで行動する。",
+   "en": "So naturally... they're thinking two or three moves ahead, and they act like it.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "そんな血の上った頭で奴等を追えば、\\n策にはまり返り討ちに遭うのが関の山だ。",
+   "en": "If you chase after them full of rage,\\nyou'll fall for their trap and end up\\nbeing beaten at your own game.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "ク‥‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "この先、どうせ奴等とは否が応でも交えることになる。",
+   "en": "At some point, whether we like it or\\nnot, we'll have to fight them.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "その時まで、待て。",
+   "en": "But until then, just wait.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "ギリッ━━",
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "‥‥‥‥‥‥わかった。",
+   "en": "...I understand.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "ならば約束してくれ。あの男の首は俺に譲ると。",
+   "en": "Promise me. I want that man's head.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "あの男は‥‥あの男だけは俺の獲物だ！",
+   "en": "That man is... That man is my prey!",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "‥‥‥‥いいだろう。",
+   "en": "...Sure, OK.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "『いつまた敵襲があるか判らん。修復を急げ！』",
+   "en": "\"We don't know when the enemy will \\nattack next. Hurry up with the repairs!\"",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "まさかこうも早く襲撃があるとは‥‥\\n親ッさん達がもう少し遅かったら、既に決着はついていた",
+   "en": "I didn't think they'd attack this soon...\\nIf Teoro and the others had come\\na little later, it'd already be over.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "この先、あんな手練れを相手にしなければならないのか…",
+   "en": "At some point, we will have to fight\\nsuch a skilled enemy...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "それはそうと━━",
+   "en": "By the way...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "エルルゥЦ　アルルゥЦ",
+   "en": "Eruruu!! Aruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "ビクッ━━",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "逃げろと言ったはずだ。なのに何故あんな真似をしたЦ",
+   "en": "I told you to run away. Why didn't you!?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "あ‥‥あの‥‥",
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "あんな真似をして‥‥それで自分が喜ぶとでも思っているのか。",
+   "en": "Did you think that doing what you\\ndid... would make me happy?",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "その‥‥あの‥‥‥",
+   "en": "Th-That's... um...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "アンちゃん、あまり叱らないでやんなって。",
+   "en": "Don't scold them too much.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "そうさね。女には、ここ一番って時があるんだよ。",
+   "en": "That's right. Women also have do-or-die \\nmoments.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "言いたいことは判ります。",
+   "en": "I understand what you're trying to\\nsay...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "しかし二人にもしものことがあったら、\\n私を信じて二人を託したトゥスクルさんに、何て詫びればいいんですか。",
+   "en": "But if something happened to you two,\\nhow would I apologize to Tuskur? She\\nentrusted you both to me.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "ごめんなさい‥‥",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "ふぅ、まったく。",
+   "en": "\\n*Sigh*... Good grief...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "叱られ、しょんぼりと小さくなっているエルルゥとアルルゥ。",
+   "en": "After I scold them, Eruruu and Aruruu\\nboth slump their shoulders.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "そんな二人をまとめて抱きしめ、クシャクシャと頭を撫でる。",
+   "en": "I hug them both and mess up their hair\\nby patting their heads.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "あわЧ",
+   "en": "Wahhh!?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "んぅ…",
+   "en": "Mmm...!",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "仕方のない娘達め。また…二人に助けられたな。",
+   "en": "I just can't win when it comes to you two.\\nYou just saved me again.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "ん└┐…",
+   "en": "Mmm!!",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "抱きしめる力を少しだけ強める。",
+   "en": "I hug them just a little tighter.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "ぅ…ちょっとだけ…苦しいです。",
+   "en": "Ah... It's a little... painful.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "う～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "だが‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "やっぱり悪い[娘*こ]にはお仕置が必要だ。",
+   "en": "But naughty girls need to be punished.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "ギュ└─┐ッ！",
+   "en": "*Squeeze*...!",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "う゛‥‥ぐ、苦じいでずぅ‥‥",
+   "en": "G-Gah... H-Hurts...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "う゛└─┐",
+   "en": "Mmm...!",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "あいつら、追ってきませんぜ。",
+   "en": "They didn't chase us.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "せっかく仕掛けた罠が無駄になっちまいましたか。",
+   "en": "We even went through all that trouble \\nof setting up a trap, too. Has it gone \\nto waste?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "ここまでとは…",
+   "en": "They're smarter than I expected...",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "は？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "どうやらこの[戦*いくさ]、苦戦するかもしれません。",
+   "en": "This war could be a difficult struggle.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "まさか。確かに[武人*もののふ]としてはそこそこの腕でしたがね。",
+   "en": "No way. That guy's good, but not that good.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "いえ、彼ではありません。\\nもう一人━━おそらく、彼が長でしょう。",
+   "en": "No, not him. The other one--I suspect \\nhe's the leader.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "もう一人って、大将が[殺*や]り合った━━\\nまさか、あっちが親玉だったん\\nですかいЧ",
+   "en": "You mean the one you fought? Are you \\ntelling me he's the one in charge!?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "あちゃ～、間違えちまいやしたぜ‥‥",
+   "en": "Shit, I messed up...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "判りませんでしたか、あの彼らの動きを。あれは烏合の衆などではない…[戦*いくさ]に心得のある者のそれです。",
+   "en": "Did you not see how they moved? That was \\nno mob. They understand the rules of \\nengagement.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "今のも、もし彼らが少しでも場慣れしていたとしたら結果はどうなっていたか…",
+   "en": "What would happen if they gained even \\njust a bit of military experience?",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "まさか…",
+   "en": "No way...",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "いずれにせよ、このまま終わることはないでしょう。",
+   "en": "In any event, it won't end here.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "戻り、態勢を立て直します。",
+   "en": "Let's return and regroup.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "セヤッ━━",
+   "en": "Hyah! Go!",
+   "pt": ""
+  }
+ ]
+}

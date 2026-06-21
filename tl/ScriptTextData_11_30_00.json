@@ -1,0 +1,984 @@
+{
+ "file": "ScriptTextData_11_30_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "おい、ここにあるやつも全部運び出せ。",
+   "en": "Hey, bring those over here.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『はッ！』",
+   "en": "\"Yes, sir!\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "待て、何をしてる！",
+   "en": "Wait, what are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "アンちゃん！",
+   "en": "Brother!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ケッ、テメエか。見て判んねえか。納めるモンを納めてもらわねえとな。",
+   "en": "Hmph, it's you. Can't you tell!? We're \\nhere to collect.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "貴様‥‥",
+   "en": "Why you...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あぁん？　\\n何だ、この手は。やるってのか？",
+   "en": "Huh? What are you doing? Do you want to \\ngo!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ク━━",
+   "en": "Dammit...!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ヘッ、腰抜けが。おい━━",
+   "en": "Heh, coward. Hey--!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ヌワンギは顎をしゃくる。",
+   "en": "Nuwangi jerks his chin.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ガッ━━Ч",
+   "en": "*Wham!!*",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "突然、後頭部に鈍い衝撃が走った。\\n一瞬気が遠くなり[躰*からだ]がよろける。",
+   "en": "I suddenly feel a sharp impact to the\\nback of my skull. My body staggers,\\nand I feel woozy.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "らァЦ",
+   "en": "Hrrah!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ガッ━━",
+   "en": "*Wham!!*",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "どうした、気絶するのはまだ早いぜ。",
+   "en": "What's the matter? You had enough \\nalready!?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "アンちゃん！　\\nヌワンギ、てめえЦ",
+   "en": "Brother! Nuwangi, you stupid punk!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "動くんじゃねぇよЦ",
+   "en": "Don't move!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "俺様の声一つで、\\nこんな集落どうにだって出来るんだぜ。",
+   "en": "You still don't get it!? What I can do \\nwith just one word!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ぬぐう…",
+   "en": "Argh...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "う‥‥く…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ハァ～？　\\nまだ立てるとは、大したもんじゃねえか。",
+   "en": "Huh? Heh, amazing. You're still \\nstanding.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "だがなぁ、テメェはオレ様の前では地ベタに這いつくばるって決まってんだよЦ",
+   "en": "But you'll kneel before me eventually. \\nThat's just how it is.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ぐッЦ",
+   "en": "*Wham!!*",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "おいテメェら、この男を取り押さえろ。",
+   "en": "H-Hey, you there!! Arrest this man!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『ハッ！』",
+   "en": "\"Yes, sir!\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ッ━━貴様‥‥",
+   "en": "Urgh... You...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ケケケッ、いいザマじゃねぇか。",
+   "en": "Hehe, how pathetic.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ハクオロさん！　なに、これって━━",
+   "en": "Hakuowlo! What--",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "よぉ、エルルゥ。見ろよ俺の力を。",
+   "en": "Hey, Eruruu! Look at me now. I've got \\nall this power.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "それにひきかえ、この男の情けねぇツラ。ケケケ━━見物だろ。",
+   "en": "But this guy... he's nothing. Hehehe, \\nwhat a sight, huh?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ヌワンギ…",
+   "en": "Nuwangi...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "これで判っただろう、俺の力がよ。",
+   "en": "You get it now, right, Eruruu? How much \\npower I have?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "だからエルルゥ、こんな所は捨てて俺と\\n一緒に来るんだ。",
+   "en": "Eruruu, forget this place. Come with me.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "もう‥‥やめて‥‥",
+   "en": "Enough already...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥へ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "そのままだと‥‥",
+   "en": "If you keep going on like this...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ホントに‥‥ホントにヌワンギのこと‥‥嫌いになっちゃう‥‥",
+   "en": "I'll really... start to hate you...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "な、何言ってんだ‥‥冗談だろ？",
+   "en": "Wh-What did you say? You're kidding me, \\nright?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "エルルゥ、どうして判らねぇ。オレが…このオレ様がこんなにもお前を想ってるのに。",
+   "en": "Eruruu, why don't you get it? I... I \\ncare about you so much, but...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "なのに何でオレのモノにならねぇんだよЦ",
+   "en": "But you still won't let me make you \\nmine?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "判らないよ、そんなの！",
+   "en": "I don't get it!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ヌワンギこそ、どうしてそうなの…",
+   "en": "It's you, Nuwangi. Why...?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "どうして…人の痛みを理解できなくなっちゃったのЧ",
+   "en": "Why can you no longer understand the \\npain of others?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥あ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "何言ってんだ。俺は藩主の跡取なんだぜ。オレの為に[此奴*こいつ]等が尽くすのは当たり前だろ。",
+   "en": "Wh-What are you saying!? I'm the lord's \\nheir. It's just how things are! People \\nwho are below me serve me!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "本気で言ってるの？",
+   "en": "Are you being serious? Is that what \\nyou really think?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "だとしたら‥‥そんなヌワンギなんかと\\n絶対に一緒に行けない。",
+   "en": "If that's the case, then... I definitely \\ncan't be with a Nuwangi who believes \\nthat.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "な‥‥‥‥‥‥",
+   "en": "Wh...?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "何故だ‥‥何故だ‥‥‥‥",
+   "en": "Why...? Why!?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "何故だ何故だ何故だ何故だぁぁぁЦ",
+   "en": "Why, why, why, whyyyyy!!?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "っ‥‥",
+   "en": "Tch...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "なら‥‥",
+   "en": "Then...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ならもっと徴収を厳しくしてやる‥‥",
+   "en": "Then I'll raise taxes even more!!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "━━Ц",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "それが嫌ならオレの女になれ！",
+   "en": "If you don't want that to happen, then \\ncome with me!! Be my woman!!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "え…",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "そうすれば、\\nエルルゥの言うとおりやめてやる。",
+   "en": "If you do, then I'll stop!!",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ヌワンギ！　\\nオメエ、そこまで腐りやがったかЦ",
+   "en": "Nuwangi, have you fallen that far!?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ウルセエЦ",
+   "en": "Shut up, shut up!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "どうだエルルゥ。俺の女になるか。",
+   "en": "How about it, Eruruu? Will you be my \\nwoman!?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "駄目だ‥‥エルルゥ…",
+   "en": "Eruruu... Don't...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "たとえどんなことでも、\\n必ずみんなで何とかする。\\nだから好きに言わせておけ。",
+   "en": "No matter what happens, we'll figure\\nit out, together. So, let him say\\nwhatever he wants.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "└─┐ッ、黙りやがれ、",
+   "en": "Shut your damn mouth!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "\\nコノ、",
+   "en": "\\nYou...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "コノ、",
+   "en": "\\nYou... ",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "糞がッЦ",
+   "en": "piece of shit!!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "グ‥‥",
+   "en": "Urgh...!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ハクオロさんЦ",
+   "en": "Hakuowlo!!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ッ‥‥心配いらない、平気だ‥‥",
+   "en": "*Huff*... Don't worry, I'm OK...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "エ、エルルゥ、なんでそんな男を[庇*かば]うЦ",
+   "en": "E-Eruruu! Why are you always on his \\nside!?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "え‥‥",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そうか‥‥この男だな？",
+   "en": "I see... This guy...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "この男が、お前を[誑*たぶら]かしたんだ。",
+   "en": "This guy tricked you.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "グッ…",
+   "en": "Rgh...!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ヘヘッ、いいザマだな…",
+   "en": "Heh, pathetic.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "アンちゃん！　\\nてンめぇ、もう我慢ならねえ。",
+   "en": "Brother! You punk... \\nI can't hold back anymore.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "貴様等、大人しくしてろ！",
+   "en": "Quiet, you!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ィやかましいЦ　\\nここまでコケにされて、黙ってられっかЦ",
+   "en": "Shut up!! As if we could keep quiet \\nwhile you're humiliating us like this!!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "やめて、もうやめてЦ",
+   "en": "S-Stop! Please stop!!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "だったらオレと一緒に来いЦ　\\nそうすれば、こいつを放してやる。",
+   "en": "Then come with me!! If you do... I'll \\nlet him go!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "それだけじゃねえ。今後、この集落からの租は無しにしてやるЦ",
+   "en": "I'll even eliminate taxes for everyone \\nhere!!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ホントに‥‥わたしが行けば…",
+   "en": "Really...? If I go with you...?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "あ、ああ━━約束してやるぜ。",
+   "en": "Y-Yes. I swear it.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "駄目だ…エルルゥ‥‥",
+   "en": "Eruruu... Don't...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "さぁ来い、エルルゥ。",
+   "en": "Eruruu... Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "『哀れな男だねぇ』",
+   "en": "\"How pathetic.\"",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "何ィ━━",
+   "en": "Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "うっ…婆ァ‥‥",
+   "en": "Urgh... This old hag...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "大勢で押し掛け刃物をちらつかせて‥‥\\n自分一人では何も出来ないのかい。",
+   "en": "You show up with this large crowd, \\nuninvited... You really can't do \\nanything by yourself.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "全部他人の力で、自分のものは何一つ無い。",
+   "en": "It isn't your power. It's the power of \\nothers. You didn't do a single thing.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "一番哀れなのは、\\n自分でその事に気付いてないことさね。",
+   "en": "What's most pathetic is... you couldn't even realize this on your own.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "いや、気づこうとすらしないのかい。",
+   "en": "No, maybe you didn't even want to notice.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "う‥‥く‥‥くぅ、\\nだ、黙って聞いてりゃ‥‥",
+   "en": "Urgh... Sh-Shut up!!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "お、俺は‥‥もう昔の俺じゃ…",
+   "en": "I-I'm... no longer the same--",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "ああ、昔は少しばかり骨のある男じゃったわい。それがこんな[腑抜*ふぬ]けになるとはの。",
+   "en": "Yes. A long time ago, you were a boy \\nwith some backbone. To think you would \\ngrow up to become a fool and a coward...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "な、なにぃ‥‥",
+   "en": "Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "この[戯*たわ]けがЦ",
+   "en": "Idiot!",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ひっ！",
+   "en": "Eek!",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥ぅ‥‥くっ‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "チ、チィ、今日はこのくらいにして━━",
+   "en": "D-Dammit... We'll stop here for now...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "何だぁ、この婆ァ。",
+   "en": "What's with this old hag?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "おい婆ァ、ヌワンギ様にそんな口をきいて、覚悟は出来てるんだろうな。",
+   "en": "Hey, old hag, if you speak to Lord \\nNuwangi like that, are you prepared for \\nthe consequences?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "本当のことを言って何が悪い。",
+   "en": "I only said the truth. What's wrong with \\nthat?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "この婆ぁЦ",
+   "en": "This hag--!!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ヒュッ━━",
+   "en": "*Swoosh!*",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "がッЧ",
+   "en": "*Clank!?*",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "く‥‥だ、誰だ、石を投げたヤツぁЦ",
+   "en": "Agh!! Wh-Who threw that rock at me!!?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "えい！",
+   "en": "Take that!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ク‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "お姉ちゃんを放せ、おばあちゃん放せ。",
+   "en": "Let my sister and grandma go.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "ダメ、アルルゥЦ",
+   "en": "Aruruu, stop!!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "チッ‥‥この‥‥",
+   "en": "Tch, this...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "放せ、放せ━━",
+   "en": "Let go! Let go!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "このガキ┻╋╋┳ッЦ",
+   "en": "This brat--!!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "アルルゥ━━Ц",
+   "en": "Aruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ま、待━━",
+   "en": "W-Wait--",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "無礼者めがッЦ",
+   "en": "Disrespectful fools!!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "やめて┻╋╋┳ッЦ",
+   "en": "S-Stop!!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "‥‥‥‥ぁ？",
+   "en": "...Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ぅ…う‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥おばあ…ちゃん？",
+   "en": "...Grand... ma?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "トゥスクルさん‥‥",
+   "en": "Tuskur...?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "チッ、婆ァか、邪魔しやがって。",
+   "en": "Hmph, the hag got in the way.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "ば‥‥バアちゃん‥‥",
+   "en": "G-Granny...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "テ、テメエ！",
+   "en": "Y-You!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "あぐっЧ　な、何を…",
+   "en": "Huh!? Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "なんてこと‥‥なんてことしやがったЦ",
+   "en": "Wh-What did you...? \\nWhat did you do!?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "え‥‥あ‥‥しかし‥‥",
+   "en": "Uh... Ah... B-But...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "エ、エルルゥ‥‥",
+   "en": "E-Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "違う…",
+   "en": "It's not...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "違うんだエルルゥ…\\n俺じゃない‥‥勝手に…\\nそうだ、勝手に飛び出してきて‥‥",
+   "en": "It's not what you think, Eruruu... It \\nwasn't me... On their own... Th-They \\njust did it on their own...!!",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "グウゥゥゥゥゥゥゥゥゥゥゥゥゥЦЪ",
+   "en": "Rrraaaaaaggghhh!!!",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "な‥‥",
+   "en": "Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "き、貴様ッ、大人しくし━━",
+   "en": "B-Be quiet, you--",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "ヌワンギぃぃぃぃ‥‥",
+   "en": "Nuwangiii...!!!",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "ひいッЩ",
+   "en": "Aaahhh!!?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "く、来るな‥‥来るなぁЦ",
+   "en": "D-Don't come near me!!",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "な、何だお前達‥‥\\nよるな！　こっちへよるなぁ！",
+   "en": "Wh-What's with everyone...? Leave me \\nalone! Don't come over here!!",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "い、行くぞ！",
+   "en": "L-Let's go!",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "ハ、ハイ！",
+   "en": "Y-Yes, sir!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "おばあちゃん、しっかりしておばあちゃん！",
+   "en": "G-Grandma, hold on! Grandma!!",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "ハッЩ",
+   "en": "Rrrgh!!",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "おばあちゃん、おばあちゃんЦ",
+   "en": "Grandma!! Grandma!!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "トゥスクルさん‥‥？",
+   "en": "Tuskur...?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "おばあちゃんЦ",
+   "en": "Grandma!!",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "おばあちゃ┻╋╋┳んЦЪ",
+   "en": "Grandma...!!",
+   "pt": ""
+  }
+ ]
+}

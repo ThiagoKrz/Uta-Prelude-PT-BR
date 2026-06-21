@@ -1,0 +1,180 @@
+{
+ "file": "ScriptTextData_40_90_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『そして、わたし達の旅は終わり‥‥』",
+   "en": "\"And so, our journey came to an end...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『お城へ帰ってくると、みんなが居なくなったことで大騒ぎになってました』",
+   "en": "\"When we returned to the castle, \\neveryone made a ruckus because we all \\nwent missing.\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『みんなでベナウィさんとムントさんに、\\nこってりとお説教されて…』",
+   "en": "\"We were all lectured severely by \\nBenawi and Munto...\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『ハクオロさんは書斎に閉じ込められて…』",
+   "en": "\"And Hakuowlo was locked up in \\nthe study all day...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "では、これらを全て、今日中にお願いします。",
+   "en": "If you would finish all of these by the \\nend of today, please.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ぐ…こんなにか。",
+   "en": "Agh... this much...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "これまでの[附*つ]けが溜まっておりますので。",
+   "en": "The paperwork accumulated in your \\nabsence.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "もう少し‥‥負からないか。",
+   "en": "Can't you... give me less?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "負かりません。",
+   "en": "I cannot.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "エ、エルルゥ、この男になんとか言ってやってくれ。",
+   "en": "E-Eruruu, please say something to him.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "えЧ　え、えっと‥‥",
+   "en": "Huh!? U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "頑張ってくださいね。",
+   "en": "Please do your best, Hakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ま、待ってくれ━━",
+   "en": "W-Wait--",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『ハクオロさんには、ちょっと気の毒ですけど‥‥』",
+   "en": "\"I feel kind of sorry for Hakuowlo...\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "カルラさん、酒菜を作ってみたんですけど、味見してもらえませんか。",
+   "en": "Karulau, I made some snacks for \\nHakuowlo. Would you help me \\ntaste them?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "あら、いいところに来てくれましたわ。丁度、相手が欲しかった所ですの。",
+   "en": "Oh, my, you came at a good time. I was \\njust looking for a drinking partner.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "いえ‥‥あの‥‥味見を‥‥",
+   "en": "Um, well... about the taste-testing...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ん└┐、なかなか美味しいですわ。",
+   "en": "Mmm, it's deliiicious.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "[敢*あ]えて言うのなら、酒菜にするなら、もう少し味付けを濃くした方がいいというくらいかしら。",
+   "en": "Perhaps it would be better to add a \\nlittle more seasoning when making \\nsnacks.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "もう少し濃い味付け‥‥と。",
+   "en": "Add a little more seasoning...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『カルラさんは、いつも通り何も変わりなく‥‥』",
+   "en": "\"Karulau looks like her usual self...\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『でも‥‥』",
+   "en": "\"But...\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "エルルゥ。",
+   "en": "Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ハイ？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ありがと。",
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "え？　ハ…ハイ…",
+   "en": "Huh? O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『でも‥‥』",
+   "en": "\"But...\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『時々その笑みが淋しそうに見えるのは、気のせいでしょうか』",
+   "en": "\"Is it just my imagination or... \\nis there sometimes a hint of sadness \\nin her smile?\"",
+   "pt": ""
+  }
+ ]
+}

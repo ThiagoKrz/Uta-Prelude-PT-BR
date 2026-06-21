@@ -1,0 +1,24 @@
+{
+ "file": "ScriptTextData_99_00_22.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "報告します！",
+   "en": "Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "インカラ皇の残党、現れました。",
+   "en": "Remnants from Emperor Inkalla's regime \\nhave appeared!",
+   "pt": ""
+  }
+ ]
+}

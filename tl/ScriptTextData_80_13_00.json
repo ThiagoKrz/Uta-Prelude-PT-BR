@@ -1,0 +1,174 @@
+{
+ "file": "ScriptTextData_80_13_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "皆、集まったな。",
+   "en": "Is everyone here?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "では始める。",
+   "en": "I'll begin.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ゲンジマルが我等に力を貸してくれるとはいえ、クンネカムンにはあのアヴ・カムゥがある。その力は未だ強大だ。",
+   "en": "Though Genjimaru is lending us his strength, Kunnekamun still have their Abh-kamus. Their power is immense.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ただ闇雲に攻めても、返り討ちにあうのが関の山だろう。",
+   "en": "If we attack without caution, we'll be decimated at best.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "それに対抗するには、各地で蜂起した\\n叛クンネカムン勢力に協力を求め、\\nクンネカムンの戦力を分散させる必要がある。",
+   "en": "In order to counter this, we must \\nrequest help from rebel forces across \\nthe land to disperse Kunnekamun's power.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ですが聖上、叛勢力といっても、それはクンネカムンによって滅ぼされた國や豪族の生き残り。",
+   "en": "Though you say rebel forces, Your \\nMajesty... these are the survivors of \\nthe countries Kunnekamun has destroyed.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "統一もとれていない小規模多数のものばかりで、それら全ての協力を得て、統制をとるのは難しいのでは。",
+   "en": "They were small nations and their remnants are not unified. To gain unanimous cooperation will not be an easy feat.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "まず無理だろうな。",
+   "en": "I agree.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "時間があれば話は別だが、そんな悠長なことをしていたら、その間に勢力を取り戻した\\nクンネカムンに潰されるのがオチだ。",
+   "en": "If we had time, then perhaps, but \\nKunnekamun could crush us in the time \\nit takes to recruit the rebel forces.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "だが、一人だけそれを可能にする人物が居る。",
+   "en": "There's only one person who could unite \\nthem.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "まさか‥‥",
+   "en": "You don't mean...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "どうしたの、お姉様。",
+   "en": "What's wrong, Sis?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ゲンジマル。",
+   "en": "Genjimaru.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ハッ、その為に、囚われし[賢大僧正*オルヤンクル]をお救いし、御言葉をいただければ、あるいは。",
+   "en": "Yes. We will have to rescue the \\nimprisoned Oruyankuru and pray he will \\nbe able to convince them. Otherwise...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "御父様が‥‥",
+   "en": "Father is...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "お父様は生きてるのЧ",
+   "en": "Is Father still alive!?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "お姉様っ、お父様生きてるって！",
+   "en": "Sis... Father is alive!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ええ…言ったでしょう。信じていれば必ずその想いは届くって。",
+   "en": "Did I not tell you, Camyu? As long as you believe, your wishes will surely be heard.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お姉様ぁ…",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『[賢大僧正*オルヤンクル]が囚われている場所は、\\nここ━━』",
+   "en": "\"The Oruyankuru is being held captive \\nhere.\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『このサハラン島にある牢に幽閉されております』",
+   "en": "\"He is confined in a prison on \\nSaharan Island.\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『しかし、ここへ行くには船を使わねばならぬ為、どうしても小人数に限られてしまいます』",
+   "en": "\"Since we must journey by boat, our \\nnumbers will be limited.\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そういうことだ。よって、ここにいる者だけで出陣する。",
+   "en": "That's the situation. \\nOnly those present will depart.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "全員、いつでも[出陣*で]られるよう準備をしておいてくれ。",
+   "en": "Everyone, please get ready for our \\ndeparture.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "以上だ。",
+   "en": "That's all.",
+   "pt": ""
+  }
+ ]
+}

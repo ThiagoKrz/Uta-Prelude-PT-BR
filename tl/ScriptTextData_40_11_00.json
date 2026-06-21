@@ -1,0 +1,834 @@
+{
+ "file": "ScriptTextData_40_11_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ゲンジマル、席を外してもよいぞ』",
+   "en": "\"Genjimaru, you may excuse yourself.\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "聖上…",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『席を外すがよい』",
+   "en": "\"You may leave.\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "御意…",
+   "en": "As you wish...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "では、ごゆるりと。",
+   "en": "Pray take your time.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "いいのか？",
+   "en": "Is this really OK?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ふぅ…構わぬ。",
+   "en": "*Sigh*... It is fine.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "何をするにも聖上聖上聖上聖上‥‥\\nそなたと語り合うときくらいは、\\n邪魔されたくはない。",
+   "en": "In all matters, it is always \"Your \\nMajesty, Your Majesty\". When I speak \\nwith you, I'd prefer no interruptions.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "そんなことより、[戦*いくさ]に勝利したそうだな。",
+   "en": "But more importantly, I heard you won \\nyour war.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "祝いの言葉を贈らせてくれ。\\nそなた等の勝利に、祝福を。",
+   "en": "Allow me to offer words of praise. \\nCongratulations on your victory.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥ありがとう。",
+   "en": "...Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "どうした、辛そうな顔をして。\\nそなたらの勝利なのだ。\\nなぜもっと喜ばない。",
+   "en": "Why do you look uneasy? You were \\nvictorious. Why are you not happier?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "確かに勝ちはした。だが‥‥‥‥代償も大きかった。",
+   "en": "Well, you're right, we did win...\\nbut the cost... was very high.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いくつかの集落が焦土と化したとは聞いたが。",
+   "en": "I heard a few villages were burned to \\nthe ground and reduced to ashes.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そのひとつは‥‥私の故郷と言うべき場所だった。",
+   "en": "One of them... could be called my\\nhometown.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そうか‥‥すまなかった。許せ。",
+   "en": "I see... I apologize. Please forgive me.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "いや…気にすることはない。",
+   "en": "No... don't worry about it.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "別の話にしよう。\\nどうも湿っぽくていけない。",
+   "en": "Let's talk about something else.\\nI don't want to bring down the mood.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "そ、そうだな。\\nん‥‥では、そなたに質問だ。",
+   "en": "Y-You are correct. Um... Well, I have a \\nquestion for you.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ん？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "そなた…[室*※]は何人いる\\n",
+   "en": "How many... wives do you have?\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "　　　　　　　　　　※妾、側室。",
+   "en": "...Including mistresses and concubines?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "すまない、どうやら聞き間違えたみたいだ。\\n室がどうとか…と聞こえた。",
+   "en": "Sorry, are you asking how many women\\nI sleep with?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "聞き間違えではない。\\n室は何人いるかと聞いたのだ。",
+   "en": "That is indeed what I'm asking.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何人いるかと言われても、\\nそんなの何人もいるわけがないだろう。",
+   "en": "What kind of question is that?\\nAnd there's no way there'd be\\nmore than one...!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "何故だ？　跡継ぎがいなければ國の存亡にかかわるのだぞ。",
+   "en": "Why not? Your country's future is in \\njeopardy if you do not have an heir.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "何故も何も、私はまだ独り身だ。",
+   "en": "I can't do that. I'm not even married\\nyet.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そうなのか？　\\n既に幾人もの室を迎えている\\n好色皇という話だったが。",
+   "en": "Is that so? I have heard that you are \\na lustful owlo who has already taken \\nseveral wives.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ど、どこからそんな話が…",
+   "en": "Wh-Where did you hear that from...!?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "隠さずとも良い。[女子*おなご]を愛しく思うのであれば恥ずべき事ではないぞ。",
+   "en": "There's no need to hide it. You should \\nnot be embarrassed about who you love.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "他にも色里を広げ、\\nそこを自ら治める程に熱心と聞くしな。",
+   "en": "I have also heard that you opened a \\nred-light district, which you \\npersonally oversee.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ぐ‥‥いや、あれはだな。\\n娯楽…というか何というか…",
+   "en": "Ah... no, you see... That's for\\nentertainment purposes... or how\\nshould I put it...?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "何やかんやで必要…というか…そう、必要なんだ。決してやましい気持ちからではないぞ。",
+   "en": "It's somehow necessary... or... yes,\\nit's a necessity. I definitely have\\nno reason to feel guilty about it.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "そもそも、その類のものは禁じても無駄なんだ。",
+   "en": "After all, it's useless to ban those\\nkinds of things.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "それに様々な問題もある。\\nならば直接治めたほうがいいと思わないか？",
+   "en": "And all kinds of problems arise, so\\nwho better to manage it than myself?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "よいよい、言い訳せずとも。",
+   "en": "Come now. You need not make excuses.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ぐふッ、い、い、言い訳では━━",
+   "en": "Agh, I'm not making excuses!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "余も[女子*おなご]と遊ぶのは好きだからな。[其方*そなた]の気持ち、判るつもりだ。",
+   "en": "I also enjoy spending time with women, \\nso I wanted to understand your feelings.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "━━なにぃЧ",
+   "en": "...What now!?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "お、[女子*おなご]と遊ぶのが好きЧ",
+   "en": "You like... spending time with women,\\ntoo!?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "どうした？　妙な顔をして。",
+   "en": "What is the matter? You have a strange \\nlook on your face.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "別におかしくはなかろう。\\n唄合わせに、かくれんぼに‥‥[楽*がく]を\\n奏でるのも良いな。",
+   "en": "It isn't so strange, is it? Singing \\nsongs, playing hide-and-seek... Playing \\nmusic is enjoyable as well.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥いや、遊ぶの意味が違うし",
+   "en": "...Um, that's not the kind of\\n\"spending time with women\" you\\ndo in a red-light district...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "で、[其方*そなた]のところの色里は、\\n他の國には見られぬいっぷう変わった店や、めずらしい見世物があるそうだな。",
+   "en": "I have also heard bizarre stories about unusual shows which only exist in the red-light district of your country.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ぐ‥‥いや、確かにそういった一郭も\\nあるが、それは娯楽の場を豊かにとだな…",
+   "en": "Uh... yeah, um, we certainly have one\\nblock like that, but it's just there\\nto liven up the entertainment...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "興味深い。",
+   "en": "How intriguing.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥そ、そうか？",
+   "en": "...R-Really?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "うむ、とても興味深いぞ。",
+   "en": "Yes, it is very intriguing.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "なんか、とてもイヤな予感がする…",
+   "en": "I have a bad feeling about this\\nconversation, but I'm not exactly\\nsure why...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ハクオロ。もちろん余をそこへ案内して\\nくれるのであろうな？",
+   "en": "Hakuowlo. You will show me around \\nsomeday, will you not?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "どうした、頭などかかえて。",
+   "en": "What is the matter? You are holding \\nyour head.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "い、いや‥‥だから‥‥\\nその前に一つ聞いていいか？",
+   "en": "U-Um... you see... Before that,\\nmay I ask you something?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "うむ、何だ？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "クーヤは色里とはどんな所か知っているか？",
+   "en": "Kuuya, do you know what goes on in a\\nred-light district?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "馬鹿にするでない。\\n当然そのくらいのことは知っておる。",
+   "en": "Do not be stupid. Of course I know.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ほれ、色里というくらいだ。きらびやかな所のことであろ。",
+   "en": "It's all in the name, is it not?\\nA red-light district is a lively, colorful place.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "もしかして‥‥違うのか？",
+   "en": "Do you mean to say... I am wrong?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "いや‥‥間違ってはいないんだが‥‥\\n何ていうか激しく誤解しているというか、\\n根本的なことを知らないというか。",
+   "en": "No... you aren't wrong, but... how\\nshould I put this? I don't think you\\nget their fundamental attraction...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "そ、そうなのか。",
+   "en": "I-Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ううむ、ならば尚更この目で確かめねば…",
+   "en": "Hmm, then, I would like to see for \\nmyself even more than I did before.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "よし！",
+   "en": "Alright!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "今すぐ案内いたせ。",
+   "en": "Escort me there immediately.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "今すぐ案内いたせ。",
+   "en": "Escort me there. Immediately.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "む、無茶言うな。そんなこと出来る\\nはずがないだろう。",
+   "en": "Look, give me a break. I can't do that.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "何故だ？　何故、案内出来ぬ。",
+   "en": "Why? Why will you not escort me there?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "何故も何も、そんなこと出来るわけないだろう",
+   "en": "Because, there's no way I can do that...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "だから‥‥そう、クーヤのことを他の者に知られたらどうする。",
+   "en": "OK, you see... Oh! What would happen if\\npeople found out you came here, Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ここには忍んで来ているのだろう？\\nなのに人前にでたら意味がないだろう。",
+   "en": "Didn't you sneak in here? And wouldn't\\nall that effort be wasted if you went\\nout in public?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "安心せよ。ほれ、この通りちゃんとこれを被ってゆく。",
+   "en": "Be at ease. I will be sure to wear \\nthis.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "『これで良かろう？』",
+   "en": "\"This should be fine, yes?\"",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "そういう問題じゃなくてだな。くうぅ…",
+   "en": "Ugh, that doesn't quite solve the\\nproblem...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "とにかく駄目だ。",
+   "en": "In any case, we just can't.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "かたいことを申すな、案内せよ。",
+   "en": "You are wound far too tightly. Show me \\naround.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "駄目だといったら駄目だ。",
+   "en": "I said we can't, and I mean it.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "むぅぅぅ━━",
+   "en": "Ugh--!!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "案内せよ！",
+   "en": "Show me around!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "駄目だ！",
+   "en": "I can't!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "案内せよЦ",
+   "en": "Show me around!!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "駄目だЦ",
+   "en": "I can't!!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "どうしてもかЦ",
+   "en": "This is your final answer!?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "どうしてもだЦ",
+   "en": "This is my final answer!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "余がこれほど頼んでもかЦ",
+   "en": "Even though I have made so many \\nrequests!?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "頼んでもだ、というか頼んでないだろЦ",
+   "en": "Yes... And--by the way--they sounded\\nmore like demands to me!!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "無礼な、この通り頭を下げているではないか！",
+   "en": "How rude! Can you not see I am lowering \\nmy head!?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "それはふんぞり返っているというんだ…",
+   "en": "That's the ego talking, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "何故だ、ならば[理由*わけ]を言え。",
+   "en": "Why, then? Tell me the reason.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "[理由*わけ]も何も、お前のような娘を\\nあんな場所に連れて行ける\\nわけがないだろう。それに‥‥",
+   "en": "The reason is, I simply can't take a\\ngirl like you to a place like that.\\nBesides...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "クイッと闇に向かって指をさす。",
+   "en": "I point a finger toward the darkness.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "アレにどう説明するつもりだ？",
+   "en": "How do you propose I explain it to him?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "そんなに行きたければ説得してくれ。",
+   "en": "If you want to go that badly, you'll\\nhave to persuade him first.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "む、うぅ‥‥",
+   "en": "Argh...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "そなた、案外意地悪よな。",
+   "en": "You are unexpectedly stern.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "まあ良い。今日の所は、あきらめてやろう。",
+   "en": "Fine. I suppose I shall yield today.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "だが、あきらめたわけではないからな。\\nいつかきっと、[其方*そなた]に案内してもらうぞ。",
+   "en": "But this does not mean I have conceded \\nentirely. One day, you will show me \\naround. I swear it.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "う…ぐ、このまま忘れてくれることを\\n祈ろう…",
+   "en": "*Sigh*... I pray she ends up forgetting\\nabout it...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "のう、ハクオロ…",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "やはり[其方*そなた]とこうしているのは‥‥\\n心地よい。",
+   "en": "Spending time with you like this... is \\npleasant.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "‥‥‥‥そうか。",
+   "en": "...I'm glad.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "うむ‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "やはり我がクンネカムンと[其方*そなた]の\\nトゥスクル、良き関係を続かせたいものだ。",
+   "en": "I would like for our countries to \\nmaintain good relations, after all.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "そうは思わぬか？",
+   "en": "Do you not think so as well?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "‥‥‥‥そうだな。",
+   "en": "...Sure.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "我がクンネカムンから室を迎えてみぬか？",
+   "en": "Will you not accept a wife from \\nKunnekamun?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "‥‥‥‥そうだな。",
+   "en": "...Sure.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "おお、そうか、受け入れてくれるか。",
+   "en": "Oh, you would really take one?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "ナニ？",
+   "en": "\\nWhat was that?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "うむ、好色皇と呼ばれる[其方*そなた]のことだ。\\n側にいる[女子*おなご]は一人でも多い方が良かろう。",
+   "en": "Ah, Hakuowlo, you lustful owlo. I \\nthought it would be better if you had \\none more wife by your side.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "だ、誰が好色皇だ！\\nじゃなくて、ちょっと待て！\\n突然室とか何を━━",
+   "en": "Wh-Who're you calling a lustful owlo?\\nNot me. Wait a minute! Why are you\\ntalking about wives all of a sudden!?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "健康で、気だてが良く、器量好しで床上手な娘を[其方*そなた]の為に用意しよう。",
+   "en": "I will prepare a proper wife for you.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "きっと[其方*そなた]も気に入ろう。",
+   "en": "I am sure you will like her, too.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "いや、だから━━",
+   "en": "Wait a minute! I'm telling you--!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "[其方*そなた]も余と同じ気持とは、\\nやはり余達の間には、何か通じるものが\\nあるのかもしれぬな。",
+   "en": "We may differ, you and I, but we still \\nhave something in common.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "私の話を聞いているのか。だから━━",
+   "en": "Are you listening to me?\\nI'm telling you--",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "そうと決まれば…ゲンジマル！",
+   "en": "It is decided then. Genjimaru!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "クーヤ、おい！",
+   "en": "Kuuya! Hey!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ここに。",
+   "en": "How may I serve?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "用事が出来た。急ぎ戻るぞ。",
+   "en": "We have matters to attend to. We must \\nreturn at once.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "御意。",
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "おいこら、\\n妙な思い付きをしたまま帰るな！　\\nクーヤЦ",
+   "en": "Hey, wait! Don't go making strange\\nplans! Kuuya!!",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "本当に行ってしまったぞ…",
+   "en": "She's gone...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "何で急に、あんな話になったんだ。\\nまさか本気じゃないだろうな",
+   "en": "How did that conversation go so wrong?\\nShe can't be serious, can she?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "冗談にも見えなかったし、妙なことに\\nならなければいいが…",
+   "en": "Although, it didn't seem like she was\\nkidding. I hope nothing strange\\nhappens...",
+   "pt": ""
+  }
+ ]
+}

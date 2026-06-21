@@ -1,0 +1,468 @@
+{
+ "file": "ScriptTextData_80_26_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "防衛線を突破し勝利に勢いづく叛クンネカムン勢力は、更にクンネカムンの地へと侵攻する。",
+   "en": "The rebel forces gained momentum, \\nbreaking through the lines of defense \\nto invade Kunnekamun territory.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "クンネカムンの懸命な抗戦。",
+   "en": "Kunnekamun resisted desperately.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "だが、先の戦いで既にアヴ・カムゥの大半を\\n失ったクンネカムンになす術もなく、\\nわずかな抵抗も虚しく蹂躙されてゆく。",
+   "en": "But after losing more than half of their Abh-kamus in previous battles, they were helpless and resisted in vain.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そしてついに、叛クンネカムン軍は、\\n目的である皇都への侵攻を開始したが……",
+   "en": "Finally, the rebel forces commenced \\ntheir invasion of Kunnekamun's \\nimperial capital. However...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "なに…これ‥‥",
+   "en": "What's... this...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "非道い、どうしてこんな‥‥",
+   "en": "How horrible. How did this...?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "なに…これ‥‥",
+   "en": "What's... this...?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "これはまさか‥‥何ということを‥‥",
+   "en": "This cannot be... What did they do...?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "クッ━━、やってくれたな…",
+   "en": "Ggh--they've really done it...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "非道ェ、何もここまで…",
+   "en": "How awful. This is too much...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ひどい‥‥",
+   "en": "How cruel...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "どうして、こんなことを。",
+   "en": "Why would anyone do such a thing?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ひどい‥‥",
+   "en": "How cruel...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "どうして、こんなことを。",
+   "en": "Why would anyone do such a thing?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "誰が…こんな‥‥",
+   "en": "Who would do something like this...?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "確か、我等の前を先行していた他勢力があったな。",
+   "en": "Without a doubt, others made it here \\nbefore we did.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ああ、俺達の後ろをコソコソと隠れるようにして…",
+   "en": "Yes. They snuck around behind us on the way here...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "戦況が有利になった途端、自分達に続けとばかりに飛び出していった糞蟲のような[輩*やから]がいたな。",
+   "en": "Once we got the advantage, this gutterscum must have rushed in and started pillaging.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "これまでの報復のつもりか、それとも…",
+   "en": "Is this revenge for Kunnekamun's \\nactions, or...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "いずれにせよ、ここまでするとはな。これでは‥‥ん？",
+   "en": "Regardless, if they went this far, \\nthen... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥違う。",
+   "en": "...No, that isn't it.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "この屍‥‥[此奴*こいつ]等[が*・]、その先行していた連中だ。",
+   "en": "This corpse... was one of the men \\nwho went ahead.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "その連中って‥‥え？",
+   "en": "One of... huh?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "気をつけろ、敵が潜んでいる。",
+   "en": "Careful, the enemy is lying in wait.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『お゛└┐…』",
+   "en": "\"Ughh...\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『あ゛、あ゛└─┐…』",
+   "en": "\"Uuugghh...\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "な、なに、この人たち…",
+   "en": "Wh-What's up with these guys...!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "‥‥仮面？",
+   "en": "...A mask?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ッ━━何だ、頭が…",
+   "en": "Ack--what's... going on? My head...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "なるほどな、これは[此奴*こいつ]等の仕業ってことか。",
+   "en": "I see.\\nSo it was their doing.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "フ┻╋╋┳ッЦ",
+   "en": "Hrrrrr--!!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『お゛└─┐‥』",
+   "en": "\"Ughh...\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ムックル、ガチャタラ、やっちゃえ。",
+   "en": "Mukkuru, Gachatara. Get 'em.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ん～",
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『お゛┻╋┳あ゛┻╋┳』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "う～‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "フ┻╋╋┳ッЦ",
+   "en": "Hrrrrr--!!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ヴォルルルルルルルルル━━",
+   "en": "Grrrrr--",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "うわわわ、こっち来ちゃダメ、シッ、シッ━━",
+   "en": "Whoa, whoa, whoaaa!! Get away from me!!\\nShoo... Shoo...!!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『お゛└─┐‥』",
+   "en": "\"Ughh...\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "こ、来ないでってば！",
+   "en": "I-I said go away!!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あ゛‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "だ‥‥大丈夫？",
+   "en": "A-Are you OK?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『ま゛┻╋╋┳ん』",
+   "en": "\"Guuuuuhhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ひゃわわわわわわЧ",
+   "en": "Whaaaaaa!?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『お゛┻╋┳あ゛┻╋┳』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "な、なんか怒ってるぅ…",
+   "en": "Wh-Why are you getting angry...?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『お゛、お゛、お゛└─┐…』",
+   "en": "\"Rughhh--\\nRughhh--\\Ruuugghhh...\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "それで終わりかしら？",
+   "en": "Is that all?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『お゛…』",
+   "en": "\"Ruuughhh...\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "こうするものですわ。",
+   "en": "Here's what I'm going to do...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『お゛┻╋┳あ゛┻╋┳』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ムッ━━",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "いきなりとは無粋な。[某*それがし]の名はトウカ。貴様もせめて名を名乗れ！",
+   "en": "How impolite! I am Touka. \\nAt least state your name!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『お゛└─┐…』",
+   "en": "\"Ughh...\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "名乗る気は無いか。ならば━━",
+   "en": "I see. You have no intention of \\ndoing so. In that case...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "[某*それがし]の名を土産に、旅立つがいい。",
+   "en": "Receive my name as a parting gift on \\nyour way to the afterlife!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "な━━Ч",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『お゛┻╋┳あ゛┻╋┳』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥何者かは知らんが、面白い。",
+   "en": "...I don't know who you are, \\nbut this will be interesting.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "この程度か‥‥",
+   "en": "Is that all?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "何ッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『お゛┻╋┳あ゛┻╋┳』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『お゛┻╋┳あ゛┻╋┳』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "[殺*や]る気満々ってかい？",
+   "en": "So they're set on killing us, huh?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "『お゛┻╋┳あ゛┻╋┳』",
+   "en": "\"Rughhh--\\nRughhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "来るぞЦ",
+   "en": "Here they come!!",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "file": "ScriptTextData_32_15_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "貴様のおかげで多くを失った…",
+   "en": "I have lost so much because of you...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "それでも貴様だけは[地獄*ディネボクシリ]へ連れて行く…必ずだ！",
+   "en": "Still, if I am to go to Denebokshiri, \\nI will take you down with me!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "…お相手しよう、オリカカン皇。だが、多くのものを失ったのはあなただけではないという事を…覚えておけ！",
+   "en": "...I shall meet you in battle, Emperor\\nOrikakan. But, you will see... that you\\nare not the only one who feels loss!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "わかったような口を！",
+   "en": "You speak as if you understand what I \\nhave gone through!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "オリカカン皇！",
+   "en": "Emperor Orikakan!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "くどいっ！　邪魔立てするようならオンカミヤムカイの姫君といえども容赦しませんぞ！",
+   "en": "Enough! You may be a princess of \\nOnkamiyamukai, but I will show you no \\nmercy if you stand in my way!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "仕方ありませんね…参りますっ！",
+   "en": "I have no other choice...\\nI will join the battle!",
+   "pt": ""
+  }
+ ]
+}

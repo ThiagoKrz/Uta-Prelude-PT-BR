@@ -1,0 +1,558 @@
+{
+ "file": "ScriptTextData_01_01_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロさん、顔に泥が。",
+   "en": "Hakuowlo, you have dirt on your face.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？　ここか？",
+   "en": "Huh? Here?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ゴシゴシ…",
+   "en": "*Brush* *brush*...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "いえ、もう少し上です。",
+   "en": "No, a bit higher.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "こっちか？",
+   "en": "Here?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ、もう少し左‥‥\\nちょっと待ってて下さい。",
+   "en": "Uh, just a bit more to the left...\\nWait a moment.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "エルルゥは懐から布巾を取り出し、\\n頬の辺りを拭いてくる。",
+   "en": "Eruruu takes out a cloth and wipes\\nmy cheek.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "…っと？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "あ━━動いちゃダメです。",
+   "en": "Oh--don't move.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ‥‥ああ。",
+   "en": "Uh... Alright.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ハイ、とれました。",
+   "en": "There. All gone.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "すま…ない。",
+   "en": "Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "どういたしまして。",
+   "en": "You're very welcome.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『幼い頃は、兄妹のように過ごしてきたんじゃ。\\n変わってく姿を見るのは辛いんじゃろうな』",
+   "en": "\"Nuwangi and Eruruu grew up together. \\nI'm sure it's hard for her to see what \\nhe's become.\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "どうかしました？",
+   "en": "Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "何か考え事をしてたみたいでしたから。",
+   "en": "You looked deep in thought.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "いや‥‥何でもないんだ。",
+   "en": "Oh... It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "お姉ちゃん、おばあちゃんが呼んでる。",
+   "en": "Sis, Grandma's calling you.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "おばあちゃんが？　何だろ…",
+   "en": "Grandma? I wonder what it's for...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あの、ちょっと行ってきます。",
+   "en": "I'll go check.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "エルルゥ。",
+   "en": "Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ハイ？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "あ‥‥いや、何でもないんだ。",
+   "en": "Oh... No, never mind.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そうですか？",
+   "en": "Are you sure?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥何故だ",
+   "en": "...Why...?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "何故こんなにも心が揺らぐ…",
+   "en": "Why is my heart wavering like this...?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "あの[娘*こ]は‥‥自分の恩人で、自分は‥‥",
+   "en": "That girl... saved my life, and I...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "自分は‥‥何なんだ？",
+   "en": "What... am I...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "おと～さん。",
+   "en": "Daaaddyyy.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "…っと？",
+   "en": "...Oh?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ん└┐",
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "エルルゥの姿が見えなくなると同時に\\nアルルゥが抱きついてくる。",
+   "en": "Aruruu embraces me after Eruruu\\nis out of sight.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "どうした、いきなり。",
+   "en": "What are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ん～。",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "その問いに答えるように、\\nスリスリと頬を擦り寄せる。",
+   "en": "Aruruu rubs her cheek against me,\\nas if responding to my question.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "何だ。もしかして、また撫でて欲しいのか？",
+   "en": "Huh? Do you want me to pat you\\nsome more?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "やれやれ、甘えん坊だなアルルゥは。",
+   "en": "Sheesh. You're so spoiled, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "んふ└┐",
+   "en": "Mmmf.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『おい』",
+   "en": "\"Hey.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "あ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "お前は‥‥腕はもういいのか？",
+   "en": "Oh, it's you... Does your arm feel\\nbetter now?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "う、うるせぇ！",
+   "en": "Sh-Shut up!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ケッ、\\n今日はテメーに構ってるヒマはねェんだ。\\nエルルゥは何処にいる。",
+   "en": "Hmph. I don't have time for you today.\\nWhere's Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『兄妹のように━━』",
+   "en": "\"Grew up together...\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥知らん。",
+   "en": "...I dunno.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ヘッ、テメェがエルルゥの居場所を\\n知ってるはずがねぇか。",
+   "en": "Hmph. Guess I shouldn't expect you\\nto know where she is, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "おい、ガキンチョ。\\nエルルゥはどこにいるんだ？",
+   "en": "Hey, brat. Where's Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ケッ━━\\n相変わらず可愛げのねぇガキだぜ。",
+   "en": "Hmph. Not even the least bit cute,\\nas usual.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "あっち。",
+   "en": "There.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "あん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あっちに[い*・][な*・][い*・]から、絶対に行っちゃダメ。",
+   "en": "She's NOT there, so you can't go.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "そう言って指さすアルルゥ。",
+   "en": "Aruruu points in a direction.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "変な言い回しだな‥‥\\n確かにアルルゥが指さす方には\\nエルルゥはいないが",
+   "en": "That's an odd way of putting it...\\nHowever, she is right.\\nEruruu's not over there.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "‥‥‥‥ヘッ、そういう事か。",
+   "en": "...Hmph, I see.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "エルルゥはこの先にいるんだな？　\\n隠すつもりでわざわざ教えるたァ、\\nやっぱガキだぜ。",
+   "en": "So Eruruu's that way, huh? Trying to trick\\nme, aren't you? What a stupid kid.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "何を勘違いして━━あ！",
+   "en": "What is he talking about...? Oh!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "━━待てっ、そっちへは行くな！",
+   "en": "Wait! Don't go that way!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "オレ様に指図するんじゃねェ！",
+   "en": "Don't tell me what to do!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "何を勘違いしてるんだ。\\n危ないからそっちへは行くな！",
+   "en": "You don't understand! I'm telling you\\nnot to go there because it isn't safe!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ヘッ！　今更、ンな言葉に騙されるかよ。",
+   "en": "Hah! You're not gonna trick me!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "待━━",
+   "en": "Wait a sec--",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『どぅえЩ』",
+   "en": "\"GWAAAAAAH!\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "そこには肥だめが‥‥だから待てと…",
+   "en": "There's where we keep the manure...\\nThat's why I told you not to go\\nover there...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "『うべッ、ベッ、ベッ━━！』",
+   "en": "\"Pbbt! Bleh! Ptooie--!\"",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "クソ蟲。",
+   "en": "Poopie face.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "まさか‥‥こうなるのを読んで‥‥？",
+   "en": "Wait... Did she intend for this to\\nhappen...?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『ち、チクショオЦ　\\nおぼえてやがれ┻╋╋┳Ц』",
+   "en": "\"D-DAMMIT! I won't forget about this...\\nYou're gonna pay!\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "覚えてやがれと言われてもな‥‥\\n忘れる方が難しいんじゃないか、\\nこの場合‥‥",
+   "en": "He says he won't forget about it... but\\nI think it's more like it'll be pretty\\nhard to forget this ever happened...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ん└┐、つづき。",
+   "en": "Hmm... Keep going.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ア、アルルゥ…",
+   "en": "A-Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "つづき～。",
+   "en": "Do it...!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "『ア┻╋┳ル┻╋┳ルゥ┻╋╋┳Ц』",
+   "en": "\"AAAAAARUUURUUUUUU!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ビクッЦ",
+   "en": "AH!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "何だ？　エルルゥがすごい勢いで走って…",
+   "en": "Huh? Eruruu's running over here\\npretty fast...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "アルルゥ？",
+   "en": "Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "こら┻╋┳Ц",
+   "en": "HEYYYYYY!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "\\nおばあちゃんが呼んでるなんて、またウソをついたりして┻╋┳Ц",
+   "en": "\\nYou lied! Grandma wasn't calling for me!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "『待ちなさ┻╋╋┳いЦ』",
+   "en": "\"WAAAAAAIIIT!\"",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

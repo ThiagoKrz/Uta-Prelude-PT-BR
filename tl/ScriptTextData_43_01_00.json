@@ -1,0 +1,702 @@
+{
+ "file": "ScriptTextData_43_01_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "お嬢様～Ц　お嬢様└┐Ц",
+   "en": "Priiincess!! Priiiiiinceeess!!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ノポン、お嬢様はお止めと何度も━━",
+   "en": "Nopon, how many times have I told you to \\nstop calling me Princess--!?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そんなことより大変なんです～",
+   "en": "No, no, it's awful!! It's terrible!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "おや？　ちょっと、荷はどうしたのかぇ？",
+   "en": "Huh? Wait, what happened to the goods?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "で、ですから～、実はかくかくしかじかでございまして～、そのぉ‥‥",
+   "en": "W-Well, you seeeee, there was this and \\nthaaat, and um...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "何かえЧ　じゃあ、アレを誰かに\\n見られてたって言うのかいや。",
+   "en": "What are you saying!? Did someone see \\nyou!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ハ、ハイ～",
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "で、更に荷を横取りされたと。",
+   "en": "So, to make matters worse, they took the \\ngoods!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "あ～、いえ～、あの～、その～‥‥",
+   "en": "Aaahh... Nooo, umm... weeell...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ノポン、ゴムタ、お前達二人‥‥\\n帰ったらお仕置きだぇ。",
+   "en": "Nopon... Gomuta... Once we get back,\\nexpect a punishment.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ギィィィЩ",
+   "en": "Gii!!!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あひぃぃぃЦ　そ、そ、そればかりは\\nお許しを～",
+   "en": "Eeeeeeeeekk!! P-Please, anything but \\nthat--",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ウギ、ウギギ～",
+   "en": "Ugi... uuugii...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "今度ばかりは勘弁ならないさ。",
+   "en": "As if I can just let this one go!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そんなぁ～",
+   "en": "Nooooooooo!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "にしても、アレを見られたのはまずいねぇ。",
+   "en": "I can't believe someone saw you. We're \\nin trouble.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "横取りされたと言ったけど、そいつ達、\\nこの辺りの者かえ？",
+   "en": "You said they stole the goods, but \\nwere they from around here?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "え～とですね、確かどっかで見たこと\\nあるような無いような～",
+   "en": "Um, you see... I definitely feel as if \\nI've seen them somewhere before.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ゲッ、ゲッ、グゲ～",
+   "en": "Geh... geh... gyuu...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "なになに、そいつらの似顔絵が描ける？",
+   "en": "Wh...wh--are you drawing their portrait?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ゥギッ。",
+   "en": "Uuugi...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "　ガリガリサラサラ‥‥",
+   "en": "*Scratch* *scratch* scratch*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "おや、なかなか上手いじゃないかぇ。\\n意外な才能があったんやなぁ‥‥‥",
+   "en": "Ohh, not bad. Not bad at all. You're \\nbetter than I thought you would be.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "って、\\nそれはベナウィにクロウじゃないさЧ",
+   "en": "\\nWait, isn't that... Benawi and Kurou!?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あ～、そう言われてみれば、そんな感じ\\nでしたかね～",
+   "en": "Ahh... now that you mention it, that's \\nwho it seemed like...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "このお莫迦！　宿敵の顔を忘れる奴が\\nあるかいや。",
+   "en": "You IDIOT!! What kind of person forgets \\ntheir archnemesis!?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "しかし、どうしてあの二人が。ベナウィはともかく、クロウは確かに‥‥",
+   "en": "But... why were they there? Benawi \\naside, Kurou was certainly...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "お言葉ですが、お嬢様。\\n二人ではなく正確には五人ですが～",
+   "en": "W-With all due respect, Princess, it \\nwasn't just two... It was five...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "そんなこと、どっちだっていいわいや！",
+   "en": "As if that matters now!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "　ギュ└─┐ッЦ",
+   "en": "*Grab!*",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "あィ└┐ッ、ボ、ボクちんのヒゲがぁぁЦ",
+   "en": "Aaaahhhh!! M-My mustache!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "まさか‥‥\\nあとは付けられてないだろうねぇ？",
+   "en": "You don't mean to tell me... they \\nfollowed you, right?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "あたたた‥‥痛いですよ、お嬢様。",
+   "en": "Ow, ow, ow, ow... that hurts, Princess.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ちゃんと追いついて来れないように\\n飛んできましたし～、その点はボクちん\\n抜かり有りませんから大丈夫ですよ～",
+   "en": "I made sure to fly away so they couldn't \\nfollow. I left nothing to chance, so \\nthere is nothing to worry about!!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "　ブゥゥゥゥゥン‥‥‥ピタッ。",
+   "en": "*Buzz*...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥ノポン、袖に付いたそれは何かえ？",
+   "en": "...Nopon, what is that on your sleeve?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "え～と、ツガイ蟲みたいですねぇ。",
+   "en": "Umm, it appears to be a tsugai bug, no?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥どこが抜かりないのさ！\\nしっかりと道案内してきたじゃないかえ。",
+   "en": "\"Left nothing to chance\"! You led them \\ndirectly to us, you fool!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "　ギリギリギリギリ└┐ッЦ",
+   "en": "*Yank!*",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ぎょは└─┐ッЦ",
+   "en": "AAAAAAHH!!!!!!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ギッ、ギギ┻╋┳ッ！",
+   "en": "Gi, gi, gi--!!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ッ━━Ч",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ギーッ、ギーッ、ギーッЦ",
+   "en": "Gii, gii, gii!!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "そうかい‥‥",
+   "en": "I see... ",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "結局、出し抜いたと\\n思ったのがまんまと罠にはまったと‥‥",
+   "en": "I thought we outwitted them, but we fell completely into their trap. ",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "\\nそういうわけかえ、ベナウィ？",
+   "en": "Was that your intention, Benawi?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "久しいねぇ。しかし、よくもまぁ\\n生き恥を晒し、おめおめとあちしに\\n顔を見せられたものさぇ。",
+   "en": "It's been a while, hasn't it? How dare \\nyou live in dishonor and appear before \\nme so shamelessly?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "例え生き恥を晒そうとも、\\n私には見届けねばならない事が有ります故。",
+   "en": "Even if I live in dishonor, there is \\nsomething I must see through.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あ‥‥と、大将。\\nこの女将、もしかして知り合いなんで？",
+   "en": "Uh... General, do you happen to know \\nthis woman?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ええ。クロウ、あなたもよく知っている\\n御方です。",
+   "en": "Correct. Kurou, you are also very \\nfamiliar with her.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "俺が？　よく知ってるって‥‥",
+   "en": "Me? I know her, too?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "あ～‥‥",
+   "en": "Ohh...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "よく知って‥‥",
+   "en": "We're familiar...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "よく‥‥知ってるんスよね？",
+   "en": "I... know her really well, right?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "っ‥‥‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥誰です？",
+   "en": "...OK, who are you?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "いい加減にしいや！　まさか、この\\nカムチャタールを忘れたとでも言うのかぇЧ",
+   "en": "Enough! You can't mean... you've \\nforgotten me!? You've forgotten \\nKamuchataal!?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥‥‥あ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "カムチャタール‥‥って、ぬぁぁッЧ\\nま、まさか‥‥あの？",
+   "en": "Kamuchataal... Wait, whaaaaaat!?\\nY-You can't be...?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ええ、元々私達が仕えていたインカラ皇の‥‥ご息女です。",
+   "en": "Correct. It is none other than the \\ndaughter of the man we once served... \\nInkalla.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "━━なんだとЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "インカラの‥‥",
+   "en": "Inkalla's...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ご息女？",
+   "en": "...daughter?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "い、いや‥‥ですが‥‥ちょっとお待ちを。",
+   "en": "N-No, but... wait a minute.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "確かあの姫さんは、こんなんじゃなくて、もっとちっこくて可愛らし～い女の子じゃ\\nありやせんでした？",
+   "en": "If I remember, the princess didn't look \\nlike this. She was a lot cuter, \\nwasn't she?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥こんなん？",
+   "en": "...Like this?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "あ、いや‥‥じゃなくて、あの可愛かった姫さんが、何でまたこんな老けて‥‥",
+   "en": "Uh, no... I just mean, that cute \\nprincess... why does she look so \\ndifferent...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "老‥‥け‥‥？　クロウ‥‥\\nいま何て言うたぇ？",
+   "en": "What... did you just say, Kurou?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "だЧ　い、いや別に！\\nなんて言うか‥‥\\nそう、あの…立派になったっていうか━━",
+   "en": "Gah!? N-Nothing! How should I... Right,\\nyou look way more grown-up--",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ちょいと疑問に思うてたんやけどなぁ、\\nクロウ。",
+   "en": "...Kurou, I've been curious about \\nsomething.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "店の前であんさんに見つかった時、すぐにあちしが誰かバレると思うてたのやが‥‥\\nいつまで経ってもその気配がなかったなぁ。",
+   "en": "When you saw me earlier, I thought you \\nwould have known right away, but you \\nshowed no indication you knew.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "それどころか今の今まで気が付かなかったみたいやし‥‥まさかクロウ、あちしの存在そのものを忘れてたと言わないだろうねぇ？",
+   "en": "On the contrary, it seems you still \\nhaven't recognized me... Kurou, don't \\ntell me you've completely forgotten me?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ん、んなワケじゃありやせんって。\\n姫さんには、よくお守りをさせられ‥‥\\nじゃなくて、お供をしやしたし‥‥",
+   "en": "Th-That's not it, at all! You used to \\nmake me guard--I mean, accompany you...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ただ、ずいぶんと老けてやしたんで\\n気が付き━━‥‥じゃぁなくて‥‥",
+   "en": "It's just that I didn't remember because \\nyou look so old now--I mean...!!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "老け‥‥て‥‥？",
+   "en": "...Old?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "やはりそれが‥‥本音かい‥‥？",
+   "en": "Is that... how you really feel...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "い゛Ч　いや、んなことは━━",
+   "en": "Eek!? No, that's not--",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "老けて見えて‥‥悪かったなぁ。",
+   "en": "I'm sorry... for aging so poorly.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "しかしなぁ、うちとて好きでこんなに\\nなったんではないんですぇЧ",
+   "en": "But... it's not like I enjoyed becoming \\nlike this!!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ぅぐ‥‥",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "クロウさん、いま何か\\n踏んではいけないものを‥‥",
+   "en": "Lord Kurou, it appears you've said \\nsomething you shouldn't have.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "踏んだんじゃ‥‥",
+   "en": "Indeed...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "んなこと‥‥言われてもな‥‥",
+   "en": "Even if you say that...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "どんどん背ぇ伸びて、目つきは鋭く、\\n可愛げがのうなってく。",
+   "en": "I kept growing taller, my expression \\nbecame hard, and I lost my youthful \\ncuteness.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "他の子とは一つ二つしか違わんのに‥‥\\n中には年上もいんのに、どうしてお姉様\\nお姉様と‥‥",
+   "en": "I was only one or two years older, and \\nnot even the oldest of the girls, but \\nthey kept saying, \"Big Sis, Big Sis\"!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "あちしだって‥‥あちしだって‥‥",
+   "en": "I... I...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "あ‥‥あ～、姫さん？",
+   "en": "Uh... Uh, Princess...?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "お話はその辺りでいいでしょう。",
+   "en": "That is quite enough, I imagine.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "っ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "何の為に私達がここへ来たのか‥‥\\n判りますね？",
+   "en": "You do know... why we are here, yes?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "このあちしに、縄をかけると言うのかえ？",
+   "en": "Are you saying you would arrest me!?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "お、お嬢様ぁ…",
+   "en": "P-Princess...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "今回の件、例え何方であろうとも\\n見逃すわけにはまいりません。\\nこのまま、投降していただけますか。",
+   "en": "In regards to this incident, we cannot \\nturn a blind eye. May I ask you to \\nsurrender quietly?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "大将‥‥",
+   "en": "General...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "ふっ‥‥それは聞けない相談やなぁ。",
+   "en": "Hmph, I have no say in the matter.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "ならば我々は、貴女を強引に捕らえねば\\nならなくなります。ですがそれは、\\nこちらの望むところではありません。",
+   "en": "I do not wish to do so, but we must \\narrest you.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "どうか‥‥",
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ノポン、ゴムタ、まだいけるね？\\n今度は本気を出しや。",
+   "en": "Nopon, Gomuta, you still have some fight \\nin you, right? Give it your all this \\ntime.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ええっЧ　お言葉ですがお嬢様、\\nいつもボクちん達が本気を出すと\\n大変なことになって━━",
+   "en": "Whaaat!? With all due respect, Princess, \\nwhenever I give it my all, something \\nterrible happens--",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "借金が増えるから止めろ～と、\\n言っておりませんでしたか？",
+   "en": "Didn't you tell me to stop because our \\ndebts kept increasing?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "今回ばかりは特別やわ。\\n遠慮無くやってしまいや。",
+   "en": "This time is different. Get to it, and \\ndon't hold back at all.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "ぬふふふふ、そういうことでしたら、\\nボクちん本気を出しちゃいますよ～",
+   "en": "Mmmhehehehehehe, in that case... \\nI shall give it my all!!",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ぬふふふふふふ～ッ",
+   "en": "Mmmheheheheheheh...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "な、何だ、[此奴*こいつ]等。",
+   "en": "Wh-What's going on!?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "分身Ч",
+   "en": "Clones!?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ギ、ギ、グギ┻╋╋┳ッЦ",
+   "en": "Gii, gii, guuugii--!!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "若様！",
+   "en": "Young master!!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "チッ━━",
+   "en": "Tch--",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "さぁ、やってしまいや！",
+   "en": "Come on, let's take care of them!",
+   "pt": ""
+  }
+ ]
+}

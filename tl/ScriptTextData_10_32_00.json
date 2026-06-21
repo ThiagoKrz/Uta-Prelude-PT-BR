@@ -1,0 +1,402 @@
+{
+ "file": "ScriptTextData_10_32_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "策はすぐにまとまった。それ自体は単純なものだ。",
+   "en": "They all agreed to my plan right away.\\nOur strategy itself is simple.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "まず、二つの班に分かれる。",
+   "en": "First, we split into two teams.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "一方は『追い込み班』。もう一方は、自分達『始末班』だ。",
+   "en": "The first is the herding team,\\nand the second--which we belong\\nto--is the disposal team.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "まず『追い込み班』が隠れてキママゥを待ち伏せし、現れた所を大声を上げながら[鉦*かね]を鳴らし包囲してゆく。",
+   "en": "First, the herding team will encircle\\nthe kimamaus when they appear, and start\\nyelling and ringing bells.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "その時点で、わざと一カ所だけ人の手薄な場所をつくっておく。",
+   "en": "We'll purposely leave a gap in our ring of people.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そのまま包囲網を縮めれば、奴等は間違いなくそこから逃げようとするだろう。",
+   "en": "As we tighten the circle, the kimamaus will certainly try to escape through that gap.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "その先には幾重にも仕掛けられた罠があることも知らずに。",
+   "en": "What they won't know is that we've\\nset a bunch of traps in the area\\nthey're escaping to.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "逃げ道こそが鬼門━━というわけだ。",
+   "en": "So, we'll make their ability to run\\naway their undoing.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "しかし、中にはそれから逃れるヤツもいる。",
+   "en": "However, a few of them will undoubtedly\\nescape the traps.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "その残りを待ちかまえて始末するのが、『始末班』というわけだ。",
+   "en": "The disposal team will be watching for them.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "この策、ただ難点を言えば…",
+   "en": "The only kink in this plan is...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ふぁ└┐あ、退屈だぁ…今日で三日目か。なかなか来ねぇもんだな。",
+   "en": "*Sigh*... Ah, I'm so bored... How many \\ndays has it been already? Three? They \\nreally aren't coming...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "キママゥが現れるまで、ずっと待ちぼうけということだ。",
+   "en": "Until the kimamaus show up, we'll just\\nbe sitting around, waiting.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あと少しの辛抱ですって‥‥多分。",
+   "en": "We just need to hold out a little while\\nlonger... probably.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ところでアンちゃん、[得物*ぶき]はどうしたんだ。",
+   "en": "By the way... brother, what are you \\ngonna fight with?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "まさか手ぶらじゃねぇだろ？",
+   "en": "You're not thinking of just... punching \\nthem, are ya?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ああ、それならトゥスクルさんが、こいつを持ってけって。",
+   "en": "Oh yeah, Tuskur told me to bring this.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "あん？　そりゃ扇子じゃねえか。",
+   "en": "Huh? Isn't that a fan?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ンなモンじゃなくて[得物*ぶき]だよ得物。そんなの持ってたって役にたたねえだろ。",
+   "en": "You can't fight with that! You need a real weapon!\\nWhat're you gonna do, waft a breeze at 'em?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "そうでもないみたいです。これ‥‥結構えげつないですよ。",
+   "en": "I think you have nothing to worry about.\\nThis fan is... meaner than it looks.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "━━っと、重い？　コイツぁ鉄扇か。",
+   "en": "It's... heavy? Is this made out of iron?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "それに、こうすると━━",
+   "en": "And if you do this...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ぅ‥‥仕込みかよ。",
+   "en": "Oh... you know how to use it.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "確かにエゲツねぇな。",
+   "en": "It's definitely nasty.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "何だって[村長*むらおさ]がそんなモノ…",
+   "en": "Why would the chief have something like that?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "さあ‥‥それは自分にも。そういったのは親ッさん達の方が詳しいんじゃないですか？",
+   "en": "I have no idea... I figured you would\\nall know more about her than I do.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "いや‥‥そうかもしれねぇが、あのヒトは結構謎が多くてなぁ。",
+   "en": "Uh, maybe, but... the chief is full of mysteries.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "それだけじゃなく、ここの溝‥‥何かの液体を流し込めるようになっている",
+   "en": "And that's not all... You can pour some sort of liquid into this groove right here.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "刃に流し込む液体といえば大体決まっている‥‥",
+   "en": "And, well, the kind of liquid you apply to a\\nblade... it's not for cleaning solution.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "そしてこの黒ずんだ染み",
+   "en": "And this darkened spot...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "これはやはり‥‥",
+   "en": "...must be...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "どうぞ、差し入れです。",
+   "en": "I brought some refreshments.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ああ、ありがとう。",
+   "en": "Ooh, thank you.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "おっ、コリャありがてぇ。",
+   "en": "Ah, thanks!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それと、こっちは姉さんから。",
+   "en": "And this is from Sopoku.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "そう言って、紐にぶら下がった[徳利*とっくり]を手渡す。",
+   "en": "Eruruu hands over a sake bottle hanging from a string.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "カアちゃん、気が利いてるなぁ。",
+   "en": "Ma knows what I like!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "んん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "何だこりゃ、ただの茶じゃねぇか…",
+   "en": "What...? It's just tea...!?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "アハッ、もしそう言ったら『何だと思ったの、この宿六。こんな時くらい真面目に仕事しろ』━━って伝言です。",
+   "en": "Haha, she knew you'd say that, so she \\nsent a message... \"What'd you think it \\nwas? My dear, take your work seriously.\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "んぐ…",
+   "en": "Nrgh...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ハハハ、さすがの親ッさんも、カミさんにかかっちゃ形無しか。",
+   "en": "Haha, I guess your wife knows\\nwhat you like a little too well.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "笑ってられるのも今のウチだぜ。そのうちアンちゃんも味わうようにならぁね。",
+   "en": "You can laugh now, but you'll know what \\nit's like eventually.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あれでも昔は…ホレ、エルルゥみたいに純朴な女の子だったんだがなぁ。",
+   "en": "A long time ago, she was just like Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "それが何がどうなったら、あんな肝っ玉カァちゃんになったんだか…",
+   "en": "And then something happened! One day,\\nshe just became worse than my mom.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "エルルゥみたいに？",
+   "en": "She was like Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "辺境の女ってやつは、どうも歳食う度に肝っ玉が太くなってなぁ。",
+   "en": "The women on the outskirts... They get \\nbolder with age.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ボソッ‥‥",
+   "en": "*Whisper*...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "\\n（気をつけな、あと数年したらエルル━━）",
+   "en": "\\n(Be careful. Before you know it, Eruruu's gonna--)",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "あいてッЧ",
+   "en": "Ouch!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "む└┐！",
+   "en": "Hmph...!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "あ…いや…ダハハハハハ…",
+   "en": "Ah... uh... hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "━━Ц",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "おおっЧ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "遠くから高らかな[鉦*かね]の音とかけ声が聞こえる。",
+   "en": "We can hear the sound of bells and shouting.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "おいでなすったか。みんなぁ…頼んだぜ。",
+   "en": "They're coming, huh? \\nEveryone... let's go.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "罠が作動する音と同時に聞こえる獣の断末魔━━それが段々と近づいてくる。",
+   "en": "Then we hear the sound of traps\\nspringing and beasts screaming. The\\nsounds are getting closer and closer.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "来るぞ━━エルルゥは下がってるんだ。",
+   "en": "Here they come... Eruruu, head back.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あ…ハ、ハイ。",
+   "en": "Ah... OK...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "アンちゃん、ちょいと数が多くねぇかЧ",
+   "en": "Hey, aren't there a lot of them?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "そう言われれば‥‥ツメが甘かったか━━",
+   "en": "Now that he mentions it... maybe we\\ndidn't set enough spikes...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "親ッさん、相手は手負いだ。何をするか判らないから気を付けて。",
+   "en": "Teoro, they're injured. We have no idea\\nwhat they might do, so be careful.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "おう！",
+   "en": "Got it!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "\\nどうすっかはアンちゃんが指示してくれ",
+   "en": "\\nBrother, tell me what to do!",
+   "pt": ""
+  }
+ ]
+}

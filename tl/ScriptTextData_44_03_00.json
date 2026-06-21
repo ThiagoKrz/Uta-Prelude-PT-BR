@@ -1,0 +1,558 @@
+{
+ "file": "ScriptTextData_44_03_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あぐッ━━",
+   "en": "Ahhhh--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "お、お嬢様ぁ！",
+   "en": "P-Princess!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "カムチャタール様、私のこの顔を\\nお忘れなきように。",
+   "en": "Princess Kamuchataal, I ask of you... \\nDo not forget my face.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "これが貴女の父君を‥‥そして、\\n貴女を送った者の顔です。",
+   "en": "The face of the person who sent your \\nfather off... and the one who will \\nbe sending you off.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "お覚悟を。",
+   "en": "Prepare yourself.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ッ━━Ц",
+   "en": "--!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "━━ッ、ふ～ぅ、危ねえ、間一髪ってな。",
+   "en": "Phew, that was close.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥クロウ？",
+   "en": "...Kurou?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "クロウ、何故止めるのです。",
+   "en": "Kurou, why did you stop me?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "いえね、姫さんにはちっとばかり\\n借りがあるんで。",
+   "en": "Well, we've got a small debt to the \\nprincess we gotta repay.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "借り‥‥ですか？",
+   "en": "A... debt?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "姫さんにとっちゃ、自分等は\\n裏切り者であり親の仇。\\n本来ならこっちの命を狙って当然の筈です。",
+   "en": "To her, we're traitors and she's got \\nthe right to avenge her father's death. \\nIt's only natural she'd go after us.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "その筈なのに、姫さんはそうしなかった。\\nあの時、毒でも盛っておけば\\n簡単に逝けたってのにね。",
+   "en": "But... she didn't do that. Earlier, she \\ncould've used a lethal poison to kill \\nus instead of making us go to sleep.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そいつは、十分に借りがあるって事なんじゃないですかい？",
+   "en": "Don't you think that's enough for us to \\nowe her?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "か、勘違いするでないやわ。\\nた、ただ、これからもクロウに密告させる為に生かしてやったまでさぇ。",
+   "en": "D-Don't misunderstand. I-I simply kept \\nKurou alive so he could provide me with \\nmore information.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "目先の利より、その後の‥‥\\nだ、誰がクロウなんか！",
+   "en": "Other than that... wh-who would want \\nsomeone like Kurou!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "そういう事にしておきやすか。",
+   "en": "...Sure, if you say so.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ってワケでして、今回は見逃してやって\\nくれやせんかね。",
+   "en": "Anyway, can't we let 'em go this time?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "クロウ、さっきから何を言ってる。\\nまさか[巫山戯*ふざけ]てるのか？",
+   "en": "Kurou, what have you been going on \\nabout!? Are you joking!?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "さてね、そう見えるかい？",
+   "en": "Does it look like I'm joking?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『お姉様～Ц』",
+   "en": "\"Biiig Siiis!!\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『お姉様～Ц』",
+   "en": "\"Biiig Siiis!!\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『お姉様└┐Ц』",
+   "en": "\"Biiig Siiis!!\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "うぁЧ　お、お前等は━━",
+   "en": "Wha--!? Y-You--!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "待っテ下さイ！",
+   "en": "Please wait!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "お話を、私達の話を聞いて下さい。",
+   "en": "Please, please listen to us!!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あんたら、どうしてここに…",
+   "en": "What are you all doing here...?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "お姉様がこんな事をしていたのは、\\n全てわたし達のせいなんです。",
+   "en": "It's all our fault Big Sis did this...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ほぅ？　話してみな。",
+   "en": "Oh? Keep talking.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あ‥‥その‥‥わたし達‥‥",
+   "en": "Um... that's... we...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "私達も、店にいる者もみんな、[奴隷*ケナム]だったんです。",
+   "en": "All of us working there... we all used \\nto be slaves...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "いえ正確には、その為に売られて\\nいたんです。",
+   "en": "More accurately, we were being sold \\ninto slavery.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "それヲ、お姉様が身請けシテくれて。",
+   "en": "That's when Big Sis bought us our \\nfreedom.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "でも、その為には大金が必要です。\\n最初は私財をなげうってお金を作って\\nいたのですが、それもすぐに尽きて‥‥",
+   "en": "But she needed a lot of money. At first, \\nshe sold all of her private property, \\nbut all of the money ran out...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "だから倉を‥‥かい。",
+   "en": "So that's why you raided the warehouse, \\nhuh...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "どうしてそれを‥‥",
+   "en": "Why did you...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "えと、その～‥‥",
+   "en": "Um... weeell...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ノポン、お前かぇЧ",
+   "en": "Nopon, was it you!?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ご、ごめんちゃいです～Ц",
+   "en": "F-Forgive meee!!!!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "仕方がなかったんです！　わたし達の為に、お姉様はわたし達の為に━━",
+   "en": "She had no other choice!! It was \\nbecause of us, Big Sis had to--",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "━━な、何を勘違いしてはる！\\nあちしはね、毎日を遊んで\\n暮らしたかったのさ。",
+   "en": "Y-You've got this all wrong! A-All I \\nwanted was to enjoy my days in leisure!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "倉を破ったのもその為。あんた等を身請けしたのも、磨いてそのうち売っぱらおうとした。ただそれだけだわいやЦ",
+   "en": "That's why I broke into the warehouse! I \\nwas going to clean you up so I could \\nsell you later! That's all I was doing!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "さぁ、斬り捨てるなら、さっさとしぃや。",
+   "en": "Come on! If you're going to cut me \\ndown, then get it over with!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "いえ、私達を━━Ц",
+   "en": "No, kill us instead--!!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "面倒なことになりやしたねぇ。\\nしかし、いいんですかい、こんなことを\\n勝手に裁いちまって。",
+   "en": "This has gotten kind of troublesome. Is \\nit really OK for us to judge her \\nactions on our own?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "総大将が知ったら怒るんじゃないスか？",
+   "en": "Wouldn't His Majesty get angry if he \\nfound out?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "聖上は、お怒りになりますか。",
+   "en": "\"Would His Majesty get angry\"?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "こういった面倒事が大好きなヒトですからねぇ。",
+   "en": "Well, he does love dealing with \\nannoying stuff like this.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "面倒事が大好きですか。",
+   "en": "He loves... troublesome matters?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "そりゃあもう。いつも嬉々として\\n[政*まつりごと]してやすしね。",
+   "en": "Course he does. He always looks so happy\\nwhen he's doing his paperwork.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥そうですね。\\nならば、後は聖上にお任せするとしましょう。",
+   "en": "...You are right, Kurou. In that case, \\nshall we leave things up to His Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ではカムチャタール様。\\n情状酌量ということで、後に城へ出頭すれば今回の件‥‥不問とします。",
+   "en": "Please make an appearance at the castle \\nlater on, Princess Kamuchataal. This \\nmatter shall remain unresolved for now.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "え‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ハクオロ皇なら、悪いようになさらないでしょう。",
+   "en": "Emperor Hakuowlo will not treat you \\npoorly.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "もしかすれば、もう貴方が誰かを\\n身請けする必要すらなくなっているかも\\nしれませんよ。",
+   "en": "Perhaps you will no longer need to free\\nanyone from the bonds of slavery,\\neither.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "それは、どういう‥‥",
+   "en": "What is going on...?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "クロウ、行きます。",
+   "en": "Kurou, let us go.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "お、おい‥‥？",
+   "en": "H-Hey...?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "やれやれ、ウチの大将も素直じゃない…",
+   "en": "Geez, our general ain't the honest type \\neither...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "お姉サマ‥‥",
+   "en": "Big Sis...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "お姉様ぁЦ",
+   "en": "Big Sis!!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "うわぁぁぁぁッЦ",
+   "en": "Waaaaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ヒック‥‥う‥‥うぅぅ‥‥",
+   "en": "*Sob* *sob*...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "お前達‥‥莫迦だねぇ‥‥ホントに‥‥\\n莫迦だねえ‥‥",
+   "en": "You are all... a pack of fools, you know.\\nSuch... idiots...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "さて‥‥と。",
+   "en": "Alright, then...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥クロウ、一つ聞いても‥‥いいかえ。",
+   "en": "...Kurou, may I ask you something?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "何ですかい？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あの時‥‥あちしが城を出る時、\\nどうして一緒に来てくれんかったのや‥‥",
+   "en": "Back then... When I left the castle, \\nwhy didn't you come with me...?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ずっと‥‥あんさんが来るの‥‥\\nずっと‥‥",
+   "en": "I was always... waiting for you...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "俺は[武人*もののふ]なんですよ、姫さん。いくさ場でしか自分の生き様を見出せない俺なんかが、\\n一緒にいるわけにはいきやせんから。",
+   "en": "...I'm a mononofu, Princess. My path \\nonly leads to the battlefield. I \\ncouldn't go with you then, or now.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "正直、俺を必要としてくれたのは\\n嬉しかったですよ。",
+   "en": "But... I'm happy to know you wanted me \\nto go with you.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "クロウ‥‥",
+   "en": "Kurou...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "そんじゃ。",
+   "en": "Goodbye, Princess.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "クロウ‥‥さま‥‥‥",
+   "en": "Kurou...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "なんか‥‥すごく切ないね‥‥",
+   "en": "It's... really heartbreaking...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "うん‥‥今日のクロウさんって、\\nちょっと格好いいかも。",
+   "en": "Yes... Kurou is very dashing today...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "何が‥‥",
+   "en": "What...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "一体何が‥‥どうなってる‥‥",
+   "en": "What exactly... is happening...?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "判らん‥‥",
+   "en": "I do not understand...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "若様は相変わらずだけど。",
+   "en": "...Though, the young master is the same \\nas usual.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "でもそれが‥‥ふふふっ。",
+   "en": "Well, that's still...",
+   "pt": ""
+  }
+ ]
+}

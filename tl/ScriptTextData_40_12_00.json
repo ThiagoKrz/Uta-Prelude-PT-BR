@@ -1,0 +1,66 @@
+{
+ "file": "ScriptTextData_40_12_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ウルト、居るか？",
+   "en": "Uly, are you here?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "はい、ここに。",
+   "en": "Yes, I am here.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "もう一度、和平の儀を頼むことは\\n出来ないか。",
+   "en": "Can I ask you to perform another\\nmediation rite?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "だが、ウルトリィは静かに首を横にふった。",
+   "en": "Without a word, Ulthury shakes her head.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そうか‥‥駄目だったか。",
+   "en": "I see... It's no use, huh?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "申しわけありません。力及ばず…",
+   "en": "I apologize. \\nI cannot be of assistance...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "いや…",
+   "en": "It's fine...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "先の[戦*いくさ]が誤解から生まれたことは既に知られている筈だが、それでも快く思われてはいないか…",
+   "en": "The other countries should already know\\nthe last war was all a misunderstanding,\\nbut I guess that doesn't matter, huh...?",
+   "pt": ""
+  }
+ ]
+}

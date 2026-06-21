@@ -1,0 +1,444 @@
+{
+ "file": "ScriptTextData_10_82_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "アンちゃん、この辺でいいんじゃねぇか？",
+   "en": "Around here should be fine, right?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "そうですね‥‥\\nしかし、随分と奥まで来たな。",
+   "en": "That's right... We're very deep inside.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "普通なら、こんな所まで誰も足を踏み入れねえからなぁ。ええぃ━━[蔦*ツタ]が絡みついてきやがる。",
+   "en": "Usually, no one goes this far in. \\nAck, all these vines...!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "俺も、ここまで来るのは、さすがに初めてだ。",
+   "en": "This is my first time coming in this \\nfar, for sure.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何せ、この辺境に住む者にとっちゃ、この辺りに足を踏み入れるなんざ禁忌中の禁忌だからな。",
+   "en": "Y'know, for us folks here on the frontier, it's extremely forbidden for us to come this deep in.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "それじゃあ、もう一度おさらいします。",
+   "en": "OK, well, let's go over the plan one\\nmore time.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "まず、今のこの地点で騒音を鳴らして[『主』*ムティカパ]を誘い出し━━",
+   "en": "First, we'll make noise to lure\\nMutikapa out...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[『主』*ムティカパ]が現れたら、罠が仕掛けてあるこの地点まで全速で逃げ切ります。",
+   "en": "And when Mutikapa appears, we'll run\\nas fast as we can back here, where\\nour trap is set.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ここに到着すれば落とし穴の[蓋*ふた]が開いて、追いかけてきた[『主』*ムティカパ]はずぶ濡れになる━━\\nって寸法だな。",
+   "en": "When it comes here, the trap's gonna \\nopen, and Mutikapa, who chases us here, \\nwill get drenched. That's the plan.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "注意することは、水を浴びせる前に[『主』*ムティカパ]を攻撃しても効果がないってことか。",
+   "en": "What we gotta be careful about is... \\neven if we attack it, it's meaningless \\nbefore it gets drenched in water.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "だから、どんな状況でも反撃せず、立ち止まらず、全速で逃げること。",
+   "en": "Therefore, no matter what happens,\\ndon't stop and try to fight back.\\nRun as fast as you can.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "失敗すれば、仲良く胃袋ン中ってな。",
+   "en": "If we fail, at least we'll still have \\neach other after it eats us.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "親ッさんと一緒に腹の中か。気が滅入ってきた…",
+   "en": "Stuck in a stomach with Teoro...\\nNow that's a depressing thought.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ダ┻╋┳ッハハハハハЦ　いいじゃねぇか、そんなのもよ。",
+   "en": "Ahahahaha! Well, that doesn't sound so bad to me!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "さて…",
+   "en": "...Alright...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "始めるとすっか！",
+   "en": "Should we get started?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "これで…来るのか？",
+   "en": "Do you think... that will lure it out?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ああ、ヤツは自分の[住処*すみか]で騒がれるのを、一番嫌うからな。",
+   "en": "Yeah. It hates noise in its den above \\nanything else.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ほ～ら、おいでなすった。",
+   "en": "See, here it comes.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "\\n逃げるぜアンちゃん。",
+   "en": "\\nLet's go, brother.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ぐえッЧ",
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "━━ッ！　つ、[蔦*ツタ]が絡まって‥‥",
+   "en": "Wha--!? The vines are wrapping around\\nme...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "クッソ、解けねェぞ、こいつ！",
+   "en": "Shit, shit, they won't let go!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "グ━━お、親ッさん、引っぱらないでくれ！",
+   "en": "Argh! Teoro, don't pull!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "グエッЧ　アンちゃんこそ、何引っぱって━━",
+   "en": "Gah!? Why are you pulling--?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "親ッさん、動きにくいからもう少し離れて━━っとと、くれ。",
+   "en": "Teoro, it's hard to move. Give me some\\nspace!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ぬおっとЧ\\nアンちゃんこそもう少し━━",
+   "en": "Ahh!! You give me a little--!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ダぁ┻╋┳ッ、ほ、解けねェЦ",
+   "en": "Agghhh!! They won't let go!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "親ッさん、斧、斧Ц",
+   "en": "Teoro, your axe! Your axe!!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そ、それだЦ",
+   "en": "R-Right!!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "よしッ、逃げるぜ。",
+   "en": "Alright, let's go!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『ヴォルルルルルルルルルルルルルルルルルルルルルルルルル‥‥』",
+   "en": "\"Grrrrrrooooooaaaaaarrrrrr...!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "き、来やがったよ‥‥",
+   "en": "I-It's coming...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "こうなったら二手に分れよう…",
+   "en": "Alright, let's split up...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ああ、どっちが追い掛けられても恨みっこ\\n無しだぜ…",
+   "en": "Yeah, no hard feelings no matter who it \\ndecides to go after.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "また後で。",
+   "en": "See you later.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "アンちゃんもな。",
+   "en": "Got it.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "今だッ━━Ц",
+   "en": "Now--!!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ハァ、ハァ━━親ッさんは…",
+   "en": "*Pant* *pant*... Teoro's...!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ぬあЧ",
+   "en": "Nragh!!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "何で親ッさんがЩ",
+   "en": "Why are you here!!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "何でアンちゃんがЩ",
+   "en": "Why are you here!!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『ヴォルルルルルルルルルルルルルルルルルルルルルルルルル‥‥』",
+   "en": "\"Grrrrrrooooooaaaaaarrrrrr...!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "はぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁЦЧ",
+   "en": "Ahhhhhhhhh!!!?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ヒー、ヒー、ハヒ┻╋┳ッ━━",
+   "en": "*Pant* *pant* *wheeze*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ゼー、ゼー、ゼヒ┻╋┳ッ━━",
+   "en": "*Pant* *pant* *wheeze*...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ゲホッ、ゲボッ━━や、やっと‥‥着いた‥‥",
+   "en": "*Cough* *cough*...\\nW-We finally... made it...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "こ、こ、ここに‥来るまでに‥‥ゼェ‥‥体力を全部‥‥‥使い果たしちまった‥‥‥ぞ‥‥",
+   "en": "I-In order to... make it here... \\n*Pant*... we used up... all our \\nenergy...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『ハクオロさ┻╋┳んЦ』",
+   "en": "\"Hakuowlo!\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "急いで下さ━━",
+   "en": "P-Please hur--",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ЦЧ",
+   "en": "!!!?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "う、う、う、う、うし、後ろЦ",
+   "en": "B-B-B-B-B-Behind you!!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "はやく┻╋╋┳ЦЪ",
+   "en": "Hurry--!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "後ろ？",
+   "en": "Behind?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ぬあッЧ",
+   "en": "Ahhh!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "チクショウ、もう追いついてきやがったか！",
+   "en": "Shit, it already caught up to us!!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "急ごう親ッさん。",
+   "en": "Teoro, we gotta hurry!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "な、何だЧ",
+   "en": "Wh-What!?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "こいつら━━",
+   "en": "They--",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "まさかこいつら‥‥邪魔する気か！",
+   "en": "They can't be... trying to get in our\\nway!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "そうかい…こないだのお礼参りってワケかい。",
+   "en": "I see... A thank-you visit for the last \\ntime, huh?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "こいつらに構っている余裕なんか無い。このまま突っ切るЦ",
+   "en": "We don't have time to deal with them\\nright now. Let's force our way across.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "おぅЦ",
+   "en": "Yeah!!",
+   "pt": ""
+  }
+ ]
+}

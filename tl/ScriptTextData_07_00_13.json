@@ -1,0 +1,234 @@
+{
+ "file": "ScriptTextData_07_00_13.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥どうした。",
+   "en": "...What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何やら落ち着かないようだが、\\nどうかしたのか。",
+   "en": "It kinda looks like you're having\\ntrouble relaxing... What's going on?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "[某*それがし]が‥‥ですか？　\\nそのようなことは‥‥",
+   "en": "Oh... Is it that obvious...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "自分では気付いてないのか。\\nさっきからソワソワして、\\nトウカらしくもないぞ。",
+   "en": "You've seemed pretty restless for a\\nwhile now... You haven't been acting\\nlike your usual self.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "まぁ、トウカがそう言うのなら‥‥\\nそういうことにしておこう。",
+   "en": "Well, if you want... let's just leave\\nit at that.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥あの。",
+   "en": "...Um.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "いえ‥‥何でもありませぬ。",
+   "en": "No... It is nothing.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そうか…",
+   "en": "Are you sure?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "聖上‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥ん？",
+   "en": "...Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "い、いえ‥‥起きてらしたのですか。",
+   "en": "U-Um... Are you awake?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "本当に、何か言いたいことが\\nあるんじゃないのか。\\n悩み事があるのなら相談に乗るぞ。",
+   "en": "Is that really all you want to ask me?\\nIf something's bothering you, I might\\nbe able to help.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "それは…",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "それは？",
+   "en": "\"Well\"?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "いえ‥‥その‥‥",
+   "en": "Um... you see...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "私では役に立たないか。",
+   "en": "Is it something I can't help you with?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "そ、そのようなことは━━\\nいえ、悩みなど‥‥[某*それがし]には‥‥",
+   "en": "S-Something like that...\\nActually, that may not be true...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あの━━",
+   "en": "Um--",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "くか└┐…",
+   "en": "Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "んぁ？　何か言ったか…？",
+   "en": "Huh? Did you say something...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "…いえ‥‥別に。",
+   "en": "N-No... Nothing...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何か言ったぞ。",
+   "en": "I thought I heard something...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "何でもありませぬ！",
+   "en": "It was nothing!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "何故だかいきなり不機嫌になったな。\\n余程の悩みを抱えているのか…",
+   "en": "For some reason, she's in a bad mood.\\nIs something really bothering her...?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "もし私に話しにくいことなら\\nウルトに話してみるといい。\\nあれなら親身に相談に乗ってくれるはずだ。",
+   "en": "If you don't want to talk to me about\\nit, you should try talking to Uly.\\nShe's usually good at giving advice.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "もう遅い。お前も休め。",
+   "en": "You know, it's already pretty late.\\nYou might feel better after a good rest.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ですが。",
+   "en": "However--",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そんな状態では御側付など務まらん。\\nいいから休め。",
+   "en": "You won't do a good job as an aide\\nwhen you're feeling like this.\\nIt's fine, go to sleep.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥はい。",
+   "en": "...Understood.",
+   "pt": ""
+  }
+ ]
+}

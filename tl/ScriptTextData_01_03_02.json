@@ -1,0 +1,198 @@
+{
+ "file": "ScriptTextData_01_03_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "よい━━しょっと。",
+   "en": "And... there.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ふぅ、これはここに置いて‥‥と。",
+   "en": "*Huff* *huff*... Put this here... and done.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "これ。",
+   "en": "And this.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "あ━━それは、向こうの棚にお願いね。",
+   "en": "Ah... You can put that on the shelf \\nover there.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ん。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "これがエルルゥ達の新しい部屋か‥‥\\n大分片づいたみたいだな",
+   "en": "This is their new room... They really\\nworked hard to straighten it up.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "もしかして、ここにある道具…",
+   "en": "Could this tool here be...?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "お願いして、運んでもらったんです。",
+   "en": "I asked Aruruu to bring it here.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "こっちの方が使い慣れてますし、\\nそれに‥‥おばあちゃんのだから。",
+   "en": "I'm already used to it, and... it was \\nGrandma's.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そうか…",
+   "en": "Ah, I see...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "何か手伝うことはあるか？",
+   "en": "Can I help with anything?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "いえ、もう終わりですし。\\nそうだ、すぐにお茶にしますから、\\nちょっと待っててください。",
+   "en": "No, we're already done. Oh! I'll bring \\nsome tea, so please wait a bit!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いや、邪魔をするのも悪いからな。",
+   "en": "Oh, you don't have to go to all\\nthat trouble on my account.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ホントにすぐですから━━",
+   "en": "It really won't take long...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そう言って微笑むエルルゥ。",
+   "en": "...She says with a smile.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "トゥスクルさん、\\nあの[娘*こ]達は元気にやってます‥‥",
+   "en": "Tuskur, you really raised these\\ngirls well...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "うおっЧ",
+   "en": "Oh!!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "なんだ、驚かさないでくれ。どうしたアルルゥ。",
+   "en": "Don't startle me like that.\\nWhat can I do for you, Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "行こ。",
+   "en": "Come.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "っと、アルルゥ？",
+   "en": "Huh? Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "こらアルルゥ、どこ行く気。",
+   "en": "Hey, Aruruu. Where do you think you're \\ngoing?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "おと～さんと遊び行く。",
+   "en": "To play with Daddy.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "何言ってるの、まだやる事がいっぱいあるんだから。",
+   "en": "What are you talking about? We still \\nhave so much to do...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "いっぱいあるのか？",
+   "en": "Still?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あ━━",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "いえ、あの、その━━",
+   "en": "No, it's... um...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ハハハ、それじゃあ私も手伝おうか。",
+   "en": "Haha, then let me help, too.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ハイ…",
+   "en": "...Alright.",
+   "pt": ""
+  }
+ ]
+}

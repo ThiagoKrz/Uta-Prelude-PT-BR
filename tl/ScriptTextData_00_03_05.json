@@ -1,0 +1,282 @@
+{
+ "file": "ScriptTextData_00_03_05.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ムックル、メシの時間だぞ～",
+   "en": "Mukkuru, it's time to eat!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "どうしたムックル、メシだぞ～",
+   "en": "Hey, Mukkuru!\\nYou wanna eat?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "変だな。いつもならこの時間になると、\\nメシのメの字も言わないうちに、\\n愛用の食器をくわえて飛んで来るのに。",
+   "en": "That's strange. Around this time,\\nhe usually brings his favorite bowl\\nover before I can even say a word.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥ん？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あの木の陰で寝転がってるの…",
+   "en": "He's sleeping in the shade under\\nthe tree...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "どうしたムックル、\\nメシはいらないのか━━ん？",
+   "en": "Mukkuru, what's wrong?\\nDon't you wanna eat?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "その声にムックルはのそりと顔を上げるが、その場から動こうとしなかった。",
+   "en": "Mukkuru raises his head,\\nbut doesn't actually move.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "いや‥‥なるほど。これでは動きたくても動けんか",
+   "en": "Oh, I see. He wants to move,\\nbut he can't.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "く└┐…く└┐…",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "くか└┐…くか└┐…",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "すぅ‥‥すぅ‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "すぴ└┐…すぴ└┐‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "木陰でムックルを布団兼枕代わりにして\\n昼寝中か。",
+   "en": "They're all taking a nap in the shade, and Mukkuru is their nice, soft pillow.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ユズハを抱きしめるように眠るエルルゥ。",
+   "en": "Eruruu's holding on to Yuzuha as\\nthey sleep.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "母に抱かれた子供のような、安らかな寝顔のユズハ。",
+   "en": "Yuzuha sleeps peacefully, like a child\\nbeing embraced by her mother.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ムックルにもたれかかり、奇妙な寝息と寝言をたてるカミュ。",
+   "en": "Camyu leans against Mukkuru, snoring\\nand saying very strange things.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "うつ伏せにのしかかり、眠りながらムックルの頭をシッポでペシペシと叩いているアルルゥ。",
+   "en": "Aruruu's lying facedown on Mukkuru.\\nHer flickering tail is continuously\\nwhacking him on the head.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "みんな安らかというか、幸せそうに寝入っている。",
+   "en": "Everyone's sleeping peacefully\\nand happily.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『ヴォゥン』",
+   "en": "\"Aroo.\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "何かを訴えるような、困った顔のムックル。",
+   "en": "Mukkuru has a troubled\\nexpression on his face.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "みんなを起こさないようにか。\\n優しいな、お前は。",
+   "en": "Ah, you're trying not to wake them.\\nAren't you a good boy?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "グキュルルルル～…",
+   "en": "*GRUMBLE*...!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "盛大に鳴る腹の音。",
+   "en": "Suddenly, there's a loud rumbling\\nfrom his stomach.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『フヒュ└┐ン』",
+   "en": "*Whine*...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ハハ、もう少しだけ我慢してやってくれ。",
+   "en": "Hahaha. Just wait a little longer.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そしたら特別に、腹一杯喰わせてやるから。",
+   "en": "I'll reward you by letting you have\\nyour fill.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『ヴォЧ』",
+   "en": "\"Aroo!\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "━━っと、静かにな。この[娘*こ]達が目を覚ましてしまう。",
+   "en": "Shhh. You'll wake them up.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『キュフ～』",
+   "en": "\"Mrawr!\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "では、頼んだぞ。",
+   "en": "Alright, I'm leaving them to you now.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そう言って頭を撫でると、ムックルは嬉しそうに目を閉じる。",
+   "en": "I rub Mukkuru's head.\\nHe contently closes his eyes.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥て、嬉しいどころじゃなかった。",
+   "en": "Maybe he's a little too happy...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ムックルは半ば興奮状態。尾はバスン、バスンと地を叩き土埃を舞い上げ、ビシュー、ビシューと荒い鼻息。",
+   "en": "In his excitement, Mukkuru starts\\nbreathing heavily and whacking his tail on\\nthe ground, lifting up clouds of dirt.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "そして、ムックルに寄りかかっていた娘達は、その動きで飛び跳ねる。",
+   "en": "His sudden movements startle\\nthe girls on top of him.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ぅ‥‥",
+   "en": "Rgh...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "にゃぐ。",
+   "en": "Myah...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "んぅ～",
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "クシュン、クシュン━━",
+   "en": "*Sneeze!* *Sneeze!*",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ムックルЦ",
+   "en": "Mukkuru!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『キャフ└─┐ン！』",
+   "en": "\"Mrawr!\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "よ、余計なことを言ったかな…",
+   "en": "Maybe I shouldn't have said anything...",
+   "pt": ""
+  }
+ ]
+}

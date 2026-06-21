@@ -1,0 +1,798 @@
+{
+ "file": "ScriptTextData_00_00_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "よい‥‥しょっと。",
+   "en": "Alright... There you go.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "肩を貸してくれるのは助かるが、重いだろう。",
+   "en": "Thank you for helping me.\\nI'm sure I must be heavy...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いえ、ぜんぜん平気ですから。",
+   "en": "No, it's fine.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "にこやかにそう言ってくれるが、\\n息が少し上がっているみたいだな",
+   "en": "Despite the smile on her face, I can\\ntell she's trying to catch her breath.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "こっちは足に力が入らないから、\\nほとんど[躰*からだ]をあずけてしまってる。\\nこれでは疲れるのも無理ないか",
+   "en": "My legs aren't quite working yet,\\nso she has to bear most of my weight.\\nI can see why she's exhausted.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "少しそこの木陰で休もうか。",
+   "en": "Let's take a break in the shade of that tree.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "いえ━━",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "\\n　　　ほんとにまだ━━",
+   "en": "\\nIt's OK, really...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "\\n　　　　　　　　大丈夫ですからっ━━",
+   "en": "\\nI'm still fi...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あまりそうは見えないがな。そうだ…",
+   "en": "It doesn't seem that way to me.\\n...Oh, I know...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "いや、すまない。\\n自分の方が少し疲れてしまったんだ。",
+   "en": "No, I'm sorry.\\nIt's just that I'm tired...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "え━━？　\\nあっ、す、すみません、わたしてっきり。",
+   "en": "Huh!? Oh! M-My goodness,\\nI'm so sorry! I didn't notice.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "それじゃ、木陰で少し休みましょうか。",
+   "en": "Let's rest by the tree.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ふふ‥‥",
+   "en": "Hmhm...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ゆっくり下ろしますから。",
+   "en": "I'm going to let you down slowly.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "━━ッッ‥ふぅ、ありがとう。",
+   "en": "Urgh... Phew. Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "いえいえ。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そんなところに立ってないで、\\nエルルゥも座ったらどうだい。",
+   "en": "You don't have to stand there.\\nYou should sit, too, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "あっ、はい。それじゃあ…",
+   "en": "Oh, OK. I'll sit down, then...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥っと。",
+   "en": "...Hup.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥はふ└─┐",
+   "en": "...Phew--",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "あ━━いえ、今のは疲れたとか、\\nそんなのじゃないですよ。",
+   "en": "Oh--! No, I'm not tired\\nor anything, I swear.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ふふっ‥‥",
+   "en": "Hmhm...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "うぅ…",
+   "en": "Hrmmm...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『お～う、エルル━━』",
+   "en": "Heyyy, Eruruu!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "エルルゥに声をかけようとしたその男は、こちらを見ると呆然となり、手のものをずり落とす。",
+   "en": "The man talking to Eruruu looks shocked\\nas he yells out and drops what he was\\nholding.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ア、アンちゃん‥‥いや違う。",
+   "en": "Is that...?\\nNo... it can't be.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "誰だ…っていうか、何だぁ、この妙な仮面男は。",
+   "en": "Who's this? What's with this weird,\\nmasked guy?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "仮面男って、もしかして自分のことか？",
+   "en": "...Masked guy? Is he talking about me?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "あ、テオロさん。",
+   "en": "Oh, Teoro.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "エルルゥ、その男は…誰だ。",
+   "en": "Eruruu, who is he...?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "誰って、ほら、この間の時の。",
+   "en": "What do you mean? Don't you remember him\\nfrom the other day?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "この間‥‥ああ、[村長*むらおさ]んトコに担ぎ込まれた。",
+   "en": "The other day...? Oh, he's the guy who\\nwas brought to the chief's place.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そうか、あんただったのかい。\\nんで、見るほど妖しげだが‥‥大丈夫なのか。",
+   "en": "I see... So that was you.\\nHmmm... He looks pretty suspicious,\\nthough. He's not dangerous, is he?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "もう、初対面の人にそんな言い方、失礼だと思います。大丈夫ですよ、こう見えても意外と‥‥えと、とにかく大丈夫です。",
+   "en": "Hey, that's rude to say to someone\\nyou've just met. Despite how he looks,\\nhe's actually... Er, well, he's OK.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『こう見えても』『意外と』‥‥で、その後は？",
+   "en": "Despite how I \"look\"? I'm \"actually\" what? I wonder what she was going to say...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ああ、いやぁ、悪かったなぁ。\\n知ってる[者*モン]に似てたもんで、\\nつい勘ぐったりしてな。",
+   "en": "Yeah, I know, I'm sorry.\\nYou just look like someone I knew.\\nI couldn't help but be suspicious.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "俺はテオロってんだ。お前さんは。",
+   "en": "My name's Teoro. What's yours?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "自分は‥‥ええと、ハクオロです。",
+   "en": "I'm... uh... Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥ハクオロだぁ？",
+   "en": "...Hakuowlo!?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あっ、おばあちゃんが付けたの。\\nこの人、怪我のせいで記憶がなくなってて、\\nだから━━",
+   "en": "Oh, Grandma started calling him that. \\nHe lost his memories because\\nhe was injured, so--",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "何だ？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ダ┻╋╋┳ッハハハハハハハЦ",
+   "en": "DAAAAAAAAAHAHAHA!!!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "いや、災難だってのに笑っちゃ悪かった。\\nしかし、記憶が無くなっちまうとは、\\nそんなことってあるんだなぁ。",
+   "en": "Hah... Sorry, I'm not laughing at your\\ninjuries. I'm surprised you lost your\\nmemories. Guess that does happen, eh?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "おばあちゃんの話だと、そのうち思い出すようなこと言ってたけど。",
+   "en": "Grandma believes his memories will\\neventually return.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "だが、そうかい、ハクオロかい‥‥",
+   "en": "Ah, I see... Hakuowlo, huh...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "てことは、\\n俺と同じ『オロ』の名が付くってことかい。んじゃ、俺達は兄弟ってことになるな。",
+   "en": "Our names kinda sound alike at the end, \\nhuh? Hakuowlo and Teoro... It's \\nalmost like we're brothers!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "よろしく頼むぜ、アンちゃん。",
+   "en": "Nice to meet you, brother.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "は？　はあ‥‥",
+   "en": "What? Uh, OK...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "俺のことは、みんなと同じようにオヤジとでも呼んでくれや。親父のように強くたくましく頼りになるってな。",
+   "en": "You can call me Pops like everyone \\nelse! It's because I'm strong and \\ndependable, just like your pops!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "何言ってんだい。\\n親父のような老け顔だからじゃないかい。",
+   "en": "What are you saying!? Everyone calls \\nyou that because your face is like \\nan old man's!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ぐ‥‥カァちゃん。",
+   "en": "Grrr... Ma.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "オヤジ、嘘、いかん。",
+   "en": "Pops, don't lie.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "そうダニ。ガキの頃からオヤジのような顔しおって。",
+   "en": "That's right! Ya always looked kinda \\nold... even as a kid!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "あ、あはは…",
+   "en": "Ah... hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "オメェ等、\\nそれを言ったら身も蓋もねえだろ。",
+   "en": "Hey, c'mon! That's brutally honest... \\nand just brutal.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ウチの宿六が騒がしくてすまないねぇ。",
+   "en": "Sorry, sorry! My husband is so noisy!",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "エルルゥ、\\nあたしにもその男前‥‥かどうか判んないねぇ、珍妙な仮面を被ってて。",
+   "en": "Eruruu, I can't tell if this man is... \\nhandsome or not underneath that \\nstrange mask.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ちん‥‥",
+   "en": "\"Strange\"...?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ま━━とにかく、\\nその[珍男前*ちんとこまえ]に、\\nあたし達のことを紹介しておくれよ。",
+   "en": "Hmm... Anyway, why don't you introduce \\nus to this strange hunk?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "い、嫌な男前だな",
+   "en": "Wh-Why is she saying that I'm strange...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "えと‥‥‥この女の人はソポク姉さん。\\nテオロさんの奥さんです。",
+   "en": "Ummm... Big Sis here's name is Sopoku.\\nShe's Teoro's wife.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "エルルゥ、もっと別の紹介の仕方はないのかい。",
+   "en": "Hey, hey, couldn't you have introduced \\nme differently?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ぅ‥‥そう言われても。",
+   "en": "Like what?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "姉さんということは‥‥",
+   "en": "Are you two related...?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "あ、姉さんと言っても血が繋がってるとかじゃないですよ。年上の人には大抵兄さんとか姉さんとか言うから。",
+   "en": "Oh no, not by blood. We just call\\nanyone older than us sister or brother.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "みんなで家族のようなもんだからね。でも、あたしにとってはエルルゥも妹のアルルゥも、実の妹以上に可愛い子達さ。",
+   "en": "We treat everyone like family, after all. I care about Eruruu and Aruruu more than I would a real sister.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "んだがよ、俺は一度も兄さんと呼ばれたことねぇんだけどな。",
+   "en": "What? They've never called\\nme brother, not even once.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "なに図々しいこと言ってんだい。\\nお前さんのどこをとったら兄さんになるのさ。",
+   "en": "Oh, come on. Do you even look like a big brother?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ング━━",
+   "en": "Grrr...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "それで、この人達は左から『ヤァプ』さん、『ウゥハムタム』さん、『タァナクン』さん。",
+   "en": "And, from the left,\\nthis is Yaap, Oohamtam,\\nand Taanakun.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "お～う。",
+   "en": "Hello.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "話は聞いてたニ。よろしくダニ。",
+   "en": "I heard about ya. It's a real pleasure \\nto meet ya.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "よ、よろしく。",
+   "en": "I-It's a pleasure.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "あ、こちらこそ、よろしくお願いします。",
+   "en": "Oh, er, the pleasure's all mine.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "これで、アンちゃんは今日から俺達の仲間ってわけだ。よろしく頼むぜ。",
+   "en": "Now you're officially one of us, brother.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "は、はあ…",
+   "en": "A-Alright...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "何か勝手に仲間にされているような…\\nいつの間にかアンちゃんとか呼ばれているし",
+   "en": "I didn't have much of a choice.\\nHe just started calling me\\n\"brother\" out of nowhere.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "まあいいか…",
+   "en": "Oh well...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ところで、家の方はもう直ったの？",
+   "en": "By the way, is your house all fixed now?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ま‥‥あと少しってとこだな。",
+   "en": "It's... going to take a little longer.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "まったく、突然揺れたと思ったら容赦なくヒトん[家*チ]を倒していきやがって。",
+   "en": "It suddenly started shaking,\\nand then the house collapsed.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "だから建てる時に、もう少し真面目にやれと言ったじゃないか。",
+   "en": "Well, that's why I told you\\nto do a better job when you\\nwere building it.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "それをアンタときたら、面白がって変な風に組み上げたりして。",
+   "en": "And then you started goofing off\\nand built it all wonky.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "うちだけだよ、あんな見事にぶっ倒れたのは。",
+   "en": "Ours was the only house\\nthat collapsed, you know.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "わ、悪かった、悪かったって…",
+   "en": "S-Sorry...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "アハハ。",
+   "en": "Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "何にせよ、怪我人がなかったのは‥‥\\n不幸中の幸いダニ。",
+   "en": "Look on the bright side! No one got hurt.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "でも、あんな大きな地震は初めてだね。",
+   "en": "But that was the first time we'd ever\\nexperienced such a huge earthquake.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "だな。",
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ワシが若い頃には何度かあったニ、最近では珍しいダニ。",
+   "en": "They'd happen a few times when ah was younger, but it's rare ta see one nowadays.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "エルルゥ達は何ともなかったのかい。",
+   "en": "Eruruu, you and your sister\\nwere fine, right?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "その時、ちょうどアルルゥと一緒に苔や石ころを採りに行ってたんでしょう。",
+   "en": "I remember you both went scavenging\\nfor moss and rocks at that time.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "うん。その時はビックリしたけど、出口の側だったし、すぐに外へ逃げたから。",
+   "en": "Yes. The earthquake surprised us,\\nbut we were close to the exit, so\\nwe managed to get outside quickly.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "それよりソポク姉さん、『苔や石ころ』じゃなくて、お薬の材料だってば。",
+   "en": "But never mind that. Sopoku,\\nthey're not just \"moss and rocks.\"\\nThey're vital medicinal ingredients.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "その言い方だと、まるで苔や石を拾うのが好きみたいに聞こえちゃうよ。",
+   "en": "When you say it like that, it sounds\\nlike I was just picking up stuff \\nI found on the ground...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "アハハ、何言ってんの。いろいろと草や石を採ってくるの、好きなんだろ？",
+   "en": "Ahaha, what are you talking about? I\\nthought you liked scavenging for\\ndifferent types of grass and rocks.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "ああしてるときのエルルゥ、目の輝きが\\n違うじゃないさ。",
+   "en": "Your eyes light up. I've never seen\\nyou do that while doing anything else.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "でも‥‥どうしたんだい？",
+   "en": "But... what's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "今まで、そんなことは気にもしなかったのに‥‥",
+   "en": "You've never been self-conscious\\nabout that before...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "そう言いながらソポクは、こちらにまで視線を向けると何かを納得したような笑みを浮かべた。",
+   "en": "As she's talking, Sopoku looks over\\nat me and gives me a knowing smile.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "少し意地悪そうな笑みを。",
+   "en": "There's a hint of teasing in her voice, too.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ははぁん‥‥",
+   "en": "I seeeeee...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "な、何なの姉さん、その『ははぁん』って。",
+   "en": "Wh-What are you talking about!?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "奥手だと心配してたけど‥‥無用な\\n心配だったかねぇ。",
+   "en": "I was worried about you being a\\nlate bloomer... But I suppose I don't\\nhave to worry about that anymore.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ね、姉さん。",
+   "en": "S-Sopoku?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "何の話をしてるんだ？",
+   "en": "What are they talking about?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "何か？",
+   "en": "Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "でも、このテのは苦労するよ。\\n鈍そうなのはウチの宿六とどっこいどっこいだね。",
+   "en": "You're gonna have a hard time with\\nthis one. He seems to be just as\\ndense as mine.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "は？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "姉さんってば。",
+   "en": "Stop it already...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "はいはい。",
+   "en": "OK, OK.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "もぅ‥‥",
+   "en": "Geez...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "さて、そろそろ始めねぇと日が暮れちまうか。",
+   "en": "We oughta get started before\\nthe sun sets.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "そいじゃな、アンちゃん。\\n今度、アンちゃんの為に歓迎会をやるからよ、楽しみにしててくれ。",
+   "en": "All right then, brother. We're gonna\\nhave a welcome party for you soon.\\nHope you're looking forward to that.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "オヤジはただ呑む理由が欲しいだけダニ。",
+   "en": "Pops just wants an excuse to drink.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ング━━",
+   "en": "Ngrh--!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "だな。",
+   "en": "True.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "あ‥‥あはは‥‥",
+   "en": "Ah... Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "い、いいじゃねぇか、そのくらいよ。",
+   "en": "Wh-What does it matter!?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "まったく、この宿六は‥‥",
+   "en": "Geez, you're hopeless...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "クスッ‥‥アハハハッ。",
+   "en": "Hmhm... Ahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "みんな陽気で気さくな‥‥\\nいい人たちだな。",
+   "en": "Everyone's so friendly and\\nopenhearted... They all seem\\nlike good people.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "はい、みんないい人ばかりです。",
+   "en": "Yes, they're all very nice.",
+   "pt": ""
+  }
+ ]
+}

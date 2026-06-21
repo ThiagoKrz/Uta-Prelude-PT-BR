@@ -1,0 +1,996 @@
+{
+ "file": "ScriptTextData_02_03_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "よい‥‥しょっと。",
+   "en": "And... there.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "こんにちは、お━━じゃなくて聖上。",
+   "en": "Good afternoon, Unc--I mean, Your \\nMajesty.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ああ、妹君か。\\n部屋で謹慎中という話だったが、\\nもういいのか。",
+   "en": "Ah, you must be the little sister.\\nI heard you were confined to your room,\\nbut I guess they decided to let you out.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "えЧ",
+   "en": "Eh!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "　う、うん、もちろんだよ。",
+   "en": "\\nUh, yeah, of course.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ホ、ホントにホントだよ。",
+   "en": "Th-They really, really did.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "声が[吃*ども]っている上に、\\n視線があらぬ方向を行ったり来たりしている。",
+   "en": "Not only is she stammering, but she's\\nalso avoiding eye contact.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "根が正直なのだろう。\\nこの子は嘘が下手らしい。",
+   "en": "She must have a really honest nature,\\nbecause she's really bad at lying.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そうか。いや、可哀想だから、[僧正*ヤンクル]殿に頼んで謹慎を解いてもらえるよう、お願いするつもりだったが‥‥",
+   "en": "I see. I felt bad for you, so I was\\ngoing to tell the Yankuru I thought\\nyou've been punished enough, but...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ホントЧ",
+   "en": "Really!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "だが、もうその必要はないな。",
+   "en": "Yeah, but I guess that's no longer\\nnecessary.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "う゛‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そ、そんなこと無いんじゃないかな。",
+   "en": "M-Maybe that's not COMPLETELY\\nunnecessary.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ほら、\\nこのさき何があるか分からないし‥‥",
+   "en": "I mean, we don't know what will happen \\nlater...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥やっぱり抜け出したのか。",
+   "en": "...You snuck out, didn't you?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "あ└┐",
+   "en": "Ah~!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "だって、\\n朝からずっとずっと、\\nお勉強ばっかりさせるんだよ。",
+   "en": "I mean, all they've done is make me \\nstudy the whole time.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "だから、ちょっとだけ外に出たくって。",
+   "en": "I just wanted to step outside for a \\nlittle...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "まぁ、気持ちは分からんでもないな‥‥\\nウチにも同じようなことを、\\nさせる奴がいるし。",
+   "en": "Well, it's not like I don't understand\\nhow you feel... I also have someone\\nwho's doing the same thing to me.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥ん？",
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "気のせいですか‥‥",
+   "en": "Was that my imagination...?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "隙ありィ┻╋╋┳ッЦЪ",
+   "en": "An opening--!!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ぐッЧ",
+   "en": "Guh!?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "チィ━━やるな！",
+   "en": "Tch... Well done!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "やるな、ではありません。\\n隙を狙っておいて叫ぶお馬鹿が\\n何処にいます。",
+   "en": "It was not \"well done\". What idiot yells out his opponent's weakness in battle?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "や～い、怒られた。",
+   "en": "Yikes... He got angry~",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "クロウ、貴方もです。",
+   "en": "Kurou, you as well.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "う゛‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "良い機会です。二人共、そこに座りなさい。",
+   "en": "This is a good opportunity. Sit over \\nthere, you two.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "どうして俺が…",
+   "en": "Why must I...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "いえ、少し急用が…",
+   "en": "Nope, I've got something important to \\ndo...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "聞いているのですか？\\nよいですか、そもそも[戦*いくさ]というものは。",
+   "en": "Did you not hear me? You see, first, \\nfighting is...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "しかし、\\n勝手に抜け出したりして大丈夫なのか？",
+   "en": "Should you really be sneaking out\\non your own?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あの目付役が黙ってるとは思えないが。",
+   "en": "I mean, I know your chaperone wouldn't\\nhave just let you go without saying\\nanything, but...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "えへへっ、\\n大人しくしてもらってるから、\\nしばらくは大丈夫。",
+   "en": "Ehehe, he'll keep his mouth shut. He \\ndoesn't have a choice! I'll be fine for \\na while.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『ムゴ└─┐Цフゴ└─┐Ц』",
+   "en": "\"Mmmmmmm!! Mmmmmmm!!\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ところで‥‥",
+   "en": "By the way...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "そこで言葉を止め、\\nキョロキョロと辺りを見回す。",
+   "en": "She stops talking and quickly starts\\nlooking in every direction.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あの子は居ないの？",
+   "en": "Is that girl here?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あの子？",
+   "en": "Which girl?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あの、大└┐っきなのを連れたコ。",
+   "en": "You know, that girl with the huuuge \\nbeast.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ああ、アルルゥの事か。\\nアルルゥがどうかしたのか？",
+   "en": "Oh, you mean Aruruu? Why?\\nDid she do something?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "う、うん‥‥",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "せっかくだから、\\nお友達になれたらな‥‥って\\n思ったんだけど。",
+   "en": "I thought... this would be a good \\nchance... to become friends...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そうか‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "よし、そういうことなら協力しないとな。",
+   "en": "Well, in that case, I better help you.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "とっておきの方法を教えてあげよう。",
+   "en": "Let me teach you my secret method.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "とっておきって…？",
+   "en": "What do you mean, secret method...?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "とっておきは、とっておきだ。",
+   "en": "A secret method is a secret method.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "えっと‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "これ‥‥なに？",
+   "en": "What's... this?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ハチの巣だ。それさえ持っていれば、\\n香りに誘われてやって来る。",
+   "en": "A honeycomb. Keep one of these on you,\\nand its scent will attract her.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ケモノみたいなコ‥‥なんだね。",
+   "en": "Just like a little cub, huh?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "でもこれってホントに食べ物‥‥なの？\\n[何*なん]か土の塊みたいで‥‥ベタベタするよ。",
+   "en": "But is this really... food? It's so \\nsticky... like mud...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "甘くて美味いぞ。",
+   "en": "Look, it's sweet, and it's tasty.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あわっ‥‥な、中で何か動いてる。",
+   "en": "Whaa... Th-There's something moving \\ninside.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "それは幼虫だ。一緒に食べると更に美味い。",
+   "en": "Those are larvae. They make it even\\ntastier.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "こ、これも一緒に食べるのЧ",
+   "en": "Y-You eat those, too!?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "もちろんだ。アルルゥとの友情は、\\n共にハチの幼虫を喰らうことから始まる。",
+   "en": "Of course. The first step to becoming\\nAruruu's friend is eating honeycombs\\nand larvae together.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "なんか‥‥やな友情だね‥‥",
+   "en": "I don't know... if I'm ready for that...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "気分をほぐす軽い冗談はこの位にして‥‥",
+   "en": "Well, that little joke should've\\nbeen enough to loosen you up...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "今の‥‥ホントに冗談なの？",
+   "en": "Was that... really a joke?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "そろそろ来る頃だな。",
+   "en": "She should be coming soon.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "あの、でも‥‥こんなので、\\nホントに仲良くなれるの？",
+   "en": "Um, but... will this really make us \\nfriends?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "もちろんだ。",
+   "en": "Absolutely.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "多分‥‥",
+   "en": "I hope...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "な、何か言った？",
+   "en": "D-Did you say something?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "いや。",
+   "en": "Nope.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "あとね、あの大きなのって‥‥\\n咬んだりしない？",
+   "en": "Um, is that big thing... gonna bite me?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ムックルのことか？",
+   "en": "You mean Mukkuru?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "う、うん。\\nあんなのに咬まれたら死んじゃうよ。",
+   "en": "Y-Yeah. I'll die if it does.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "大丈夫だ。普段は大人しい。",
+   "en": "You'll be fine. He's usually quite\\ndocile.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "‥‥[戦*いくさ]では何人も喰い殺してはいるがな",
+   "en": "...Although, he has killed and devoured\\nmany people on the battlefield.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "何か‥‥‥‥言った？",
+   "en": "Did you... say something?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "いや。",
+   "en": "Nope.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "うぅ、なんだかすごく不安だよ‥‥",
+   "en": "Uhh... I'm getting a really bad feeling \\nabout this...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あわЧ",
+   "en": "Whaa!?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "来たか…では、頑張ってくれ。",
+   "en": "Here she comes... Well, good luck!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "『ああっ、待って！一人にしちゃヤダぁЦ』",
+   "en": "\"Aah, wait! Don't leave me alone!!\"",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "うぁぁぁ、行っちゃった‥‥\\n頑張れって、\\nどうしたらいいか判んないよ。",
+   "en": "Ahhh, he's gone... He said good luck, \\nbut I don't even know what to do...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "『ヴォルルルルルル‥‥』",
+   "en": "\"Arrroooooo...\"",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ビクッ！",
+   "en": "*Shock!*",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "え、えっと‥‥",
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "こ、これ‥‥食べる？　ハチの巣‥‥",
+   "en": "W-Wanna... eat this? It's a honeycomb...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ほほぅ、アルルゥが物欲しそうに\\nあの子の周りをグルグル回ってるな",
+   "en": "Ah-ha, Aruruu is hungrily circling that girl.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "お‥‥ムックルが動いた",
+   "en": "Ah... and now Mukkuru is getting\\ninto the act.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "フン、フン、フゴ、フゴ…",
+   "en": "*Sniff* *sniff*...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "カミュの[躰*からだ]を嗅ぎ回っている",
+   "en": "He's sniffing all around Camyu's body.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "カミュは‥‥",
+   "en": "Looks like Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "我慢をして悶えている‥‥\\nといった感じか。ビクビクと引き攣りながら笑みを浮かべてるな",
+   "en": "...is enduring it. She's trembling...\\nbut she's managing to smile.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "フン、フン、フン、フン…",
+   "en": "*Sniff* *sniff*...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "カミュの首筋あたりの匂いをかいでいる。",
+   "en": "Mukkuru is sniffing in the vicinity\\nof Camyu's neck.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "『もひゃひゃひゃひゃ━━』",
+   "en": "\"Gahahaha--\"",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "『グルルルルルルルルルル…？』",
+   "en": "\"Grrr...?\"",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "『あわぁ？",
+   "en": "\"Wha--?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "\\n平常心…平常心…平常心…』",
+   "en": "\\nRelax... Relax... Relax...\"",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "‥‥結構楽しそうだな",
+   "en": "...It seems like she's having fun.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "た、た、食べる？",
+   "en": "W-W-Wanna eat?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "怖ず怖ずと手を伸ばすアルルゥ。",
+   "en": "Aruruu timidly reaches out her hand.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "ハチの巣に触れたと同時に引ったくるようにしてその場を離れた。",
+   "en": "The instant she touches the honeycomb,\\nshe tries to snatch it and run.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "あ‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "‥‥‥‥いっしょに食べる。",
+   "en": "...Eat together?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "いっしょに食べる。",
+   "en": "Eat together?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "こ、これを？",
+   "en": "Th-This?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "これを‥‥でも‥‥なんか動いて‥‥",
+   "en": "B-But... something's moving...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "うぅ└─┐、",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "えいっ！",
+   "en": "\\nHere goes...!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "パクッ、モシャモシャ‥‥",
+   "en": "*Munch* *chew*...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "わぁ…これおいしい！",
+   "en": "Whoa... This is tasty!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "あわЧ",
+   "en": "\"Whaa!?\"",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "平気。",
+   "en": "It's 'K.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "なでなで…",
+   "en": "*Pat*...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "『グルグルグルグル～』",
+   "en": "\"Purrr...\"",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "もしかして‥‥さわっても大丈夫？",
+   "en": "Is it OK... if I touch him?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "咬んだりしない？",
+   "en": "He won't bite me?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "だいじょぶ。",
+   "en": "It's alright.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "それじゃあ…",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "なでなで…",
+   "en": "*Pat*...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "『グルグルグルグル～』",
+   "en": "\"Puuurrrrrr...\"",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "わ━━フカフカ。",
+   "en": "Whoa--it's so fluffy...!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "アハ━━アハハハハッ。",
+   "en": "Aha--ahahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "『グルグルグルグルグルグルグルグル～』",
+   "en": "\"Puuurrrrrrrrrrrr...\"",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "『ひ、姫様└─┐Ц』",
+   "en": "\"P-Princess!!\"",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "いっけな━━\\nもう抜け出して来ちゃったんだ。",
+   "en": "Oh, no! He already got out.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "‥‥行こ。",
+   "en": "...Come.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "アルルゥはムックルの背に飛び乗ると、\\nその後ろをポンポンと叩く。",
+   "en": "Aruruu jumps onto Mukkuru's back,\\nand then pats his back invitingly\\nbehind her.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "もしかして、乗せてくれるの？",
+   "en": "You mean, you're letting me ride him?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "うん。",
+   "en": "\\nOK.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "......",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "『姫さまぁぁぁぁぁぁЦ』",
+   "en": "\"Princeessssssssss!!\"",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "『アハハ━━速い速い～。\\nムント、ちょっと遊び行って来るね└┐』",
+   "en": "\"Ahaha, he's so fast! Munto, I'm gonna\\ngo play for a while!\"",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "『ひ～め～さ～まぁぁぁぁぁぁぁ━━』",
+   "en": "\"P R I N C E S S--\"",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "ふふっ、あの子ったら…",
+   "en": "Haha... That girl...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "見てたのですか。",
+   "en": "Were you watching this whole time?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "あの子‥‥カミュには感謝します。",
+   "en": "What a girl... But, I'm grateful.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "いいえ、こちらの方こそ‥‥",
+   "en": "No, I am the one who should be \\ngrateful...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "あの子‥‥お友達がいませんでしたから。",
+   "en": "Camyu... doesn't have any friends.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "友達がいない？",
+   "en": "None at all?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "明るくて友達が多そうに見えるが…やはり姫君ともなると、遊び相手などは少ないのですか。",
+   "en": "Given her cheerfulness, you'd assume\\nshe'd have a lot... But, as a princess,\\nI guess not many people can get close.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "え‥‥ええ、はい。",
+   "en": "Y-Yes, precisely.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "あんなにはしゃいで‥‥いつも明るく振る舞ってましたけど、やっぱり寂しかったんでしょうね。",
+   "en": "Even though she's so cheerful... and \\nshe seems so happy, I think she's \\nactually very lonely.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "あんな楽しそうな姿を見るのは、\\n本当に久しぶり…",
+   "en": "It's been a while since I've seen her \\nhave so much fun...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "そう言って彼女は、\\n妹が走り去った方を、\\nとても優しいまなざしで見つめた。",
+   "en": "As she says this, she gently gazes over\\nin the direction her little sister is\\nheading.",
+   "pt": ""
+  }
+ ]
+}

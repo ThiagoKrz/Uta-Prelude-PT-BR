@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_98_98_14.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "「術法」の使用について。",
+   "en": "[About Thaumaturgy]",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "「術法」は属性をもった「術攻撃」です。術者の属性と異なる属性の技を使用することもできます。",
+   "en": "Thaumaturgy are elemental magic attacks. \\nUnits will be able to use attacks that \\ndo not correspond to their own element.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "術法にはそれぞれ使用回数があり、０になるとその戦闘中は使用不可となります。",
+   "en": "Each spell has a use limit. Once it \\nreaches 0, it will no longer be \\nusable in battle.",
+   "pt": ""
+  }
+ ]
+}

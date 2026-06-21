@@ -1,0 +1,132 @@
+{
+ "file": "ScriptTextData_00_01_06.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ハクオロさ～ん』",
+   "en": "Hakuowlooo...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "言われたとおり、灰、骨、貝殻、あとは渡された石コロ、砕いて混ぜたもんを作っといたよ。",
+   "en": "We crushed the ash, bones, shells, and\\nthe stones you gave us and mixed them\\nall together just like you told us to.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ああ、すみません。",
+   "en": "Ah, yes. Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "でも、こんなのを作って何をするんですか？中に混ぜた石とかって、おばあちゃんからもらった薬鉱石ですよね？",
+   "en": "What will you do with it, though? The stones\\nthat were mixed in were the medicinal ones\\nGrandma gave you, aren't they?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "何って…これを[撒*ま]くんだ、畑に。",
+   "en": "Oh... We're going to scatter all this\\non the field.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "撒くって‥‥こんなの撒いてどうするんだい。何かのまじないかい？",
+   "en": "On the field...? What will that do?\\nIs it some kind of magic?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "まさか。これが植物を育ちやすくしてくれるんですよ。",
+   "en": "Oh, no. It'll help the crops grow more easily.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "植物が生育するには色々と必要な成分があって、特にチッソ、リン、カリウムの補充は必要不可欠なんですよ。",
+   "en": "For crops to grow they need the proper amount of nutrients like nitrogen, potassium, and phosphorus.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "他にもマグネシウム、イオウ、カルシウム、マンガン、アエン━━後は何だったか…",
+   "en": "Plus magnesium, sulfur,\\ncalcium, manganese, zinc...\\nWhat else was there...?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "とにかく、その中には植物が良く育つ成分が混ぜてあるってことです。",
+   "en": "Anyway, those are the nutrients\\nthe crops need to grow.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ‥‥えっと‥‥その‥‥",
+   "en": "Oh... Um... Is that so...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "何言ってるかよく判らないけど、やっぱりまじないなのかい。",
+   "en": "I have no idea what you're talking about. So basically it's magic, right?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "難しいこと言わないで、そう言えばいいじゃないか。とにかく、これを撒けばいいんだね。",
+   "en": "If it's magic, just say so. Don't make \\nthings so complicated. We just have to \\nscatter this everywhere, right?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "いや、ですからまじないでは━━",
+   "en": "I never said it was magic--",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "不思議な力で荒れ地を森にする連中もいるみたいだし、それと同じようなものなのかねぇ…",
+   "en": "I've heard of people using a strange power\\nto transform a wasteland into a forest.\\nThis must be something like that...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ちょっと、ですから━━",
+   "en": "No. Like I was saying--",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "まじないって…何か勘違いしてるみたいだな",
+   "en": "Magic...? She doesn't understand.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "まぁ…いいか‥‥",
+   "en": "But... I suppose that's OK...",
+   "pt": ""
+  }
+ ]
+}

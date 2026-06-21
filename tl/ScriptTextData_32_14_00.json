@@ -1,0 +1,72 @@
+{
+ "file": "ScriptTextData_32_14_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "クッЧ　これは━━",
+   "en": "Kgh!? This is--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "やはり待伏せか。",
+   "en": "An ambush, after all?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "してやられた‥‥とでも言うと思っていたか！",
+   "en": "\"They got the better of us...\" Did you \\nreally think I would say such a thing!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "そこまでです。",
+   "en": "That's far enough.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "これ以上の流血は無益です。御二方、どうか武器をお収め下さい。",
+   "en": "Any further bloodshed is unnecessary. \\nPlease lower your weapons, both of you.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "聞けませぬ！　オンカミヤムカイといえど、この[戦*いくさ]に口出しは無用！",
+   "en": "I will not listen to you! You may be \\nfrom Onkamiyamukai, but you have no say \\nin this war!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハクオロ皇は、話し合いを望んでおられます。どうか一度だけ寛大な御心を。",
+   "en": "Emperor Hakuowlo desires a dialogue\\nwith you, not a war. Please...\\nShow a merciful heart just once.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "今更何を話し合うことがあろうかЦ",
+   "en": "What could we possibly discuss at this \\npoint!? It is too late for discussion!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ッ━━",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

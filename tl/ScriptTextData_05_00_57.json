@@ -1,0 +1,444 @@
+{
+ "file": "ScriptTextData_05_00_57.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "いかんな、もうこんな時間か。随分と長居したな。",
+   "en": "Whoa, is it really this late already?\\nI lost track of time.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "さあ、ユズハもそろそろ休む時間だ。",
+   "en": "OK, Yuzuha, it's time to go to bed.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ハイ‥‥",
+   "en": "All right...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ユズハを抱き上げ、そっと横にする。",
+   "en": "I pick Yuzuha up and lay her down\\non her bed.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ハクオロさまは‥‥どうしていつも親切にしてくれるのですか？",
+   "en": "Lord Hakuowlo... Why are you always\\nso kind to me?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "どうして‥‥と、言われてもな。",
+   "en": "Huh...? Well, I don't really know\\nwhat to tell you.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ユズハは‥‥いけない[娘*こ]です‥‥",
+   "en": "I'm... a bad girl...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "いけないこ？",
+   "en": "Why do you say that?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "いつも‥‥みんなに迷惑かけてるのに‥‥わがままです‥‥",
+   "en": "I'm selfish... and always causing\\ntrouble for everyone...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "何を言ってるんだ。迷惑なんてかけていないし、[我儘*わがまま]も言ってないだろう。",
+   "en": "What are you talking about? You don't\\ncause any trouble, and you definitely\\naren't selfish.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "こんなにしてもらっているのに‥‥",
+   "en": "I always need to get help from\\neveryone...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "こんな迷惑をかけてるのに‥‥",
+   "en": "They go to so much trouble for me...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ハクオロさまと‥‥もっと一緒にいたいと思ってしまいます‥‥",
+   "en": "And I find myself wanting to stay with\\nyou more and more... Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "もっともっと‥‥側にいて欲しいと思ってしまいます‥‥",
+   "en": "And I find myself wanting you to stay\\nwith me more and more...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "だからユズハは‥‥わがままでいけない[娘*こ]です‥‥",
+   "en": "That's... what makes me selfish\\nand bad...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha....",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "そんな[我儘*わがまま]なら、もっと言っていいんだぞ。",
+   "en": "If you consider that to be selfish,\\nthen go ahead and ask more from me.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ユズハは今まで[我儘*わがまま]を言わなかった。",
+   "en": "Yuzuha, you've never asked for\\nanything before.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "だから、これからはどんどん[我儘*わがまま]を言ってもいいんだ。",
+   "en": "So, it's okay for you to ask for\\nmore and more.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "よし、何かしてほしいことはないか。",
+   "en": "OK, is there anything you would like\\nme to do?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ユズハのしてもらいたいこと、言ってごらん。",
+   "en": "Why don't you just try asking me to\\ndo something for you?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ぁ‥‥‥‥‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ほら、遠慮するな。",
+   "en": "Come on, don't hold back.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥‥‥‥‥を‥‥",
+   "en": "...Hold...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "手をつないでも‥‥いいですか？",
+   "en": "Could we... hold hands?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ああ。",
+   "en": "Sure.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "手に手を添えると、ユズハはキュッと握り返してくる。",
+   "en": "As I reach for her hand, she grips\\nmy hand tightly.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "次は？",
+   "en": "OK, what now?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "他にはないのか？",
+   "en": "Is that it?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "あるのか。",
+   "en": "Nothing else?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ほらほら、遠慮するな。",
+   "en": "I thought I told you not to hold back.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "お顔を‥‥",
+   "en": "Your face...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "お顔を触っても‥‥いいですか？",
+   "en": "May I... touch it?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ああ、いいよ。",
+   "en": "Sure. Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "怖ず怖ずと顔に触れてくるもう一方の手。",
+   "en": "She timidly touches my face with\\nher other hand.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『ユズハを兄者の室に加えてやってくれ』",
+   "en": "\"Please marry Yuzuha!\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "もう少し、自分に素直になるか…",
+   "en": "Maybe I should be a little more honest\\nwith myself...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ユズハの唇にそっと触れ、そして唇を重ね合わせる。",
+   "en": "I gently touch Yuzuha on the lips,\\nthen press mine against hers.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "重ね合うだけの軽い[口吻*くちづけ]。",
+   "en": "It's just a light kiss.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ユズハは一瞬[躰*からだ]を震わせるが、やがて身をあずけるように力を抜いた。",
+   "en": "Yuzuha's body quivers for a moment,\\nbut she eventually calms down.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "はふ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ユズハの唇から漏れる吐息…",
+   "en": "A single breath escapes her lips...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『どうしていつも親切にしてくれるか』\\n‥‥か。",
+   "en": "\"Why am I always so kind to you?\"\\n...Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ユズハが好きだから‥‥では駄目か？",
+   "en": "Would saying... \"Because I like you,\\nYuzuha,\" be a bad reason?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ふるふる‥‥",
+   "en": "*Shakes head*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ん、そうか。",
+   "en": "Well, there you go.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "さぁ、もうお休み。",
+   "en": "OK, time for bed.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ん…？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "とてもドキドキして‥‥眠れそうにないです…",
+   "en": "I'm too excited...\\nI can't fall asleep...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ふふ、そうか？",
+   "en": "Haha, is that so?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "なら、眠くなるように、こうしてあげよう。",
+   "en": "Then this should calm you down.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ユズハの頭をそっと撫でる。",
+   "en": "I gently caress Yuzuha's head.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "なでり…なでり…",
+   "en": "*Stroke* *stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ooh...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ユズハは気持ちよさそうに目を細め、やがて、静かな寝息をたてる。",
+   "en": "Yuzuha's eyes begin to close. Before\\nI know it, she begins to snore.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "すぅ‥‥‥すぅ‥‥‥すぅ‥‥‥‥",
+   "en": "Zzz... Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "おやすみ、ユズハ…",
+   "en": "Good night, Yuzuha...",
+   "pt": ""
+  }
+ ]
+}

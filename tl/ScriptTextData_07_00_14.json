@@ -1,0 +1,600 @@
+{
+ "file": "ScriptTextData_07_00_14.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ウルト┻╋┳",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いないようだな。",
+   "en": "\\nGuess she's not here.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "カルラ、\\nウルトを知らないか。",
+   "en": "Karulau, do you know where Uly is?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ウルトなら、\\n勤めでしばらく戻ってきませんわよ。",
+   "en": "She's attending to her duties.\\nShe won't be back for a while.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そうなのか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ウルトに、何か用事がありまして？",
+   "en": "Do you have some business with her?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "いや、ちょっとな。",
+   "en": "Uh, you could say that...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ウルトに\\nトウカの相談に乗ってやってほしいと\\n頼むつもりだったが",
+   "en": "I wanted to ask Uly to try to help\\nTouka, but...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "なら仕方がない。邪魔したな。",
+   "en": "Uh, never mind. Sorry for bothering you.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "もう戻りますの。\\nゆっくりしてらしたらいいのに。",
+   "en": "Leaving already? You should stay\\nand relax a little.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "用もないのに長居をするのも悪いからな。",
+   "en": "Well, if I don't have any business\\nbeing here, it wouldn't be right\\nfor me to stay.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "女の部屋を訪ねておいて、何もせずに帰るほうが意地悪いですわ。",
+   "en": "It's even worse to come to a woman's\\nroom and leave without accomplishing\\nanything.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "それって\\n侮辱以外のなにものでもありませんわよ。",
+   "en": "And if that isn't enough of an insult,\\nthen I don't know what is.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ば、馬鹿言うな。\\n私はただ、トウカのことで━━",
+   "en": "D-Don't be ridiculous. I simply wanted\\nto ask her about Touka...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "トウカがどうしましたの？",
+   "en": "What about Touka?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ああ、実は‥‥と、いや、何でもない。",
+   "en": "Well, you see... A-Actually, never mind,\\nit's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そこまで話しておいて、\\n何でもないは無いと思いますわ。",
+   "en": "With everything you haven't said,\\nit definitely isn't \"nothing\".",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ベラベラと喋ることでもないだろう。",
+   "en": "Look, it's not something I can blab\\nabout.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ふぅん。",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "とにかく、私はもう行く。",
+   "en": "Anyway, I better get going.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "あの微笑み‥‥\\n何かまた、ろくでもない事を\\n考えてなければいいが",
+   "en": "That smile... I hope she isn't\\nplanning to do something bad again...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "今のは聖上…",
+   "en": "Was that His Majesty just now...?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "カルラ殿に何か用事でも\\nあったのだろうか…",
+   "en": "I wonder if he had business with Lady \\nKarulau...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "御免。少しばかり、よろしいか。",
+   "en": "My apologies. Do you have a moment?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "どうぞ。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "失礼する。実はウルトリィ殿を探して\\nいるのだが、何処にも見あたらないのだ。\\n何処にいるか知らないか。",
+   "en": "Pardon the intrusion. I am searching for \\nPrincess Ulthury, but I cannot find her \\nanywhere. Do you know where she is?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あら、ウルトなら、\\n勤めでしばらく戻ってきませんわよ。",
+   "en": "Ah, she's attending to her duties.\\nShe won't be back for a while.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ウルトが、どうかして？",
+   "en": "What do you want with Uly?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "いや、大したことではないのだ。",
+   "en": "No, it is of no importance.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥そうか。\\nしばらくお戻りになられないのか。",
+   "en": "...I see. I suppose she will not \\nreturn for a while.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "あい、済まなかった。\\nでは失礼する。",
+   "en": "Excuse me. I will be on my way.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "お待ちなさいな。",
+   "en": "Wait.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あなた‥‥悩んでますわね。",
+   "en": "You... seem troubled.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それで、ウルトに相談しにきた。\\n例えば‥‥そう、あるじ様のこととか。",
+   "en": "That is why you have come to consult\\nwith Uly. Let's see... Ah, yes, it's\\nabout Master.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "なЩ　\\n何故それを━━\\nい、いや、何のことか[某*それがし]には。",
+   "en": "Wha!!? Why do you--!?\\nN-No, I know not what you...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ふふっ、隠しても無駄ですわ。\\n同じ女、匂いで判りますもの。",
+   "en": "Hehe! There is no use trying to hide\\nit. We're both women. I have a nose\\nfor these things.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ぐ‥‥だ、だったら何だというのか！\\n[某*それがし]を侮辱するつもりかЦ",
+   "en": "Gah... D-Do you have something to say!? \\nAre you insulting me!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "違いますわ。\\nせっかくですし、私でよろしければ\\n相談に乗りますわよ。",
+   "en": "Not at all. Since this is a perfect\\nopportunity, I'm willing to give you\\nadvice, if you don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "いや、それは…",
+   "en": "No, that...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "私はウルトによく相談を持込まれますわ。だから、あなたが相談しても大丈夫だと\\n思いませんこと？",
+   "en": "Do you think you shouldn't consult\\nwith me? I listen to Uly's problems\\nall the time.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "な、なるほど‥‥ん？",
+   "en": "I-I see... Hm.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "それは何か違うだろう。\\n大体、ウルトリィ殿が貴公に相談する\\nというのも怪しい。",
+   "en": "Isn't this... a bit strange? To say \\nPrincess Ulthury sought your guidance \\nis suspicious itself.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "でも、このままですと、\\nエヴェンクルガの務めを\\n果たせないのではなくて？",
+   "en": "If this continues, are you sure you'll\\nstill be able to fulfill your duties\\nas an Evenkurugan?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "━━ЦЧ",
+   "en": "!!!?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "し、知っているのかЦ",
+   "en": "Y-You know!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ふふふっ…",
+   "en": "Hehehe...!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "エヴェンクルガ族は[元服*コポロ]を迎えると、\\n初めて里を出ることを許される。",
+   "en": "In the Evenkuruga tribe, when one\\ncomes of age, they are allowed to\\nleave the village for the first time.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "里を出る者は大抵が男であるが、\\nまれに女が里を出ることがありますわ。",
+   "en": "Most who leave are males, but on rare occasions, females will also set foot beyond the village.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "そう、あなたのように。",
+   "en": "Just like you, correct?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "その場合、里の衆が\\nその女に込める期待は大きいようですわね。",
+   "en": "In such cases, it's said that the\\nvillagers have great expectations\\nfor those women.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "う゛━━",
+   "en": "Agh--",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "何しろ、主に仕えるということは同時に\\n子種を授かるということ。",
+   "en": "After all, serving a master includes\\nbearing his child.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "それは部族に優れた新しい血を入れる\\nという、言わば一族の命運を担っている\\nのですもの。",
+   "en": "Which also means enriching the tribe's\\nbloodline. In other words, you are\\nshouldering the fate of an entire tribe.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "うぅぅ‥‥",
+   "en": "Argh...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥ところで、一つ気になることが\\nあるのだけど、よろしいかしら？",
+   "en": "...By the way, something has been\\nbothering me. May I ask you about it?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥う？　あ、ああ、何か。",
+   "en": "...Huh? Y-Yes, what is it?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あなた、男と女の[営*いとな]みというものを‥‥\\n知っていますの？",
+   "en": "Do you... know what it means for a man and woman to lie together?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "な━━",
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ななななななな何を言うか！\\nそそそそそのくらい、当然知っているЦ",
+   "en": "Wh-Wh-Wh-What!? O-O-O-Of course I am aware!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "と、殿方の隣で横になって‥‥\\n目を[瞑*つむ]っていることだろう！\\n簡単ではないか！",
+   "en": "Y-You simply lie next to a man, a-and close your eyes! That is all!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "な、何だ、その目は‥‥\\n違うとでも言うのか。",
+   "en": "Wh-Why are you looking at me like\\nthat...? Is that incorrect?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ふぅ‥‥\\nエヴェンクルガの恥さらしですわね。",
+   "en": "*Sigh*... You bring shame to the Evenkuruga.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "くぁ━━Ч",
+   "en": "Gah--!?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "き、貴様、[某*それがし]を侮辱するかЦ",
+   "en": "A-Are you insulting me!?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "一族の期待を背負っているというのに、\\nその[為体*ていたらく]。部族への裏切りに等しい\\n物言いですわね。",
+   "en": "You're such a mess. For one who's\\nbearing the hopes of an entire tribe,\\nyou're just as much betraying them.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "うら━━‥‥",
+   "en": "Betray--",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ま、まさか‥‥違うというとでも‥‥",
+   "en": "A-Are you truly saying... I was wrong...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "呆れましたわ。本当にそれで正しいとでも思ってましたの？",
+   "en": "I'm speechless. Did you really think\\nyou weren't?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "あ‥‥ぅ‥‥ぁ‥‥",
+   "en": "Ah... uh...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "とはいえ‥‥ちょっと腑に落ちませんわね。",
+   "en": "That being said... I don't quite\\nunderstand.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "剣を振りすぎて常識が欠落しきってるとはいえ、新しい血を期待されるのなら、その\\nあたりのことは学ばされると思うのだけど。",
+   "en": "Even if you lack all common sense from\\nswinging that sword for so long, I\\nthought you knew about procreating.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "　ぶるぶるかたかたかたかた‥‥",
+   "en": "*Quiver* *quiver* *quiver*...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "どうなのですの？",
+   "en": "Well?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "じ、実は‥‥",
+   "en": "A-Actually...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "郷を出る前……確かに何度かそんな時間をとらされた……",
+   "en": "Before leaving my village, I was told\\non several occasions to make time for\\nlessons about this sort of thing...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "だ、だが[某*それがし]‥‥[武人*もののふ]に必要なのは剣の腕を上げることだと、その時もずっと稽古を……",
+   "en": "B-But... I needed to improve my skills \\nas a mononofu, so I always used that \\ntime to train instead...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "も、もちろん使命は知っていた！",
+   "en": "O-Of course I know what my mission was!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "だが、部族の命運を[担*にな]うとまで期待されているとは思わず‥‥",
+   "en": "B-But I never thought I would be\\nexpected to bear the fate of my\\ntribe on my shoulders...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "それに気付かされたのは郷を出る前夜、\\n長達が切々と語られた時‥‥",
+   "en": "I only realized it the night before I \\nleft my village, when the elders spoke \\nto me so passionately...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "その時にはもう‥‥どうしたらよいか\\n判らぬとは、とても言えない雰囲気で‥‥",
+   "en": "By that point... it was too difficult\\nfor me to tell them that I failed to\\nlearn about that aspect of my duties...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "そ、それなりに知識はあったつもりなのだ！",
+   "en": "B-But... I fully intended to find out\\non my own!!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ただ横に寝転がっていることがですの？",
+   "en": "And you figured it meant simply\\nlying next to each other in bed?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ぐ‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "そ、[某*それがし]は‥‥[某*それがし]はどうすれば‥‥",
+   "en": "What...? What should I do...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ふぅ‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "仕方がありませんわね。",
+   "en": "Very well... ",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "\\nその極意、私が教えて差し上げてあげますわ。",
+   "en": "I shall accept the responsibility of teaching you the deepest secrets of womanhood.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "本当かЧ　頼む、こうなったら頼りは\\n貴公だけだ！　この恩は決して忘れない。",
+   "en": "Really!? Please! You are the only one I\\nam able to depend on in a situation like\\nthis. I shall never forget your kindness.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "いいのですわ、気にしなくても。\\n私達、仲間ではなくて？",
+   "en": "Oh, don't worry about it. After all,\\nwe are friends, aren't we?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "おぉ‥‥カルラ殿。",
+   "en": "Oh... Lady Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "くふっ‥‥",
+   "en": "Hehehe...!",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ハックショイЦ",
+   "en": "*Achoo!*",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "うぅ、何故か寒気が…",
+   "en": "Urgh, why did a chill run down my\\nspine just now...?",
+   "pt": ""
+  }
+ ]
+}

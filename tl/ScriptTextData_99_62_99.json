@@ -1,0 +1,48 @@
+{
+ "file": "ScriptTextData_99_62_99.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "敵の強さは、パターン中最強です。\\n難易度を『普通』にして戦ってみてはどうでしょう。",
+   "en": "The enemies in this pattern are the \\nstrongest. Try this stage on Normal \\ndifficulty.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "敵の強さは、パターン中最強です。\\n",
+   "en": "The enemies in this pattern are the \\nstrongest.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "自走デグカパを後から倒すと敵の増援ユニットを減らせるかもしれません。",
+   "en": " Sparing the degukapas at first\\nmight reduce the enemy reinforcements.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "勝利回数を重ねて敵が強くなりました。\\n『移動』も上がっています。\\n戦い方を見直しましょう。",
+   "en": "Enemy strength and movement range has \\nincreased due to the number of times \\nyou have cleared this stage.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "勝利回数を重ねて、さらに敵が強くなっています。\\n柵は破壊不能になっています。",
+   "en": "Enemies have become stronger due to the \\nnumber of times you have cleared the \\nstage. Barricades are now unbreakable.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "開始時に敵のレベルが上がります。\\n登場時の敵がすぐに行動します。\\nディーと自走テグカパの関係に注意。",
+   "en": "Enemies will level up and move first at \\nthe start of the next battle. Watch out \\nfor the self-propelled degukapas.",
+   "pt": ""
+  }
+ ]
+}

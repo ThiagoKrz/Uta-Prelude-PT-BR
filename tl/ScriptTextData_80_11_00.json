@@ -1,0 +1,455 @@
+{
+ "file": "ScriptTextData_80_11_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ッЦ",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "報告しやすЦ",
+   "en": "Reporting!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "[國境*くにざかい]において数体のアヴ・カムゥを確認したとの知らせЦ",
+   "en": "There've been sightings of multiple Abh-kamus on our borders!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "敵襲か！",
+   "en": "An enemy attack!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "いえ、そいつが‥‥その前方に人影があり、どうやらそれを追っているらしいとのこと。",
+   "en": "No, well... apparently, they're chasing \\nsomeone...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "人影を追っている？",
+   "en": "Chasing someone...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "何でもその人影、何かを抱えてるにも拘わらず、信じられない程の勢いで駆けていると。",
+   "en": "The person they're chasing is running \\nat an incredibly high speed, despite \\ncarrying... something.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[如何*いかが]しやすЧ",
+   "en": "Your orders, sire!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "アヴ・カムゥ数体が何かを追っている？",
+   "en": "How many Abh-kamus are on their trail?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "アヴ・カムゥがクンネカムンの主力とはいえ、数はそれ程多くないとクーヤが言っていた",
+   "en": "Even though Kunnekamun's main forces are Abh-kamus, Kuuya said they're limited in number...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そんな貴重な戦力を、たかが人を追うだけで何体も割くものなのか",
+   "en": "Can such a precious resource be spared \\njust to chase one person?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "その追われているという人影が、余程の者だということなのか‥‥",
+   "en": "The person they're after must be \\nsomething else...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "考えていても始まらん",
+   "en": "What's the use of thinking about it?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "何であれ、踏み荒らすのであれば迎え撃たねばならない。",
+   "en": "No matter what happens, we must engage \\nthem.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "オボロ、ベナウィ！　[出陣*で]るぞ。",
+   "en": "Oboro, Benawi! Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "応ッЦ",
+   "en": "Understood!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "はっ。",
+   "en": "Yes, sire.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あれは…",
+   "en": "Is that...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "あの男、ゲンジマル‥‥",
+   "en": "Genjimaru...?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "まさか追われている者というのは\\nゲンジマルの事なのか。\\nクーヤの腹心であるあの男が、何故…",
+   "en": "That's not possible... The one they're \\nafter is Kuuya's right-hand man? \\nGenjimaru...? Why...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ぬんッ！",
+   "en": "Hm!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "嘘だろ、おい‥‥[あ*・][れ*・]とやり合ってやがる。",
+   "en": "You gotta be kidding... \\nFighting against those things!?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あっ━━",
+   "en": "Oh--",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "あの御方‥‥まさか‥‥",
+   "en": "That person... Could it be...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "久しいな、ゲンジマル。",
+   "en": "It's been a while, Genjimaru.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "久しゅう御座いまする、ハクオロ皇。\\n御健在にあらせられ、何よりです。",
+   "en": "It has been some time, Emperor \\nHakuowlo. I am glad to see that you are \\nfaring well.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "聖上、この御方を御存じなのですかЧ",
+   "en": "Your Majesty, are you... acquainted \\nwith this person!?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ああ‥‥‥‥‥‥",
+   "en": "You could say that...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "さて、何から尋ねたものか。",
+   "en": "Where do I even begin?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "何が‥‥",
+   "en": "What...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "クンネカムンに‥‥クーヤに何があった、\\nゲンジマル。",
+   "en": "What happened to Kunnekamun?\\nWhat happened to Kuuya, Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "腹心であるお前が何故追われ、ここにいる。",
+   "en": "Why are they after you...? \\nKuuya's right-hand man?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "どういう事か、説明してもらえるな。",
+   "en": "Can you explain what's going on?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "だが、ゲンジマルは\\nその問いにそっと目を伏せる。",
+   "en": "But Genjimaru closes his eyes in \\nresponse.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "答えられない‥‥と？",
+   "en": "You won't answer... huh?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "この男のことだ、\\n答えられないと言うのなら、\\nそれなりの[理由*わけ]があるのだろう",
+   "en": "If this man won't answer, he must have \\nhis reasons.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そうか‥‥ならば聞くまい。",
+   "en": "I see...\\nThen I won't ask.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "少し疲れただろう。話してもらえないことには歓迎しかねるが、少し休んでゆくといい。",
+   "en": "You must be tired. I don't welcome your reticence, but you should get some rest.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "せめて客人として迎えよう。",
+   "en": "I'll welcome you as a guest, at least.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "かたじけない。",
+   "en": "I am grateful.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "いいのか兄者、この男は敵だぞ。",
+   "en": "Are you sure, big bro? This man is an enemy.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "構わん。",
+   "en": "It's fine.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "では戻るぞ。\\nエルルゥ、ゲンジマルの案内を頼む。",
+   "en": "Well, I'll be returning. Eruruu, please \\nshow Genjimaru around.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "は、はいっ。",
+   "en": "O-OK.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "あの、では御一緒に。",
+   "en": "Um, please follow me.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "しばしお待ちを。",
+   "en": "Please wait a moment, my lady.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "そう言うとゲンジマルは近くの茂みの中に姿を消し、再び姿を現す。その腕には一人の少女が抱きかかえられていた。",
+   "en": "Genjimaru disappears into the bushes \\nnearby. He emerges, carrying a young \\nwoman in his arms.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "サクヤ…",
+   "en": "Sakuya...?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "あっ…",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "あ、あの‥‥本日はお日柄もよく、\\nその‥‥",
+   "en": "U-Um... It's a nice day today, \\nI suppose...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "何故お前が…",
+   "en": "Why are you...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "あの‥‥その‥‥",
+   "en": "Um... Well...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "サクヤはゲンジマルとこちらの顔をオロオロと見比べ、うつむいてしまう。",
+   "en": "Sakuya looks hesitantly back and forth \\nbetween me and Genjimaru.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "いや、答えたくなければ答えなくていい。\\nただ、サクヤがここにいて\\nクーヤはどうしているのかと思ってな。",
+   "en": "If you don't want to answer, you don't \\nhave to. I'm only wondering what's going \\non with Kuuya since you're here, Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "サクヤ。",
+   "en": "Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ゲンジマルは何か言おうとするサクヤに\\n首をふる。",
+   "en": "Just as Sakuya is about to speak, \\nGenjimaru shakes his head.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ハイ…",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "どうやら余程の事情があるらしい…",
+   "en": "Apparently, something serious is going \\non.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "もうすぐ‥‥夜が明けるか",
+   "en": "The sun... will rise soon, huh?",
+   "pt": ""
+  }
+ ]
+}

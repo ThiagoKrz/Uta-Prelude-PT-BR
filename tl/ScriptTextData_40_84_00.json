@@ -1,0 +1,119 @@
+{
+ "file": "ScriptTextData_40_84_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "この先か…",
+   "en": "It's just ahead...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "よし、行くぞ。",
+   "en": "Come on. Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "待て。",
+   "en": "Wait.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "その前に、どうしても聞いておきたい。",
+   "en": "Before we go, there's something I must \\nask you.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "お前達‥‥何者だ。何故こうも我々に手を貸す。",
+   "en": "Who... Who are you? Why are you helping \\nme like this?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "自分達を[雇兵*アンクアム]と言ったが、そんなものでないことは判っている。",
+   "en": "You said you were just ankuamu, \\nbut I don't think that's true.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そろそろ本当の事を聞かせてもらおう。",
+   "en": "Will you tell me who you really are?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "いいや、今の我々は[雇兵*アンクアム]だ。",
+   "en": "We're ankuamu. For now.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "貴様━━",
+   "en": "You--",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "[と*・][あ*・][る*・][女*・][性*・]にお前達‥‥いや、デリホウライ、お前に力を貸してやってくれと頼まれたんでな。",
+   "en": "I was asked by a certain woman to \\nhelp... No, I was asked to lend you \\nmy strength.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[と*・][あ*・][る*・][女*・][性*・]？",
+   "en": "By a certain woman?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "まさか、その[女*ひ][性*と]は‥‥",
+   "en": "You don't mean... That woman is...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "私が話せるのは、ここまでだ。",
+   "en": "That's all I have to say.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "待て、その[女*ひ][性*と]の名は━━",
+   "en": "Wait, is that woman's name--",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "行くぞ、もう時間がない。",
+   "en": "Let's go. There's no time to spare.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "待てЦ　待ってくれЦ",
+   "en": "Wait...! Wait!!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "まさか‥‥",
+   "en": "It couldn't be...",
+   "pt": ""
+  }
+ ]
+}

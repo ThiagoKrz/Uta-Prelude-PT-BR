@@ -1,0 +1,174 @@
+{
+ "file": "ScriptTextData_31_03_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "グッ‥‥",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ここは退くが‥‥覚えておれ！\\nラクシャイン。",
+   "en": "I shall retreat, but... I will remember \\nthis, Rakshain!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ッЧ",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『ヴォルルルル…』",
+   "en": "\"Arooroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "まさか、こんな子が‥‥",
+   "en": "You cannot mean... This child...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "貴様、こんな子を盾にするのかЦ",
+   "en": "You plan to use this child as a shield!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "おと～さん、悪くないよ。",
+   "en": "Not Daaaddy's fault.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "どうして、いじめるの？",
+   "en": "Why are you bullying him?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何を‥‥",
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いじめちゃダメ‥‥",
+   "en": "Bullying is bad...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "何をしているアルルゥ、下がるんだ！",
+   "en": "Aruruu, what are you doing? Fall back!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ふるふる…",
+   "en": "*Mumble*...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ッ━━",
+   "en": "Agh!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『ここは一旦退くとしよう』",
+   "en": "\"I will retreat for now.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『だが憶えておくがいい！\\n[この世*ツァタリィル]に、貴様のような悪が栄えたためしはないということをЦ』",
+   "en": "\"But do not forget! An evildoer such as \\nyourself shall not prosper in \\nthis world!\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "逃げられた‥‥と言うべきなのか。",
+   "en": "For all her oration... she just ran away.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "敵が撤退してゆきます",
+   "en": "The enemy is retreating.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "態勢を立て直し、被害状況を報告せよ。",
+   "en": "Let's regroup, report our losses.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "こちらも撤退する。この状況では、これ以上の進軍は無理だろう。",
+   "en": "Let's also withdraw. We can't continue\\nadvancing in this state.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "感情に流された報いだ。ツケは高く\\nついた‥‥",
+   "en": "The price I pay for giving in to my\\nemotions... is very high...",
+   "pt": ""
+  }
+ ]
+}

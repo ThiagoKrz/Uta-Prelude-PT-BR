@@ -1,0 +1,300 @@
+{
+ "file": "ScriptTextData_20_22_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "クソ━━厄介な所へ逃げ込みやがって。こう足場が悪くちゃ、思うように動けやしねえ。",
+   "en": "Shit... To take refuge in such an \\nannoying place... The footing is so bad \\nhere, I can't move how I want.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "チッ━━この、ちょこまかと…",
+   "en": "Tch, you restless punks...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "テメェ等、玉ァぶら下げてんなら、隠れてないでとっとと出て来やがれЦ",
+   "en": "Hey, if you've got the guts, then hurry \\nup and come out here!! Stop hiding!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "か└─┐ッ、[鬱陶*うっとう]しいЦ",
+   "en": "Gaahh, how annoying!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "落ち着いたらどうです、貴方らしくもない。",
+   "en": "Perhaps you should calm down. This \\nisn't like you.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "大将…そりゃ分かってやすがね。\\nこうもチョコマカされたら[苛々*イライラ]もしやすぜ。",
+   "en": "General... Ugh, I know, but they keep \\nmoving around. It's annoying.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "まさかここまでとは‥‥正直、驚いています。",
+   "en": "To think it would go this far... \\nHonestly, I'm surprised.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あ？　あ～、確かに奴等がここまで大きくなるとは思いやせんでしたが。",
+   "en": "Huh? Oh~ Yeah, I didn't think they'd \\nget this big.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いえ、勢力を伸ばしている事もそうですが、驚くべきは、これ程までに統率がとれていることです。",
+   "en": "It is true that their influence has grown, but what's more surprising is their unity and coordination.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "通常、軍勢の急速な拡大は、兵を烏合の衆にしてしまいます。にも関わらず、彼らの動きは熟練のものを思わせます。",
+   "en": "Usually when a force grows quickly,\\nits soldiers become a disorderly mob.\\nAnd yet theirs fight like well-drilled veterans.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "合戦を知らない民に、そんな真似が出来ると思いますか？",
+   "en": "Do you think people who don't know \\nbattle can behave like that?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "叛軍の、あの男ですかい。",
+   "en": "Are you talking about that man?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ハクオロ‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "甘く見るつもりはなかったのですが、その考え自体、甘かったようです。",
+   "en": "I didn't intend to underestimate him,\\nbut it appears that thought itself was\\narrogant of me.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "しかしあいつ等、チョコマカ逃げ回ってばかりで‥‥ホントに戦う気があるんスかね。",
+   "en": "They keep running around. Do they \\nreally want to fight?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥戦う気が…あるのか？",
+   "en": "...Are they going to... fight?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "なるほど‥‥そういうことですか。",
+   "en": "Indeed... That's what they're doing.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "なんスかぃ、そういうことって。",
+   "en": "What d'ya mean, that's what they're \\ndoing?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "囮ですよ、これら全部が。",
+   "en": "All of this. It is only a decoy.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "囮ぃЧ　まさか、これ全部が…",
+   "en": "Decoy!? You can't mean all of this is...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "おそらく別の狙いがあるのでしょう。これは、そこから目を逸らす為の陽動です。",
+   "en": "In all likelihood, they have a \\ndifferent goal. This is a distraction \\nto avert our eyes from that.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "糞が、騙してくれやがったか！",
+   "en": "They're trying to pull one over on us!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "問題は何に対しての囮なのか‥‥",
+   "en": "The problem is, what is this decoy \\nintended to protect?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "これだけの戦力を囮としたとなると、そんな大規模な行動は‥‥",
+   "en": "If this much military power is being \\nused as a distraction, then...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "少数‥‥精々関を落すくらいしか‥‥しまった！",
+   "en": "A small number... At most, they would \\nonly be able to bring down a \\ngate--dammit!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "タトコリの関━━Ц",
+   "en": "Tatokori Gate--!!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "だとすれば、今ならまだ十分に間に合います。",
+   "en": "If that's the case, I should still be \\nable to make it with time to spare.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "敵はタトコリの関を襲撃していると思われます。このまま後方から挟み撃ちにし、一気に殲滅させます。",
+   "en": "I believe the enemy will attack\\nTatokori Gate. We'll pinch them\\nfrom behind and wipe them out.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "応ッЦ",
+   "en": "Got it!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "行くぞテメェらЦЪ",
+   "en": "Everyone, let's go!!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "どうしますハクオロ。囮と気付かれるのが少しばかり早かったようです。",
+   "en": "What will you do now that I've figured \\nout your ploy so soon, Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "このままでは、貴方は終わりです。",
+   "en": "At this rate... it will be your end.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "これで終わりなのですか‥‥ここまでなのですか‥‥",
+   "en": "Will this end it? Will this... be it...?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "予定通り‥‥攻撃を開始したそうです。",
+   "en": "As expected... The battle's begun.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "頃合いか‥‥",
+   "en": "It's time to strike...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あ、あの‥‥",
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "どうした。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ぁ‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "また‥‥人が死ぬんですか。",
+   "en": "Will... more people die?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥ああ。",
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そうだな、エルルゥは下がってるといい。後は…",
+   "en": "It's true, Eruruu. You should retreat.\\nAfter...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ふるふる…",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥そうか。",
+   "en": "...OK.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "なら、私から離れないようにな。",
+   "en": "Then don't leave my side.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ハイ…",
+   "en": "Understood...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "[出陣*で]るぞЦ",
+   "en": "Here we go!!",
+   "pt": ""
+  }
+ ]
+}

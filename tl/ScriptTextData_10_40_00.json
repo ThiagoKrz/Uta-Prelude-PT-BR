@@ -1,0 +1,804 @@
+{
+ "file": "ScriptTextData_10_40_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『コラー、アルルゥ、待ちなさーい！』",
+   "en": "\"Hey, Aruruu! Wait!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『待ちなさいってば、も┻╋╋┳っЦ』",
+   "en": "\"Ugh, I told you to wait!\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何だ？　騒々しい…",
+   "en": "What's going on? She's yelling pretty\\nloudly...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "どうした━━",
+   "en": "What--?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あぅ！",
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "━━っとЧ",
+   "en": "...Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "なんだアルルゥか。どうした、そんなに慌てて？",
+   "en": "Huh? Aruruu, why are you in such a\\nhurry?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "捕まえたっ！",
+   "en": "I've got you!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あぅ…",
+   "en": "Agh...!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ホラ、こんなに刺されて。",
+   "en": "...You were stung this many times?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "平気。",
+   "en": "I'm fine.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "もぉ、平気じゃないの。",
+   "en": "You're clearly not fine.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そう言いながらエルルゥは、アルルゥの顔や手に何かを塗りつける。",
+   "en": "While saying that, Eruruu smears\\nsomething on Aruruu's hands and face.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "う～。",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "がまんするの。ああ、動いちゃダメったら。",
+   "en": "Bear with it just a little longer. \\nAh, I told you not to move.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "どうかしたのか？",
+   "en": "What happened?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "え‥‥",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "あっЧ",
+   "en": "\\nAh!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "や、やだ、いたんですか？",
+   "en": "Y-You were here!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "あっ、待ちなさい！",
+   "en": "Hey, stop right there!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "もぉ～。",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "一体どうしたんだ？",
+   "en": "What in the world happened?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あ‥‥その、あの子、また一人でハチの巣をとってきたんです。",
+   "en": "Ugh, Aruruu got into some beehives \\nagain because she wanted honeycombs.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "それで何ヶ所か刺されて‥‥危ないからダメだって言ってるのに。",
+   "en": "Obviously, she got stung... Even though \\nI told her it was dangerous.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ハチの巣…",
+   "en": "Honeycombs...?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "あの子、ハチミツ大好きだから。止めても全然言うこと聞かなくて困ってるんです。",
+   "en": "Aruruu loves honey. Even if I tell her \\nnot to do it, she doesn't listen. It's \\nso annoying.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "薬を塗ろうとすると、イヤがってすぐ逃げるし。",
+   "en": "And then when I apply the medicine,\\nshe runs off because she doesn't like\\nit.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ハハハ、それでアルルゥを追っかけ回してたのか。",
+   "en": "Hahaha, so that's why you were chasing\\nher around...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "う…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "アルルゥのこと、大切に想ってるんだな。",
+   "en": "You really love Aruruu, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "　あ…",
+   "en": "\\nAh...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "エルルゥ。",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "は、はいЧ",
+   "en": "Y-Yes!?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "前から…思っていたんだ。",
+   "en": "I've been thinking for a while that...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "なっ、なんでしょうЧ",
+   "en": "Wh-What!?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "結構…お転婆なんだな。",
+   "en": "...you're pretty... determined.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "うぅ…",
+   "en": "Hrmm...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ん？　あそこにいるの、アルルゥじゃないか。エルルゥから逃げ回ってたと思ったら、あんな所にいたのか",
+   "en": "Huh? Looks like Aruruu is over there.\\nAnd here I thought she was long gone.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "何やらゴソゴソやってるが、何をしてるんだ？",
+   "en": "It sounds like she's rustling around...\\nWhat could she be doing?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『たーたたたらら、たらら～ら～、たら～、きゃっほぅ』",
+   "en": "\"Tweeeeee dee, twee dee dee, twee,\\nwoohoo♪\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "何か知らんが‥‥ずいぶんご機嫌みたいだな。フサフサのシッポがブンブンと揺れてる",
+   "en": "She seems... pretty happy for some\\nreason. Her bushy tail is thumping\\nback and forth.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "あんなアルルゥ、初めて見るな。何をして…",
+   "en": "This is the first time I've seen Aruruu\\nacting like this. I wonder what's...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "背中越しにのぞき込むと、アルルゥは嬉しそうにカゴの中から何かを取り出していた。",
+   "en": "Peeking from behind, I see her take\\nsomething out of a basket.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "半透明な液体がたっぷりと染み込んだ土色の塊だ。",
+   "en": "A semitransparent liquid is oozing out\\nof a brownish mass, like a big glob.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "なるほど、これがその問題のハチの巣か。かなり大きいな…",
+   "en": "I see, that must be the honeycomb\\nin question. It's pretty big...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "これだけ大きいと、襲ってきたハチの数もかなりの筈だ。エルルゥが心配するのも分かる気がする",
+   "en": "Given how big it is, she must've been\\nattacked by a lot of bees. No wonder\\nEruruu was worried.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "アルルゥ。",
+   "en": "Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ビクンЦ",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "あ‥‥！",
+   "en": "Ah...!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "━━っと、すまない。驚かしたか？",
+   "en": "Oh, sorry! Did I frighten you?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "あらら、黙り込んでしまったな。さっきまであんなにご機嫌だったのに…",
+   "en": "Huh? She retreated into silence...\\nShe was so cheerful a second ago.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "あ‥‥と、それがとってきたハチの巣かい？こんな大きなのを一人で取ってくるなんて、すごいんだな。",
+   "en": "Uh... um, is that the honeycomb you\\ngrabbed? I'm impressed you were able to\\nget such a big piece all by yourself.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "一体、どうやるんだい？",
+   "en": "How did you get so good at getting them?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "う‥‥駄目か…",
+   "en": "*Sigh*... That didn't work...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "この間のことといい、少しは馴れてくれたと思ったんだが‥‥やっぱり、自分は嫌われてるのか…",
+   "en": "I thought she had gotten a little more\\nused to me, but... I guess she still\\nhates me...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "…袋をかぶるの。",
+   "en": "...Put sack on head.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "巣に近づいて、ケムリでいぶして、とるの。",
+   "en": "Get close to hive, smoke out, and take.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥‥‥あ‥‥あ？　あ、ああ、そうなんだ。",
+   "en": "A-Ah... O-Oh, so that's how...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "もしかして今の…答えてくれたのか？",
+   "en": "Did she just answer my question?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "なんか、ずいぶんと簡潔な説明だな。いや、話してくれただけでも大きな進歩か",
+   "en": "It was a pretty concise explanation.\\nBut, for her to even talk to me is a\\nhuge development.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "それでも刺されたりして‥‥アルルゥはホントにハチミツが好きなんだな。",
+   "en": "Even so, to get stung that much...\\nyou must really love honey, huh?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "（コクッ━━）",
+   "en": "*Nod*...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "頷くアルルゥ。それと同時に、今にも逃げ出しそうな張り詰めていた感じがしなくなった気がする。",
+   "en": "Aruruu agrees with me. I suddenly feel\\nall her tension about whether to run\\naway evaporate.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "まともに会話したのは、\\nこれが初めて━━ん？",
+   "en": "Is this the first time we've had an\\nactual conversation...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "アルルゥは蜜が滴らんばかりのハチの巣を指でちぎると、それを突き出すようにして差し出してきた。",
+   "en": "Aruruu tears the dripping honeycomb in\\nhalf with her fingers, and holds one\\npiece out, as if offering it to me.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "もしかして‥‥自分に？",
+   "en": "Are you... offering this to me?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "（コクリ…）",
+   "en": "*Nod*...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "あ、ありが…とう。",
+   "en": "Th-Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "‥‥てことは、コレを喰えと？",
+   "en": "...Does this mean I need to eat it now?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "気持ちは嬉しいが、コレ‥‥どうやって食べるんだ？",
+   "en": "Though I'm happy she offered it to me...\\nI'm not sure how I'm supposed to eat\\nit...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "まさか、このまま巣を丸ごととか…",
+   "en": "There's no way I can fit the entire\\nhoneycomb in my mouth...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "渡されたハチの巣を見た。中で幼虫がピクピクと[蠢*うごめ]いてる…",
+   "en": "I examine the honeycomb and notice\\nlarvae wiggling inside it.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ぐふぅ…",
+   "en": "Bleh...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ジッとこっちを見てるよ‥‥",
+   "en": "She's staring at me...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ええい、ままよ━━",
+   "en": "Here goes nothing...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ハグッ、モグモグ‥‥",
+   "en": "*Munch* *munch* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "お━━？",
+   "en": "Ooh--!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "甘い‥‥",
+   "en": "It's sweet...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "濃厚で複雑な、野生の甘酸っぱさ。一口食べたら、もう一口食べたくなる、癖になる美味さだ。",
+   "en": "It has a rich, complex bittersweetness\\nto it. The first bite makes me want to\\ntake another. This could be addictive.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "この[娘*こ]が夢中になるのも分かる気がするな",
+   "en": "I think I completely understand why\\nthis girl loves them so much.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "うん、おいしい。",
+   "en": "Wow, it's tasty.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ん！",
+   "en": "Yeah!",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "アルルゥが笑った━━",
+   "en": "Aruruu smiles.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "太陽のように眩しい満面の笑み。",
+   "en": "Her whole face lights up like a sun.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "アルルゥはその場に座り、自分もハチの巣を口いっぱいにほおばる。",
+   "en": "She just sits there and crams her\\nhoneycomb into her mouth.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "もう今までのように警戒したり避けようとする様子はない。",
+   "en": "She no longer seems to be so on guard in my presence.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "こちらもその隣に座り二口目をかぶり付く。",
+   "en": "I sit next to her and sink my teeth\\nin for a second mouthful.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "おいしいね。",
+   "en": "Tasty, right?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ああ、ンまいな。",
+   "en": "Yeah, real tasty.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "‥‥‥‥あ、あれ？",
+   "en": "H-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "ねぇアルルゥ。いつの間にハクオロさんと仲良くなったの？",
+   "en": "Aruruu... When did you and Hakuowlo \\nstart getting along so well?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "さっき。",
+   "en": "Just now.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "そうなんだ。良かったね。",
+   "en": "Oh, I see. \\n...I'm glad.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "（ありがとうございます）",
+   "en": "(Thank you... Hakuowlo.)",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "エルルゥが耳元にそっと話しかけてくる。",
+   "en": "Eruruu softly whispers that into my ear.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "（…何が？）",
+   "en": "(...For what?)",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "（あの子、ホントは仲良くしたがってたんです。でも、そういうのに臆病だから…）",
+   "en": "(She really wanted to get to know you, \\nbut she's very shy.)",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "（アルルゥが…？）",
+   "en": "(She did...?)",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "（だから、ありがとうございます）",
+   "en": "(So... thank you.)",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "アルルゥが‥‥自分と？",
+   "en": "Aruruu... wanted to...?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "あ、おいしそう。",
+   "en": "Ooh, that looks good!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "ねぇ、わたしにも一つちょうだい。",
+   "en": "Can I have some, too?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "ダメ。",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "即答だった。その答えに何の迷いもない。",
+   "en": "There was no hesitation in her reply.\\nIt almost seemed like a reflex.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "一瞬、エルルゥが硬直する。",
+   "en": "And Eruruu immediately stiffens up.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "そ、そんなこと言わないで、ね？",
+   "en": "C-Come on, Aruruu. Don't be like that.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "イヤ。",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "やはり即答だった。",
+   "en": "Another instant reply...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "いいじゃないの、ちょっとくらい。",
+   "en": "Just a bite!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "イヤ。",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "アルルゥは非情な猟人だった。",
+   "en": "Aruruu has become a heartless hunter...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "う～…",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "ま、まあまあ。アルルゥ、まだ沢山あるんだし、少しくらい駄目かい？",
+   "en": "U-Uh, Aruruu, since you have so much\\nleft over, can't you give her a little?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "ん。はい、お姉ちゃん。",
+   "en": "Yeah. Here, Sis.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "‥‥‥‥え？",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "ね、ねえ？　何でわたしじゃなくてハクオロさんが言うとくれるの？",
+   "en": "H-Hey! Why do you only give me some \\nwhen it's Hakuowlo asking!?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ん～、なんでも。",
+   "en": "Mmm, because.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "う└┐‥‥",
+   "en": "*Sob*...",
+   "pt": ""
+  }
+ ]
+}

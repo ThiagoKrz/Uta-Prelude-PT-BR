@@ -1,0 +1,150 @@
+{
+ "file": "ScriptTextData_60_11_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "気にいらん。",
+   "en": "I don't like them.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "な、何が…でございますか？",
+   "en": "Wh-What... is it?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ぬぅ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ギロリッ。",
+   "en": "Kanhordari glares at Ponahoi.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ひっ‥‥な、何か気にさわることを言いましたか？",
+   "en": "Eeep... D-Did I say something to anger \\nyou...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そんな事も分からないか、間抜けめが。",
+   "en": "You don't get it? What an idiot.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "俺様が気に入らないと言ったら、クンネカムンの糞蟲共のことだ。",
+   "en": "When I say \"I don't like them\", I'm \\ntalking about those Kunnekamun maggots, \\nof course.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "そ、そうですね。そう言われてみれば、確かに気に入りませんとも。",
+   "en": "R-Right. Now that you say it, I also \\ndislike them.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "捻れば簡単に動かなくなる貧弱な糞蟲。それが生意気にも[皇*オゥルォ]を名乗る。",
+   "en": "They're mere maggots. I can crush them \\nso easily, and that... thing dares to \\nclaim the title of owlo?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "どんな手を使ったか知らねえが、[下衆*ゲス]で卑劣な方法に違いねえ。",
+   "en": "I don't know by what means it did so,\\nbut they must have been despicable and\\ncowardly.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "げふぅ…",
+   "en": "*Belch*...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "気に入らん、気に入らんぞ糞蟲‥‥",
+   "en": "I dislike them. \\nI really, really dislike those maggots.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "手前、あの糞蟲共を皆殺しにしろ。",
+   "en": "You. Kill them all.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "間抜けが、糞蟲共を残らず皆殺しにしろと言ったのだ。",
+   "en": "You idiot, I just told you to kill all \\nof those maggots.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そ、そんな、どのような理由で‥‥",
+   "en": "B-But for what reason...?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "俺様が気に入らんからだ。",
+   "en": "Because I don't like them.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "それだけの‥‥",
+   "en": "That's the only reason...?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "手前、いつから俺様に口答えできるようになった。",
+   "en": "Who decided you could talk back to me?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥気に入らん。",
+   "en": "I said... I don't like them.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "わ、判りました！　カンホルダリ様の為なら、喜んでやらせていただきます！",
+   "en": "U-Understood! I'll gladly do it for \\nyour sake, Emperor Kanhordari!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ふん、そうか。せいぜい頑張れ。",
+   "en": "Good. Do your best.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ああ‥‥何故こんなことに‥‥",
+   "en": "Ooh... Why did it come to this...?",
+   "pt": ""
+  }
+ ]
+}

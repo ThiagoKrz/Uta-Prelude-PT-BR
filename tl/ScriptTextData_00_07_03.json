@@ -1,0 +1,540 @@
+{
+ "file": "ScriptTextData_00_07_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん？　あれは‥‥",
+   "en": "Huh? Is that...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "すぅぅぅぅぅぅぅ‥‥‥‥",
+   "en": "*Inhale*... ",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふッ！",
+   "en": "Hah!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "トウカの流れるような、美しい太刀筋。",
+   "en": "Touka's sword gracefully slices through\\nthe air each time she swings it.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "まるで舞うようなその剣技に、思わず魅せられてしまう。",
+   "en": "Her swordsmanship is like an elegant\\ndance, able to hypnotize anyone in\\nan instant.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "美しい‥‥",
+   "en": "How beautiful...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "そうだな。しかし‥‥",
+   "en": "You're right. However...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "オボロか。しかし‥‥何だ？",
+   "en": "Ah, Oboro... Er, what do you mean by \"however\"?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "いや‥‥美しすぎる、と思ったんだ。",
+   "en": "No... I was just thinking that it was\\ntoo beautiful.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "いくさ場での戦いは、殺し合う為のものだ。けして奇麗事じゃない。",
+   "en": "A battlefield is where you fight to the\\ndeath. There's nothing pretty about it.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "剣技だって突き詰めれば相手を殺すためのものだ。魅せて喜ばすには程遠い。",
+   "en": "After all, a sword is used to take an \\nopponent's life. It isn't something \\nto show off and entertain people with.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "だから何かが‥‥違う気がしてな。",
+   "en": "So I just thought... it wasn't quite right.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "確かに、そうかもしれないな。",
+   "en": "Hmm, you have a point.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "だが私は、そういう戦いが嫌いではない。\\nいや、その潔さに惹かれる。",
+   "en": "But I don't hate it, either.\\nI'm actually rather drawn to\\nthat sort of elegance.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そう言いつつ、側に積まれた薪を一つ、無造作に拾う。",
+   "en": "After saying that, I quickly pick up\\nsome firewood that was off to the side.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そして、それをトウカの背中めがけて投げつける━━",
+   "en": "I then throw it at Touka's back, and...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "━━ハッ！",
+   "en": "...HAH!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "振り向きざまの一閃━━薪は真っ二つに割れ、宙を舞う。",
+   "en": "She spins around and delivers one\\nsmooth strike that splits the wood\\nin two in mid-air.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "見事。",
+   "en": "Amazing...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "聖上、[如何*いかが]なされた？",
+   "en": "Your Majesty, what are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "いや、邪魔をしてすまなかったな。",
+   "en": "Sorry for interrupting you.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "いえ、何でも無きこと…",
+   "en": "No, not a problem...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "お━━",
+   "en": "Oh--!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "気持ちがよいほどの音が響き、頭を押さえてうずくまるトウカ。",
+   "en": "A hard sound reverberates throughout\\nthe square as Touka grabs her head and\\ncurls up on the ground.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ッ└─┐",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "だ、大丈夫か？",
+   "en": "A-Are you OK?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ぅ？",
+   "en": "Hngh?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "コホン━━な、何がです？",
+   "en": "*Cough*... What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "何がって‥‥すまなかった。まさか、破片が落ちてくるとは…",
+   "en": "Oh... I'm so sorry. I didn't think a\\npiece of it would come down like that...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "い、いえ、大したことではありませんから。",
+   "en": "N-No, it is no real inconvenience.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "[某*それがし]としたことが、少々油断をしてしまったようです。ハハ‥‥",
+   "en": "I have no luck today. It seems I was \\ncaught off guard. Haha...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そう言いながら、トウカは鞘に刃を滑らせる。",
+   "en": "As she's speaking, Touka unsheathes\\nher sword.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "━━が、動揺していた為か、その手は震え。",
+   "en": "...However, she appears to panic,\\nas her hands nervously shake.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "サクッ…",
+   "en": "*Shing*...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "└─┐",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "[鋒*きっさき]が鞘から外れ、そのまま手に突き刺さる。",
+   "en": "The tip of the sword falls from the\\nscabbard and slices her hand.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "今度は手を押さえてうずくまるトウカ。",
+   "en": "Touka cradles her bleeding hand and\\ncurls up again.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "トウカ‥‥",
+   "en": "Touka...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "な、な、何でも…ありません。\\nほんのカスリ傷…ですから‥‥",
+   "en": "I-I-It is nothing... It is... merely a \\nflesh wound...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "かすり傷って、血がダクダク出てるぞ…",
+   "en": "\"Nothing\"? Her hand is bleeding\\npretty badly.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "そ、[某*それがし]としたことが…",
+   "en": "I... I have no luck today...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "トウカは懐から手ふき布を取り出し‥‥たが、風に煽られ、落とし、拾おうとして、踏んづけた。",
+   "en": "Touka pulls out a cloth, but the wind\\ncatches it, and it falls to the ground.\\nShe then steps on it when picking it up.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "当然、手ふき布は泥まみれだ。",
+   "en": "By the end the cloth is all covered in dirt.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "よかったら、これを使え。",
+   "en": "You can use this if you'd like.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "しかし‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "いいから。",
+   "en": "It's alright.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "かたじけのう…御座います‥‥",
+   "en": "Thank you... very much.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "まぁ‥‥誰にでもこんな時はある。",
+   "en": "It happens.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "き、今日は‥‥厄日のようです。[某*それがし]としたことが‥‥",
+   "en": "I-It seems... I have no luck today.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "前から思ってたんだが‥‥",
+   "en": "I've thought this for a while now...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "その『[某*それがし]としたことが』って言うのは、\\n口癖か？",
+   "en": "When you say, \"I have no luck today\", \\nis that a habit of yours?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "いや、今日だけでもう何度も聞いたからな。",
+   "en": "I've heard it many times today alone.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ん？　待てよ‥‥口癖と言うことは、\\nそれだけ何度も言ってるってことだよな。",
+   "en": "Hm? Wait... If it's a habit, then that \\nmeans you say it quite often.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あんた‥‥かなり[うっかり*・・・・]者なんだな。",
+   "en": "You're... quite airheaded, aren't you?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "━━Щ",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "この‥‥馬鹿‥‥",
+   "en": "You idiot...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "誰もが避けて言わなかったことを、\\nサラリと言うか、普通‥‥",
+   "en": "Why would you just up and say\\nsomething like that...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "硬直してる‥‥",
+   "en": "She's frozen in shock...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "うっかり者‥‥[某*それがし]が‥‥うっかり者‥‥",
+   "en": "Airheaded...? I, an airhead...?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "うっかりと言えば、思い出すな。\\nまだ敵味方分かれてた頃、橋を落として\\n捕らえられた[あ*・][れ*・]。",
+   "en": "Oh, that reminds me. Back when we caught you...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "まさか、うっかりで橋が落ちるとは思わなかったぞ。",
+   "en": "I never thought you'd fall from the \\nbridge like that.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "おい、こら…",
+   "en": "Shut up...!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "見ればトウカの表情は青ざめ、[躰*からだ]はカクカクと震えてる。",
+   "en": "I watch Touka's reaction as her face\\ngoes pale and she starts trembling.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "懐かしそうに話すオボロ。この男に悪気はないのだろうが、それがかえって始末が悪い。",
+   "en": "Oboro starts reminiscing about the good\\nold days. Though I'm sure he means well,\\nhe's making everything worse.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "おい、オボロ‥‥",
+   "en": "Uh, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "オボロの脇腹を小突くが、オボロはそれに気付かない。",
+   "en": "I nudge Oboro, but he doesn't seem\\nto notice.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "その後、崖から這い上がって来たのはいいが、うっかりそこは敵陣のど真ん中。",
+   "en": "And then after that, you climbed up from the edge, but that put you right in the middle of our formation!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "しかも、あそこで一騎打ちを挑むが、相手にされず捕まって。",
+   "en": "You were begging for a duel, but we ignored you and brought you in instead...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "この‥‥大馬鹿‥‥",
+   "en": "You... stupid idiot...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ブルブルブル‥‥",
+   "en": "*Tremble* *tremble*...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "キ┻╋╋┳ッЦ",
+   "en": "RRRAAAAAAAAAHHH!!!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ボクンッЦ",
+   "en": "*DONK!*",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "どゅ━━",
+   "en": "Dugh--",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "う…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "うあぁぁぁぁ└─┐Ц",
+   "en": "Waaaaaahhh...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "お、おい、トウカ━━",
+   "en": "H-Hey, Touka...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "やれやれ‥‥トウカ、泣きベソかいてたな。また思い詰めたりしなければいいんだが…",
+   "en": "Yikes... Touka's really crying. I hope\\nshe doesn't dwell on this too long...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "しかしこれ、どうするかな…",
+   "en": "But, what should I do about it...?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ビクン、ヒク、ヒク━━",
+   "en": "*Twitch* *twitch* *twitch*...",
+   "pt": ""
+  }
+ ]
+}

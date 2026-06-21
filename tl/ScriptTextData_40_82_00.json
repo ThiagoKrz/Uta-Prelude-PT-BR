@@ -1,0 +1,102 @@
+{
+ "file": "ScriptTextData_40_82_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "上では、そろそろ始まった頃か。",
+   "en": "Looks like they're getting ready\\nup above.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "それにしても、地下にこんな湖が\\nあるとはな…",
+   "en": "But to think that there was an\\nunderground lake beneath it all...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "この先に、皇宮への抜け道があるというのか。",
+   "en": "You're telling me there's a passageway \\nto the imperial palace just ahead?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "しかし、だとしたら何故見張りの兵がいない。",
+   "en": "I wonder, though. Why aren't there\\nany guards patrolling?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あ、そうそう。言い忘れてましたわ。",
+   "en": "Oh, right. I forgot a tiny detail.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ここって見張りがいないのは、それなりに理由がありますの。",
+   "en": "The reason there aren't any guards.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "だぁЧ　なんだ[此奴*こいつ]は！",
+   "en": "What!? Why?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ハァ、ハァ‥‥い、今のは焦ったぞ。",
+   "en": "*Pant* *pant*... That gave me a scare...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ここに住着いている穴キママゥですわ。\\nお気をつけなさいませ。",
+   "en": "Cave kimamau nest in this cavern.\\nBe careful.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "それを早く言え！",
+   "en": "You should've said something sooner!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ、あの…何かいっぱい来たんですけど。",
+   "en": "U-Um... There's a lot of them coming \\ntowards us...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "チッ━━一刻を争う時に…",
+   "en": "Damn. We don't have time for this...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "出口はあそこか。みんな、行くぞ。",
+   "en": "The exit should be over there.\\nLet's hurry.",
+   "pt": ""
+  }
+ ]
+}

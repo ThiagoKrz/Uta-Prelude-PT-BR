@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_99_51_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ゲームクリアおめでとうございます。\\nお疲れ様でした。",
+   "en": "Congratulations on clearing the game!\\nThanks for playing!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ここはゲームクリア時の戦闘ユニットを使って戦闘回想や演習をプレイできる拠点になっています。",
+   "en": "You can access Free Battles and \\nTraining here!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ユニットの成長や、トロフィー獲得、アイテムのコンプリートなど、よかったら挑戦してみてくださいね。",
+   "en": "Feel free to challenge the stages to \\nlevel up your units, collect achievements, \\nand complete your item collection!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "{c2}真・荒ぶるもの大行進の敵ランクを初期化しました{c-1}\\n×ボタンを押して移動画面から拠点に戻ります",
+   "en": "{c2}Reset enemy rank for \"True - Where the \\nWild Things March\".{c-1} Press {g1} \\nto return to the base.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "×ボタンを押して移動画面から拠点に戻ります",
+   "en": "Press {g1} to return \\nto the base.",
+   "pt": ""
+  }
+ ]
+}

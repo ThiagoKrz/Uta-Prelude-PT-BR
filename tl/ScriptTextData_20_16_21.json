@@ -1,0 +1,78 @@
+{
+ "file": "ScriptTextData_20_16_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "クッ━━",
+   "en": "Damn...!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "この場所では不利だ、このままでは‥‥",
+   "en": "They have us in an unfavorable position\\nhere. At this rate...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何だッЧ　チッ━━、静まれЦ",
+   "en": "What!? Hmph, calm down!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "━━シシェ、何をそんなに脅えているんです。",
+   "en": "Shishe, what frightens you so?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "━━何だぁЧ",
+   "en": "What's that!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "アルルゥ‥‥？",
+   "en": "Aruruu...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}‥{W8}‥{W8}‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "行こ。",
+   "en": "\\nLet's go.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "おと～さんの敵‥‥ゆるさない。",
+   "en": "Daaaddy's enemies... Won't forgive you.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "まさか‥‥ムティカパ‥‥",
+   "en": "It can't be... Mutikapa...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "お、おいおい‥‥そりゃ反則だぜ‥‥",
+   "en": "H-Hey, hey, that's not fair...",
+   "pt": ""
+  }
+ ]
+}

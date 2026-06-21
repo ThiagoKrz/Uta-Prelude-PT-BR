@@ -1,0 +1,498 @@
+{
+ "file": "ScriptTextData_05_00_56.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『兄者、いいか』",
+   "en": "\"Big bro, may I have a moment of your time?\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "オボロか、どうした。",
+   "en": "Sure, what is it, Oboro?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『話が‥‥少し話がある』",
+   "en": "\"I have... something I'd like to \\ndiscuss with you.\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "話？　まあ入れ。",
+   "en": "Discuss...? OK, come on in.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "丁度いい、相手が欲しいと思っていたところだ。少し付き合え。",
+   "en": "This is perfect timing, actually. I was\\njust thinking I wanted a drinking buddy.\\nCare to join me for a bit?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あ、ああ。",
+   "en": "A-Alright.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "それ、まずは一献だ。",
+   "en": "Here, your first cup.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "どうした。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ぷは…",
+   "en": "Gah...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "珍しいな、一気に[呷*あお]るとは。そういった呑み方は嫌いじゃなかったのか。",
+   "en": "Whoa, you don't usually down it all in\\none gulp... I thought you hated that...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ…ああ。",
+   "en": "Y-Yes.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "で、話とは何だ。",
+   "en": "So, what did you wanna talk about?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "その前に、もう一杯くれ。",
+   "en": "Before I speak, please... pour me \\nanother cup.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ぷはッ、ハァハァ━━もう一杯だ。",
+   "en": "Gah... Hah... Hah... One more.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ぷはッ━━",
+   "en": "Gah--",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "おい、どうした。",
+   "en": "Hey, uh, you OK?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ぷはッ━━兄者！",
+   "en": "Gah--big bro!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "な、何だ？",
+   "en": "Y-Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "何か、目が据わってないか‥‥？",
+   "en": "Is it just me, or do his eyes\\nlook glazed over...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "兄者はユズハのことをどう思っている！",
+   "en": "How do you feel about Yuzuha!?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "どう思っている‥‥というと？",
+   "en": "How do I feel...? What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ぷハ┻╋╋┳ッ！",
+   "en": "Gaaahh--!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "頼みがある。",
+   "en": "\\nI have a request!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "頼み？",
+   "en": "What kind of request?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ユズハを兄者の室に加えてやってくれ。",
+   "en": "Please marry Yuzuha!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ゲホッ、ゴホッ━━いきなり何を。",
+   "en": "*Cough, cough!* What's this,\\nall of a sudden!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "お前、酔ってるな。今自分が何を言っているのか判ってるのか。",
+   "en": "You're drunk, aren't you? Do you even\\nunderstand what you are saying anymore?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "俺のことは、どうだっていい。",
+   "en": "Forget about me for a moment.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "冗談ではないようだな。",
+   "en": "This is feeling less and less\\nlike a joke...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ならば、こちらも本音で答えねばならんか。",
+   "en": "In that case, I guess I need to\\ngive you a sincere answer, huh?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "だがその前に‥‥何故いきなりそんなことを言い出す。",
+   "en": "Well, before I answer... I need you to\\ntell me why you're springing this on me\\nout of nowhere.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "それに、そういったものは何よりユズハの気持ちが大切だろう。",
+   "en": "And, also, shouldn't we consider\\nYuzuha's feelings more than your\\nown when it comes to this?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ユズハの気持ち‥‥？",
+   "en": "Yuzuha's feelings...?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "今更、そんな判り切ったことを聞くのかЦ",
+   "en": "You know exactly how Yuzuha feels!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥っ、す、すまない、兄者に向って、つい。",
+   "en": "...S-Sorry. I raised my voice at you \\nso suddenly.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "いや、いい。今のは私の方に非がある。",
+   "en": "No, it's fine. That was mostly my fault.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ユズハは‥‥あんな不自由でも幸せだと言っていた。",
+   "en": "Yuzuha said... despite everything, \\nshe's happy.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "あとどれだけの間か判らないが、女としての幸せを‥‥ユズハの望みを叶えてあげたい。",
+   "en": "I do not know how much time she has \\nleft, but I would like for her to \\nfulfill her dreams.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "この通りだЦ",
+   "en": "Please! I beg of you!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "オボロは[跪*ひざまづ]くと額を床に叩き付けるように何度も何度も土下座する。",
+   "en": "Oboro kneels, then prostrates himself\\nover and over again, hitting his head\\nagainst the ground.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "この通りだ！",
+   "en": "I beg of you!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "オボロ‥‥",
+   "en": "Oboro...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "頼む‥‥頼むЦ",
+   "en": "Please... Please!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "判った、判ったからもう止めろ！",
+   "en": "OK, OK, stop, I get it!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "もう顔を上げろ。お前の言いたいことは判った。",
+   "en": "Come on, look me in the eye. I\\nunderstand what you're trying to say.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "オボロ？",
+   "en": "Uh, Oboro?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ング└┐…クカ└─┐‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "潰れてしまったのか…",
+   "en": "Did he pass out already...?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "まぁ、あれだけ一気飲みした後に頭を振り回せば、当然と言えば当然か",
+   "en": "Well, after pounding sake like that,\\nand then waving his head up and down,\\nI guess this is to be expected...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "仕方ない‥‥ドリィ、グラァ、居るのだろ。",
+   "en": "He's hopeless...\\nDorry, Guraa, are you two here?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『『ハ、ハイ！　お呼びですか』』",
+   "en": "\"Y-Yes! You called?\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "オボロを頼む。部屋まで連れて行ってやってくれ。",
+   "en": "Please take care of Oboro.\\nHe needs help getting back to his room.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "いいんですかЧ",
+   "en": "May we!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "あ？　ああ…",
+   "en": "Um... Yes.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ありがとうございます！",
+   "en": "Thank you very much for your \\nconsideration towards the young \\nmaster.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "礼を言われることではないような…しかし妙に嬉しそうだな",
+   "en": "This isn't something they need to\\nthank me for... At least they looked\\neager to help him out.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "さぁ、若様…",
+   "en": "Come, young master.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "僕達の肩へ…",
+   "en": "Up you go...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "うぅ‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "な、何故かな、背筋に悪寒が‥‥",
+   "en": "That's weird... Why did a chill\\nsuddenly go down my spine...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "では、僕達はこれで",
+   "en": "We'll take our leave now.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ズルズルズルズル‥‥",
+   "en": "*Drag* *drag* *drag*...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "オボロを見つめる二人の目‥‥尋常ではなかったような気もするが、本当に任せて良かったのだろうか",
+   "en": "The way they gazed at Oboro... seemed\\ndifferent somehow. Was it really wise\\nof me to entrust them with this task?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ま‥‥いいか。",
+   "en": "Eh, whatever.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "女の幸せ‥‥か。",
+   "en": "To fulfill her dreams, huh?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "私は‥‥どうするべきなのだろうな。",
+   "en": "*Sigh*... What should I do?",
+   "pt": ""
+  }
+ ]
+}

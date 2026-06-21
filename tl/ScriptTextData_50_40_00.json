@@ -1,0 +1,66 @@
+{
+ "file": "ScriptTextData_50_40_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "これ以降、戦況は大きく揺れ動くことになる。",
+   "en": "The tides of war turned greatly \\nafter that.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "強固と思われたシケリペチムだが、\\n元々武力で支配されていた為に結束は弱く、一旦戦況が崩れると、",
+   "en": "Shikeripechim was thought to be a strong \\ncountry, but it lacked unity because it \\nwas held together by brute strength.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "離反する者や寝返る者が現れるようになった。そしてそれが國を分裂させることとなる。",
+   "en": "Once they lost the military advantage, \\npeople began defecting and switching \\nsides. The country began to fall apart.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "幾日にも渡る熾烈を極めた戦い。",
+   "en": "It was an extremely fierce battle that \\nwent on for days.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "肉の山が築かれ血の川が流れる。",
+   "en": "Bodies were piled up in heaps, \\nand blood flowed like rivers.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "一進一退の戦況が続くが、やがてトゥスクル軍がシケリペチム軍を押してゆく。",
+   "en": "The stalemate lasted for a while, \\nbut eventually Tuskur's army advanced \\non Shikeripechim's.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "数の上では劣性であったが、一騎当千とも言える猛者の働きと、士気の高さがそれを決定づけた。",
+   "en": "Tuskur was not as strong in numbers, \\nbut they had hardworking warriors and \\nhigh morale. The battle was decided.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "そして━━",
+   "en": "Then--",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "撤退するニウェを追って、ついに城にまでニウェを追いつめた。",
+   "en": "They pursued the retreating Niwe and \\nfinally cornered him at his castle.",
+   "pt": ""
+  }
+ ]
+}

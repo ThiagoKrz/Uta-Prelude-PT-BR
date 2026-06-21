@@ -1,0 +1,954 @@
+{
+ "file": "ScriptTextData_30_61_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "誰か居る‥‥？",
+   "en": "Is someone there...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "間違いない、闇の中に誰かいる‥‥\\nオボロか？　いや違う…",
+   "en": "Yup, someone's definitely in the\\ndarkness... Is it Oboro? No, it\\ncouldn't be...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "私に何か用か。",
+   "en": "What do you want with me?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "この男…？",
+   "en": "Who is this guy...?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "お休みの中の御無礼、お許しの程を。\\n[某*それがし]、『ゲンジマル』と申す[武人*もののふ]に御座います。",
+   "en": "Pardon the intrusion upon your rest.\\nI am called Genjimaru, and I am a\\nmononofu.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "恐れながら、ハクオロ皇とお見受け\\nいたすが。",
+   "en": "Forgive me if I am mistaken, but you \\nare Emperor Hakuowlo, yes?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "[武人*もののふ]‥‥見かけない顔だ。\\nここの者ではないな",
+   "en": "A mononofu...? I've never seen him \\nbefore. He's certainly not from \\naround here.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "私に何の用だ。",
+   "en": "What do you want with me?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ハ━━御無礼を承知で申し上げます。",
+   "en": "Your Majesty, forgive my rudeness in \\naddressing you.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "[某*それがし]の主が\\nハクオロ皇にお目通り願いたいと申され、\\nお迎えに参上いたした次第。",
+   "en": "My master has requested an audience \\nwith Emperor Hakuowlo. I have thus \\narrived to escort you.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "迎えに…だと？",
+   "en": "You're here... to escort me?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "一國の[皇*オゥルォ]を呼び出すなど、\\nその無礼は重々承知。",
+   "en": "I am gravely aware of the disrespectful \\nnature of my actions in summoning the \\nowlo of a country.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "しかし[某*それがし]の主は、\\nここまでお越しになることは出来ませぬ故、\\nどうか寛大に承知戴きたい所存。",
+   "en": "However, my master is unable to \\njourney here. I beseech you... Please \\nunderstand.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "この通り、お願い申し上げまする。",
+   "en": "Therefore, I humbly make my request.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "土下座されても困るんだが…",
+   "en": "I don't want to force him to kneel on\\nthe ground, but...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "どうやら賊や刺客などの類とは違うようだ。\\nもしそうなら、\\n寝てる間にどうとでも出来たはず",
+   "en": "He doesn't seem like an assassin or\\nthief. If he was, he would've done\\nhis job while I was sleeping.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "しかし‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "何故こんな人目を避ける真似をする。",
+   "en": "Why are you being so careful not to be seen?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "これでも、門を広く開けているつもりだ。\\n正面から訪ねてくるがいいだろう。",
+   "en": "I've been keeping the gates wide open.\\nCouldn't you have just come through the front\\nentrance?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "それとも、\\n非公式でなければならない理由でもあるのか。",
+   "en": "Or is there a reason for all this\\nsecrecy?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "[黙*だんま]りか‥‥肯定というわけだな。",
+   "en": "Silence, huh...? I guess that confirms\\nit...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "では、お前の主の名は。",
+   "en": "Well then, who is your master?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "まさか、\\n名乗りもせず黙って付いて来いなど、\\n蟲のいいことは言わないだろうな。",
+   "en": "You can't expect me to come with you\\nwithout knowing who sent for me...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "クンネカムン皇\\n『アムルリネウルカ・クーヤ』聖上に\\n御座います。",
+   "en": "It is the owlo of Kunnekamun.\\nKuuya Amrulineulka.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "クンネカムン皇Ч",
+   "en": "The owlo of Kunnekamun!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "クンネカムン━━\\n西にある三大國家の一つ",
+   "en": "Kunnekamun... is one of the three\\nmajor countries to the west.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "何故そのような大國の[皇*オゥルォ]が私などに会いたがる",
+   "en": "Why would the owlo of such a great\\ncountry want to meet me?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "この男の只ならぬ気配‥‥[騙*かた]りとは\\n思えんが",
+   "en": "This man isn't just anyone...\\nso I doubt this is a hoax...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "だとすれば、クンネカムンの[皇*オゥルォ]が、\\n私に何の用だ。私に会う[理由*わけ]は。",
+   "en": "If that's true, what does the owlo of\\nKunnekamun want from me? Why would\\nhe want to meet me?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それは、[某*それがし]の口からは話せませぬ。",
+   "en": "It is not my place to say.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "さて、どうする‥‥",
+   "en": "Well, what should I do...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "このまま黙って付いて行くなど愚行でしかないが、だが、このような漢の主なら一度会ってみたい…",
+   "en": "It's sheer folly to follow him like\\nthis without knowing why, but I would\\nlike to meet his master...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "いいだろう。会おう。",
+   "en": "Alright, I'll meet him.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "御心に感謝します。",
+   "en": "You have my deepest gratitude, sire.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "しかし、ここからどうやって出るつもりだ。",
+   "en": "However, how do you plan to get us out\\nof here?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "この辺りは警備が厳重‥‥",
+   "en": "This area is heavily guarded...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "待て…なのにこの男、どうやってここまで",
+   "en": "Wait... how did he get in here in the\\nfirst place?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "こちらへ。",
+   "en": "This way, please.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "そう言ってゲンジマルは歩き出す。",
+   "en": "With that, Genjimaru starts walking.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "それは普通に歩いているようにしか見えないのだが、誰に会う事も見つかる事もなく外にまで辿り着く。",
+   "en": "It seems like he's just out for a\\nstroll, but he makes it all the way\\noutside without running into anyone.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "この程度なら、特に問題ありませぬゆえ。",
+   "en": "This place's guard is little trouble to me.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "言ってくれる‥‥",
+   "en": "Thanks for the heads-up...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "都を抜け、人気のない山道をしばらく歩いただろうか。",
+   "en": "We leave the capital and walk down\\na secluded mountain path for quite\\na while.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "やがて道がひらけ、見晴らしの良い場所に出る。",
+   "en": "Eventually, the path leads to a\\nbeautiful scenic spot.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "聖上、ハクオロ皇を御案内いたしました。",
+   "en": "Your Majesty, I have escorted the owlo \\nof Tuskur safely here.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "足を止め、うやうやしく頭を下げるゲンジマル。",
+   "en": "Genjimaru stops walking and reverently\\nbows his head.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『うむ、ご苦労であった』",
+   "en": "\"Yes, well done.\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "雲に覆われていた月が顔をのぞかせ、すうっとやわらかな明かりが人影を照らした。",
+   "en": "The moon barely peeks out of the clouds.\\nThe shine of its soft light casts a\\ngentle silhouette of the person.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "この男が…クンネカムン皇",
+   "en": "This man... is the owlo of Kunnekamun?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "頭巾で顔を隠した小柄な男…",
+   "en": "He's a small man, whose face is\\nshrouded by a veil.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "それが初めてクンネカムン皇と出会った時の印象だった。",
+   "en": "That's the entirety of my first\\nimpression of him.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『そなたがハクオロか。\\n御足労すまなかった、許せ』",
+   "en": "\"So you are Hakuowlo... You did well, coming\\nhere to meet me. Forgive me for the trouble.\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "『余がクンネカムン皇、\\nアムルリネウルカ・クーヤだ。\\n以後、見知りおきを願おう』",
+   "en": "\"I am the owlo of Kunnekamun, Kuuya Amrulineulka. What a great pleasure it is to make your acquaintance.\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "もとい、頭巾で顔を隠した小柄で『尊大』な男‥‥だ",
+   "en": "Correction: he's a small, arrogant man, whose face is shrouded by a veil.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "随分とまた横柄というか‥‥大きな態度だ",
+   "en": "His attitude might be a little too big for him.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "私は━━",
+   "en": "I am--",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "『ああ、そなたの紹介はいらぬ。\\n事前に調べさせたから、大体のことは\\n知っているつもりだ』",
+   "en": "\"There's no need to introduce yourself. \\nI had someone look into you beforehand, \\nso I should know all there is.\"",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "やはり態度が大きい…",
+   "en": "He just has a big ego...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "だが、だからといって不快感を\\n感じるわけではない。それが自然体で\\n見下した感じがしないからか…",
+   "en": "Nevertheless, he's not off-putting.\\nMaybe it's his natural charisma,\\nbut he doesn't seem condescending...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『[其方*そなた]‥‥なかなか興味深い男だ』",
+   "en": "\"You... are a very intriguing man.\"",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "『聞いたこともない技で\\n痩せた土地を豊かにし、多種の下級層部族を\\n率いての謀反を起こす』",
+   "en": "\"You revived an infertile land with an unheard-of technique and inspired many low-class tribes to rebellion.\"",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "『ついに朝廷を倒し、新しき[皇*オゥルォ]として君臨。\\nそればかりか、あのシケリペチムの侵攻を\\n食い止めたとも聞く』",
+   "en": "\"You overthrew the imperial court and \\nreign as the new owlo. I hear you also \\nstopped the Shikeripechim invasion.\"",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "『言うは容易いが、\\nまず実現出来るものではない。少なくとも、\\nそのような芸当をした者など余は知らぬ』",
+   "en": "\"It is easy to say, but not easy to accomplish. I've never known anyone to pull off such a feat.\"",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『差し支えなければ教えてほしい。\\nどうやって、そのような真似が出来たのだ』",
+   "en": "\"If you have no objections, I'd like to \\nknow... how did you do it?\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "会った早々、率直な質問だな",
+   "en": "That's a pretty candid question for\\nsomeone you've just met.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "まあいい。特に隠す程のことでもないしな",
+   "en": "Well, it should be fine to tell him.\\nIt's not like I'm trying to hide\\nanything.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "『まさか、\\nでは何も特別なことはしていないと言うのか。\\n信じられぬ…』",
+   "en": "\"So... 'I did not do anything special'? \\nI cannot believe that...\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "『いや、[其方*そなた]の言葉を疑っているのではない』",
+   "en": "\"I do not doubt your words.\"",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『てっきり、[其方*そなた]も我等と同じ\\n[『忠実なる者』*クンネイェタイ]だと思ったのでな』",
+   "en": "\"I merely believe you are the same as\\nus. A kunneietai.\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "[『忠実なる者』*クンネイェタイ]？",
+   "en": "\"A kunneietai?\"",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "『うむ。我等がシャクコポル族と同じ、\\n[大いなる父*オンヴィタイカヤン]の加護を受けし者のことだ』",
+   "en": "\"Yes. We, the Shakukopolu tribe, \\nreceive divine protection from our \\nGreat Father, Onvitaikayan.\"",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "[大いなる父*オンヴィタイカヤン]…",
+   "en": "Great Father, Onvitaikayan...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "『まさか我等が[大神*オンカミ]の名、\\n知らぬわけではあるまい』",
+   "en": "\"You've... never heard our Onkami's name?\"",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "[大神*オンカミ]？　待てよ、確か[大神*オンカミ]は\\nウィツァルネミテアという名では\\nなかったか？",
+   "en": "Onkami? Wait, isn't the Onkami's name Uitsualnemetia?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "『それは忌むべき[禍日神*ヌグィソムカミ]の名。\\n余の前で、二度とその名を吐くでない』",
+   "en": "\"That is the name of a despicable Nugwisomkami. Do not utter that name in my presence ever again.\"",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ウィツァルネミテアが[禍日神*ヌグィソムカミ]？",
+   "en": "Uitsualnemetia is a Nugwisomkami?\\nA god of destruction?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "『‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "『本当に知らぬのか』",
+   "en": "\"Do you really not know?\"",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "知らないというか、聞いた話と大分違うんで、戸惑ってる。",
+   "en": "Rather than not knowing, I would say\\nthat I was taught something different.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ならば、その[大いなる父*オンヴィタイカヤン]とは何なんだ。",
+   "en": "So, who is this Great Father,\\nOnvitaikayan?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "『おかしな事を聞く。\\n[大いなる父*オンヴィタイカヤン]は[大いなる父*オンヴィタイカヤン]だ。他に何がある？』",
+   "en": "\"What a strange question. Onvitaikayan \\nis Onvitaikayan. What else could he be?\"",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "それでは答えになってない。",
+   "en": "That doesn't explain anything.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "『‥‥良かろう』",
+   "en": "\"...Fine.\"",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "『[大いなる父*オンヴィタイカヤン]は\\n我等を創造せし真の[大神*オンカミ]』",
+   "en": "\"Onvitaikayan is the true Onkami who created us.\"",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "『そしてウィツァルネミテアとは、\\nその創造主に造反し、喰らい、\\nその座を奪いし者』",
+   "en": "\"Uitsualnemetia rebelled against him \\nand usurped his position.\"",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "『それまで我等全ての者は[桃源郷*らくえん]で[大いなる父*オンヴィタイカヤン]の元に暮らしていたが…』",
+   "en": "\"We lived in paradise with Onvitaikayan \\nuntil then, but...\"",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "『[大いなる父*オンヴィタイカヤン]が居なくなったことにより、\\n我等は[桃源郷*らくえん]を失った』",
+   "en": "\"Due to Onvitaikayan's disappearance, we \\nlost paradise.\"",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "『[大いなる父*オンヴィタイカヤン]のもとから放れたことにより、\\n他の者はそれで[解放者*ウィツァルネミテア]などと呼んでいるが…』",
+   "en": "\"Since we were cast away, others began \\ncalling Uitsualnemetia the liberator, \\nbut...\"",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "『[桃源郷*らくえん]を失った我等を待っていたのは\\n飢えや病、そして殺し憎しみ合う苦しみだ』",
+   "en": "\"We lost paradise. We suffer hunger, \\nsickness, hatred, and killing one \\nanother.\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "『本当に知らぬのだな』",
+   "en": "\"You really don't know, do you?\"",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "『おかしな男だ。どのような書物にもないような知識を持っているかとおもえば、赤子でも知っていることを尋ねる』",
+   "en": "\"You are a strange man. This is \\nknowledge so basic, it is not found in \\nbooks. Even babes know.\"",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "『第一、社を建てるときに、\\n[國師*ヨモル]がその[歪曲*わいきょく]したありがたい説法を\\nしなかったのか』",
+   "en": "\"When a shrine was erected, did no one \\ngive that distorted sermon of \\ngratitude?\"",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "社を‥‥ああ、あの時は、ありがたい話を延々と何時間も語ってくれたから、ありがたすぎて船を漕いでた。",
+   "en": "Right, the shrine... The speech of\\ngratitude was several hours long. They\\nwere so thankful, I nodded off.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "『ふ‥‥ふふっ‥‥ははははははっ。\\nそなた、式典の最中に眠りこけていたのか』",
+   "en": "\"Ha... haha... hahahaha. You were not \\neven awake during the ceremony?\"",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "そんなに笑えることか？",
+   "en": "Is it really that funny?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "『うむ、面白いぞ』",
+   "en": "\"Yes. It is amusing.\"",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "『ふふふ、そうか。\\nでは[大いなる父*オンヴィタイカヤン]をしらぬのなら、\\n我等シャクコポル族の歴史も知るまい』",
+   "en": "\"Hahaha... I see. If you do not know of \\nOnvitaikayan, then you must not know \\nabout the history of the Shakukopolu.\"",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "ああ…",
+   "en": "You're right...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "『よかろう、ではそれも話してやろう』",
+   "en": "\"Fine. I will explain that as well.\"",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "『[大いなる父*オンヴィタイカヤン]がいなくなり、\\nこの世にはヒトしか居なくなった』",
+   "en": "\"Without Onvitaikayan, only we people were left in this world.\"",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "『強き者が覇権を求める一方、\\n力を持たぬ者は常にその犠牲となる』",
+   "en": "\"When those with power sought hegemony, \\nthose without inevitably became \\nvictims of their plans.\"",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "『そして我等シャクコポル族は…』",
+   "en": "\"We, the Shakukopolu...\"",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "『このゲンジマル‥‥\\nエヴェンクルガ族のような武の才が\\nあるわけではない』",
+   "en": "\"We are not as skilled with blades as \\nthose of the Evenkuruga tribe. Like \\nGenjimaru, here.\"",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "『あのオンカミヤリューの民のような\\n妖しげな術が使えるわけでもない』",
+   "en": "\"But it does not mean we are able to \\nuse magecraft like those of the \\nOnkamiyaryu tribe.\"",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "『貧弱な肉体で何の取り柄もない‥‥\\nそれがシャクコポル族だ』",
+   "en": "\"Feeble bodies with no redeeming \\nskills... That is our reality.\"",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "『当然のように、我等の立場は弱かった。\\nいや、そんな生易しいものではない』",
+   "en": "\"Our position was weak. It is as simple as that.\"",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "『悪いことに、我等は[大いなる父*オンヴィタイカヤン]に\\n最も寵愛されていた種と言われていた』",
+   "en": "\"To make matters worse, we were known \\nas Onvitaikayan's most beloved tribe.\"",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "『それが他族の嫉妬を買い、\\n我等は長年の間、虐げられ続けてきた』",
+   "en": "\"This roused the jealousy of the other \\ntribes, and we were continuously \\noppressed.\"",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "『[奴隷*ケナム]のような‥‥\\nいや、[奴隷*ケナム]以下の扱いであった』",
+   "en": "\"Much like slaves... No, we were seen \\nas even lower.\"",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "『誰も助けてはくれなんだ。\\nそしてウィツァルネミテアとその眷属も\\n我等を見捨てたのだ‥‥』",
+   "en": "\"No one helped us. Uitsualnemetia's \\nfollowers turned their backs on us...\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "『一時はこの世のすべてを呪ったことも\\nあった』",
+   "en": "\"For a time, everyone in the world \\ndetested us.\"",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "待った。",
+   "en": "Wait.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "『ん…？』",
+   "en": "\"Hm?\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "何故、私にそのような話を。\\nそれはいわば部族の恥部を語って\\nいるようなものだ。",
+   "en": "Why are you telling me all of this?\\nIt almost sounds like you're\\nconfessing your tribe's shame to me.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "『ふふっ…良い。\\nこれは我等の誰もが知っていることであり、\\n決して忘れてはならぬこと』",
+   "en": "\"It's fine. Everyone knows, and it must \\nnever be forgotten.\"",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "『それにこの話、面白くなるのはここからだ』",
+   "en": "\"From this point on, the story becomes \\ninteresting.\"",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "『━━だが、全てに見捨てられたのではなかったのだ。我等は[大いなる父*オンヴィタイカヤン]に愛されていたというのは、本当のことだったのだ』",
+   "en": "\"We were not completely abandoned. It \\nis true that Onvitaikayan loved \\nus.\"",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "『何ものにも代えがたき力を、\\n授かっていたのだ』",
+   "en": "\"He bestowed upon us an unparalleled \\npower.\"",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "『それの力により我等は立ち上がった。\\n今まで我等を虐げていた者共も踏みつぶし\\n民を解放した』",
+   "en": "\"With that power, we rose up and \\ncrushed those who oppressed us, \\nliberating the people.\"",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "『そして我等シャクコポルだけの國、\\n『クンネカムン』を創ったのだ』",
+   "en": "\"And then we created our own nation--\\nKunnekamun.\"",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "『‥‥ああ、いかんな。\\nつい話すことに夢中になってしまったようだ。\\n許せ』",
+   "en": "\"...Ah, I shouldn't have--\\nIt seems I was caught up in my own \\ntale.\"",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "いや…",
+   "en": "It's fine...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "ところで、その力とはどんな力なんだ？",
+   "en": "By the way, what is this power you\\nspeak of?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "『すまぬが、そればかりは言えぬ』",
+   "en": "\"I apologize, but I cannot reveal it.\"",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "さすがに機密を話すわけにはいかないか。",
+   "en": "It makes sense that you would like to\\nkeep some secrets.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "『そういうわけではない。これは我等にとって神聖なこと。[猥*みだ]らに口にして良いものではない、ということだ』",
+   "en": "\"That isn't it. We consider it sacred. \\nIt would be improper for us to \\nspeak of it.\"",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "ふむ…",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "『しかし、[其方*そなた]も我等と同じ\\n[『忠実なる者』*クンネイェタイ]だと思ったのだが…』",
+   "en": "\"Because I believed you to be the same\\nas us, a kunneietai...\"",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "『だから一度、[其方*そなた]に会ってみたくなった』",
+   "en": "\"I wanted to meet you at least once.\"",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "『だが‥‥‥残念だ』",
+   "en": "\"It is regrettable...\"",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "失望したか？",
+   "en": "Did I disappoint you?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "『ふふふっ、そうでもない』",
+   "en": "\"Hahaha, it isn't that.\"",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "『不思議な男よな。\\n会って数刻にもならぬのに、\\n余にここまで語らせるとはな』",
+   "en": "\"You are an intriguing man. We have not \\nknown one another long, so for me to \\nspeak this much...\"",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "聖上、そろそろお時間に御座います。",
+   "en": "Your Majesty, it is almost time.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "『ああ、もうそんな時間か。\\nこれから楽しくなるというのに』",
+   "en": "\"Ah, already? It was just beginning to \\nbecome interesting...\"",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "『ハクオロ皇よ、\\n呼び出しておいてすまないが、\\n余はもう戻らねばならぬ』",
+   "en": "\"Well, my apologies for calling you \\nhere, but I must return now.\"",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "『残念だ』",
+   "en": "\"It is too bad.\"",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "あ、ああ…",
+   "en": "Y-Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "結局、何しに来たのか\\nよく判らなかったな",
+   "en": "In the end, I still don't know why I\\ncame here.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "『次も、このゲンジマルを迎えにやろう』",
+   "en": "\"Genjimaru will call upon you in the \\nfuture.\"",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "次？",
+   "en": "In the future?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "まさか…また来る気では‥‥",
+   "en": "He can't mean... that I'll have to come\\nall the way out here again... can he?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "『うむ、約束だ』",
+   "en": "\"Yes. It is agreed, then.\"",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "約束も何も、まだ何も…",
+   "en": "I didn't agree on--",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "『ではさらばだ。次を楽しみにしているぞ』",
+   "en": "\"Farewell. I look forward to our next \\nmeeting.\"",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "聞いてない‥‥",
+   "en": "You're not listening...!",
+   "pt": ""
+  }
+ ]
+}

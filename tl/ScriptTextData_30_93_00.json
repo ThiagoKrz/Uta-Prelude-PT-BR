@@ -1,0 +1,258 @@
+{
+ "file": "ScriptTextData_30_93_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『敵影補足！　来ます！』",
+   "en": "\"Enemy reinforcements are coming!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "門の閉鎖を。",
+   "en": "Close the gate.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いや、門は開けたままでいい。このまま奴等を誘い込む。",
+   "en": "No, leave the gate open.\\nWe'll lure them in...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "では‥‥あれを？",
+   "en": "That is your plan?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ああ。何者か知らんが、その[面*ツラ]を\\n拝ませてもらおうか。",
+   "en": "Yeah. I don't know who they are,\\nbut I'm guessing we'll find out\\nwhen we get there.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "クロウ、いけるなЧ",
+   "en": "Kurou, can you do it!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ウイッス。",
+   "en": "Yes, sir!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "砦柵起こすぞЦ",
+   "en": "Raising the barriers!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "\\nうらァそこ、チンタラするなぁЦ",
+   "en": "\\nHey, you there! Get to it!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あの時と同じか‥‥",
+   "en": "Just like that one time...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥まさか、お前に強襲されたあの時の教訓が、こうも早く役立つことになるとはな。",
+   "en": "...I never imagined what I learned from your attack that one time would come in handy this soon.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "皮肉…と言うべきですか？",
+   "en": "Is this not ironic?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『敵、侵入Ц』",
+   "en": "\"The enemy has invaded!!\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "オボロ！",
+   "en": "Oboro!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "[弓衆*ペリエライ]、前へ！",
+   "en": "Perierai, forward!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "いけるな？",
+   "en": "Can you do it?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ハ、ハイЦ",
+   "en": "Y-Yes!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "[蒼組*あおぐみ]、構えЦ",
+   "en": "Blue Team, ready!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "[朱組*あかぐみ]、構えЦ",
+   "en": "Red Team, ready!!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "砦柵作動後、一斉射撃。",
+   "en": "After the barriers go up, fire your\\nvolleys together.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "砦柵、起こせ！",
+   "en": "Raise the barriers!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "[撃*て]ッ！",
+   "en": "Fire!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『━━！』",
+   "en": "\"...!\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "これで終わりだ。取り押さえる。",
+   "en": "That's the end of that. Seize them.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『敵、第一砦柵を突破しましたЦ』",
+   "en": "\"The enemy has breached the first \\nbarriers!!\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "━━何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "どういう事だ。",
+   "en": "What's going on?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "奇襲に失敗し脚も封じられたというのに、まだ退こうとしない。",
+   "en": "Their surprise attack failed, and we\\nblocked their movement, but they still\\nwon't retreat.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "第二砦柵を起こした後、再度一斉射撃。同時に[出陣*で]るぞ！",
+   "en": "After the secondary barriers go up,\\nfire your volleys again. Let's go!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "二人とも、あまり離れるな。",
+   "en": "You two, stay close.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ハ、ハイ。",
+   "en": "O-OK.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ん。",
+   "en": "...'K.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "上げろЦ",
+   "en": "Raise the barriers!!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "行くぞ、遅れをとるなЦ",
+   "en": "Let's go! Do not slow down!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ハイ",
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『オォォォォォォ┻╋╋┳ッЦ』",
+   "en": "Yes, sir!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "総員、騎乗。",
+   "en": "Everyone. Let us ride.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "[出陣*で]るぞテメェ等Ц",
+   "en": "We're movin' out!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "\\n旗を掲げろ、[鉦*かね]を打ち鳴らせЦ",
+   "en": "\\nRaise the flag!\\nSound the alarm!!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『オォォォォォォ┻╋╋┳ッЦ』",
+   "en": "\"Yes, sir!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "さて、初仕事ですわね。",
+   "en": "Now then, this shall be my first task.",
+   "pt": ""
+  }
+ ]
+}

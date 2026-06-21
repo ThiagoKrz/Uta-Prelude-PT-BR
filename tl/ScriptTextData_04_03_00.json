@@ -1,0 +1,120 @@
+{
+ "file": "ScriptTextData_04_03_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あら、いらっしゃ～い。",
+   "en": "Ah, come in!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "一つ‥‥聞いていいか。",
+   "en": "May I ask you... something?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "何ですの？",
+   "en": "Ask away.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何故、ここに部屋がある。",
+   "en": "Why are you living here?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "見晴らしが良くて心地いいからですわ。",
+   "en": "Because this place has a splendid view,\\nand because it feels quite comfortable.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そうではなくて、何でここにお前の部屋が\\nあるのか聞いているんだ。",
+   "en": "That's not what I meant. Why do you have a room in this particular building?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ここに住むからに決まってますわ。",
+   "en": "Because this room has every amenity\\none could ever want.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "確か、住まいは好きに決めていいって\\n言いましたわよね？",
+   "en": "As I recall, you told me to live wherever I please, did you not?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "確かに言った。\\nだがそれは[此処*ここ]でという意味でなくて━━",
+   "en": "Well, yeah, but I didn't mean here--",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ここは素敵な場所ですわね。\\nしかも、三食付きの上に呑み放題ですもの。",
+   "en": "This place is magnificent. Not only do I\\nget three square meals a day, but I also\\nget to drink to my heart's content.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "勝手に呑み放題にするな。",
+   "en": "Please don't drink to your heart's\\ncontent.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "やけに酒臭いと思ったら、この酒樽━━",
+   "en": "And I thought this room reeked of\\nalcohol before... This sake barrel--!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "最近頻発する酒泥棒の正体はお前か。",
+   "en": "Wait, are you the thief who's been\\nstealing all our sake lately!?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "泥棒だなんて人聞きが悪いですわ。",
+   "en": "You tarnish my reputation by calling\\nme a thief.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "晩酌にちょっと持ってきただけですのに。",
+   "en": "I only drink a little alcohol with\\ndinner.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "山と積んであるこれが、ちょっとか",
+   "en": "She calls this heaping pile \"a little\"?",
+   "pt": ""
+  }
+ ]
+}

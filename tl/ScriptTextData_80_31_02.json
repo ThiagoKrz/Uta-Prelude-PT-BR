@@ -1,0 +1,96 @@
+{
+ "file": "ScriptTextData_80_31_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ゲンジマル、何故‥‥』",
+   "en": "\"Genjimaru, why...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "聖上、理由は…いずれわかるときが来ます故、今はご容赦を。",
+   "en": "Your Majesty, I... I am sure you will \\nunderstand my reasons some day. Right \\nnow, I beg only for your forgiveness.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『邪魔だてするつもりか！』",
+   "en": "\"You intend to stand in my way!?\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "たくさんの國が滅んで、たくさんの人が死んで…もう十分じゃないですか！",
+   "en": "So many people have died, and so many \\ncountries have fallen... Haven't you \\nhad enough of this!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『虐げられ続けてきた我が一族の悲願達成の為、仕方無い事なのだ！』",
+   "en": "\"I had no other choice if I wanted to \\nfulfill the deepest wishes of my tribe. \\nWe have suffered for so long.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "自分達だけが被害者だなんて、そんなの只の思い上がりです！",
+   "en": "Constantly thinking of yourselves as the\\nonly victims in the world is so\\nincredibly conceited!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『余を‥‥\\nクンネカムンを、愚弄する気かっЧ』",
+   "en": "\"You...! You dare make light of our \\nstruggles!? The struggles of my \\nbeloved Kunnekamun!?\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "クンネカムン皇、もう一度だけお考え\\n直しを！",
+   "en": "Owlo of Kunnekamun, I beg of you to \\nreconsider!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『くどいっ！　今更後へは退けぬ、それがこの國の運命なのだ！』",
+   "en": "\"Enough! I cannot turn back now. This is \\nthe fate of the country!!\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "[皇*オゥルォ]さえ和平を望めば、我らオンカミヤムカイが全力で交渉にあたりましょう！",
+   "en": "If you only wish for peace, then \\nOnkamiyamukai shall put forth \\nall of our strength into mediation!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『そうやって高みから見下ろして全てを意のままにするのが[其方*そなた]らのやり口か…思い上がるなっ！』",
+   "en": "\"Is that how it is!? Everything is done \\nas you dictate while you look down on \\nothers from above!? Such conceit!\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『こんな日が来るとは考えたくなかった……ハクオロ』",
+   "en": "\"I did not want to believe this day would \\ncome... Hakuowlo.\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "クーヤ、やはり考え直す気はないのだな。",
+   "en": "Kuuya, you have no intentions of \\nreconsidering?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『もはやどちらが正しいかなどと言い争う気もない。[其方*そなた]が止めるか余が押しきるか、只それだけだ！』",
+   "en": "\"I have no desire to argue over who is \\nin the right any longer. Either you \\nstop, or I force my way through!\"",
+   "pt": ""
+  }
+ ]
+}

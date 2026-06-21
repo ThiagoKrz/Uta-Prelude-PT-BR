@@ -1,0 +1,192 @@
+{
+ "file": "ScriptTextData_30_82_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どうぞ。",
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ああ、すまない。",
+   "en": "Ah, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "どうしたんですか、難しい顔して。",
+   "en": "What's wrong? You look worried.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "いや‥‥先の[戦*いくさ]のことを思い出していた。",
+   "en": "Huh? Oh... I was just thinking about\\nthe recent battle.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ああも無防備でなかったら、そう簡単に攻められることはなかっただろうとな。",
+   "en": "If they weren't defenseless like that,\\nI imagine we wouldn't have been able\\nto attack them so easily.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "シケリペチム皇ニウェか‥‥",
+   "en": "Niwe, the owlo of Shikeripechim...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あの男があれで諦めたとは思えん。\\n今のままでは何時再び攻め込まれても、\\nおかしくはないだろうな。",
+   "en": "I can't imagine that he's given up.\\nIn fact, I wouldn't be surprised if he\\nattacked us soon.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "え‥‥でも、その為に國境の城を建てたりとかしましたよね。",
+   "en": "Hmm... But that's why we built a \\nstronghold on the border, right?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あれだけでは抑止力として不十分だ。",
+   "en": "I doubt it will be enough to deter him.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "攻めにくいとは感じるだろうが、攻め込むことを[躊躇*ためら]わせる、決定的なことに欠ける。",
+   "en": "Sure, it may be highly defensible, but\\nit lacks a crucial element that would\\nmakes him hesitant to attack.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "はあ…",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "やはり、彼女の力を借りるしかないか…",
+   "en": "We have no choice but to ask for her\\nhelp, after all...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "はい‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "お呼びですか、ハクオロ様。",
+   "en": "You called, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ああ、貴女に是非頼みたいことがある。",
+   "en": "Yes, there is something I must ask of\\nyou.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "はい、何なりと。",
+   "en": "Yes, anything.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ここ最近、近隣諸國が何かしらの形で手を結んでいることは知っていると思う。",
+   "en": "Lately, as I'm sure you're aware,\\nthe surrounding countries have\\njoined forces, in a way.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "こちらも是非その中に加わりたい。",
+   "en": "And, we would like to join their\\nalliance.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "頼まれてくれるか。",
+   "en": "Would you be able to ask them for me?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "はい、早急に取り計らいいたします。",
+   "en": "Yes, I shall make arrangements at once.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ここへ来て早々にすまない。",
+   "en": "I'm sorry for asking you to do this\\nso soon after you arrived.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "いいえ、それが[國師*ヨモル]たる[私*わたくし]の務め。",
+   "en": "Do not apologize. It is my duty as a \\nyomoru.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "それに[私*わたくし]自身、[皇*オゥルォ]の力になりたいのです。",
+   "en": "Personally, I would like to be of \\nassistance to you.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ありがとう、感謝している。",
+   "en": "Thank you, I really appreciate it.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "はい…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "━━お茶です！",
+   "en": "Here's some tea!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "わたっЧ",
+   "en": "*Gasp!!*",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "な、何だ…？",
+   "en": "Wh-What the--!?",
+   "pt": ""
+  }
+ ]
+}

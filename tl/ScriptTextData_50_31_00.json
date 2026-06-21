@@ -1,0 +1,66 @@
+{
+ "file": "ScriptTextData_50_31_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふぁ└─┐！　立ち番なんてかったりぃな。こんな所に敵が来るはずねえのによ。",
+   "en": "*Sigh*... Standing watch is so boring. There's no way any enemies would come here.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "いい気なもんだぜ。自分等だけで酒盛りして熟睡なんてな。",
+   "en": "They've got it easy. They can have \\na drinking party and sleep soundly...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "うわЧ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "それは気の毒だ。ならば皆平等に与えてやらねばならないな。貴様等によって[謀*たばか]られ、散っていった者達の無念を。",
+   "en": "It is indeed unfair. I shall treat \\neveryone equally and avenge those whose \\nlives were lost to your treachery.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "おっ、おま‥‥敵しゅ━━",
+   "en": "Ah, agh... Enemy atta--",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『て、敵襲ーッ、敵襲┻╋┳ッЦЪ』",
+   "en": "\"Enemy attack! Enemy attack--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[出陣*で]るぞ。",
+   "en": "Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ハッ━━、お供させていただきます。",
+   "en": "Yes, sire. I shall accompany you.",
+   "pt": ""
+  }
+ ]
+}

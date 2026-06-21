@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_50_41_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "目指すはシケリペチムの[皇*オゥルォ]、ニウェの首のみ。",
+   "en": "We are only after the owlo of \\nShikeripechim, Niwe.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "これで最後だ‥‥",
+   "en": "This is the final battle...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "突撃Ц",
+   "en": "Charge!!",
+   "pt": ""
+  }
+ ]
+}

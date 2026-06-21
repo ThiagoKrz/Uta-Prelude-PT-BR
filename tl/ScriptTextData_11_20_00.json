@@ -1,0 +1,1008 @@
+{
+ "file": "ScriptTextData_11_20_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ハァ、ハァ、ハァ、ハァ━━』",
+   "en": "\"*Pant* *pant* *pant* *pant*\"...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『糞ッ、俺としたことがなんてドジを━━』",
+   "en": "\"Dammit, I was careless--\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『どちらへ行くつもりですか？』",
+   "en": "\"Where do you think you're going?\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『ッЧ』",
+   "en": "\"Huh!?\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "残念ですが、ここから先は行き止まりです。",
+   "en": "\"Unfortunately for you, this ends here.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『クッ‥‥』",
+   "en": "\"...!\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "賊が忍び込んだとのことでしたが、\\n皇城の倉に手を出すとは大胆なことを。",
+   "en": "I heard that a thief had slipped in,\\nbut to lay your hands on palace goods?\\nHow daring.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "手荒な真似はしたくありません。\\n大人しく投降してください。",
+   "en": "I would prefer not to do anything too \\nviolent. Please surrender peacefully.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『ハッ、随分と舐めてくれたものだな』",
+   "en": "\"Hmph, you underestimate me.\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『まさか、たった一人で、この俺を\\n取り押さえられるとでも思っているのか？』",
+   "en": "\"Do you really think you can capture me? \\nBy yourself?\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ええ。\\nあなた程度でしたら私一人で十分です。",
+   "en": "Yes. I am more than capable of doing so, \\nconsidering your abilities.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『何ッЧ』",
+   "en": "\"What!?\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "抵抗するだけ無駄です。\\n貴方では私に勝てません。",
+   "en": "It's useless to resist. You will not \\nget the better of me.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "もっとも、さすがにその逃げ足には追いつけそうにありませんね。",
+   "en": "However, it appears that I wouldn't be \\nable to keep pace if you were to run.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ですから捕まりたくないのなら逃げることです。背を向け、尾を巻いて、全力で、相応の哀れな悲鳴をあげながら。",
+   "en": "If you don't want to be captured, then \\ngo. Run as fast as you can, tail between \\nyour legs and wailing piteously.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『‥‥‥‥言ってくれたな』",
+   "en": "\"...Since you said it--\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『ならば試してみるかЧ』",
+   "en": "\"--shall I try it!?\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "無駄な贅肉のない均衡のとれた肉体‥‥\\n速さに重点をおいた戦術を得意としますか。",
+   "en": "A well-built body with no excess fat...\\nYou must specialize in tactics that\\nleverage your speed.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『なに？』",
+   "en": "\"What?\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "感覚が鋭く、[武人*もののふ]としての資質も悪くない。",
+   "en": "Your senses are astute, and your natural \\nability as a mononofu isn't poor either.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "おそらく、ほとんど負けるということを\\n経験していないのでしょう。",
+   "en": "It's likely that you've never \\nexperienced a loss in battle.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "自惚れ、驕り高ぶるには、\\nこの上ないですね。",
+   "en": "As a result, you must be quite arrogant. \\nMaybe even a little conceited.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "そして、その驕りは\\n冷静な判断力を鈍らせる。\\n相手との力量の差も計れないくらいに。",
+   "en": "That arrogance dulls your judgement.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『弱い獣はよく吠えると言うが、\\n貴様も同じようだな』",
+   "en": "\"...Weak animals are all bark, no bite. \\nYou appear to be the same.\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ふふっ…その吠えるだけの獣に、\\n何を尻込みしているのです？",
+   "en": "Haha, then why hesitate against an \\nanimal that only barks?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『━━ッЦ』",
+   "en": "\"...!\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "まさか、怖じ気づいたのですか？",
+   "en": "Could it be... you're frozen with fear?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ギリッ━━！",
+   "en": "*Clink!*",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『言わせておけばЦ』",
+   "en": "\"Say what you will!!\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『━━ッ』",
+   "en": "\"...!\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "こいつ‥‥\\nただ突っ立ってるように見えて隙がない。\\n下手に飛び込めばその槍で串刺しか",
+   "en": "He... has his guard up, despite his\\ncasual stance. If I act rashly, he\\ncould impale me with that spear of his.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "だが、懐にさえ飛び込めば‥‥",
+   "en": "But if I just jump at his chest...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そこッ！",
+   "en": "There!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『ハァァァァァァァァァァァァァァッЦ』",
+   "en": "\"Haaaaaaaaahh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『なッ━━』",
+   "en": "\"Wha--\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "わずかな隙をつき、一気に間合いを詰める。",
+   "en": "Oboro launches himself toward the tiny\\nopening in his adversary's defense.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "━━が、そこには既に、それを読んでいたかのように鉾先が向けられていた。",
+   "en": "But his enemy's spearpoint is ready and waiting, filling the opening before Oboro does.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『クッ━━』",
+   "en": "\"Dammit--!\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "辛うじてそれを[躱*かわ]すが、槍の先が[外套*アペリュ]を掠める。",
+   "en": "Oboro barely manages to dodge it,\\nbut his cloak isn't so lucky.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "その瞬間━━",
+   "en": "Then--!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "クン━━！",
+   "en": "*Whoosh!*",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "槍に捻りが加わり、[かかり*・・・]がオボロの[外套*アペリュ]に捲き絡み付く。",
+   "en": "The spear twists deviously and catches a firm hold of Oboro's aperyu.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "そしてそのままオボロの[躰*からだ]が\\n一気に持ち上げられたかと思うと、\\n唸りをあげ地面に叩きつけられた。",
+   "en": "Oboro is instantly lifted into the air,\\nand then slammed into the ground just\\nas quickly.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "地がめり込み、地響きが起こるほどの衝撃が\\nオボロを襲う。",
+   "en": "The force of his impact creates an Oboro-sized crater in the ground.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥カハッЦ",
+   "en": "...Agh!!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "良い太刀筋です。",
+   "en": "Good swordsmanship.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "とても素直で先が読める程の。",
+   "en": "However, it is straightforward.\\nPredictable.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "グ‥‥",
+   "en": "Krgh...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "あれを喰らって、まだ意識がありますか。",
+   "en": "Are you still conscious? After a blow \\nlike that?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "グ‥‥ゥ‥‥",
+   "en": "Argh...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "名前を聞かせてもらえますか？",
+   "en": "...May I have your name?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ひ、人に‥‥名を尋ねるなら‥‥\\n自分から…名乗るんだな。",
+   "en": "I-If you... ask for someone's name... \\nyou should say yours... first.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥そうでしたね。\\n私の名は『ベナウィ』です。",
+   "en": "...You're correct. My name is Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ベナウィ‥‥",
+   "en": "Benawi...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "なるほど‥‥な、お前が…あの‥‥",
+   "en": "I see... Y-You are... Um...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "さあ、貴方の名前を教えてもらえますか。",
+   "en": "Now, will you please give me your name?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "オボロ。",
+   "en": "\\nOboro...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "オボロ‥‥",
+   "en": "Oboro...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥‥‥‥そうですか。",
+   "en": "Is that so...?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "殺せ‥‥",
+   "en": "Kill me...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "[晒*さら]し者になる気はない‥‥殺せ‥‥",
+   "en": "I don't plan on being publicly ridiculed... Kill me.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "どうした‥‥殺せЦ",
+   "en": "Why aren't you...? Kill me!!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "待て‥‥何処へ行く気だ！",
+   "en": "Wait... Where do you think you're \\ngoing!?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "致命傷ではありません。\\n運が良ければ逃げきることも出来るでしょう。",
+   "en": "It isn't a fatal wound. If luck is on \\nyour side, you might be able to escape.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "な‥‥",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "何の‥‥何のつもりだЦ",
+   "en": "What...? What do you want!?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "情けをかけるか！",
+   "en": "Is this pity!? Or mercy!?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "何とか言え！",
+   "en": "Say something!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "弱い獣ほど吠える‥‥ですか。\\n貴方の言う通りのようです。",
+   "en": "\"Weak animals are all bark,\" was it? \\nIt's just as you said.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "な‥‥何だ…と？",
+   "en": "Wh-What did you say?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "私が手をかける価値もありません。\\nそんなに死にたければ勝手にすることです。",
+   "en": "There's no point in dealing with you. If \\nyou would like to die so badly, do it \\nyourself.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "そこで地に這いつくばっていれば、\\n他の者が先を争って\\nその首を上げてくれることでしょう。",
+   "en": "If you grovel on your hands and knees, \\nsomeone else will attack first and \\nbehead you.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "待て‥‥",
+   "en": "Wait...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "それで、\\n貴方の気が済むのであれば‥‥ですが。",
+   "en": "Well, if that's all, then...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "待て！",
+   "en": "Wait!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "『それでは‥‥いずれまた』",
+   "en": "\"See you again.\"",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "待てェЦ",
+   "en": "Wait!!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "俺が‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "おれが‥‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ウ‥‥ゥ‥‥",
+   "en": "Grgh...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ウオォォォォォォォォォォ┻╋╋┳ッЦЪ",
+   "en": "Gaaaahhhhh--!!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "おと～さん、これ～",
+   "en": "Daaaddy, here!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "準備が整うと、\\nアルルゥは満面の笑みを浮かべて\\n大きな袋を差し出してくる。",
+   "en": "When it's finally ready, Aruruu has a\\nhuge smile on her face as she offers\\nme a large bag.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "大人がスッポリと入れるくらいの\\n大きく厚い布で出来た袋だ。",
+   "en": "The bag is large enough--and made from a thick enough material--to carry a full-grown adult inside.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "本当に…やるつもりか？",
+   "en": "You really... wanna do this?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "嬉しそうに、うなずいちゃってるよ",
+   "en": "Now there's a happy-looking nod.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "ああ、シッポがあんな勢いよく‥‥\\nやる気満々だ",
+   "en": "Her tail is wagging eagerly...\\nShe's really excited.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ハチミツハチミツ～、きゃっほぅ。",
+   "en": "Honey! Honey! Woohoo!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "トホホホ…\\nまさかハチの巣取りにつき合わされるとは",
+   "en": "Hahaha... I never imagined I'd be forced\\nto accompany her on a honeycomb hunt.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "こんな袋をかぶっても、\\n何匹かは刺されるんだろうなぁ…",
+   "en": "But even if I wear this bag, I'll still\\nget stung by a few bees, won't I...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "それじゃ、やるね。",
+   "en": "Alright, let's go.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "あ‥‥ああ…",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "ウ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "オボロЧ　\\nお前、そのケガ━━",
+   "en": "Oboro!? You're injured--!",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "オボロ！　\\nどうした、しっかりしろ！",
+   "en": "What happened, Oboro!? Come on,\\npull yourself together, man.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "『探せーッ、この辺りに潜んでいるはずだЦ』",
+   "en": "\"Keep searching! He must be hiding \\naround here!!\"",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "まさか追われて━━Ч",
+   "en": "Are they looking for him?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "オボロ、この中に入れ！",
+   "en": "Quick, Oboro! Get inside.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "キサマら！　\\nこの辺りで怪しい男を見なかったかЧ",
+   "en": "You there! Have you seen a suspicious \\nman around!?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "怪しい男？　\\nいえ、見かけませんでしたが。",
+   "en": "A suspicious man?\\nNope, can't say we have.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "本当かЧ　隠すとためにならんぞ。",
+   "en": "Really!? It'll only bring you harm if \\nyou help him!",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "おと～さん、あっち。",
+   "en": "Daaaddy, that way.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "アルルゥ？",
+   "en": "Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "む、知っているのかЧ",
+   "en": "Hm? Do you know where he went!?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "向こうに何かいる。",
+   "en": "Something's over there.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "この奥か！　行くぞ！",
+   "en": "Deeper in! Let's go!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ハッ！",
+   "en": "Alright!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "アルルゥ、この奥って確か‥‥",
+   "en": "Aruruu, deeper in, is certainly...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "ウソじゃないよ、何かいる。",
+   "en": "I'm not lying. There really is\\nsomething over there.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "『あ゛ぃ┻╋╋┳ッЦ』",
+   "en": "\"Ah--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "『痛っ、\\n隊長、ハ、ハチであります┻╋╋┳ッЦ』",
+   "en": "\"Ow!! C-Captain!! It's b-bees!!\"",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "『ひ、怯むな、進めぇ┻╋┳Ц』",
+   "en": "\"D-Don't hesitate! Move forward--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "『む、無理であります隊長ぉЦ』",
+   "en": "\"I-It's impossible, Captain!!\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ハチミツ、ハチミツ。",
+   "en": "Honey, honey!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "パタパタパタ‥‥",
+   "en": "*Swish* *swish* *swish*...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "うぁ‥‥‥‥",
+   "en": "Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "ッ‥‥お‥‥俺に構うな。",
+   "en": "Ack... D-Don't... worry about me.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "これ以上あんたらに…\\n迷惑をかけたくない‥‥",
+   "en": "I don't want to cause you any more \\ntrouble...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "今更何を言ってる。そら、つかまれ。",
+   "en": "You can't be serious? Hold on.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "しか…し…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "このままでは間違いなく奴等に捕まる。",
+   "en": "They'll definitely catch you like this.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "お前がいなくなれば、ユズハはどうなる。\\nお前はまだ、死ぬわけにはいかない筈だ。",
+   "en": "And then, what'll happen to Yuzuha?\\nYou don't get to die just yet.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "‥‥‥そうだ、\\n俺は捕まるわけにはいかない。",
+   "en": "...You're right. I can't be caught.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "だが、それ以上に、\\nあんたらを巻き込むわけにはいかないんだ。",
+   "en": "But... I don't want the two of you \\ninvolved any further than this.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "これ以上…巻き込むわけには‥‥",
+   "en": "You cannot... be involved... any \\nfurther...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "強情な奴だな…",
+   "en": "You're pretty stubborn, you know that?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "分かった。\\nだが傷の手当だけは受けていけ。",
+   "en": "Alright, but at least let us get you\\nsome medical treatment.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "そのままでは、とても逃げきれない。",
+   "en": "You won't be able to get away without\\nit.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "‥‥‥‥‥‥すまない。",
+   "en": "...Sorry.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "ん…しょ‥‥",
+   "en": "Mmm... Here.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ギュッ、キュッ…",
+   "en": "*Smoosh* *smoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Hah...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "っ‥‥ありが…とう。",
+   "en": "Agh... Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "でも、お姉ちゃんみたいにうまくないから。",
+   "en": "But, I'm not as good as Sis.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "いいや、だいぶ楽になった。\\n本当に…感謝してる…",
+   "en": "No, I feel much better. You have my \\nthanks. Really.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "そうか、皇城の倉に手を出して…",
+   "en": "Ah, I see. You stole from the royal storehouse...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "それで、他の連中はどうした。",
+   "en": "So, what happened to the others?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "今回は俺だけだ。\\n個人的なものだからな‥‥",
+   "en": "I was alone. It was a personal matter, \\nso...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "個人的？",
+   "en": "Personal?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "ああ、どうしても大金が必要だった。",
+   "en": "Yes, I required a large sum...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "[紫琥珀*ムィ・コゥーハ]か…",
+   "en": "For purple amber, huh?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "世話になった。この礼はいつか必ず返す。",
+   "en": "I am in your debt. I will certainly \\nrepay you one day.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "あ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "本当に行くのか？",
+   "en": "Are you really leaving?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "ああ、これ以上ここにいると、\\nあんた達も仲間と思われる。",
+   "en": "Yes, if I stay much longer, they'll \\nassume you were my accomplices.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "大丈夫だ、\\n俺は簡単に捕まる気も、くたばる気もない。",
+   "en": "It'll be fine. I don't plan on being \\ncaptured or dying in the process.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "あの男に…このカリを返すまでは‥‥",
+   "en": "Until... I get my revenge on him...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "オボロ‥‥",
+   "en": "Oboro...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "『いたぞ、あそこだ！』",
+   "en": "\"There, he's over there!\"",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "『散らばれ！　回り込んで包囲しろ！』",
+   "en": "\"Split up! Surround him!\"",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "おと～さん…",
+   "en": "Daaaddy...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "大丈夫だ。あの男ならきっと逃げ延びる。",
+   "en": "It'll be fine, he's definitely capable\\nof running away from them now.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "ん…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "捕まるなよ‥‥",
+   "en": "You better not get caught...",
+   "pt": ""
+  }
+ ]
+}

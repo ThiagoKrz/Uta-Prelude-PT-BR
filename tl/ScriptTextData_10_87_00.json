@@ -1,0 +1,942 @@
+{
+ "file": "ScriptTextData_10_87_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥アンちゃん‥‥生きてるかぁ～？",
+   "en": "...Brother... you still alive?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥‥どうにか‥‥親ッさんは～？",
+   "en": "...Somehow. What about you, Teoro?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "こっちも‥‥どうにかな～‥‥",
+   "en": "Me, too... Somehow...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "大丈夫‥‥ですか？",
+   "en": "Are you... OK?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ああ、エルルゥのおかげで助かった…",
+   "en": "Yeah, we were saved thanks to you,\\nEruruu...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハイ。",
+   "en": "A-Ah... Yes...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "あ‥‥血が出てます。すぐに手当てしますね。",
+   "en": "You're bleeding... I'll patch you up \\nright away.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "頼む…",
+   "en": "Please do.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ほら、お前さんも。",
+   "en": "Hey, you are, too.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "おう、悪ぃなあ。",
+   "en": "Oh, sorry.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ふふっ、こうしてると、昔を思い出すねぇ。",
+   "en": "Hehe, this reminds me of old times.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "擦傷だらけで狩りから帰ってきたお前さんを、こうして手当して…",
+   "en": "Patching you up when you came back from \\nhunting, all covered in scratches.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そうだなぁ、あの頃のカァちゃんは可愛かったっけなぁ。",
+   "en": "You're right. You were really cute back \\nthen, weren't you, Ma?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『あ゛┻╋╋┳ッЦЪ』",
+   "en": "\"Ah--!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "クスッ━━",
+   "en": "Hehe...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "いいなぁ‥‥",
+   "en": "It must be nice...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "何か言ったか？",
+   "en": "What was that?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "い、いえ、何でも‥‥",
+   "en": "O-Oh, it was nothing...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "はい、これでよしっと。",
+   "en": "Alright, there we go.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "すまない。結局、エルルゥには助けてもらってばかりだな。",
+   "en": "I'm sorry. In the end, you're always\\nhaving to save me, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ぁ‥‥そ、そんなこと、ないですよ～",
+   "en": "A-Ah, that's not true!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "アルル━━どうしてここに？",
+   "en": "Aruruu, why are you here?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "コラ、待ちなさい！",
+   "en": "H-Hey! Hold it!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "あぅ。",
+   "en": "Ow...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "危ないから来ちゃダメって言ったのに、また言いつけ破って━━",
+   "en": "I told you not to come because it's \\ndangerous. Why don't you ever listen?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "え？",
+   "en": "\\nH-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "どうしたの、そのお腹？",
+   "en": "What happened to your stomach?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "お腹？",
+   "en": "...Her stomach?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "見ると、アルルゥのお腹がぽっこりと膨れている。",
+   "en": "I look at Aruruu's stomach and notice\\nthat it seems to be swollen.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "アルルゥ‥‥何それ？",
+   "en": "Aruruu... What's going on?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "う～‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "アルルゥ？",
+   "en": "Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥赤ちゃん。",
+   "en": "...Baby.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "赤ちゃん？",
+   "en": "B-Baby?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "アルルゥの赤ちゃん。",
+   "en": "Aruruu's baby.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "アルルゥがスリスリとお腹をさすると、\\n『それ』はモゾモゾと[蠢*うごめ]く。",
+   "en": "Aruruu rubs her stomach and it starts\\nsquirming.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "動いた。",
+   "en": "It moved.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "なぁんだ、そうな‥‥‥‥‥",
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "\\nえЧ",
+   "en": "\\nHuh!?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "あ、赤ちゃんって‥‥",
+   "en": "A-A baby?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "アルルゥと、おと～さんの赤ちゃん。",
+   "en": "Aruruu and Daaaddy's baby.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "い━━Ч",
+   "en": "What!!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "次の瞬間、すべての視線が一斉に集まる。",
+   "en": "Everyone's gaze turns to me.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ハ、ハ、ハクオロさんЩ",
+   "en": "H-H-Hakuowlo!!?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "アンちゃん‥‥やるなぁ。",
+   "en": "Now you've done it...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ちょ、ちょっと…",
+   "en": "W-Wait...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ハクオロさんЦ",
+   "en": "Hakuowlo!!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "だ、だから違うЦ",
+   "en": "I-It's not like that!!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『キュ～ッ…』",
+   "en": "\"Mraaawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『キュ～ッ、キュ～ッ…』",
+   "en": "\"Mrawr, mrawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "何だ、この音‥‥いや、何かの鳴き声？",
+   "en": "What's that sound... It sounds like\\nthe cry of some kind of small animal?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "うぅ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "アルルゥ、その服の中‥‥本当は何を隠してるんだ。",
+   "en": "Aruruu, tell us the truth... You're\\nhiding something in your clothes,\\naren't you?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あっ━━",
+   "en": "Ah...!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "アルルゥの懐に手を入れ、中で鳴いていたモノを取り出す。",
+   "en": "I reach into the folds of Aruruu's\\nclothes and pull out something that's\\ncrying...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "小さな毛深いそれは、どこかで見たことがあるような━━と言うより…",
+   "en": "It's small and furry... I feel like I've\\nseen it somewhere before--or rather...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "おい、そいつぁ━━[『主』*ムティカパ]の赤ん坊じゃねぇか！",
+   "en": "Hey, isn't that... Mutikapa's baby!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "やはり‥‥しかし何だってそんなものを。",
+   "en": "You're right, but... why does she have\\nit?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "アルルゥ、こんなのを何処から…",
+   "en": "Aruruu, where did you...?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "約束‥‥",
+   "en": "Promise...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "約束？",
+   "en": "\"Promise\"?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "約束‥‥したから。",
+   "en": "Because... I promised.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "約束したって‥‥何を言ってる",
+   "en": "She promised...? What does she mean?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "こりゃまた厄介なものを。どうするニ。",
+   "en": "This'll be trouble. What are we gonna \\ndo?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "どうするって、こんな赤ん坊じゃ親が死んじまったら生きてけねぇ。",
+   "en": "What are we gonna do? Mutikapa's dead, \\nso it can't survive...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "それに、万が一生き延びたとしても、\\n何時かこいつもヒトを襲うようになる。",
+   "en": "But even if it does, it'll attack \\npeople, too, at some point.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "可哀想だが‥‥[殺*や]るしかねェな。",
+   "en": "It's sad, but... we gotta kill it.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "だな。",
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "仕方ないダニ。",
+   "en": "There's no gettin' around it.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "アンちゃん、そいつをこっちに━━",
+   "en": "Brother, bring it here--",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "『ダメッЦ』",
+   "en": "\"No!!\"",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あ━━Ч",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "突然、アルルゥは[『主』*ムティカパ]の赤ん坊を奪うと、そのまま走りだす。",
+   "en": "Aruruu suddenly grabs Mutikapa's baby and tries to run off.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "お、おい、何処へ持ってく気だ！",
+   "en": "H-Hey, where are you gonna take it?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "さぁ、アルルゥ。そいつをこっちに寄こすんだ。",
+   "en": "Aruruu, hand it over.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ヤ…",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "イヤって…",
+   "en": "No...?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "いいかアルルゥ。気持ちは判らんでもねぇが、そいつを放っておくワケにゃいかねぇんだ。",
+   "en": "Listen, Aruruu. I know how you feel, \\nbut we can't leave it alone.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "一時の情けが、取り返しのつかない事態になることだってある。判るな？",
+   "en": "Sometimes, a moment of mercy becomes \\nsomething we can't take back. Do you \\nunderstand?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ふるふる…",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "そいつをそのまま生かしてたら、いつか人を襲うようになる。",
+   "en": "If we let it live, it'll hurt people \\none day.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "それが判らねぇ程、子供じゃねェだろう。",
+   "en": "You're old enough to understand what \\nthat means, right?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ヤ‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "ヌグ━━い、いい加減にしねぇか！　一体どれだけ人死にが出たと思ってんだ！",
+   "en": "Gimme a break... Think about how many \\npeople died!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ヤダ‥‥ヤダァ‥‥",
+   "en": "No... No...!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "悪ィが、今度ばかりは泣いたってダメだ。",
+   "en": "Sorry, Aruruu, but crying's not going \\nto work.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "約束した‥‥",
+   "en": "I promised...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "おかあさんになるって…約束した‥‥",
+   "en": "...to become its mother... I promised.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "━━待ってください！",
+   "en": "W-Wait a minute!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "あの…ちゃんと育てるから。",
+   "en": "*Sigh*... W-We'll raise it right...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "ちゃんと、いい子に育てるから‥‥だから‥‥",
+   "en": "We'll take good care of it... so...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "お姉ちゃん？",
+   "en": "Sis?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "だから‥‥",
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "エルルゥまで何言って‥‥よりによって育てるたぁ‥‥",
+   "en": "Not you too, Eruruu... This's crazy talk...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "こんなの育てられるワケがないだろ。",
+   "en": "There's no reason for us to do that.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "なぁ二人とも、俺は何も二人が憎くて言ってるんじゃ‥‥アンちゃん、黙ってないで何とか言ってやってくれぇ！",
+   "en": "Hey... girls, I'm not saying it to be \\nmean... Brother, don't just sit here! \\nSay something!",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "い━━Ч",
+   "en": "Uh...!",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "アンちゃんなら俺の言ってること\\n判るだろЧ",
+   "en": "You of all people should understand \\nwhat I'm trying to say, right?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "それは‥‥判るが‥‥",
+   "en": "Well... I do understand...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "う…",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "うぅ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "おと～さん‥‥",
+   "en": "Daaaddy...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "うぅぅ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "駄目だ、どうしてもこの目には勝てない…",
+   "en": "It's no use, there's no way I can\\nsay no to those faces...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "だが、しかし‥‥親ッさんが言ってることは当然のことだ",
+   "en": "However... what Teoro's saying makes\\nperfect sense.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "先のことを考えれば、そうしなければならない",
+   "en": "When you consider what'll happen,\\nwe have to...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "たとえ、どんなにこの[娘*こ]達に恨まれたとしてもだ━━",
+   "en": "No matter how much these girls will fight it.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "いいんじゃない、そこまで言うんなら。",
+   "en": "If they really want to, it's fine.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "ソポクさん？",
+   "en": "Sopoku?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "おいおい、カアちゃんまで…コイツが大きくなって暴れたりしたらどうする。",
+   "en": "Hey, hey... Even you, Ma? What are ya \\ngonna do if it grows up and becomes \\ndangerous?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "そん時は、そん時。またお前さんが何とかしてくれるんでしょ？",
+   "en": "We'll cross that bridge when we get \\nthere. And you'll do something about it, \\nright?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "何とかって‥‥簡単に言うけどな…",
+   "en": "Something? You make it sound so easy...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "何だい、自信ないのかい？",
+   "en": "What? Don't have the confidence?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "ぅグ━━ンなこたあるか！　[『主』*ムティカパ]の一匹や二匹、どうってこと━━",
+   "en": "Argh--yeah, right! What's one or two \\nMutikapas--!!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "だったらいいじゃないか。",
+   "en": "Then, it's fine, right?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "グ━━",
+   "en": "Grr...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "『その子の好きにさせるとええ』",
+   "en": "\"Let her do as she wants.\"",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "[村長*むらおさ]？",
+   "en": "Chief?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "アルルゥ‥‥『呼ばれた』のかぇ？",
+   "en": "Aruruu, were you... called?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "‥‥‥‥コクッ。",
+   "en": "...*Nod*...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "‥‥‥‥そうかぇ。",
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "呼ばれた？",
+   "en": "\"Called\"?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "テオロ、アルルゥの好きにさせておやり。",
+   "en": "Teoro, let Aruruu do as she pleases.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "しかし[村長*むらおさ]…",
+   "en": "But Chief...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "心配いらん。この子ならちゃんと育てるよ。それでもし、何かあったら‥‥\\nこの首をくれてやるわい。",
+   "en": "No need to worry. She'll raise it right, \\nand if anything happens, I'll answer for \\nit.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "それとも、この乾涸らびた首では不服かぇ？",
+   "en": "Or is my word no good?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "う‥‥いや‥‥",
+   "en": "Nngh... No, it's not that...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "何なら、オマケにハクオロの首も付けてやるわい。",
+   "en": "If you want, I'll even drag Hakuowlo \\ninto it.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ちょ、ちょっと。",
+   "en": "W-Wait...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "ふぅ、や～れやれだ‥‥",
+   "en": "*Sigh*... Good grief...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "まぁ‥‥[村長*むらおさ]がそこまで言うなら、もう何も言わねえ。",
+   "en": "Well, if the chief insists, then I \\nwon't say anything else.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "んだが…いいかアルルゥ、もし何かあるようなら、判ってんな？",
+   "en": "But listen up, Aruruu. If something \\nhappens, then you understand what's \\nnext, right?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "ん。",
+   "en": "Mmm!!",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "アルルゥは赤ん坊を嬉しそうに抱きかかえると、そのまま駆けていった。",
+   "en": "Aruruu happily cradles the cub,\\nand dashes off.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "ホントに判ってんのかね…",
+   "en": "Does she really understand what I \\nsaid...?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "おばあちゃん、呼ばれたって‥‥どういうこと？",
+   "en": "Grandma... What did you mean by \\n\"called\"?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "ワシにも…よく判らん。ただ、姉様はそう言っとった。",
+   "en": "I'm not sure, myself. But that's what my \\nelder sister referred to it as.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "まさか‥‥また呼ばれることになるとはねぇ‥‥",
+   "en": "To think... we'd be called again...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "そう呟くと、トゥスクルは骸となった[『主』*ムティカパ]を見下ろす。",
+   "en": "As she whispers that, Tuskur looks down\\nat Mutikapa's corpse.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "過去に[『主』*ムティカパ]と何かあったのか‥‥",
+   "en": "Did something happen with Mutikapa in\\nthe past...?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "だが、その硬い表情からは、何も読みとる事は出来なかった。",
+   "en": "I can't tell anything from her cold\\nexpression.",
+   "pt": ""
+  }
+ ]
+}

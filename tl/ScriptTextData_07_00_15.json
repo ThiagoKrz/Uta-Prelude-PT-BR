@@ -1,0 +1,660 @@
+{
+ "file": "ScriptTextData_07_00_15.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "いよいよ‥‥",
+   "en": "Finally...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "いよいよ今夜‥‥",
+   "en": "It is finally...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『ま、まさか、そのようなことを』",
+   "en": "\"Y-You can't possibly mean...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『あるじ様は、あの通りの御方。\\nただ待っているだけでは寵愛を頂くことなど叶いませんわ』",
+   "en": "\"That is the kind of person Master is.\\nIf you simply wait to receive his\\naffection, it will never come.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『う‥‥し、しかし‥‥』",
+   "en": "\"Urgh... H-However...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『しかし、[某*それがし]の方からというのは‥‥』",
+   "en": "\"However... for me to do such a \\nthing...\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『愛というものは、強引にでも掴み取るもの』",
+   "en": "\"Love is meant to be taken by the\\nhand and led along the way.\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『それに殿方は、そういった積極的な女を\\n好むものですわ。』",
+   "en": "\"Besides, men prefer it when women\\nget assertive like that.\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『特にあるじ様は‥‥ね』",
+   "en": "\"Especially... Master.\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そうか‥‥そうであったのか‥‥",
+   "en": "I see... in that case...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "テァッ━━Ц",
+   "en": "Hyaahh--!!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "愛とは己の手で掴むもの。",
+   "en": "I shall grab ahold of love with my \\nown two hands!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "父上、母上、今宵トウカは女になりまする！",
+   "en": "Father! Mother! Tonight, I will...!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "　ゾクッ━━",
+   "en": "*Shiver!*",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "どうしました？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "いや、何やら悪寒が…",
+   "en": "I just got the chills for some reason...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ふぅ…",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『聖上』",
+   "en": "\"Your Majesty.\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "トウカか。どうした、入れ。",
+   "en": "Touka? Come on in. What is it?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『ハッ…』",
+   "en": "\"Yes...\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "どうした、そんな所に突っ立って。\\n入るのではなかったのか。",
+   "en": "Why are you just standing there?\\nI gave you permission to enter.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ハ、ハッ…",
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ぎこちなく頷くとトウカは中へと入ってくる。",
+   "en": "Touka nods awkwardly, and enters the\\nroom.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "聖上。",
+   "en": "Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ん？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ほ、本日は‥‥良い天気でありまするな。",
+   "en": "Wh-What lovely weather we are having... \\ntoday...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥んん？　まあ、確かにいい天気だな。もう夜だが。",
+   "en": "...What? Well, yeah, I guess it was\\nnice, but it's already evening.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "う‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "そ、その‥‥",
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "それにしても暑いですな。",
+   "en": "Even s-so... is it not warm?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そう…か？　今夜は少し冷え込んで\\nいるようだが。",
+   "en": "You... think so? It's cooled down\\nquite a bit already.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "うぅ…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "突然トウカが頭を抱えて何やらブツブツと\\n呟き始める。",
+   "en": "Touka suddenly grabs her own head\\nand starts mumbling to herself.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "何をしている、しっかりしろトウカ‥‥",
+   "en": "What am I doing...? Get a hold of \\nyourself, Touka...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "お前は誉れ高きエヴェンクルガだぞ‥‥\\nこんな事で負けるな。",
+   "en": "You are an Evenkurugan of great \\nrenown... You cannot be defeated \\nby something such as this.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "何をブツブツ独り言を…？",
+   "en": "What is she talking to herself about...?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そうだ‥‥聖上は積極的な女が好みである。",
+   "en": "That's right... His Majesty prefers assertiveness...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "寵愛とは…奪うもの‥‥",
+   "en": "Seize... his attention...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "トウカ、どうし‥‥",
+   "en": "...Touka? What...?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "クワッ━━Ц",
+   "en": "*Dash!*",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "うおわっЧ",
+   "en": "Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "聖上。",
+   "en": "Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "トウカは血走った目でジリジリと\\n[躙*にじ]り寄ってくる。",
+   "en": "Touka crawls toward me in a frenzy.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "な、何だ？",
+   "en": "Wh-What?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "その愛‥‥頂戴いたしまする。",
+   "en": "I shall eagerly receive... your love.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ぬぁぁぁ━━Ч",
+   "en": "Nyaaahhh!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "うぉあだだだだだだだЦ",
+   "en": "Owwwowowowow!!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "\\nま、待てトウカ━━何をするぅぅЦ",
+   "en": "\\nW-Wait, Touka! ...What are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "　メキ、メキ、メキ、メキ━━！",
+   "en": "*Writhe* *writhe* *writhe* *writhe*...!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "あ、愛の━━愛の営みにござりまする！",
+   "en": "L-Love... Love-making!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "あ、愛のって━━どういうコトだ！",
+   "en": "L-Love!? What are you talking about!?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "我等エヴェンクルガの女は、\\n生涯ただ１人の主に仕え、\\nその愛をいただくことが定め。",
+   "en": "Evenkurugan women serve only one \\nmaster... and our customs dictate we \\nmust receive their love.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "な‥‥Ч",
+   "en": "What...!?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "は、初耳だ…ぞ‥‥",
+   "en": "Th-This is the first I've heard of this...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "つまりそれは‥‥だだだだッ！",
+   "en": "But that means... owowowow!",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "そ、それと‥‥ぐ‥‥コレと‥‥\\n何の関係が‥‥",
+   "en": "Wh-What does that... agh...\\nhave to do... with this...?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "[某*それがし]、教わりました。愛の営みとは、\\nこう密着して様々な寝技をかけるものだと！",
+   "en": "I was told... we must be in close \\nproximity and execute multiple pinning \\ntechniques!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "な、何だソレは‥‥",
+   "en": "Y-You don't know what you're talking\\nabout...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "あ‥‥ある意味正しいが‥‥全然違うЦ",
+   "en": "I-I mean, that's sort of true in a\\nway... but it's still completely wrong!!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "どうみてもこれは、ただの関節技━━",
+   "en": "No matter how you interpret it, you're\\njust using a submission hold...!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "メキメキメキメキ━━",
+   "en": "*Writhe* *writhe* *writhe* *writhe*...!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "おぁだだだだッЦ",
+   "en": "Owwwowowow!!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ま、待てトウカ、止めないか！",
+   "en": "W-Wait, Touka!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "うっ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "『いいこと、多分あるじ様は抵抗して止めるように言ってくるだろうけど、ここで大切なのはもし抵抗されても止めては駄目ってこと』",
+   "en": "\"Listen, Master will most likely be\\nhesitant at first, but you must press\\non.\"",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『ん？　何故だ。",
+   "en": "\"Hm? Why? ",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "袖にされるのは\\n身を引き裂かれるような思いだが、\\n聖上の言葉とあらば従わねばならぬ』",
+   "en": "I cannot turn a deaf ear to his orders. As his aide, I must follow His Majesty's orders.\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『ふぅ、浅はかね』",
+   "en": "\"*Sigh*... You silly girl...\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "『な、なんだとっ━━』",
+   "en": "\"Wh-What did you say--!?\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "『こんな言葉を聞いたことないかしら。",
+   "en": "\"Haven't you ever heard the phrase...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "\\n「イヤよイヤよも好きのうち」って』",
+   "en": "\\n'Men get shy when they think their\\ngrandma is watching'?\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "『むぅ‥‥？』",
+   "en": "\"Hm...?\"",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "『言ってみれば、そうやって抵抗して\\nみせるのも儀式の一つということ』",
+   "en": "\"Let me put it another way... Playing\\nhard to get is part of the process.\"",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『本当に止めてしまったら、\\nそれこそ浅はかと呆れられますわよ』",
+   "en": "\"If you're easily discouraged, your\\npartner will think you're fickle.\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "『な、なんと━━Ч",
+   "en": "\"Wh-What--!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "\\nそんな‥‥奥深いものであったか‥‥』",
+   "en": "\\nI-I didn't think it would be this\\ncomplex...\"",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "『そうか‥‥そうであったのか‥‥』",
+   "en": "\"I see... Well, if that is the case...\"",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "『カルラ殿、感謝する！』",
+   "en": "\"Lady Karulau! You have my thanks!\"",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "『いいのよ、お役に立てて嬉しいですわ』",
+   "en": "\"Don't mention it. I'm happy to help.\"",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "『ふふふっ‥‥』",
+   "en": "\"Hehehe...\"",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "　メキ、メキ、メキ、メキ━━！",
+   "en": "*Writhe*...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "だだだだだッ、こらトウカ、\\n聞いているのかЧ",
+   "en": "Owowowow! Hey, Touka, are you even\\nlistening to me!?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥‥‥そう、これこそが\\n『イヤよイヤよも好きのうち』！",
+   "en": "...Right! It is as she said! Men become \\nshy when they feel as if their \\ngrandmother is present!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ちょ、ちょっと待て━━何だソレは、\\n何を言ってる！",
+   "en": "W-W-Wait a minute! What did you just\\nsay!?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "聖上、[某*それがし]‥‥[某*それがし]、今度こそ期待に応えて見せまするЦ",
+   "en": "Your Majesty, I... I swear I shall meet \\nyour expectations this time!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "だ‥‥",
+   "en": "It's...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "駄目だ‥‥",
+   "en": "...no use...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "何か激しい勘違いをして、\\n何を言っても無駄らしい",
+   "en": "She doesn't understand. No matter\\nwhat I say, it's no use.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "こうなったら、なんとかこの体勢から\\n脱出‥‥ぬ‥‥くぉ‥‥？",
+   "en": "At this point, I need to somehow\\nreverse her hold... Ngh... agh...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "な‥‥ちょ‥‥技がガッチリ決まって\\n腕一本動かせん",
+   "en": "Argh... ngh... She's got her hold\\ncinched in. I can't even move my arm...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "さすがは武を誇るエヴェンクルガ",
+   "en": "I'd expect nothing less from a skilled\\nEvenkurugan.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "━━いや、感心している場合ではない",
+   "en": "...No, this isn't the time to admire\\nher.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "せ、聖上、そんなに動かれては‥‥",
+   "en": "Y-Your Majesty, i-if you keep\\nstruggling--!",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "むぐ、顔に柔らかいモノが押しあたっ‥‥ではなく、動いたら余計に食い込んできて\\n‥‥う‥‥くか‥‥",
+   "en": "Huh? My face is getting wedged between\\ntwo soft areas... No, not that! If I\\nsquirm, I'll get wedged in deeper...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "くいこ‥‥ん‥‥で‥‥‥‥",
+   "en": "I'm getting wedged... in...!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "しかし‥‥",
+   "en": "Yet...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "よく考えてみたら、これでは本当に\\nただ寝技をかけているのと、\\n何ら変わらないのでは‥‥？",
+   "en": "Now that I think this over, is this any \\ndifferent than a simple pinning \\ntechnique...?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "これから何をすれば‥‥ん？",
+   "en": "What should I do now...?\\n...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "聖上、どうなされた？",
+   "en": "Your Majesty, whatever happened?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "聖上…？",
+   "en": "Your Majesty...?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "ユサユサユサ‥‥",
+   "en": "*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "聖上ぉぉぉぉぉぉぉぉぉЩ",
+   "en": "Y-Your Majeeeeeessttyyyy!!!!",
+   "pt": ""
+  }
+ ]
+}

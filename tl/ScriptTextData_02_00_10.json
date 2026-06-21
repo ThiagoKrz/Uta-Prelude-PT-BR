@@ -1,0 +1,270 @@
+{
+ "file": "ScriptTextData_02_00_10.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふぅ…",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "今日の[政*まつりごと]は早めに片づいたし、\\nこれで、しばらくはゆっくり出来るか",
+   "en": "I finished all of my governmental duties\\nfor today, so I can finally rest a bit.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『おと～さん…』",
+   "en": "\"Daaaddy...\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "見ると、アルルゥが部屋の入り口から顔を覗かせ、こちらの様子を窺うようにモジモジとしている。",
+   "en": "I look up to catch a glimpse of Aruruu peeking from behind the door. She's fidgeting as if she's checking up on me.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "どうした、そんな所で。ほら、おいで。",
+   "en": "Hey, come on in.\\nWhat are you doing here?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "手招きすると、アルルゥは不安げな顔を満面の笑みへと変え、勢いよく膝の上に飛び込んできた。",
+   "en": "As I beckon her forward, she smiles\\nat me and then leaps into my lap.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "っとと━━",
+   "en": "Oomph--!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "その勢いに、\\n危うく盃の中身がこぼれそうになる。",
+   "en": "The force of her landing on me almost\\nmade me spill my drink.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ん└┐\\n",
+   "en": "Mmm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "（スリスリスリ…）",
+   "en": "*Rub* *rub* *rub*...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "顔を埋めるようにして頬をすり寄せるアルルゥ。",
+   "en": "She rubs her cheeks against me,\\nalmost like she's trying to bury\\nher face against my body.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "どうした、甘えん坊め。",
+   "en": "What can I do for you, spoiled child?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "頭を優しく撫でると、\\n夢見心地な表情で気持ちよさそうに\\n鼻を鳴らす。",
+   "en": "I gently pat her on the head.\\nShe looks elated as she starts cooing.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ふふっ…",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "感情の現れなのか、\\nアルルゥの耳はピコピコ動き、\\n尾がハタハタと揺れている。",
+   "en": "Aruruu's ears start fluttering\\nas she happily wags her tail.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "いかん、\\nこういうのを見ると、どうも‥‥\\nイタズラをしてみたくなる",
+   "en": "Seeing her like this, I get an\\noverwhelming urge to fool with\\nher in some way.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "例えば、\\nこの耳をこうして指でコチョコチョすると…",
+   "en": "For example, tickling her ear with my\\nfinger as it sways back and forth...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "プルッ…",
+   "en": "*Quiver*...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "コチョコチョ…",
+   "en": "*Tickle*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "プルルッ…",
+   "en": "*Quiver*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ううむ、結構おもしろいな",
+   "en": "Hmhm, this is kinda fun.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ん～、くすぐったい。",
+   "en": "Mmm, that tickles...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "おっと、すまなかったな。嫌だったか？",
+   "en": "Oh, sorry. Want me to stop?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥ん～ん、もっと。",
+   "en": "...No. More, please.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "おと～さんの手、\\n大っきくてあったかくて気持ちいい。",
+   "en": "Daddy's hands are big and warm\\nand comfy.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "だからもっと。",
+   "en": "So, more please.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "アルルゥの頭を撫でる。優しく、愛しく‥‥",
+   "en": "I keep stroking her head.\\nGently... Lovingly...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "おと～さん‥‥",
+   "en": "Daaaddy...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "お父さん‥‥か",
+   "en": "Daddy, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そうだな、この[娘*こ]は‥‥私の娘だ‥‥",
+   "en": "Yeah, that's right. This girl...\\nis my daughter...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "私の愛しい娘‥‥",
+   "en": "My darling little daughter...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ん└┐",
+   "en": "Mmm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "いつまでも、\\nこんな平穏な日が続けばいい…",
+   "en": "If only every day could be as\\npeaceful as this...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ふと、そんなことが頭をよぎる。",
+   "en": "That thought suddenly crosses my mind.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "だがそれは、叶わぬ望みなのかもしれない",
+   "en": "But that's not really the kind of wish\\nthat could ever be granted.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "何故か‥‥そんな気がする",
+   "en": "...That's just the feeling that I get.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ならばせめて、今だけはこうしていよう",
+   "en": "And if that is the case, then I better\\nappreciate moments like this now more\\nthan ever.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "せめて今だけは‥‥",
+   "en": "At least, this moment in particular...",
+   "pt": ""
+  }
+ ]
+}

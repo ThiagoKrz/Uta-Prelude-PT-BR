@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_99_61_99.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "パターン１より敵が強くなっています。\\nまずは、難易度を『普通』にして戦ってみましょう。",
+   "en": "The enemies here are stronger than in \\nPattern 1. Try this stage on Normal \\ndifficulty first.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "パターン１より敵が強くなっています。\\n終盤、敵の増援に苦戦するようなら、\\n柵を破壊しないように戦ってみましょう。",
+   "en": "The enemies here are stronger than in \\nPattern 1. Fight without breaking \\nbarricades if it is too overwhelming.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "勝利回数を重ねて敵が強くなりました。\\n『移動』も上がっています。\\n戦い方を見直しましょう。",
+   "en": "Enemy strength and movement range has \\nincreased due to the number of times \\nyou have cleared this stage.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "勝利回数を重ねて、さらに敵が強くなっています。\\n柵は破壊不能になっています。",
+   "en": "Enemies have become stronger due to the \\nnumber of times you have cleared the \\nstage. Barricades are now unbreakable.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "開始時に敵のレベルが上がります。\\n登場時の敵がすぐに行動します。",
+   "en": "Enemy level will increase at the start \\nof the next battle. The enemy will move \\nimmediately as well.",
+   "pt": ""
+  }
+ ]
+}

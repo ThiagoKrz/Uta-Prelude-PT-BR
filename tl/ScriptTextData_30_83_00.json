@@ -1,0 +1,354 @@
+{
+ "file": "ScriptTextData_30_83_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "お待たせいたしました。\\n御注文のお品、\\nお持ちいたしましたです、ハイ。",
+   "en": "Thank you for waiting. I've brought you \\nthe item you ordered!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "注文の品？",
+   "en": "The item I ordered?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "御注文なされた、\\nカルラ様の武具にございますです、ハイ。",
+   "en": "The one Karulau ordered, yes.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ああ、カルラに頼まれていたやつか。",
+   "en": "Ohhh...! The one Karulau ordered...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "━━カルラが戦列に加わる際、\\n武器を特注する必要があった。",
+   "en": "When Karulau joined us, she said she\\nneeded to special order a weapon.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "何しろ大抵の刀では、鎖を千切る程の剛腕に耐えきれず、パキポキと小枝のように折れてしまうからだ。",
+   "en": "After all, most swords aren't strong\\nenough to cut chains. When you try it,\\nthey snap like twigs.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "その時、カルラから出された注文は『絶対に折れず、曲がらず、刃こぼれしない刀』━━という、無茶なものだ。",
+   "en": "That's when Karulau brought up the\\nridiculous idea of ordering a \"sword\\nthat will never break, bend, or chip.\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ただでさえ『折れず、曲がらず、刃こぼれしない』というのは難しいのに、カルラが振り回しても、となると不可能に近い。",
+   "en": "Making a \"sword that will never break, bend, or chip\" when she swings it is nigh impossible.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "だから、無茶言うなと言って代わりに棍棒を手渡した。鋼で出来た、とびきり頑丈でトゲまで付いた素敵なやつだ。",
+   "en": "So, I told her not to be ridiculous,\\nand handed her a heavy, spiked, steel\\nclub instead. It was glorious.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "せっかく似合っていると褒めたのに、\\n[呻*うな]りを上げて飛んで帰ってくるんだからな",
+   "en": "However, even though it was perfect for her, it came howling through the air right back at me.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "手が滑ったと言ってたが、\\nあれは絶対に本気だったな‥‥",
+   "en": "She said it slipped out of her hand,\\nbut I know she definitely threw it\\nat me on purpose...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "結局、「折れない」「曲がらない」\\n「欠けない」を重点に、\\nそれを[鍛冶司*かぬちづかさ]に造らせてみたのだが…",
+   "en": "In the end, we went to the blacksmith.\\nNo breaking, no bending, no chipping.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "多種の金属を幾重にも重ねた、\\nかなり無茶な造りだ。\\nその出来は、はなはだ疑問だ。",
+   "en": "The blade was forged by mixing a bunch\\nof alloys together. Needless to say,\\nthe result was highly questionable.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "何分、このようなものは[鍛冶司*かぬちづかさ]としても\\n初めてのものですから、\\n戸惑っておりましたです、ハイ。",
+   "en": "In any case, this is the first time the \\nblacksmith forged such a sword, \\nso he ran into some troubles.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "それで、上手くいったのか？",
+   "en": "So, did it go well?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ハイ、\\nおそらくは思惑通りのものに仕上がったと。",
+   "en": "Yes, I think it will be to her liking.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ただ‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ただ？",
+   "en": "\"But\"?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "それは…\\nハイ、実際に吟味してもらった方が、\\nよろしいかと。",
+   "en": "...I think it would be best if you saw \\nfor yourself, yes.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "チキナロが手を叩いて合図をすると、\\n五人もの屈強な男が\\n何かを抱えて入ってくる。",
+   "en": "Chikinaro claps his hands, and five\\nhefty men walk in, carrying a huge\\nitem.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『エッサ、オラサ、エッサ、ホイサ━━』",
+   "en": "Heave, ho! Heave, ho!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ドン━━Ц",
+   "en": "*Crash!!*",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "それは無反りの切刃造で[鋒*きっさき]が無い、まるで[鉈*ナタ]のような形をした刀だった。",
+   "en": "The sword is straight, with no tip.\\nIt kind of looks like a huge machete.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "驚くべきはその身の厚さで、普通の刀を幾つも重ね合せたかのような厚さだ。",
+   "en": "The thing that really surprises me is\\nthe thickness of the blade. It's as wide\\nas several swords stacked together.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "これは‥‥また‥‥",
+   "en": "Well... I'll be...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ただこの通り、持ち運ぶのにも屈強な大人が五人がかりという代物になってしまいまして…ハイ。",
+   "en": "Yes, as you can see... it requires the \\nstrength of five men to even lift \\nthe blade...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "五人がかりЧ",
+   "en": "Five men!?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "試しに手に取ってみるが、びくともしない。",
+   "en": "I try to lift it by myself, and it\\ndoesn't even budge.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥そこまで考えていなかった",
+   "en": "...I didn't think it was that heavy.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "しかも絶対に[刃毀*はこぼ]れしないという事で\\n切れ味を二の次にしたおかげで、\\nナマクラもいいところでして‥‥",
+   "en": "Indestructibility was the priority, so it\\nis a blunt weapon at best...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "モロロを切るのがやっとです、ハイ。",
+   "en": "It takes a while to cut even a mororo, \\nyes.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "これでは使い物にならんか…",
+   "en": "That means she can't use it...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "頼んでいたアレ、出来たそうですわね。",
+   "en": "Ah, it appears the monstrosity I\\nordered has been finished.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "カルラ…いや、出来たと言うか…",
+   "en": "Karulau... um, \"finished\"...\\nHow can I put this...?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ふ～ん、これがそうですの？",
+   "en": "Huh? What is it?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "残念だが失敗作だ。\\n重くて、とても持てたものではな━━",
+   "en": "Unfortunately, it's an utter failure.\\nIt's too heavy to be held--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ヒョイ。",
+   "en": "*Whoosh!*",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ィいЧ",
+   "en": "What the--!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ん～、握り心地はまあまあかしら。",
+   "en": "Hmm, the grip feels good enough,\\nI suppose.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そう言いながら、[そ*・][れ*・]をまるで小枝のように片手で振り回す。",
+   "en": "As she's speaking, she swings it around in one hand as if it's just a twig.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "その光景を、周りの男達は\\nアングリと口を開けて見つめている。",
+   "en": "All the guys around just watch her\\nwith their mouths wide open.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "無理もない、自分たちが五人がかりでやっと運んできたものを、鼻歌を歌いながら軽々と振り回されているのだ。",
+   "en": "I can't blame them. It took five of them\\njust to carry it here, and she's just\\ntwirling it around, humming to herself.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "それじゃ、\\nちょっとだけ試し斬りさせてもらいますわね。",
+   "en": "Well then, let me try swinging it a\\nlittle.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "こんなモノでいいかしらね。",
+   "en": "Let's see how good it is.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "背丈ほどある庭石を前に、そう呟く。\\nそして━━",
+   "en": "She mumbles to herself while standing in\\nfront of a garden stone that's almost as\\ntall as her. Then...!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ふッ━━Ц",
+   "en": "Hah--!!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "もの凄い衝撃音がし、岩が真っ二つに割れた。",
+   "en": "With a deafening impact, the rock\\nsplits cleanly in half.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そう、斬れたと言うより叩き割られたのだ。",
+   "en": "That's right, it was sliced--or rather,\\ncrushed--right down the middle.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "刃こぼれは…無しと。",
+   "en": "Any chips on the blade...? Nope.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ふふっ、気に入りましたわ。\\nあなた方、なかなかいい仕事を\\nしていましてよ。",
+   "en": "Hehe, I like it. I must say, you all\\ndid a remarkable job.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "そこにいた全員がガクガクと頷いた。",
+   "en": "They all nod nervously.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "それじゃ、これは貰っていきますわね。",
+   "en": "Alright then, I'll take it.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "R-Right...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『♪└┐』",
+   "en": "\"♪...!\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "上機嫌に鼻歌を歌いながら、歩いてゆくカルラ。",
+   "en": "Karulau walks away, humming a happy\\ntune.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "残された男達は、その後姿が見えなくなるまで、呆然と見送った‥‥",
+   "en": "The guys watch dumbfounded until she's\\nout of sight.",
+   "pt": ""
+  }
+ ]
+}

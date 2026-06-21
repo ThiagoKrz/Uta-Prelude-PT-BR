@@ -1,0 +1,144 @@
+{
+ "file": "ScriptTextData_70_51_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "報告します！　ホゥホロの城、陥落しました！",
+   "en": "Reporting! Huhoro Castle has fallen!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "[防人*さきもり]衆、壊滅Ц　突破されましたЦ",
+   "en": "The stationed soldiers have fallen!!\\nThe enemy has broken through!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "このままですと、あと数刻でこの皇都に攻め込まれます",
+   "en": "At this rate, they'll invade the capital in only a few hours!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "これまでか…",
+   "en": "Is this it...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "まだだ！　まだ俺は戦えるぞ。",
+   "en": "No, not yet! I can still fight!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "いや、これ以上の抵抗は\\n犠牲を増やすだけだ。",
+   "en": "No. Any more resistance will just lead \\nto more death.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "では…",
+   "en": "Then...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "民に避難命令を。都を放棄する。",
+   "en": "Order the civilians to evacuate. \\nAbandon the capital.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "エルルゥ、アルルゥは\\n民を先導し、ここから避難させてくれ。",
+   "en": "Eruruu, Aruruu, please lead \\nthe evacuation.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "でも、ハクオロさんは…",
+   "en": "But you...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "私達は、それまでの間、\\n奴等を食い止めておく。",
+   "en": "We'll keep them at bay until the \\nevacuation is over.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥いいえ、\\nハクオロ様も一緒に避難してください。",
+   "en": "...No. Your Majesty, please evacuate \\nwith us.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "彼らの目的は聖上です。",
+   "en": "Your Majesty, you must be their target.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "なのに、その前に現れたら、\\n餌を投げ込むようなものですぜ。",
+   "en": "If you show up in front of them, it'll \\njust be like throwing bait straight \\ninto their mouths.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "兄者が無事なら、\\n再び態勢を立て直すことができる。",
+   "en": "As long as you're safe, big bro, we can always regain our bearings.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "あの者達を食い止めるのは、我等にお任せを。",
+   "en": "Allow us to hold them back, \\nYour Majesty!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "しかし‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "いや、判った。\\nだが、これで終わるつもりはない。\\nみんな、必ず生き延びよ。",
+   "en": "U-Understood. But... I don't intend to \\nlet this be the end. Promise me you'll \\nmake it out alive, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "任せろ。",
+   "en": "Leave it to me.",
+   "pt": ""
+  }
+ ]
+}

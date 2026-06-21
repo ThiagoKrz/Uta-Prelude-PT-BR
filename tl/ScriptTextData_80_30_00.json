@@ -1,0 +1,312 @@
+{
+ "file": "ScriptTextData_80_30_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ここで待っているんだ。",
+   "en": "Wait here.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あっ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "聖上、ハクオロ皇を、ご案内いたしました。",
+   "en": "I have escorted Emperor Hakuowlo here, \\nYour Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『やはり来てしまったのだな‥‥ハクオロ』",
+   "en": "\"You came after all... Hakuowlo.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "クーヤ…",
+   "en": "Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "何があったのか…聞かせてもらえるな。何故、全てを敵に回すような真似をした。",
+   "en": "Can you explain what's going on? \\nWhy make an enemy out of the world?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『別に何もない』",
+   "en": "\"There is no reason in particular.\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『余はこのクンネカムンの[皇*オゥルォ]』",
+   "en": "\"I am the owlo of Kunnekamun.\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『クンネカムンを‥‥我がシャクコポルが生き残り繁栄する為に力を尽くさねばならぬ』",
+   "en": "\"I must give my all so my tribe may \\nsurvive and prosper.\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『その為にハクオロ‥‥[其方*そなた]を斬り伏せる』",
+   "en": "\"In order to ensure such a thing... \\nI shall cut you down.\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『ただ、それだけのこと』",
+   "en": "\"It is as simple as that.\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何故、他族との共存を考えない。",
+   "en": "Why didn't you consider coexisting \\nwith other tribes?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『出来ぬ』",
+   "en": "\"Impossible.\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『出来ぬのだ、ハクオロ。我等に他族との共存は出来ぬ』",
+   "en": "\"It is impossible, Hakuowlo. We cannot \\ncoexist with other tribes.\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "何故出来ない。例え部族は違っても助け合って生きて行ける筈だ。",
+   "en": "Why can't you? Even if tribes have their \\ndifferences, there's no reason why they \\ncan't help each other and live in peace.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『‥‥‥‥余とて‥‥』",
+   "en": "\"I...\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『余とてそれを願っていた‥‥』",
+   "en": "\"I wished for that...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『[其方*そなた]と手を取り合う事を夢見ていた』",
+   "en": "\"I dreamed of an alliance with you.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『なのに何故‥‥我等がシャクコポル族という理由だけで、このような仕打ちを受けねばならぬ』",
+   "en": "\"But why... why must we endure this treatment by others simply for being Shakukopolu?\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『破壊し、火を放ち、略奪し、陵辱し、そして殺す。命乞いする者も、老若男女関係なく』",
+   "en": "\"All manner of violence... Destruction, pillaging, murder... It matters not who we are, nor even if we beg to live.\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『ここへ来るまでに見てきたであろう。それが[其方*そなた]等の答えだ』",
+   "en": "\"I imagine you saw for yourself on your \\nway here.\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『それでも‥‥我等に共存せよと言うのか』",
+   "en": "\"And even then... you tell us to live \\namongst others peacefully?\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『その願いを踏みにじったのは[其方*そなた]等であろう』",
+   "en": "\"You are the ones who trampled \\nthat dream.\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『[其奴*そやつ]等を率いてきたのはハクオロ━━\\n他ならぬ[其方*そなた]であろう！』",
+   "en": "\"You were the one who led the rebellion, \\nHakuowlo. Not someone else--\\nYOU!!\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "クーヤ…",
+   "en": "Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『[其方*そなた]がやったことではないのは判っている』",
+   "en": "\"I know... you personally have never \\ntreated us this way.\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『だが‥‥これが現実と言うものだ』",
+   "en": "\"But this is the reality of \\nthe situation.\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『今までの我等の歴史が物語っていたように、支配するか、されるかでしか、我等は共存できぬ』",
+   "en": "\"Our history has always been thus. \\nWe can only exist by controlling... \\nor being controlled.\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "それでか‥‥",
+   "en": "Is that right...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『そうだ。だからこそ、余は全土平定に乗り出した』",
+   "en": "\"Yes, that is why I set out to unite the \\nland under my rule.\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『さすれば我がクンネカムンの下、人は部族の隔たりなく共存できる。そう願ってな』",
+   "en": "\"People could live without tribal \\ndifferences in my Kunnekamun.\\nThat is what I wished for.\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『‥‥しかし、我等では無理なのだな』",
+   "en": "\"And... we cannot turn back now.\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『我等シャクコポルは[大いなる父*オンヴィタイカヤン]に仕えるためだけに創造されたという』",
+   "en": "\"It is said that we of the Shakukopolu \\ntribe were created in order to serve \\nOnvitaikayan.\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『故に、[大いなる父*オンヴィタイカヤン]の寵愛無くして満足に生きることの出来ない‥‥』",
+   "en": "\"Without Onvitaikayan's favor, we could \\nnot live sufficiently on our own...\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『言うなれば支配されるために創られた種だ』",
+   "en": "\"It might be said... we were made to be \\ncommanded.\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『そんな劣等種族である我等を、誰が支配者とみとめようか』",
+   "en": "\"Who would accept such a tribe \\nas their ruler?\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『所詮は叶わぬ夢なのかもしれぬ‥‥』",
+   "en": "\"Perhaps it is a dream that could never \\ncome to fruition.\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『それでも、もう後には退けぬのだ』",
+   "en": "\"But even so... I cannot compromise.\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "止めるんだ、私はお前とは戦いたくはない。",
+   "en": "Stop. I don't want to fight you.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『ハクオロ‥‥[其方*そなた]との一時、楽しかったぞ』",
+   "en": "\"Hakuowlo, my short time with you was... \\nfun.\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『夢のように‥‥とても楽しい一時であった』",
+   "en": "\"Such wonderful moments that were part of \\na different dream...\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『だが夢はいつか覚めてしまう』",
+   "en": "\"But we must wake eventually.\"",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『余はクンネカムン皇、アムルリネウルカ・クーヤ』",
+   "en": "\"I am the owlo of Kunnekamun, \\nKuuya Amrulineulka.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『これが余の、[皇*オゥルォ]としてのけじめだ』",
+   "en": "\"This is my responsibility as owlo.\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "『どうしてもと言うのであれば、\\n腕ずくで止めて見せよЦ』",
+   "en": "\"If you will not back down, then... \\nshow me your strength!!\"",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『さぁ、参るがよい！』",
+   "en": "\"Well!? Show me!!\"",
+   "pt": ""
+  }
+ ]
+}

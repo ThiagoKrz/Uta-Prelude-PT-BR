@@ -1,0 +1,408 @@
+{
+ "file": "ScriptTextData_90_20_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "何ッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "グゥッ━━Ц",
+   "en": "Gah--!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "こいつ…Ц",
+   "en": "He...!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "むふ～",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥んう？",
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あぅЦ",
+   "en": "Ahh!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "邪魔を‥‥しないで下さいЦ",
+   "en": "Please... do not get in my way!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "━━Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ぅあ━━ЦЪ",
+   "en": "Ah--!!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ふふっ、そんな所に突っ立ってますと、怪我しますわよ？",
+   "en": "Heheh, you'll get hurt if you just \\nstand there.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ッ━━",
+   "en": "Tsk...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥‥‥ふ、ふふふ…",
+   "en": "...Hehehehe...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あなた‥‥殺してさしあげますわ。",
+   "en": "I'll... gladly kill you.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "手応えあった。",
+   "en": "I felt something just now.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "な━━",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "うわァЦ",
+   "en": "Whoa!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "終りだッЦ",
+   "en": "This is the end!!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "な━━",
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "━━ッ、このЦ",
+   "en": "Tch... You!!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥ん？",
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "グッ━━",
+   "en": "Agh--",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "よっしゃァЦそのまま大人しく寝てなЦ",
+   "en": "\"Alright, I'll knock ya out!\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "あ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "どあッЦ",
+   "en": "Gaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "これを喰らえば…",
+   "en": "Take this...!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そんな━━",
+   "en": "It can't be...!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "これを喰らえば…",
+   "en": "Take this...!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "そんな━━",
+   "en": "It can't be...!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ッ━━この男、この間までとは違う",
+   "en": "...!\\nIt's different than before.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "これはまるで、ゲンジマルを相手にしているみたいだ",
+   "en": "It feels like... I'm facing Genjimaru.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『ク‥‥クックック‥‥』",
+   "en": "\"Ha... hahaha...\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『アハハハハ‥‥ア┻╋╋┳ハハハハハハハハハハハハハハハハハハハハハЦЪ』",
+   "en": "\"AHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『ちっとも痛くないじゃないか。もしかしてそれ、何かしているつもりなのかいЧ』",
+   "en": "\"That didn't hurt at all! Did you even \\ntry to do something!?\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "こいつ‥‥効いてないのか",
+   "en": "Did it not affect him...?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『ほら、もっとかかって来なよ。遠慮しないでさぁ』",
+   "en": "\"Come on. Attack me. There's no need \\nto hold back.\"",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『ほら』",
+   "en": "\"Come on.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『ほらほらァ』",
+   "en": "\"Come on, come on!!\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『あぁ？』",
+   "en": "\"Huh?\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ならば━━",
+   "en": "Then--",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "おおぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉッЦЪ",
+   "en": "HHHAAAAAAAAAAAHHHHHHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『ぅ‥‥グ‥‥』",
+   "en": "\"Ugh...\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "でぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁッЦЪ",
+   "en": "HYAAAAAAAAAHH!!!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『グガッ…』",
+   "en": "\"Gah...\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ハァァァァァァァァァァァァァァァアЦЪ",
+   "en": "HAAAAAAAAAHH!!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "『ぉ‥‥ぅぐ‥‥グガ‥‥ごッ‥‥』",
+   "en": "\"Urk... urghh...\"",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "どりャりャりャりャりャりャりャりャりャりャりャりャ┻╋╋┳ッЦЪ",
+   "en": "Hiyaaaaaaaaaaaaaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『ぉ‥‥ぶッ‥‥ぐふッ‥‥どゅ‥‥どゅぺ‥‥』",
+   "en": "\"Ugh... guhh...\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『キェァァァァァァァァァァァァァァァッЦ』",
+   "en": "\"AAAAAAAAAHHHH!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "『よくも‥‥』",
+   "en": "\"H-How dare you...\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "『よくもよくも‥‥』",
+   "en": "\"How dare you, HOW DARE YOU...!!\"",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『今のは‥‥今のは、ほんのちょっと痛かったぞォォォォォォォォォォォォォォЦЪ』",
+   "en": "\"That hurt... JUST A LITTLE BIT!!\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "やれって言ったのは、テメェだろが…",
+   "en": "\"You're the one who told us to go ahead \\nand attack!\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "『ギィィィィィッ、黙れ黙れ黙れ黙れェェェェェЦЪ』",
+   "en": "\"GRR... SHUT UP... \\nSHUT UP, SHUT UP, SHUT UP!!\"",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『ころしてやる‥‥』",
+   "en": "\"I'll kill you...\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "『殺してやる殺しテやる殺シてやる殺シテヤるぅぅぅぅぅぅぅぅぅぅぅぅッЦЪ』",
+   "en": "\"I'LL KILL YOU, I'LL KILL YOU, \\nI'LL KILL YOU, I'LL KILL YOU, \\nI'LL KILL YOU, I'LL KILL YOU!!!!\"",
+   "pt": ""
+  }
+ ]
+}

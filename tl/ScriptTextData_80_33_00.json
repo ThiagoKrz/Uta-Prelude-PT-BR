@@ -1,0 +1,2610 @@
+{
+ "file": "ScriptTextData_80_33_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ク‥‥』",
+   "en": "\"Agh...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "そこまでだ。",
+   "en": "That's enough.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『まだだ‥‥余はまだ戦える！』",
+   "en": "\"S-Still... I can still fight!!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『余は‥‥負けるわけにはゆかぬのだ‥‥』",
+   "en": "\"I... cannot lose...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『余が負けを認めてしまったら‥‥\\nこのクンネカムンの民は‥‥\\nシャクコポル族は‥‥』",
+   "en": "\"If I concede defeat... the people of \\nKunnekamun... my people...\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "クーヤ…",
+   "en": "Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "どうしても、屈するわけにはいかないのか。",
+   "en": "Is there no way you would yield?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『言わずもがなの事を━━余を[嬲*なぶ]る気か』",
+   "en": "\"You mock me, Hakuowlo!? I would not \\ndignify that question with an answer!\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ならば━━私を斬れ。",
+   "en": "Then...\\nCut me down.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『‥‥な？』",
+   "en": "\"...What?\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "━━",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "兄者Ц　何を考えて━━",
+   "en": "What are you saying, big bro!?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "お静かに。",
+   "en": "Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "っ‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "これは、[私*わたくし]共が口を挟めることではありません。",
+   "en": "We must not interfere.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ぬ‥‥く。",
+   "en": "Ngh...!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "どうした、斬らないのか。",
+   "en": "What's wrong? You won't do it?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『な‥‥にを‥‥』",
+   "en": "\"What... What are you...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "私を斬れば、戦況を覆すことが出来るかもしれない。",
+   "en": "If you stop me here, you might be able \\nto turn the tides of war.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『う‥‥うっ‥‥』",
+   "en": "\"Kgh... Krgh...\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "お待ちなさい。漢が己の命を懸けてまで\\nすることに、女が口出しするものではありま\\nせんわ。",
+   "en": "Stop. When a man puts his own life on \\nthe line, there's no place for \\nbystanders to interfere.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "でも━━",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あの人のお気に入りなのなら、判っておあげなさい。",
+   "en": "If you truly love him, please try to \\nunderstand.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『ぅ‥‥ぅ‥‥ぅ‥‥』",
+   "en": "\"Kgh...\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "どうした、自らの手で敵将の首を挙げる覚悟も無いのか。",
+   "en": "What's wrong? Are you not prepared to \\ntake the head of the enemy general with \\nyour own hands?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『はっ‥‥うぅぅ‥‥』",
+   "en": "\"Ha... haaahh...\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "[殺*や]れ‥‥",
+   "en": "Do it.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『ハァ‥‥ハァ‥‥ハァ‥‥ハァ‥‥』",
+   "en": "\"Ha... Ha... Ha...\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "[殺*や]るんだЦ",
+   "en": "Do it!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『う‥‥うわぁぁぁぁぁぁぁぁぁぁぁッЦ』",
+   "en": "\"GAAA... AAAHHHHHHHHHHHHHHHHHH!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『[其方*そなた]は‥‥卑怯だ‥‥』",
+   "en": "\"You... coward.\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『余の気持ちを知りつつ‥‥』",
+   "en": "\"You know of my feelings...\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『余に‥‥出来ないと知ってて‥‥』",
+   "en": "\"You know it is something... \\nI could never do...\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "民のことは決して悪いようにはしない。だから剣を収めてくれ。",
+   "en": "I promise we won't mistreat your \\npeople. Please lower your sword.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "信じてほしい。",
+   "en": "I hope you believe me.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『良いのだな‥‥本当に信じても』",
+   "en": "\"Fine.\\nEven if I believe you...\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『余はどうなっても良い。だが、民のことだけは‥‥』",
+   "en": "\"I care not what befalls me. \\nOnly my people--\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "約束する。",
+   "en": "I promise, Kuuya.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『そうか",
+   "en": "\"I see.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥』",
+   "en": "\\n...\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『余の負けだ。[其方*そなた]のすきなようにするがよい』",
+   "en": "\"I have lost. Do as you please.\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "すまない…",
+   "en": "Forgive me...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『いや‥‥感謝するのは余の方だ。[其方*そなた]が\\n気にすることはない』",
+   "en": "\"No... I am grateful. This is nothing \\nfor you to be concerned over.\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "立てるか。",
+   "en": "Can you stand?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『辛うじて…といったところか。歩くぐらいなら問題ない』",
+   "en": "\"It requires effort, but... \\nI am able to walk without issue.\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "そうか。ならば、すぐにここから離れる。",
+   "en": "I see. Then we must leave immediately.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "皆、この先何が起こるか判らん。気を抜くな。",
+   "en": "We don't know what will happen next, \\neveryone. Don't let your guard down.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『どういうことだ、ハクオロ』",
+   "en": "\"What do you mean, Hakuowlo?\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "それは、私よりゲンジマルに聞いた方がいい。",
+   "en": "You should be asking Genjimaru, not me.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "違うか、ゲンジマル。",
+   "en": "Am I wrong, Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『ゲンジマル？』",
+   "en": "\"Genjimaru?\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "もう話してもいい頃ではないのか？\\nこの為に我等をここまで連れてきたのだろう。",
+   "en": "Isn't it time you told us what's going \\non? Isn't that why you brought us all \\nthe way here?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "残念ながら、その時間はないでしょうな。",
+   "en": "Unfortunately, we do not have the time.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ハクオロ皇、クーヤ様を連れ、急いでここからお逃げ下され。",
+   "en": "Emperor Hakuowlo, please take \\nHer Majesty and go.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『ゲンジマル、一体‥‥』",
+   "en": "\"Genjimaru, what is...\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『契約を破棄するというのか、エヴェンクルガの漢よ』",
+   "en": "\"Art thou abandoning the pact, \\nman of Evenkuruga?\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ッ━━また頭が‥‥",
+   "en": "Ack--\\nAgain... My head...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "やはり‥‥見逃しては、くれぬのですな。",
+   "en": "So...\\nYou will not let us go.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ディー…",
+   "en": "Dii--",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "もう一度聞く。汝、我が契約を破棄するつもりか。",
+   "en": "I ask thee once more. Dost thou wish to break the pact?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "そろそろこの茶番、終わりにしたく思いましてな。",
+   "en": "I was considering ending this farce.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ほぅ‥‥だが、それがどれ程重い罪か、理解できぬわけではあるまい。",
+   "en": "I know thou dost not fail to understand the heaviness of thy sin.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "忘れられたか。このゲンジマルが既に限りない罪を犯してきた大罪人だということ。",
+   "en": "Have you forgotten? I, Genjimaru, am a great heretic who has already sinned countless times.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "そして、このゲンジマルが契約を結んだ[理由*わけ]を。",
+   "en": "And my sole reason for forming this pact \\nwith you?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "それが汝の答えか‥‥",
+   "en": "Is that thine answer...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『ゲンジマル、何を言っておる。その男は何者だ？』",
+   "en": "\"Genjimaru, what are you talking about? \\nWho is this man?\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ッ━━オボロ！　ベナウィ！",
+   "en": "...!\\nOboro! Benawi!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "応ッ！",
+   "en": "Understood!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ハッ！",
+   "en": "Yes, sire!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "何者だ、この男━━先程までとは明らかに異質の威圧感‥‥",
+   "en": "Who is that man...? There's a strange, \\noppressive feeling in the air...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "そうか‥‥[こ*・][れ*・]か、お前が救いを求めに来た[理由*わけ]は。",
+   "en": "I see... so this is why you came to us desperate for help.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "心の奥底で何かが告げている",
+   "en": "Something deep in my heart is \\ntelling me...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "この男は危険だ━━",
+   "en": "That man... is dangerous.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "後で納得のゆく説明を聞かせてもらうぞ。",
+   "en": "After this, you'll explain everything \\nuntil I'm satisfied.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "御意に。",
+   "en": "If that is your wish.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "成程、[空蝉*うつせみ]に取り入ったか。",
+   "en": "I see. Thou hast ingratiated thyself \\nwith my empty shell.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "それで、因果から解放されるとでも思ったか。",
+   "en": "Didst thou truly believe thou couldst escape thine actions' repercussions?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "思いませぬ。",
+   "en": "I believe no such thing.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "だがしかし、わずかばかりの時間は稼げましょうぞ。",
+   "en": "However, I endeavor to use every last \\nsecond of my time here.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "いくら御身でも、一度にこれだけの手練れを相手には出来ますまい。",
+   "en": "Even you cannot possibly match our \\ncombined skills at once.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "『ゲンジマル、説明せよ。何がどうなっているのだ』",
+   "en": "\"Genjimaru, explain. What is going on?\"",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "聖上、ここは何も聞かず、黙って[某*それがし]の言うとおりに。",
+   "en": "Your Majesty, please stay silent \\nand do as I say.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ふむ‥‥確かに[億劫*おっくう]ではある。",
+   "en": "Hm... it will certainly be a bother...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "仕方がない‥‥",
+   "en": "I have no other choice...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "汝等、動くな。",
+   "en": "\\nNo one moves.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "なッ━━",
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "ッ━━",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "な…ンだッЩ",
+   "en": "What...!?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ッ…[躰*からだ]が‥‥",
+   "en": "M-My body...!!",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "どうしたЧ",
+   "en": "What's wrong!?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "か、[躰*からだ]が…[躰*からだ]が動かないです！",
+   "en": "I-I... can't move!!",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "う└┐！",
+   "en": "Mm...!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "[躰*からだ]が動かない？",
+   "en": "They can't move?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "お、お姉様、うごけないよぉ。",
+   "en": "S-Sis, I can't move...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "ぅ‥‥ぅく‥‥",
+   "en": "Ack... agh...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "どういうことだ。みんな金縛りにでもかかったかのように、動けないでいる",
+   "en": "What's going on? It's like everyone's \\nbound...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ゲンジマル━━",
+   "en": "Genjimaru--",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "ぐ…ぬうぅぅぅぅぅぅぅぅぅッЦ",
+   "en": "Nghh...!!",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "お前程の漢ですら…",
+   "en": "Even Genjimaru...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "信じられん‥‥まさかこの男、さっきの一言だけで、ここにいる全員を金縛りにしたというのか",
+   "en": "Unbelievable... This man restrained \\neveryone here with just a few words?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "しかし、だとしたら何故‥‥私だけが動ける",
+   "en": "But if that's the case then...\\nwhy can I move?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "『クッ━━何故…動けぬ、動けЦ』",
+   "en": "\"Agh--\\nWhy... Why can I not... move!?\"",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "『うっ？』",
+   "en": "\"Huh?\"",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "クンネカムンの[皇*オゥルォ]よ。汝、与えられし機を無にするか。",
+   "en": "Owlo of Kunnekamun. Wouldst thou throw\\naway the chance I have given thee?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "『な、何を‥‥』",
+   "en": "\"Wh-What...?\"",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "クーヤЦ　クッ、考えている暇はない。こうなれば私だけでも━━",
+   "en": "Kuuya!! Gah, there's not enough time to \\nthink...! I'm the only one--",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "おおおおおおおおおおおおおおおッЦ",
+   "en": "\"AAAAAAHHHHHHHHHHH!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ぐッЦ",
+   "en": "Agh!!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "『お前達━━』",
+   "en": "\"Everyone--\"",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "『ヒエンЧ　ハウエンクアЧ』",
+   "en": "\"Hien!? Hauenkua!?\"",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "『[其方*そなた]等、今まで何処に‥‥』",
+   "en": "\"Where have the two of you been!?\"",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "『いや、そんなことより━━二人とも、後ろのその男を捕らえよ』",
+   "en": "\"No, that's not important--\\nSeize the man behind you!!\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "『何をしている、その男を━━』",
+   "en": "\"What are you doing!? That man--\"",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "『どうしたというのだ、余の言っていることが聞こえないのかЧ』",
+   "en": "\"What are you doing!? \\nDid you not hear me!?\"",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "『申しわけありませぬが、聞こえませぬ』",
+   "en": "\"My apologies. I did not hear.\"",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "『‥‥‥‥何？』",
+   "en": "\"...What?\"",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "『そのような戯言、聞く耳は持たぬと申したのです』",
+   "en": "\"My ears cannot comprehend \\nsuch nonsense.\"",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "『な‥‥』",
+   "en": "\"Wha...\"",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "『何を━━どういう意味だ、ヒエン！』",
+   "en": "\"What are you--!?\\nHien, what do you mean by that!?\"",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "『ク‥‥クククク‥‥』",
+   "en": "\"Ha... hahahaha...\"",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "『クキキキキキキキキキキキキキキキキ\\nキキキキキキキキキキキキキキキ━━』",
+   "en": "\"HAHAHAHAHAHAHAHAHAHAHAHA--\"",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "『━━何が可笑しいЦ』",
+   "en": "\"What is so funny!?\"",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "『ねぇねぇ、教えてあげようよぉ。この可愛い可愛い飾りものにさぁ』",
+   "en": "\"OK, OK, I'll tell you. Well, to your \\ncute toy.\"",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "『自分がどれだけ惨めで滑稽な存在か知ったら、クキキッ━━きっと泣いて喜んでくれるよ』",
+   "en": "\"If you knew how pathetic and funny \\nyour entire existence really is... \\nyou'd definitely start crying.\"",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "『ハウエンクア、[其方*そなた]‥‥』",
+   "en": "\"Hauenkua, you...\"",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "━━黙れぃЦ",
+   "en": "Silence!!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "二人とも目を覚ませぃ！　[そ*・][れ*・]に取り込まれてはならぬЦ",
+   "en": "Both of you, wake up! You must not be \\ntaken in by him!!",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "『ゲンジマル？』",
+   "en": "\"Genjimaru?\"",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "ヒエンЦ　己が今、何をしているか気付かぬのかЦ",
+   "en": "Hien!! Have you not realized what you \\nhave been doing!?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "それが己の信じ、進むべき道かЦ",
+   "en": "Is this truly the path you believe in!? \\nThe path you have chosen to walk!?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "『[大老*タゥロ]、自分は十分に正気であり、何をしているか理解しているつもりです』",
+   "en": "\"I am quite aware, Tauro, and I can \\ncomprehend my actions.\"",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "『その上で、己の進むべき真の道と決めました』",
+   "en": "\"I have determined my true path.\"",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "貴様を信じていた全ての者を裏切ってまでもかЦ",
+   "en": "And betray everything, and everyone who has ever believed in you!?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "『[大老*タゥロ]、貴方になら判るはず。同じ道を歩んできた貴方になら』",
+   "en": "\"Tauro, you should understand. \\nYou took the same path, yourself.\"",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "むぅ‥‥",
+   "en": "Mngh...!",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "『[大老*タゥロ]、貴方こそ何故このような真似をなさる』",
+   "en": "\"Tauro, why are you the one...\\nbehaving in such a manner?\"",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "『盟主への契約は絶対。それは貴方が一番よく知っている筈』",
+   "en": "\"A pact with the master is absolute. \\nYou should know this better than \\nanyone.\"",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "なればこそ‥‥",
+   "en": "That is...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "なればこそ言うのだ。",
+   "en": "That is all the more reason to say this.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "ヒトごとき身でそれに関われば、その先に待つのは耐え難き罪と破滅ぞЦ",
+   "en": "If a mere mortal becomes involved with \\nhim, the only thing that awaits them is \\nunbearable guilt and destruction!!",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "『何を‥‥先程から何を言っておる。ゲンジマル、これはどういうことなのだ』",
+   "en": "\"What... what are you saying? Genjimaru, \\nwhat is the meaning of this?\"",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "汝が知るべきことではない。",
+   "en": "It is not a thing that thou oughtest to know.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "『な‥‥』",
+   "en": "\"What...?\"",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "今一度問う。クンネカムンの[皇*オゥルォ]よ。汝、与えられし機を無にするか。",
+   "en": "I ask thee once more, owlo of Kunnekamun. Dost thou throw away the chance I have given?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "『う‥‥ぅ‥‥』",
+   "en": "\"Uuugh...\"",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "クーヤ！",
+   "en": "Kuuya!!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "邪魔をするな┻╋╋┳ЦЪ",
+   "en": "Don't get in my way--!!!!",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "おぉぉぉぉぉぉぉぉぉぉぉッЦ",
+   "en": "AAAAAAAAAAAHHHHHHHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "『キッキッキッキッキ┻╋╋┳ッ、\\n背中ががら空きだよぉぉぉЦ』",
+   "en": "\"HAHAHAHAHAHA--\\nYour back is WIDE OPEN!!\"",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "ぐ…う‥‥ぉ‥‥ッЦ",
+   "en": "Agh... ugh...!!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "この…ままでは‥‥",
+   "en": "At this rate...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "グッ…",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ…",
+   "en": "*Pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "今ここで、[あの力*・・・]を使うことができれば\\n‥‥",
+   "en": "If I could harness that power... now...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "いや、もし使えたとしても、あんな姿を見られるわけには‥‥",
+   "en": "No, even if I could, I can't let them \\nsee that...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "『{W8}⑩{W8}…{W8}』",
+   "en": "\"{W8}⑩{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "『{W8}⑧{W8}⑨{W8}‥{W8}‥{W8}⑤{W8}⑧{W8}②{W8}‥{W8}‥{W8}』",
+   "en": "\"{W8}⑧{W8}⑨{W8}...{W8}...{W8}⑤\\n{W8}⑧{W8}②{W8...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "ハクオロ様…",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "ウルト？",
+   "en": "Uly?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "声が直接、頭の中に…",
+   "en": "Her voice is inside my head.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "出来るか判りませんが、力の場を戻し、元の位置に転移を試みます",
+   "en": "I do not know if I can, but I shall \\nattempt to transfer the force field to \\nits original location.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "ですからハクオロ様、周囲の目を気になさらず、気兼ねなく御力の解放を…",
+   "en": "Please, pay no mind to prying eyes. \\nFeel free to release your power...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "どういう意味だ…",
+   "en": "What do you mean...?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "まさか",
+   "en": "It can't be...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "『{W8}⑤{W8}①{W8}⑩{W8}①{W8}…{W8}⑦{W8}━{W8}━{W8}』",
+   "en": "\"{W8}⑤{W8}①{W8}⑩{W8}①{W8}... {W8}⑦{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "ここって…",
+   "en": "This place is...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "もとの場所に戻ってきたのかЧ",
+   "en": "Did we return to where we were before!?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "兄者‥‥兄者はどうした。",
+   "en": "Big bro...? What happened to him!?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "ハクオロ様は、あの場所に残りました。",
+   "en": "His Majesty remains there.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "どういう意味だ。",
+   "en": "What do you mean!?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "まさかお前‥‥兄者を置き去りにしてきたのか！",
+   "en": "I-Impossible...\\nYou left him behind!?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "[私*わたくし]達がいては、邪魔なのです。\\nですから‥‥",
+   "en": "Our presence was a hindrance to him. \\nThat is why...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "邪魔？　どういう意味だ。",
+   "en": "A hindrance? What do you mean!?",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "ぐ…",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "ああぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁッЦЪ",
+   "en": "AAAAAAAAAAAHHHHHHHHHHHHHHHHHHHH!!!!",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "『{W8}⑨{W8}‥{W8}‥{W8}』",
+   "en": "\"{W8}⑨{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "『ヒ━━』",
+   "en": "\"Ah--\"",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "『ヒィィィィィィィィィィィィィЦ』",
+   "en": "\"AAAAAAAAAHHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "『来るな、来るなぁぁぁぁぁぁぁЦ』",
+   "en": "\"Stay away, STAY AWAAAYY!!\"",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "『ハクオロ‥‥[其方*そなた]‥‥』",
+   "en": "\"Hakuowlo... you...\"",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "『本性を現したな…』",
+   "en": "\"You have shown your true nature...\"",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "『下がっていろハウエンクア。自分が相手をする』",
+   "en": "\"Stand down, Hauenkua. \\nI shall deal with him.\"",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "『‥‥‥‥邪魔ダ』",
+   "en": "\"...Nuisance.\"",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "『っ‥‥』",
+   "en": "\"Tch...\"",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "『‥‥相手にとって不足はないЦ』",
+   "en": "\"What a worthy opponent...!\"",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "『クッ‥‥』",
+   "en": "\"Agh...\"",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "下がれ、ヒエン。",
+   "en": "Withdraw, Hien.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "『しかし━━』",
+   "en": "\"But--\"",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "『御意』",
+   "en": "\"As you will.\"",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "『{W8}⑩{W8}‥{W8}‥{W8}』",
+   "en": "\"{W8}⑩{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "『Щ』",
+   "en": "\"!!?\"",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "ハクオロ‥‥今はそう名乗っているのだったな。",
+   "en": "Hakuowlo... that is thy name now, is it not?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "確かに我等が戦うは、この上なき魅惑。",
+   "en": "A battle between us would be most \\nfascinating, true...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "だが、直に戦うべきではないことは、汝も承知している筈だが…",
+   "en": "\"However, thou oughtest to know...\\nwe are prohibited from battle.\"",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "『━━Ч』",
+   "en": "\"--!!?\"",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "マサカコノ男、ワタシヲ知ッテイル‥‥",
+   "en": "It cannot be...\\nThis man... knows me!?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "『グЦ』",
+   "en": "\"Aghh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "だがしかし、そうなると汝の相手を出来る駒が無いか。",
+   "en": "This means I no longer have any pawns \\nto use against thee.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "そうだな…汝があの娘を選んだのなら、こちらも目覚めさせる頃合いか。",
+   "en": "...Since thou hast brought forth that \\ngirl, it is time for her to awaken.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "‥‥あれ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "ここって‥‥みんなは？",
+   "en": "This place...\\nWhere is everyone...?",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "Щ",
+   "en": "!!?",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "ref_ja": "『かみゅ‥‥？』",
+   "en": "\"Camyu...?\"",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "ref_ja": "ムツミ、来い。",
+   "en": "Come, Mutsumi.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "ref_ja": "ぇ‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "ref_ja": "あ‥‥ぁ‥‥ぁ‥‥",
+   "en": "Ah... aaahh...",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "ref_ja": "イヤ‥‥出てこないで…",
+   "en": "No... Don't come out...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "ref_ja": "出てこないで！",
+   "en": "Don't come out!!",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "ref_ja": "カミュЧ",
+   "en": "Camyu!?",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "ref_ja": "お‥‥ねえ‥‥さま‥‥",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "ref_ja": "カミュ、どうしたのですЧ",
+   "en": "Camyu, what is the matter!?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "ref_ja": "助けて‥‥たすけて‥‥おねえさま‥‥",
+   "en": "Help... help me, Sis...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "ref_ja": "何かが…",
+   "en": "Something's...",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "ref_ja": "カミュの中で何かが‥‥何か出てくる‥‥",
+   "en": "Something's... coming out...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "ref_ja": "カミュがカミュでなくなっちゃうЦ",
+   "en": "I'm gonna lose...!!",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "ref_ja": "やだ‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "ref_ja": "やだよ‥‥",
+   "en": "I don't want to...",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "ref_ja": "出てこないで┻╋╋┳ッЦЪ",
+   "en": "Don't come out--!!!!",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "ref_ja": "おじ様ぁ、助け━━",
+   "en": "Uncle, help--",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "ref_ja": "カミュ！",
+   "en": "Camyu!!",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "ref_ja": "ЦЧ",
+   "en": "!!!?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "ref_ja": "そんな‥‥カミュ‥‥‥",
+   "en": "It cannot be...\\nCamyu...",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "ref_ja": "むぅ‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "ref_ja": "お呼びですか‥‥お父様。",
+   "en": "You called... Father?",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "ref_ja": "任せる。",
+   "en": "I leave this in thy hands.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "ref_ja": "はい。",
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "ref_ja": "『かみゅ‥‥？』",
+   "en": "\"Camyu...?\"",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "ref_ja": "『ゴァ━━』",
+   "en": "\"Aughh--\"",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "ref_ja": "『何…ヲ‥‥』",
+   "en": "\"What... are...\"",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "ref_ja": "『何ヲスル‥‥ヤメロ‥‥』",
+   "en": "\"What art thou... doing...? Stop...\"",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "ref_ja": "『オ前ヲ‥‥傷ツケタクハナイ‥‥』",
+   "en": "\"I do not want... to hurt thee...\"",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "ref_ja": "これでしばらく邪魔は入らん。",
+   "en": "Now there shall be no interference.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "ref_ja": "『ハクオロ‥‥』",
+   "en": "\"Hakuowlo...\"",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "ref_ja": "さて、クンネカムンの[皇*オゥルォ]よ、答えてもらおう。汝、与えられし機を無にするか。",
+   "en": "Answer me, owlo of Kunnekamun. Throwest\\nthou away the chance that I have given?",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "ref_ja": "『ク‥‥』",
+   "en": "\"Ah...\"",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "ref_ja": "そこまでЦ",
+   "en": "Enough!!",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "ref_ja": "そこまでにしていただきまする。",
+   "en": "This is enough.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "ref_ja": "汝も我が邪魔をするか、ゲンジマル。",
+   "en": "Dost thou stand against me, Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "ref_ja": "貴方様が手を引いてくださらぬのなら、是非に及ばず。",
+   "en": "If you do not withdraw, then indeed \\nI shall.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "ref_ja": "ほぅ‥‥汝が冗談とは、珍しいこともある。",
+   "en": "Oh...? Tis rare of thee to jest.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "ref_ja": "情に[絆*ほだ]されてしまったか…",
+   "en": "Thou art shackled by thine emotions.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "ref_ja": "やはり汝を、この任に就かせるべきではなかった。",
+   "en": "I should never have entrusted this \\ntask to thee.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "ref_ja": "何卒━━何卒、このとおりで御座いまする。",
+   "en": "Please... Please, I beg of you.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "ref_ja": "残念だが、いくら頭を下げられようと例外を認めるわけにはゆかない。それは汝も承知しているはずだが。",
+   "en": "No matter how much thou bowest before\\nme, there are no exceptions. Thou\\noughtest to know this very well.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "ref_ja": "そこを曲げて、願いいたしまする。",
+   "en": "I beg of you. Please change your mind... \\njust this once.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "ref_ja": "アヴ・カムゥを与える代償として我が眷属となる契約‥‥",
+   "en": "The pact was to provide thee with Abh-kamus in exchange for thy servitude.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "ref_ja": "すべてが承知の上での契約。ゲンジマル、汝もその場に立会ったことを忘れたか。",
+   "en": "The pact was formed with full knowledge\\non thy part. Hast thou forgotten what\\ntranspired, Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "ref_ja": "ですがそれは、先皇との契約。その先皇も、既にお亡くなりになりクーヤ様とは関係ありませぬ。",
+   "en": "But it was formed with the previous \\nowlo, who has already passed. Her \\nMajesty has nothing to do with it.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "ref_ja": "例え幾年の刻が流れようと、例え何代にも渉ろうと契約に変更はない。",
+   "en": "The pact shall not change, no matter how many years pass nor how many generations come and go.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "ref_ja": "ならば何故、未だその力を手放しておらぬ。利用するだけしておいて、関係ないとは蟲が良すぎる話だとは思わないか？",
+   "en": "Why hath she not abandoned that power?\\nThinkest thou it not unfair for her to wield\\nthat power, and yet be unbound by the pact?",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "ref_ja": "どうしても‥‥で、ありますか。",
+   "en": "So... you are unwilling to release her \\nfrom the pact.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "ref_ja": "くどい。",
+   "en": "How persistent.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "ref_ja": "ならば、[已*や]むを得ませぬか…",
+   "en": "Then I have no choice.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "ref_ja": "悪いが私は汝と事を交える気はない。手を引く気もな。",
+   "en": "A pity. I have no wish to deal with \\nthee. Nor shall I withdraw.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "ref_ja": "ぬ━━",
+   "en": "Tch--",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "ref_ja": "動くな、ゲンジマル。",
+   "en": "Be still, Genjimaru.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "ref_ja": "グォ━━",
+   "en": "Grk--",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "ref_ja": "『ゲンジマル━━』",
+   "en": "\"Genjimaru--\"",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "ref_ja": "『おのれ‥‥』",
+   "en": "\"You...\"",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "ref_ja": "『おのれ‥‥‥』",
+   "en": "\"You...\"",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "ref_ja": "『おのれッЦ』",
+   "en": "\"YOU!!\"",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "ref_ja": "いかんЦ",
+   "en": "No!!",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "ref_ja": "『はぁぁぁぁぁぁぁぁぁぁッЦ』",
+   "en": "\"Haaaaaaaaahh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "ref_ja": "それが汝の答えか。クンネカムンの[皇*オゥルォ]よ。",
+   "en": "Is that thine answer... \\nowlo of Kunnekamun?",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "ref_ja": "なんと‥‥いうことを‥‥",
+   "en": "How... could this be...?",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "ref_ja": "ならば幕を下ろさねばならぬ。",
+   "en": "Then here it shall end.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "ref_ja": "ぐぬぅぅぅ‥‥",
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "ref_ja": "おぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉ━━",
+   "en": "Haaaaaaaaaaaaaaaaaaaaa--",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "ref_ja": "ぬあ┻╋┳ッЦЪ",
+   "en": "Yaaaaaaaaaaaaaaaaaahh!!!!!!",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "ref_ja": "さすがだ、胆力だけで枷を外すとは‥‥",
+   "en": "Impressive. Thou breakest thy bonds through the strength of thy will...",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "ref_ja": "『ここはどうか自分めに…』",
+   "en": "\"Please allow me.\"",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "ref_ja": "下がれ。何人たりと言えど、我等の間に立ち入ることは許さん。",
+   "en": "Stand down. I shall suffer none to come between us, not even thou.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "ref_ja": "『ハッ‥‥失礼…いたしました』",
+   "en": "\"Yes, Master... Please... \\nforgive my insolence...\"",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "ref_ja": "『ゲンジマル…一体これは‥‥』",
+   "en": "\"Genjimaru... what is this...\"",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "ref_ja": "聖上、お下がりを。",
+   "en": "Your Majesty, please withdraw.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "ref_ja": "『ゲンジマル、説明を━━』",
+   "en": "\"Genjimaru, explain--\"",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "ref_ja": "下がれィЦ",
+   "en": "Withdraw!!",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "ref_ja": "『ゲ‥‥ゲンジ…マル？』",
+   "en": "\"G-Genji... maru...?\"",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "ref_ja": "‥‥む？",
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "ref_ja": "思えば‥‥只がむしゃらに貴方様に刃向かった日々‥‥懐かしく、心躍るまでに楽しき日々でありました。",
+   "en": "I remember... the days I spent recklessly challenging you fondly.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "ref_ja": "あの日あの刻‥‥牙を抜かれども、\\n絶対たる貴方様にお仕えした日々は何よりの喜びでありました。",
+   "en": "Back then... it was my greatest joy to \\nserve you with all my heart, even if it \\nmeant becoming powerless.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "ref_ja": "[已*や]めよ…",
+   "en": "Stop...",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "ref_ja": "これが牙を抜かれた男の‥‥精一杯の‥‥そして最後の願いであります。",
+   "en": "This is my final request... the sincere \\nwish of a man who stands powerless \\nbefore you...",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "ref_ja": "[已*や]めよ、ゲンジマル…",
+   "en": "Genjimaru, stop...",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "ref_ja": "聖上‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "ref_ja": "『ゲンジマル？』",
+   "en": "\"Genjimaru?\"",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "ref_ja": "もう、無理をする必要はありませぬ。",
+   "en": "You need not force yourself any longer.",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "ref_ja": "どうか‥‥後は、只一人の女としての幸せをつかみ下され。",
+   "en": "Please... Find your own happiness.",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "ref_ja": "戯けが‥‥",
+   "en": "Thou... fool...",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "ref_ja": "汝に打込まれた楔‥‥我に牙を[剥*む]いた時にどうなるか忘れたか。",
+   "en": "The lynchpin implanted within thee...\\nHast thou forgotten what shall happen\\nshouldst thou bare thy fangs against me?",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "ref_ja": "[已*や]めよ‥‥友を失いたくはない。",
+   "en": "Stop...\\nI do not wish to lose a friend.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "ref_ja": "[某*それがし]を‥‥まだ友と呼んで下さいますか。",
+   "en": "You would... still call me friend?",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "ref_ja": "ハクオロ殿ぉぉぉぉぉぉぉぉぉぉッЦ",
+   "en": "Emperor Hakuowloooooo!!!!",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "ref_ja": "後を、後を頼みまするぞぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉЦЪ",
+   "en": "I leave the rest to youuu!!",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "ref_ja": "お父様。",
+   "en": "Father.",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "ref_ja": "見事だ‥‥人の身で我に傷を負わせようとは。",
+   "en": "It was most impressive... for a mere \\nmortal to have wounded me.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "ref_ja": "退くぞ。最早、ここに用は無い。",
+   "en": "Let us withdraw. We no longer have \\nany business here.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "ref_ja": "いいの？",
+   "en": "Are you sure?",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "ref_ja": "‥‥構わん。",
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}‥{W8}‥",
+   "en": "...............",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "ref_ja": "お{W8}前{W8}ま{W8}で{W8}先{W8}に{W8}逝{W8}く{W8}の{W8}か{W8}。",
+   "en": "\\nEven thou hast departed as well...",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "ref_ja": "『げんじ‥‥まる？』",
+   "en": "\"Genji... maru...?\"",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "ref_ja": "『げん…じ‥‥ま‥‥』",
+   "en": "\"Genjima--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "ref_ja": "『は‥‥』",
+   "en": "\"Ha...\"",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "ref_ja": "『は‥‥‥‥』",
+   "en": "\"Ha...\"",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "ref_ja": "『うわ゛あ゛ぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ┻╋╋┳ッЦЦЪ』",
+   "en": "\"AAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHH!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "ref_ja": "『ハッЦ』",
+   "en": "\"Hyah!!\"",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "ref_ja": "『あ゛あ゛あ゛あ゛あ゛あ゛あ゛あ゛あ゛あ゛┻╋╋┳Ц』",
+   "en": "\"AAAHHHHHHHHHH--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "ref_ja": "『ぐ‥‥ぅ‥‥』",
+   "en": "\"Agh...\"",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "ref_ja": "『この女ァ‥‥鬱陶しいんだよЦ』",
+   "en": "\"You little brat. You're so annoying!!\"",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "ref_ja": "『ヒャハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハЦ』",
+   "en": "\"AHAHAHAHAHAHAHAHAHAHA!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "ref_ja": "『あ゛‥‥ぐ‥‥』",
+   "en": "\"Argh...\"",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "ref_ja": "そこまでだ、下がれ。",
+   "en": "Enough. Fall back.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "ref_ja": "退け、クンネカムンの[皇*オゥルォ]よ。こちらはもう、これ以上干渉するつもりはない。",
+   "en": "Withdraw, owlo of Kunnekamun. I have no \\nfurther intent to interfere with the \\nlives of mortals.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "ref_ja": "ゲンジマルに救われたその身、粗末にしないことだ。",
+   "en": "Do not allow Genjimaru's sacrifice \\nto be in vain.",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "ref_ja": "『よ…ぐも‥‥』",
+   "en": "\"How... dare...\"",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "ref_ja": "『よぐも゛‥‥』",
+   "en": "\"How dare you...\"",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "ref_ja": "本来ならば、汝は我が眷属となるべき契約がされていた。",
+   "en": "Originally, the pact was for thee to \\nbecome my servant.",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "ref_ja": "だがそれは、たっての願いにより破棄された‥‥ゲンジマルの命を代償としてな。",
+   "en": "However, it has been broken due to a \\nmost fervent wish... in exchange for \\nGenjimaru's life.",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "ref_ja": "退け。それ以上、ゲンジマルの死を汚すことは許さん。",
+   "en": "Withdraw. I will not allow Genjimaru's \\ndeath to be sullied any further.",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "ref_ja": "『く‥‥ぅ‥‥‥‥』",
+   "en": "\"Tch...\"",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "ref_ja": "我は今‥‥機嫌が悪い。",
+   "en": "I am displeased.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "ref_ja": "我を‥‥‥‥怒らせるな。",
+   "en": "Do not anger me.",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "ref_ja": "『うぁぁぁぁぁぁぁぁЦ』",
+   "en": "\"AAAAAAHHHHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "ref_ja": "お父様に仇なす人‥‥許さない。",
+   "en": "I won't forgive anyone who dares harm \\nmy father.",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "ref_ja": "でも、あなたには何もしない。あの男がそれを望んだから。",
+   "en": "But... I won't do anything to you \\nbecause it was what that man wanted.",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "ref_ja": "その代わり、あなたは大切なものを失う。",
+   "en": "In exchange, you'll lose something \\nimportant to you.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "ref_ja": "『アレハ",
+   "en": "\"That is...",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "ref_ja": "‥‥‥‥』",
+   "en": "\\n...\"",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "ref_ja": "『アレハ━━』",
+   "en": "\"That is--\"",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "ref_ja": "『グ‥‥』",
+   "en": "\"Agh--\"",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "ref_ja": "『オ゛ォォォォォォォォォォォォЦ』",
+   "en": "\"AAAAAAAAHHHHHHHHHH!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "ref_ja": "『ヌ‥‥グゥゥゥゥゥゥゥゥゥЦЪ』",
+   "en": "\"GUHHH... GRAAAAAAAAHHHHHHHHH!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "ref_ja": "どうして邪魔するの？",
+   "en": "Why are you getting in the way?",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "ref_ja": "『ヤメロ‥‥』",
+   "en": "\"Stop...\"",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "ref_ja": "『ヤメロォォォォォォォォЦЦ』",
+   "en": "\"STOOOOOOOOOOPPPPP!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "ref_ja": "まさか‥‥",
+   "en": "It cannot be...",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "ref_ja": "まさか浄化の炎Щ",
+   "en": "It cannot be...! The purifying flame!!!",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "ref_ja": "『みなさん、逃げて━━ЦЪ』",
+   "en": "\"Everyone, run--!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "ref_ja": "えっ‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "ref_ja": "今の‥‥ウルトリィ殿？",
+   "en": "Was that Princess Ulthury... just now?",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "ref_ja": "『{W8}は{W8}や{W8}く{W8}‥{W8}‥{W8}そ{W8}こ{W8}か{W8}ら{W8}‥{W8}‥{W8}』",
+   "en": "\"{W8}Hurry{W8}...{W8}...\\n{W8}Run {W8}away {W8}from {W8}there{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "ref_ja": "『[賢大僧正*オルヤンクル]の名において命じます』",
+   "en": "\"As the Oruyankuru, I command you!!\"",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "ref_ja": "『すぐにそこから逃げて下さい━━』",
+   "en": "\"Run away immediately--\"",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "ref_ja": "『一刻も早く、そこから‥‥』",
+   "en": "\"As soon as possible...!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "ref_ja": "デリホウライ様、今のは‥‥",
+   "en": "Emperor Derihourai, just now...",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "ref_ja": "撤退するぞЦ",
+   "en": "Withdraw!!",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "ref_ja": "荷は捨て、代わりに動けない者は担ぎ上げろ。",
+   "en": "Leave behind the belongings! \\nCarry those who cannot move!",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "ref_ja": "急げЦ",
+   "en": "Hurry!!",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "ref_ja": "‥‥‥‥全軍、撤退します。",
+   "en": "...The entire army shall withdraw.",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "ref_ja": "ちょっと待て、兄者は━━",
+   "en": "Wait, big bro is--",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "ref_ja": "聖上が不在の今、全軍の指揮を任せられているのは私です。命令には従ってもらいます。",
+   "en": "I have been entrusted with commanding \\nthe army in the absence of His Majesty. \\nYou will follow my orders.",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "ref_ja": "まさか、兄者達を見捨てる気かЦ",
+   "en": "Do you really intend to abandon them!?",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "ref_ja": "本気で言っているのですか。",
+   "en": "Are you truly saying that now?",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "ref_ja": "‥‥クッ、",
+   "en": "Kgh--",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "ref_ja": "退くぞ！",
+   "en": "\\nWithdraw!",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "ref_ja": "ハ、ハイ！",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "ref_ja": "兄者‥‥",
+   "en": "Big bro...",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "ref_ja": "エルルゥ殿も‥‥",
+   "en": "You as well, Lady Eruruu...?",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "ref_ja": "わたしは‥‥ここでハクオロさんを。",
+   "en": "I'll wait here... for Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "ref_ja": "申し訳ありませんが、無理にでも連れてゆきます。",
+   "en": "I apologize, but I shall carry you out \\nmyself if I must.",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "ref_ja": "え‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "ref_ja": "マ～マ、おそらがへんな色…",
+   "en": "Mama, the sky's a funny color...",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "ref_ja": "まぁ…",
+   "en": "My goodness...",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "ref_ja": "おい、何だありゃ。",
+   "en": "Hey, what's that?",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "ref_ja": "薄気味悪い…こんな時に縁起でもない。",
+   "en": "How eerie... Is this some kinda omen?",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "ref_ja": "マ～マ、こわい…",
+   "en": "Mama, I'm scared...",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "ref_ja": "ふふっ、大丈夫よ。",
+   "en": "Haha, it's fine.",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "ref_ja": "でも、なにか言ってる…",
+   "en": "But I can hear something...",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "ref_ja": "にげてって‥‥いってるの。",
+   "en": "Someone's telling me to run away.",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "ref_ja": "ふふっ、おかしな子ね。大丈夫よ、マ～マが一緒なんだから。",
+   "en": "Heehee, don't be silly. It'll be OK \\nbecause Mama's here with you.",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "ref_ja": "う～‥‥おてて、はなしちゃヤぁ。",
+   "en": "OK... Don't let go of my hand.",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "ref_ja": "はいはい。離したりしませんよ。",
+   "en": "There, there, sweetie. I won't let go.",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "ref_ja": "うん。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "ref_ja": "『ガァァァァァァァァァァァァァッЦЪ』",
+   "en": "\"GAAAAAAAAAAAAAAAHHHHHHH!!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "ref_ja": "『オ゛ォォォォォォォォォォォォォォォォ\\nォォォォォォォォЦЪ』",
+   "en": "\"AAAAAAAHHHHHHHHHHHHHHHHH!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "ref_ja": "『ぁ‥‥‥ぁ‥‥‥‥‥』",
+   "en": "\"Ah... Ah...!\"",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "ref_ja": "残るは‥‥",
+   "en": "All that remaineth...",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "ref_ja": "『ヒ━━Ч』",
+   "en": "\"Ah--!\"",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "ref_ja": "汝には過ぎたその力、返してもらうぞ。",
+   "en": "...is to retrieve that power which was too much for thee.",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "ref_ja": "『ククク‥‥クキキキキキ‥‥』",
+   "en": "\"HAHAHAHA... HAHAHAHAHAHAHA...\"",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "ref_ja": "『か…みゅ‥‥』",
+   "en": "\"Cam... yu...\"",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "ref_ja": "どうして私を選んでくれなかったの？",
+   "en": "Why didn't you choose me?",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "ref_ja": "バイバイ、もう一人のお父様。",
+   "en": "Bye-bye... other Father.",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "ref_ja": "『待‥‥テ‥‥』",
+   "en": "\"Wait...\"",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "ref_ja": "ハクオロ様‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "ref_ja": "『グ‥‥』",
+   "en": "\"Agh...\"",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "ref_ja": "『くー…や‥‥』",
+   "en": "\"Kuu... ya...\"",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "ref_ja": "『くーや‥‥』",
+   "en": "\"Kuuya...\"",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "ref_ja": "『ヒ━━』",
+   "en": "\"AHHHHH--\"",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "ref_ja": "『ヒァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァァッЦ』",
+   "en": "\"AAAAAAAAAAAAHHHHHHHHHHHHHHHH!!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "ref_ja": "『イヤッ━━イヤァ━━来ないでェェェェェェェェェェェェェЦ』",
+   "en": "\"NO--NO--STAY AWAY FROM MEEEEEEEEEEEE!!\"",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "ref_ja": "『私ダ‥‥くーや‥‥』",
+   "en": "\"Kuuya, it is... I...\"",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "ref_ja": "『ヒァァァァЦ\\nヒァァァァァァァァァァァЦЪ』",
+   "en": "\"Ahhhhhhhh!! \\nAAAAAAHHHHHHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "ref_ja": "『くーや‥‥』",
+   "en": "\"Kuuya...\"",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "ref_ja": "『助け━━助けてゲンジマルぅЦЪ』",
+   "en": "\"Save... Save me, Genjimaru!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "ref_ja": "『ゲンジマル、ゲンジマル、\\nゲンジマルぅぅぅぅぅぅぅぅぅЦ』",
+   "en": "\"Genjimaru... Genjimaaru!!\\nGENJIMARUUUUUU!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "ref_ja": "這うようにして逃げるクーヤは、何かに躓き、転ぶ。",
+   "en": "Kuuya tries to crawl away, but stumbles \\non something and falls over.",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "ref_ja": "ゴロッ‥‥",
+   "en": "*Crash!*",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "ref_ja": "そして[そ*・][れ*・]と‥‥名を呼んでいた[そ*・][れ*・]と目が合った。",
+   "en": "Our eyes meet...",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "ref_ja": "『━━━━━━━━━━━━━━━━━━\\n━━━━━━━━━━━━━━━━』",
+   "en": "\"...............\"",
+   "pt": ""
+  }
+ ]
+}

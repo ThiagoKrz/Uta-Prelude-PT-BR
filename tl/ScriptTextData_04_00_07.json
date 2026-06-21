@@ -1,0 +1,324 @@
+{
+ "file": "ScriptTextData_04_00_07.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ッ‥‥駄目だ、眠れん。",
+   "en": "*Sigh*... It's no use, I can't sleep.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "疲れている筈なのに妙に目が冴えるな",
+   "en": "I should be exhausted, but for some reason I feel wide-awake.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "今夜は満月か…",
+   "en": "There's a full moon tonight...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "以前にも何度か、こんな事があったな",
+   "en": "On the last few full moons...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "確か、こんな寝苦しい満月の夜、\\nカミュが‥‥",
+   "en": "...I've had trouble sleeping,\\nand Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "まさか‥‥な。",
+   "en": "It couldn't be... could it?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "辺りのものが小刻みに揺れ動いて‥‥地震？",
+   "en": "Everything's shaking...\\nAre we having an earthquake?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "いや、違う。揺れているのはここだけだ",
+   "en": "No... Only the things around me are\\nshaking.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "これは一体‥‥",
+   "en": "What's happening...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "━━ッ！　この耳鳴りは━━",
+   "en": "...! That buzzing sound--!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そうだ、あの時と同じ‥‥",
+   "en": "Oh, yeah! It's the same as last time...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ッЩ",
+   "en": "Argh!!!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "な━━か、[躰*からだ]が‥‥動か‥‥‥",
+   "en": "Wha--!? I can't move...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "これは‥‥く‥‥もう間違いない‥‥",
+   "en": "Urgh... It's happening again...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "カミュ━━",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥傷痕はない‥‥‥が。",
+   "en": "...Huh? There's not even a scratch...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "これはもう夢ではあるまい‥‥‥",
+   "en": "There's no way these are just dreams...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "クスッ、おじさまぁ‥‥\\nカミュね、咽が渇いちゃった。",
+   "en": "Hehe, Uncle... I'm thirsty.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "カリッ━━",
+   "en": "*Chomp*...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ッ━━",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "カミュが引っかいてきたところに血が滲む。",
+   "en": "Blood is trickling out where Camyu\\nbit me.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そして舌を伸ばしてくると、\\nそれをピチャピチャと音を立てて舐めてきた。",
+   "en": "She sticks out her tongue and\\nstarts licking it up.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ぴちゃ…ぴちゃ‥‥ぺちゃ‥‥",
+   "en": "*Slurp* *slurp* *slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "く‥‥ぁ‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "軽い目眩。",
+   "en": "I get a little dizzy.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ただ舐められているだけだというのに、\\nまるで力が奪われていくような感覚。",
+   "en": "With just a lick, it feels like\\nshe's drained all of my strength.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "クスクスクスッ‥‥やっぱりおじ様‥‥\\nいいにおいがする‥‥",
+   "en": "Heheheh... Uncle... It smells good.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そう呟くように言って、首筋を舐めてくる。",
+   "en": "She mumbles as she licks my neck.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "とっても‥‥美味しそう‥‥",
+   "en": "It looks... really tasty...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "カミュの口が大きく開いた。",
+   "en": "Camyu opens her mouth wide.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "がッ━━",
+   "en": "Argh...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "首筋に鋭い牙が突き立てられた。",
+   "en": "Her sharp teeth sink into my neck.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "一瞬、火箸をあてられたような\\n痛みを感じるが、すぐにそれは鈍くなり\\n何も感じなくなった。",
+   "en": "It feels like I've been stabbed with\\na hot poker, but the pain instantly\\nsubsides, and I feel nothing at all.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ジュル、ジュル、ジュルルルルル━━",
+   "en": "*Slurp* *slurp* *slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "耳元で、何かを啜るような音が聞こえる。",
+   "en": "I hear slurping.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "グ‥‥ゥゥ…",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "痛みはないが、何かが奪われていくのが判る。",
+   "en": "It doesn't hurt, but I know something's\\nforcibly being taken from me.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "血が吸われている、というだけではない。\\nもっと根本的な何かが、吸い出されてゆく\\n感じがする。",
+   "en": "And I'm not talking about my blood.\\nSomething even more vital is leaving\\nmy body.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ん～、あむ‥‥んぅ‥‥",
+   "en": "Mm... mmm...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "チュパッ、ジュルルル、ジュルルルルル━━",
+   "en": "*Slurp* *slurp* *slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "カミュの、まるで甘露を啜っているような\\n恍惚とした表情。",
+   "en": "Camyu has an ecstatic look on her face,\\nlike she's suckling the sweetest nectar.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ぅ…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "駄目だ、意識が保てない…",
+   "en": "It's no use...\\nMy consciousness is fading...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "気が…遠く‥‥な‥‥‥",
+   "en": "I'm feeling faint...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "カミュ‥‥おまえは‥‥\\nいった‥‥い‥‥‥",
+   "en": "Camyu... What are... you doing...?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "そして、意識は闇へと堕ちてゆく‥‥。",
+   "en": "Then, everything fades to black...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "file": "ScriptTextData_20_17_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "勝負あったな。",
+   "en": "Checkmate.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "そのようですね‥‥",
+   "en": "It appears so.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ハッЦ",
+   "en": "Hyaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ッЧ",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あ、あいつら━━",
+   "en": "Th-They--!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "キサマ━━逃げる気かЦ",
+   "en": "Y-You--!! Are you retreating!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "はい、今日の所はこれで失礼します。",
+   "en": "Yes, I shall take my leave for today.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ですが、その前に一つ‥‥いえ、二つだけ聞かせて下さい。",
+   "en": "Before I go, however, may I ask one--\\nno, two things?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あなたは自分のしていることが正しいと、信じていますか？",
+   "en": "Do you believe what you are doing is \\njust?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "当たり前だ！　義は俺達にあるЦ",
+   "en": "Of course! We're honorable!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥兄者？",
+   "en": "...Big bro?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "もし[地獄*ディネボクシリ]と言うものがあるのなら、\\n私はそこに堕ちるだろうな。",
+   "en": "If Denebokshiri does exist, I will \\nprobably find myself there.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それが‥‥答えですか。",
+   "en": "Is that... your answer?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "もう一つは？",
+   "en": "And your other question?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "あなたの名を…",
+   "en": "What is your name?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥‥‥‥‥ハクオロ。",
+   "en": "...Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "その名、覚えておきましょう。",
+   "en": "...I will remember it.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "では‥‥いずれまた、いくさ場で。",
+   "en": "...Another day then. On the battlefield.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "セァッ！",
+   "en": "Hya!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ク━━",
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "じゃあな、ちゃんとメシ食えよ。",
+   "en": "See ya. Put some meat on your bones \\nbefore next time.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ギリッ━━",
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "よくも‥‥よくもこんな真似を‥‥",
+   "en": "How dare...? How dare they...? With that \\nkind of behavior...!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "だが、本当にこれは‥‥\\n奴等がやったことなのか？",
+   "en": "But... did they really do this...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "どういうことでぇ？",
+   "en": "What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥上手く言えないが、奴等がやったに\\nしては様子がおかしくなかったか。",
+   "en": "...I don't know how to say this, but weren't they acting a little oddly for just having committed this atrocity?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "それに‥‥先程の戦い、手加減されていた。",
+   "en": "And on top of that... they went easy\\non us this time.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "手加減‥‥されていたЧ",
+   "en": "Went easy... on us!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そうだ。他の奴等はともかく、あのベナウィという男‥‥本気であればあんなものではない。",
+   "en": "Yes. I don't know about the others, but the one named Benawi... if he was really trying, we'd have known it.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "だったら、何故あんな嘘を！",
+   "en": "If so, then why lie!?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "判らん。",
+   "en": "I don't know.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "何にせよ、これで戦局が大きく変わる。",
+   "en": "At any rate, this greatly changes the\\nwar situation.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "戦局が‥‥変わる？",
+   "en": "Changes... the war situation?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "この事で関係ないと傍観を決め込んでいた連中も、向こうから合流してくることになる。",
+   "en": "Due to this, those who chose to stand by and watch may decide to join forces with our side.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "明日は我が身なのだから。",
+   "en": "What happened here today could happen to someone else tomorrow.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "これで‥‥私達に勝機が見えてきた。",
+   "en": "With this... we may have found a chance\\nfor victory.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "アンちゃん‥‥",
+   "en": "Brother...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "人の命を駒のように操り、この惨事ですら駆け引きの道具にする。",
+   "en": "To treat people's lives as nothing more\\nthan chess pieces, and to use this\\ntragedy as a bargaining tool...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "オボロ‥‥こんな事を考えている男が正しいと胸を張れるか？",
+   "en": "Oboro... Do you believe a man who\\nthinks such things can proudly stick\\nhis chest out to defend justice?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "兄者‥‥",
+   "en": "Big bro...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あの男の言ったとおり、叛乱など起こさなければ、こんな事にはならなかった。",
+   "en": "It's just as he said. If we never\\nstarted the uprising, this wouldn't\\nhave happened.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "そして‥‥アルルゥも[戦*いくさ]に巻き込んでしまった。",
+   "en": "And... Aruruu wouldn't have gotten\\ncaught in the battle.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "んぅ？",
+   "en": "Mmm?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "何を言ってる！",
+   "en": "What are you saying?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "兄者がそんなことで、兄者を信じてついて来る奴らに示しがつくとでも思っているのか！",
+   "en": "What kind of example do you think you're\\nsetting for everyone who believes in you?\\nWho followed you?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "たとえ嘘でも兄者は‥‥",
+   "en": "Even if you have to lie, big bro...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "兄者は‥‥",
+   "en": "You're our...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "判っている。",
+   "en": "I understand.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "こんな愚痴はこれで最後だ。\\nだからこそ最後に聞いてほしかった。",
+   "en": "I'll stop complaining. However, I needed you all to listen to me complain one last time.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ハクオロさん‥‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "おと～さん、帰ろ‥‥",
+   "en": "Daaaddy, home...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥ああ。",
+   "en": "...Alright.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "肩車。",
+   "en": "Ride.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "　うおっと━━",
+   "en": "\\nHup...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ん└─┐",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "コラ、アルルゥ。",
+   "en": "Hey, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ぐおッЩ\\nこ、こら、お前まで乗っかるな。",
+   "en": "Ack!? H-Hey, you're too big to ride,\\ntoo.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ハハハハ━━",
+   "en": "Hahaha--",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "兄者が正しいとか正しくないとかは、\\nどうだっていい。",
+   "en": "Whether you're right or wrong, it \\ndoesn't matter.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "俺は兄者についていく。何処までもだ。そうだな？",
+   "en": "We'll follow you, big bro, no matter where you go. Right?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ハイッ",
+   "en": "Yes!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "そういうこった。だろ、エルルゥ。",
+   "en": "That's right. Yeah, Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ハイ！",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "すまない‥‥",
+   "en": "Sorry...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "さぁ、帰ろうぜ。みんなが待ってる。",
+   "en": "Alright let's head back. \\nEveryone's waiting.",
+   "pt": ""
+  }
+ ]
+}

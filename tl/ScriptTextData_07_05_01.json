@@ -1,0 +1,210 @@
+{
+ "file": "ScriptTextData_07_05_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "おや？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん～",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何だ、アルルゥも来ていたのか。",
+   "en": "Oh, Aruruu, I didn't know you were here.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥あふ。",
+   "en": "...*Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "眠いのかい？",
+   "en": "Are you tired?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "いつの間にか\\nアルルゥは眠そうに目をこすっている。",
+   "en": "Aruruu is already tiredly rubbing\\nher eyes.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "見るからに瞼が重そうで、\\n半分夢の世界へ\\n行ったり来たりしているような感じだ。",
+   "en": "Her eyelids are getting heavy, and it\\nlooks like she's drifting back and forth\\nbetween dreamland and reality.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "仕方がないな。部屋に運ぶか。",
+   "en": "Guess I have no choice. I'm going to\\ncarry her to her room.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ━━いえ、でしたら[某*それがし]の所で、\\nお休みになられては[如何*いかが]でしょうか。",
+   "en": "There's no need for that. She may rest \\nin my room.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "それは助かるが、迷惑じゃないか？",
+   "en": "That's nice of you, but are you sure\\nit won't be bothersome?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "いえ、[某*それがし]は一向に。",
+   "en": "No, it would not bother me in the least.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "アルル━━",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "うつら…うつら‥‥",
+   "en": "Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ふふっ、そうだな。\\nでは暫く寝床を貸してもらえるか。",
+   "en": "Haha, alright. Please lend us your bed\\nfor a while.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "はい。",
+   "en": "Yes, of course.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "トウカは[心做*こころな]しか嬉しそうに頷き、\\nそっとアルルゥを抱き上げると\\n寝床に横たわらせる。",
+   "en": "Touka nods somewhat happily, then\\ncarries Aruruu over to her bed,\\nand sets her down.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "んむ～‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "アルルゥは甲虫が地に潜るように\\nモゾモゾと潜り込むと、\\nすぐに寝息をたて始めた。",
+   "en": "Aruruu snuggles into the bed like an\\ninsect burrowing into the earth, and\\ninstantly starts snoring.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "随分と懐かれたみたいだな。この子は\\n人見知りは激しいのに甘えん坊だから、\\n迷惑をかけてなければいいが。",
+   "en": "She really warmed up to you. Between\\nher stranger anxiety and being spoiled,\\nI hope she isn't causing you problems.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "く～‥‥すぅ～‥‥‥",
+   "en": "Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そのようなこと‥‥",
+   "en": "That...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "むしろ嬉しいのです。\\n[某*それがし]は一人っ子でしたから、こうしていると、　まるで…",
+   "en": "...makes me very happy. Because I was an \\nonly child, it almost feels as if...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ん└┐‥‥‥‥にゃむ‥‥",
+   "en": "Mmm... *Mumble* *mumble*...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "可愛いにゃ～",
+   "en": "She's such a widdle cuuutie...!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "に、にゃ～？",
+   "en": "Widdle?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "━━ハッЧ",
+   "en": "Ah--!?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "い、いえ、何でもありませぬ！　\\n何でもありませぬとも！",
+   "en": "P-Pardon me! Forgive me, my tongue slipped.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "R-Right...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "それでは、アルルゥを頼む。\\nすまないが、\\nもう暫くそのままにしてやってくれ。",
+   "en": "Well then, please look after Aruruu.\\nSorry, but we may have to let her be\\nfor a while.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ハッ、[某*それがし]が命に代えましても。",
+   "en": "I shall, sire. Even at the cost of my \\nown life.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "いや…命に代えなくても…",
+   "en": "Well... you shouldn't need to...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,1068 @@
+{
+ "file": "ScriptTextData_90_25_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "っく━━",
+   "en": "Kgh--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『退け』",
+   "en": "\"Withdraw.\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『下がれ』",
+   "en": "\"Stay back.\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "お父様‥‥",
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『下がれ‥‥ムツミ』",
+   "en": "\"Stay back... Mutsumi.\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "お父様‥‥起きては駄目。",
+   "en": "Father... Please, you can't wake up.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『下がれ』",
+   "en": "\"Stay back.\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "でも…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『下がれ』",
+   "en": "\"Stay. Back.\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "はい。",
+   "en": "\\nAlright.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『やはり来たか、我が[空蝉*うつせみ]よ』",
+   "en": "\"Thou hast arrived, empty shell \\nof mine.\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『必ず来ると、思っていた』",
+   "en": "\"I knew thou wouldst come.\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『ディー‥‥と、呼ぶべきなのか』",
+   "en": "\"Dii... was it?\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『いや‥‥その[器*からだ]の中に潜むのは何者だ』",
+   "en": "\"No... who lurks hiding in thy body?\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『‥‥‥‥何者？』",
+   "en": "\"...Who am I?\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『そうか、我等が目覚めし時に争うた傷が未だ癒えていないか。でなければ、そのような愚問は[抱*いだ]くまい』",
+   "en": "\"I see. Thou wouldst not have asked such a\\nfoolish question if thy wounds from\\nour first battle had fully healed.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『我は我。他の何者でもない』",
+   "en": "\"I am me, and no one else.\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『‥‥唯一の例外を除いてな』",
+   "en": "\"...With one exception.\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『それは汝も知っている筈だ。我以外の我自身よ』",
+   "en": "\"Thou oughtest to know this...\\nmy other half.\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『‥‥‥‥何？』",
+   "en": "\"...What?\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『お前が私‥‥だと？』",
+   "en": "\"That thou... art I?\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『戯言を[吐*ぬ]かすか』",
+   "en": "\"Thou speakest nonsense.\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『我等は鏡。我等は対極。我等は弐にして壱』",
+   "en": "\"We are reflections of each other. \\nWe are opposites. We are two, yet one.\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『感じるはずだ、我が存在を』",
+   "en": "\"Thou oughtest to feel my existence.\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『我等は元々一つなのだから━━』",
+   "en": "\"For we... were originally one.\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『これが‥‥』",
+   "en": "\"This is...\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『これが私達が崇拝してきた‥‥』",
+   "en": "\"This is the god we worship...\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『これではまるで‥‥』",
+   "en": "\"It is as if...\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『『我等ガ眠リ‥‥妨ゲルノハ汝カ、小サキ者ヨ』』",
+   "en": "\"Art thou the one who disturbeth \\nour slumber... little one?\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『━━Ч』",
+   "en": "\"!?\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『目覚メニハ、マダ早イガ‥‥』",
+   "en": "\"Tis too early to awaken...\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『目覚メタカラニハ始メネバナルマイ』",
+   "en": "\"But since we have awakened,\\nwe must now begin.\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『我ハ願イヲ叶エルモノ』",
+   "en": "\"I am that which granteth wishes.\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『小サキ者ヨ‥‥汝ノ望ミヲ言ウガイイ』",
+   "en": "\"Speak thy wish, little one.\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『う‥‥ぅ‥‥』",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『ドウシタ、望ミヲ告ゲヨ』",
+   "en": "\"Well? Declare thy wish.\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『マサカ、用モナク我ガ眠リヲ邪魔シタノデハアルマイナ』",
+   "en": "\"Or... didst thou disturb our slumber\\nwithout reason...?\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『ダトスレバ‥‥』",
+   "en": "\"If thou didst...\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『ダトスレバ‥‥‥‥』",
+   "en": "\"If thou didst...\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『『ソノ罪、死スラ生温イ』』",
+   "en": "\"Even death would be too merciful \\nfor thy sin...\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『答エヨ…』",
+   "en": "\"Answer me...\"",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『答エヨ…』",
+   "en": "\"Answer me...\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『『答エヨЦ』』",
+   "en": "\"Answer us!!\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "『う、うわぁぁぁぁぁぁぁぁ』",
+   "en": "\"...AAAAAAAAAAAHHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『ハァ、ハァ━━こ、[此処*ここ]まで来れば…』",
+   "en": "\"*Pant* *pant*... A-After coming this far...\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『[此処*ここ]マデ来レバ？』",
+   "en": "\"After coming this far...?\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『うわぁぁぁぁぁぁぁぁЩ』",
+   "en": "\"AAAAAAHHHH!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『何処ヘ行ク』",
+   "en": "\"Where art thou going?\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『ホゥ‥‥汝ハ哲学士カ』",
+   "en": "\"Oh... thou art a philosopher.\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『な…』",
+   "en": "\"H-How...!?\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『我ヲ知リタイ‥‥ソレガ汝ノ願イカ』",
+   "en": "\"Is that thy wish? To know thyself...?\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "『ソレ程マデニ知ヲ求メルカ』",
+   "en": "\"To such dark depths... thou seekest knowledge?\"",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『ヨカロウ』",
+   "en": "\"Very well...\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『我等ハ壱ニシテ弐』",
+   "en": "\"We are one, yet two.\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『ダガ、弐トスルニハ憑代トナル肉体ガイル』",
+   "en": "\"However... a suitable vessel is \\nnecessary for us to become two...\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "『汝、我ガ血肉トナリテ、我等ノ行ク末ヲ未来永劫見届ケヨ』",
+   "en": "\"Thou shalt become my vessel... \\nand watch our journey for all eternity.\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "『ヒ━━━━』",
+   "en": "\"Eeek--\"",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『お、お許しを‥‥』",
+   "en": "\"P-Please forgive me...!!\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『ぎゃあ゛ぁぁぁぁぁぁぁッЦ』",
+   "en": "\"GAAAAAAAAAAHHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "『おゆ━━お許し‥‥ぎっ━━が‥‥か‥‥』",
+   "en": "\"F-Forgive me... G-Gah...!\"",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『入って‥‥入ってくェェェェ━━』",
+   "en": "\"Please don't...!\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "『ギイィィィィィィィィィィィィィィィィィ\\nィィィィィィィィィィィィィィィィィィィィ\\nィィィィィィィィィィィィィィッЦЪ』",
+   "en": "\"GAAAAAAAAAAAAAAAAAAAHHHHH!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "『ふむ‥‥なかなか良質の[躰*からだ]だ。\\nしっくりとくる』",
+   "en": "\"Hm, a rather strong body.\\nIt fitteth nicely.\"",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "『これなら、すぐにでも始められよう』",
+   "en": "\"Now... I can begin immediately.\"",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "『『抑エラレヌカ』』",
+   "en": "\"Can I not suppress that side of me...?\"",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『抑えられぬな』",
+   "en": "\"I cannot be suppressed.\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "『『我等ハ交エテハナラヌ。交エレバ弐ハ壱トナリ過チヲ繰リ返ス』』",
+   "en": "\"We must not meet. If two become one, \\nwe shall only repeat our sins.\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『『ダガ‥‥』』",
+   "en": "\"However...\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "『それを判りつつも抑えられぬ』",
+   "en": "\"Even if thou understandest...\\nI cannot be suppressed.\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "『『今コノ時、目前ニ我ガ‥‥汝ガ存在スル』』",
+   "en": "\"Now... I see myself...I see... Thee...\\nbefore my very eyes...\"",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『どうして抑えられようか』",
+   "en": "\"Why dost thou attempt to suppress me?\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "『『違ウカ、我ガ分身ヨЦ』』",
+   "en": "\"Am I wrong... my other half!?\"",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "『違わぬぞ、我が[空蝉*ウツセミ]よЦ』",
+   "en": "\"We are no different, empty shell \\nof mine!!\"",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『━━ッ』",
+   "en": "\"Tch--\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "『少しは思い出したか』",
+   "en": "\"Hast thou remembered something?\"",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "『クッ‥‥』",
+   "en": "\"Agh...\"",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "奴が私自身‥‥",
+   "en": "He is me...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "確かに‥‥感じる‥‥",
+   "en": "\"I certainly... feel it...\"",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "この存在は‥‥間違いなく私だと‥‥",
+   "en": "This entity... without a doubt...\\nis part of me...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "だが何故‥‥",
+   "en": "But why...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "だとすれば何故、もう一人私がいる‥‥",
+   "en": "If that's it, then why is \\nthere another...?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "『薄々は気付いている筈。我という存在‥‥いや、我等という存在が何であるか』",
+   "en": "\"Thou seest the truth of my...\\nno, our existence.\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "『ならば…何が目的で、あのような真似をした』",
+   "en": "\"Then... for what purpose didst thou \\nbehave in that manner?\"",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "『‥‥‥何が目的？』",
+   "en": "\"For what purpose...?\"",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "『我が為すは、総て我が子等を愛するが為』",
+   "en": "\"Everything I have done... was for love\\nof our children.\"",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "『それは汝も同じ筈だが』",
+   "en": "\"Is that not the same for thee?\"",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "『子等の為だと？』",
+   "en": "\"For mankind...?\"",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "『背後で糸を引き争わせるのが子等の為か！』",
+   "en": "\"Thou meanst to tell me all this needless conflict\\nwas meant for the sake of our children!?\"",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "『そうだ。争いとは種の能力を引き出すもの』",
+   "en": "\"Yes. Conflict bringeth out the true\\npotential in every tribe.\"",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "『種の存亡を巡っての争いともなれば、その種を更なる高みへと昇華させる』",
+   "en": "\"The hard struggle of life and death\\npropelleth them to ever greater\\nheights.\"",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "『我はそうして子等の成長を見守り、時に少し手を差し伸べているにすぎぬ』",
+   "en": "\"As such, I watch them grow. I merely \\nextend my hand from time to time.\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "『高み…』",
+   "en": "\"Greater heights...\"",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "『高みだと？』",
+   "en": "\"Greater heights, thou sayest?\"",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "『ならば負けた種はどうなる。弱き者達は見殺しにするのか』",
+   "en": "\"What happens to the tribes who lost? \\nDoest thou abandon the weak to die?\"",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "『破れし種は淘汰される。それだけのこと』",
+   "en": "\"The defeated are weeded out. \\nIt is as simple as that.\"",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "『滅べというのか‥‥！』",
+   "en": "\"Thou meanst for them to perish...!?\"",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "『弱き者を斬り捨て、それのどこが愛だ！』",
+   "en": "\"How is cutting down the weak... love?\"",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "『全体からすれば微々たるもの』",
+   "en": "\"It is a trifling thing, if one looks \\nat the whole.\"",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "『そんな事の為に、高みを目指す多くの我が子等を疎かにするは愚行であろう』",
+   "en": "\"To that end, is it not foolish to \\nneglect those who aspire to \\ngreat heights?\"",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "『そんな事だとЧ』",
+   "en": "\"To that end, thou sayest!?\"",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "『笑止』",
+   "en": "\"...Amusing.\"",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "『ならば汝はどうだ。何故、子等に様々な技を教え、導いた』",
+   "en": "\"What of thee? Why didst thou teach \\nthem and guide them?\"",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "『ぬ？』",
+   "en": "\"What?\"",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "『「農」「工」「戦」、本来なら何百年と月日をかけて覚える技を知った為に、どういう結果を招いた』",
+   "en": "\"Cultivation. Ironmaking. The art of \\nwar. What hast thou wrought in imparting \\nknowledge that should span centuries?\"",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "『確かに豊かにはなっただろう。だがその結果、汝を迎えてくれた者の末路はどうだ？』",
+   "en": "\"They have prospered, tis true... \\nBut what of those who met thee in war?\"",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "『ッ━━』",
+   "en": "\"...!\"",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "『守る為という詭弁で、どれだけの種を蹂躙した』",
+   "en": "\"How many tribes hast thou trampled upon \\nin the name of protection?\"",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "『汝と出会った為に、汝に導かれた為に、汝と対立した為に、どれだけの者が死んだ』",
+   "en": "\"How many have perished because of those\\nthou hast met, guided, and fought for?\"",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "『我のしていることと、汝のしていること、何が違う』",
+   "en": "\"What is the difference between \\nour actions?\"",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "『黙れ…』",
+   "en": "\"Silence...\"",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "『我等は愛子の望みを叶えることを至上の喜びとする。だが代わりに、それと同等の代償を払ってもらわねばならない』",
+   "en": "\"We take utmost joy in granting their \\nwishes, but in exchange, an equal \\nprice must be paid.\"",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "『汝の憑代‥‥エルルゥという娘の願いを叶える為に何をした』",
+   "en": "\"Thy vessel, the girl Eruruu... what hast\\nthou done to grant her wish?\"",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "『Ц』",
+   "en": "\"!!\"",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "『それと我の何が違う』",
+   "en": "\"How art thou different from me?\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "『いや、確かに同じではないな』",
+   "en": "\"Tis true we may not be the same.\"",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "『汝は均衡を崩したのだ。その為にこの先、更なる戦乱が巻き起こる』",
+   "en": "\"Thou hast broken the balance. \\nEven more conflict shall occur.\"",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "『この先、何百、何千の刻を争い、殺し合いが続くだろう。汝のしたことに比べたら、我のしたことなど可愛いもの』",
+   "en": "\"Fighting shall continue for generations \\nas a result of thine actions. Compared \\nto thee, my actions are compassionate.\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "『グ‥‥貴様━━』",
+   "en": "\"Gah... Thou--\"",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "『さて‥‥話はここまでだ。我が前から消え失せよ』",
+   "en": "\"The time for talking is over. \\nGet out of my sight.\"",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "『何？』",
+   "en": "\"What?\"",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "『本来なら‥‥再び眠りにつくまで我等が出会ってはならない』",
+   "en": "\"We were not meant to meet before \\nreturning to our slumber.\"",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "『我等が出会えば必ず憎しみ合う』",
+   "en": "\"If we met... we would surely hate each other.\"",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "『同じ存在でありながら…同じ存在だからこそ解り合えずに憎悪する』",
+   "en": "\"Even though we are the same... Nay, indeed\\nbecause we are the same, we cannot see\\neye-to-eye... We despise one another.\"",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "『だが、我等が直接交えてはならない』",
+   "en": "\"But we cannot engage directly.\"",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "『交えれば、過去とまた同じことを繰り返す』",
+   "en": "\"The past will only repeat if we do.\"",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "『今この瞬間にも、汝と戦う衝動に駆られはするが‥‥』",
+   "en": "\"Even now, I feel the impulse to \\nfight thee...\"",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "『だが、我が眷属が敗北したのだ。今回は我の負けだ』",
+   "en": "\"However, my tribes have been defeated. \\nTis my loss this time.\"",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "『我はこのまま眠ることにしよう』",
+   "en": "\"I shall slumber once more.\"",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "『汝は、汝が再び眠りにつくまで、[この世*ツァタリィル]を好きにするがよい』",
+   "en": "\"Do what thou wishest with this world\\nuntil it is thy time.\"",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "『貴様‥‥人を駒のように[弄*もてあそ]ぶか』",
+   "en": "\"Thou... toyest with humans as with mere\\nchess pieces?\"",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "『言ったはず。我は汝自身だと』",
+   "en": "\"I have already said this. I am thee.\"",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "『汝もまた、我と同じ事をしていることに気付かぬか』",
+   "en": "\"Hast thou still not realized that our \\nactions are the same?\"",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "『貴様が‥‥』",
+   "en": "\"Thou...\"",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "『貴様がいるから‥‥",
+   "en": "\"Because thou art here... ",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "否』",
+   "en": "Nay.\"",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "『我等がいるから』",
+   "en": "\"Because we are here...\"",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "『我等こそが[禍*わざわい]』",
+   "en": "\"It is our very existence that\\nbegetteth misfortune.\"",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "『我等こそが元凶なる者！』",
+   "en": "\"We are the sole cause!\"",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "『そう、我等は滅びねばならないЦ』",
+   "en": "\"Yes... We must be destroyed!!\"",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "誰か‥‥",
+   "en": "Someone...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "動け！　動け！　動けェェェЦ",
+   "en": "Move! Move! MOOOOOOVE!!",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "くォォォォ、兄者ぁぁぁぁぁぁぁぁッЦ",
+   "en": "AAARGH!! BIG BROOOOOO!!!!",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "動{W8}け{W8}…",
+   "en": "Mo{W8}ve{W8}...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "なЧ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "っ…何だЧ",
+   "en": "...What!?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "お前は━━Ц",
+   "en": "You're--!!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "何しに来た！　また邪魔しに来たのかЦ",
+   "en": "Why have you come here!? Are you going \\nto obstruct us again!?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "何故私達を助けたのです。",
+   "en": "Why did you help us?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "助けて…",
+   "en": "Help...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "お父様を…助けてあげて。",
+   "en": "Please help my father...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "どういう意味だ。",
+   "en": "What do you mean by that?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "おいっ、待て！　クッ━━",
+   "en": "Hey, wait! Dammit--",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "ま━━エルルゥ！",
+   "en": "Wait--Eruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "クッ━━",
+   "en": "Dammit...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "『オォォォォォォォォォォォォォォォォォォォォЦЪ』",
+   "en": "\"AAAAAAAAAAAAAAAHHHHHHHHHH!!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "『だが、誰が我等を滅ぼすЦ』",
+   "en": "\"But who shall destroy us!?\"",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "『誰にも‥‥[何人*ナンビト]も我等を滅ぼす事は出来ぬというのにЦ』",
+   "en": "\"No matter who it is... or how many \\nthere are... we cannot be destroyed!!\"",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "『ゴォォォォォォォォォォォォォォォッЦЪ』",
+   "en": "\"GAAAAAAAAAAAAAAAAAAHHHH!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "『グハァァァァァァァァァァァ┻╋┳』",
+   "en": "\"Gaaaaaaaaahhh--\"",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "『これは…』",
+   "en": "\"That is...\"",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "はぁ、はぁ、はぁ、はぁ━━",
+   "en": "Ha... ha... ha... ha...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "『エルルゥ‥‥何故！』",
+   "en": "\"Eruruu... why!?\"",
+   "pt": ""
+  }
+ ]
+}

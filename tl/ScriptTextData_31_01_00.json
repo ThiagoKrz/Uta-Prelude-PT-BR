@@ -1,0 +1,246 @@
+{
+ "file": "ScriptTextData_31_01_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "止まれ。",
+   "en": "Stop.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どうしたんですか、こんな所で。",
+   "en": "What's wrong? Why are we stopping here?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "[斥候*せっこう]からの報告は。",
+   "en": "Any reports from the scouts?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "いえ、未だ。",
+   "en": "No, not yet.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "嫌な場所だ…",
+   "en": "This place is unsettling...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "見渡す限り何もない、平原が広がっている",
+   "en": "There are nothing but fields for as\\nfar as the eye can see.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "身を潜める場所も、戦術的に利用できる地もない",
+   "en": "There's nowhere to hide. No terrain to\\ngain a tactical advantage.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "逆に騎馬戦術を得意とする奴等の独壇場。私が奴等なら、確実にここで仕掛ける",
+   "en": "On the other hand, it's perfect for mounted\\ncombat. If I were them, this is where I\\nwould attack.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ふ‥‥ふふふ、それがどうした。\\n仕掛けられたなら、蹴散らせばいいだけだ",
+   "en": "Ha... hahaha! So what? If they ambush us,\\nwe'll simply savage them right back.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "おと～さん‥‥怖い…",
+   "en": "Daaaddy... Scary...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "━━？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥怖い？　私‥‥が？",
+   "en": "Me...? Scary...?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それは‥‥",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "エルルゥは何を言うか迷っていたようだったが、やがてコクリと頷いた。",
+   "en": "It looks like Eruruu is struggling\\nto find the right words to say,\\nbut finally just nods in agreement.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "今のおと～さん‥‥ヤダ。",
+   "en": "I don't like... Daaaddy right now.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "私は‥‥",
+   "en": "I'm...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "クッ━━、私は一体何をしている。\\n冷静に‥‥冷静になれ",
+   "en": "...! What in the world am I doing?\\nCalm down...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "気を静めろ、憎悪に身を[委*ゆだ]ねるな‥‥",
+   "en": "That's it, calm down. Don't give in\\nto hatred...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ハクオロさん？",
+   "en": "Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "全軍、反転。後退する。",
+   "en": "Alright, everybody, let's turn around\\nand retreat.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『ヴォルルルル‥‥』",
+   "en": "\"Mrawr...\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ムックル？",
+   "en": "Mukkuru?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "━━Ч",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『━━報告Ц\\n敵影を確認、包囲されていますЦ』",
+   "en": "\"I report!! The enemy has been sighted! \\nWe are surrounded!!\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "クッ、遅かった！",
+   "en": "Shit, it's too late!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "方円陣を━━Ц",
+   "en": "Circle up!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "囲まれた‥‥\\n穴を掘って地中に隠れていたのか。",
+   "en": "We're surrounded... Looks like they\\ndug holes and hid underground.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "あの男は‥‥",
+   "en": "That man...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "再び[其方*そなた]と‥‥このような形で[見*まみ]えることになろうとはな。",
+   "en": "To think... we'd meet again under these \\ncircumstances...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あれだけの手傷、よもや助かるまいと思うたが‥‥生きていたか、ラクシャイン。\\n我が義弟にして、裏切り者よЦ",
+   "en": "I assumed you were injured beyond help, \\nand yet you live, Rakshain. My \\ntraitorous brother-in-law!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "━━なЧ",
+   "en": "...What now!?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "え‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "私が‥‥あの男の…？",
+   "en": "I'm... that man's...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "その罪、死をもって償うがいいЦ",
+   "en": "You shall pay for your crimes with \\nyour death!!",
+   "pt": ""
+  }
+ ]
+}

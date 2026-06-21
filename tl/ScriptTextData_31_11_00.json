@@ -1,0 +1,209 @@
+{
+ "file": "ScriptTextData_31_11_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "やはり来たな。",
+   "en": "So you came after all.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "またお前か…",
+   "en": "You again...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "卑怯な貴様達のことだ。クッチャ・ケッチャの民にとって掛け替えのないこの橋を落とそうと企んでいることは予想していた。",
+   "en": "Cowards. I foresaw your scheme to cut\\ndown this bridge. It is indispensable\\nto the people of Kucca Kecca.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "だが、そうはさせんЦ",
+   "en": "However, I will not allow it!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "さぁ、やれるものなら、やってみるがいい！",
+   "en": "Come! Make an attempt, if you'd like!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ま、待てっ、何をしているЦ",
+   "en": "W-Wait, what are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "今、やれと言わなかったか。",
+   "en": "Didn't you just tell me to do this?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "実際、この橋を使えなくするのが一番手っ取り早い。",
+   "en": "The quickest way is to take out this\\nbridge.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "何時までも、そこにいると危ないぞ。",
+   "en": "That's a dangerous place to stand.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ままま、待て┻╋┳っЦ",
+   "en": "W-W-W-Wait--!?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "この卑怯者め！　正々堂々と戦うことも出来ないのかЦ",
+   "en": "Dastardly coward! Are you unable to \\nfight fairly!?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "あ、あの、ハクオロさん。",
+   "en": "U-Um, Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "確かこの橋を制圧するのが目的なんじゃ…",
+   "en": "I thought you wanted to gain control of \\nthe bridge...?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "それは…そうなんだが、あの女を見たら、つい‥‥",
+   "en": "Well... I did, but once I saw her there\\nI kinda did it without thinking...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "つ、つい？　つい、何だ┻╋┳Щ",
+   "en": "W-Without thinking? Wh-What--??",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "いや、何でもないから気にしないでくれ。",
+   "en": "Uh, it's nothing personal, so just\\nforget about it.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "き、き、貴様、[某*それがし]を馬鹿にしているのか！　いや、絶対馬鹿にしているだろうЦ",
+   "en": "A-A-Are you mocking me!? No, you must be \\nmocking me!!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "何だその顔は、何が言いたいЦ",
+   "en": "Why do you sport that sort of \\nexpression? Have you something to \\nsay!?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "いや‥‥別に。",
+   "en": "No... not really.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "└─┐Ц",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ト、トウカ様、トウカ様！",
+   "en": "Lady Touka, Lady Touka!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "━━ハッЧ　いかん、[某*それがし]とした事が…",
+   "en": "Oh!! What have I done...? I have no luck \\ntoday...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "おのれ、心理攻撃とは卑怯なЦ",
+   "en": "A psychological attack is underhanded \\nand cowardly!!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "なぁ、若大将。",
+   "en": "Hey, Young General.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何だ？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "俺達、[あ*・][れ*・]に痛い目にあわされてんだよな。",
+   "en": "That's the one who gave us a hard time, \\nyeah?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "言うな…",
+   "en": "Don't remind me...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "無駄口を閉じなさい。始まります。",
+   "en": "Enough idle chatter. It begins.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "行くぞ。",
+   "en": "Here we go.",
+   "pt": ""
+  }
+ ]
+}

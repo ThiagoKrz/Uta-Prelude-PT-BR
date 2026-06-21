@@ -1,0 +1,54 @@
+{
+ "file": "ScriptTextData_98_25_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『キサマ…ッ！』",
+   "en": "\"You...!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『モウスグダ…モウスグスベテガオワル…』",
+   "en": "\"Soon... everything will end...\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『グッ…キサマノ…オモイドオリニハ…サセナイ！』",
+   "en": "\"Gah... I shall not... let thee do...\\nas thou pleasest...!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『オマエコソ…ジャマヲスルナ…ッ！』",
+   "en": "\"Thou art... the one... in my way...!\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "っ…！",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『ミコ…ト…Ч』",
+   "en": "\"Miko... to...!?\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "えっ？　泣いて…いるの？",
+   "en": "What? Are you... crying?",
+   "pt": ""
+  }
+ ]
+}

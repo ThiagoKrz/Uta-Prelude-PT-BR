@@ -1,0 +1,330 @@
+{
+ "file": "ScriptTextData_00_03_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "はい、そっちを向いて。",
+   "en": "Alright, now face that way.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん└┐",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "中では、エルルゥがアルルゥに散髪している所だった。",
+   "en": "Inside, Eruruu is cutting Aruruu's hair.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "髪を濡らし、[櫛*くし]でていねいに[梳*す]いてからハサミを使う。",
+   "en": "She wets Aruruu's hair and carefully\\ncombs through it before cutting it\\nwith scissors.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "っと‥‥コラ、危ないから動いちゃダメ。",
+   "en": "Whoa... Hey, don't move. That's dangerous.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "んぅ～",
+   "en": "Hrmmm...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "すみません、すぐに終わりますから、ちょっとだけ待ってて下さい。",
+   "en": "I'm sorry. We'll be done soon.\\nJust wait a bit longer.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いや、特に用事という訳じゃないんだ。気にしないでくれ。",
+   "en": "Oh, I don't have anything urgent.\\nDon't worry about me.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ハイ。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "エルルゥに髪を[梳*す]かれる度に、アルルゥは心地よさそうに目を細める。",
+   "en": "Aruruu closes her eyes serenely\\nevery time Eruruu combs through\\nher hair.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ずいぶんと手慣れているんだな。",
+   "en": "Seems like you do this often.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ふふっ…だって、ちっちゃな頃からやってましたから。",
+   "en": "Hehe... I've been doing this ever since\\nwe were little.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "知ってました？このコの髪って微妙に癖があるから、ちょっとしたコツがいるんですよ。",
+   "en": "Aruruu's hair is a little wavy, so it takes\\na few tricks to get it right.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "はい、終わりっと。",
+   "en": "There you go.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "アルルゥ、終わったよ。",
+   "en": "Aruruu, you're all done.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "アルルゥ？",
+   "en": "...Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥すぴ～…",
+   "en": "...Zzz zzz...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "このコ、また寝ちゃった…",
+   "en": "...She fell asleep again.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "アルルゥ、今寝ちゃったら、夜に眠れなくなっちゃうわよ。",
+   "en": "Aruruu, if you sleep now, you won't\\nbe able to sleep tonight.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "くぅ└┐‥‥くぅ└┐‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "もぅ‥‥",
+   "en": "Sheesh...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "それだけ心地が良かったんだろう。どれ…",
+   "en": "It must've been really relaxing.\\nI'll get her.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "アルルゥを抱きかかえて、そっと寝床に\\n寝かす。",
+   "en": "I pick Aruruu up and gently\\nlay her down on her bed.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "にゃむ…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "それじゃ、今度はハクオロさんの番ですね。",
+   "en": "Alright. You're next.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "髪の毛、結構伸びてますよ。",
+   "en": "Your hair's grown quite a bit.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そう‥‥かな？",
+   "en": "You think so?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "そう言われてみれば、伸びてるような気がしないでもない…",
+   "en": "Now that she mentions it,\\nI guess it has grown a little long...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "でもまぁ、別に気にするほどでもないし…",
+   "en": "Well, it's not that long...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ダメですよ。ハクオロさんは、身だしなみに気を付けなければいけないんですから。",
+   "en": "Nuh-uh. You have to keep up\\nwith your appearance.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "だからハイ、座ってください。",
+   "en": "Come on. Sit here.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あ、ああ‥‥",
+   "en": "*Sigh*... Alright...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ん└┐と。",
+   "en": "There you go.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ハクオロさんの髪って、サラサラなんですね～",
+   "en": "Your hair's so smooth.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そうか？",
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "そうですよ。ホラ、[櫛*くし]がこんな素直に。",
+   "en": "Yes. Look! The comb just goes\\nstraight through.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "結構…くすぐったいな",
+   "en": "This... tickles more than I thought\\nit would.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "♪└┐",
+   "en": "♪~~",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "それが気持ちいいと言うか‥‥心地いいと言うか‥‥",
+   "en": "Not sure if it actually feels good...\\nor if it just feels comforting...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ふぁ‥‥",
+   "en": "*Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "なんか‥‥‥‥",
+   "en": "I'm...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ねむ‥‥‥く‥‥‥",
+   "en": "...getting... sleepy...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "カクン━━",
+   "en": "Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "チョキン━━",
+   "en": "*Snip*...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

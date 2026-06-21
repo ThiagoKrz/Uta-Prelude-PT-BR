@@ -1,0 +1,492 @@
+{
+ "file": "ScriptTextData_01_01_07.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "エルルゥ、そろそろ行こうか。",
+   "en": "Eruruu, it's time to go.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "はい。行こ、アルルゥ。",
+   "en": "OK. Aruruu, let's go.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "よいしょっと。",
+   "en": "Ah, there we go.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ここの人達は、毎日森へと足を運ぶ。",
+   "en": "The people here go up into the\\nforest every day.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "男達は狩りに。\\n女達はモロロや木の実などを集めに。",
+   "en": "The men go to hunt, and the women\\ngo to gather mororo and fruits.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "まぁ、自分はトゥスクルさんの言い付けで、\\nエルルゥと一緒なんだが…",
+   "en": "Well, the reason I'm with Eruruu right\\nnow is because Tuskur ordered it.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[躰*からだ]を軽く動かして、怪我の回復を早める…とか言っていたが、早い話が荷物持ちだな",
+   "en": "She said it would help me recover by\\nmoving my body a bit... but it seems\\nlike I'm just here to help carry things.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いつも通り、集落を出て半刻ほど岩肌の斜面をゆっくりと下ると、巨木達がそびえ立つ場所に出る。",
+   "en": "As always, after going down the trail for about an hour, we arrive at an area with gigantic trees towering above us.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "すみません、ちょっと待っててください。",
+   "en": "I'm sorry. Please wait a moment.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[森の神さま*ヤーナゥン・カミ]へのお祈りか…",
+   "en": "She's praying to Yaanaun Kami...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "[霊宿*タムヤ]の前に立った時、\\nエルルゥの動きが止まる。",
+   "en": "Eruruu pauses in front of the shrine.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "[霊宿*タムヤ]に供えられた一輪の草花‥‥",
+   "en": "A single flower has been laid before it as an offering.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "華やかな美しさはないが、可憐な小さい花。",
+   "en": "It isn't particularly vibrant or beautiful. It's a small little thing, and yet lovely.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "おばあちゃん、来てたんだ…",
+   "en": "Grandma came...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そう呟くとエルルゥは、\\nそっとその花を手に取り、\\nしばらくの間それを見つめた。",
+   "en": "As she whispers that, Eruruu gently picks up the flower and gazes at it for a while.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そっか‥‥",
+   "en": "Is that so...?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "どうか…したのか？",
+   "en": "Did something... happen?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あ、いえ、ちょっと…",
+   "en": "Ah, no...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "可愛い花だな。\\nしかし、供える花にしては\\n少し小さくて地味のような‥‥",
+   "en": "That's a nice flower, but for an\\noffering, isn't it a little small\\nand plain...?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "いいんです。\\n[森の神さま*ヤーナゥン・カミ]は、\\nこのお花が大好きですから。",
+   "en": "It's fine. Yaanaun Kami loves these \\nkinds of flowers.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ふぅん？　なんて花だい。",
+   "en": "Ah... What's it called?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥『エルルゥ』",
+   "en": "...They're called \"Eruruu\".",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『エルルゥ』？",
+   "en": "\"Eruruu\"?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ハイ…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "エルルゥって…",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "このお花…わたしと同じ名前なんです。",
+   "en": "We share the same name.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "じゃあ、エルルゥの名前はその花から？",
+   "en": "So, you're named after this flower?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "昔‥‥",
+   "en": "Long ago...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "昔々のお話です…",
+   "en": "It's a story... from a long time ago...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あるところに、\\nとても仲のいい姉妹が住んでいました。",
+   "en": "Once, there were two sisters... They \\nwere very close.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "はやくに両親を亡くした姉妹ですが、\\n持ち前の明るさで貧しくも幸せに\\n暮らしていました。",
+   "en": "They lost their parents at an early age, \\nbut they were cheerful by nature and \\nlived quite happily, despite being poor.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そんなある時、\\n一帯を治める藩主様が\\n森で狩りをする事になりました。",
+   "en": "Then, one day, the lord who ruled over \\nthe area went to hunt in the forest.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "それだけなら良かったのですが、藩主様は周りが止めるのも聞かずに[『主』*ムティカパ]様の[住処*すみか]に足を踏み入れてしまったのです。",
+   "en": "It was fine to hunt, but the lord \\ndidn't listen to those around him and \\nwandered into Mutikapa's territory.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "それが悲劇の始まりでした‥‥",
+   "en": "That marked the beginning of a tragedy.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "[住処*すみか]を荒らされ怒り狂った[『主』*ムティカパ]様が、\\n藩主様の前に現れたのです。",
+   "en": "In a fit of rage over the transgression, Mutikapa appeared before the lord.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "沢山のお供の命を犠牲にして、\\n命辛々逃げ延びることが出来た藩主様ですが、\\n[『主』*ムティカパ]様の怒りはおさまりません。",
+   "en": "Many attendants lost their lives, and\\nthe lord barely escaped with his. But\\nMutikapa's rage couldn't be pacified.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "夜な夜な辺りの集落に現れては、\\n手当たり次第襲い始めたのです。",
+   "en": "Night after night, Mutikapa would \\nappear in the village and begin \\nattacking at random.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "[『主』*ムティカパ]様に脅える藩主様は、\\n何度も[『主』*ムティカパ]様を退治しようとしました。",
+   "en": "The lord feared Mutikapa and tried \\ncountless times to be rid of it.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "でも、[『主』*ムティカパ]様に敵うはずもなく、\\nその度に屍の山が積み上げられるだけ…",
+   "en": "But there was no one who could match \\nMutikapa. Each time, it only resulted \\nin mountains of corpses.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "人々が[『主』*ムティカパ]様に脅えていたのと時を同じくして、あの仲のいい姉妹の妹が大変重い病気にかかってしまいました。",
+   "en": "While this was happening, the younger \\nsister became gravely ill.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "それを治すには、とてもとても高価な薬が必要で、貧しい姉妹が手に入れられるものではありません。",
+   "en": "There was a cure for her illness, but it \\nwas too expensive for the poor sisters \\nto obtain on their own.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "しばらく悩んだお姉さんはある決心をし、\\n藩主様に言いました。",
+   "en": "After worrying for a while, the older \\nsister made a decision and told the \\nlord...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『私が[『主』*ムティカパ]様のお怒りを\\n鎮めてみせます！』",
+   "en": "\"I shall quell Mutikapa's anger.\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "それからしばらくして‥‥\\n妹は病の床から目を覚まします。",
+   "en": "Not long after that, the younger sister \\nawoke from her sickbed.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "いつの間にか気分はすっかり良くなり、\\n病気だったのがウソのようです。",
+   "en": "Before she knew it, she felt better, as \\nif her illness had been nothing but a \\nbad dream.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "女の子は嬉しくなって、\\nお姉さんを呼びました。",
+   "en": "The girl was happy and called out for \\nher older sister.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "でも…\\nそこには優しいお姉さんの姿は\\nありませんでした。",
+   "en": "But... there was no sign of her older \\nsister anywhere.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "呼んでも、呼んでも、\\n捜しても、捜しても‥‥‥",
+   "en": "Even when she called and called for \\nher... and searched and searched...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "おばあちゃんが話してくれました。\\nそのお姉さんは、\\nこの森と一つになったんだよって‥‥",
+   "en": "Grandma told me that the older sister \\nbecame one with the forest.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "言い伝えでは、今日がその日にあたって…\\nだからこの日‥‥\\n[森の神さま*ヤーナゥン・カミ]に捧げるんです。",
+   "en": "According to the legend, that day is \\ntoday... so that's why we give an \\noffering to Yaanaun Kami.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "お姉さんが好きだった、\\nお姉さんと同じ名前のこのお花を。",
+   "en": "We give the older sister the flower she \\nliked... the one she shared a name with.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "同じ名前‥‥そうか、その女性の名が…",
+   "en": "The same name... I see...\\nThat woman's name was...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "エルルゥ。",
+   "en": "Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "わたし、この名前とお花が好きです。",
+   "en": "I like my name and this flower.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "子供の頃は、お花と同じ名前ってあんまり好きじゃなかったんですけど、その話を聞いてから、とっても好きになりました。",
+   "en": "When I was a child, I didn't really like \\nsharing my name with a flower, but after \\nhearing the story, I changed my mind.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "え…？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "これ。",
+   "en": "Here.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "エルルゥに何かを手渡す。",
+   "en": "Aruruu hands something to Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "小さな花がいくつか連なった、\\n『エルルゥ』とは別のかわいさがある草花だ。",
+   "en": "It's a few small flowers linked together. These flowers have a different appeal than the eruruus.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "うん、もちろんこのお花も大好き。",
+   "en": "Yes, I love this flower, too, of course.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "それは？",
+   "en": "That's...?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "『アルルゥ』…です。",
+   "en": "It's an \"Aruruu\".",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "『エルルゥ』の側に咲くから\\n姉妹草って言われてます。",
+   "en": "They bloom right next to eruruus, so they're called sister plants.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "いつまでも姉妹仲良くって‥‥意味です。",
+   "en": "The idea is that sisters should be \\nclose... like in the story.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ん～。",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "昔々‥‥か",
+   "en": "Long ago, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ここにそえられていた花…その姉妹とは、もしかして…",
+   "en": "These flowers here... and those\\nsisters... Could they...?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "それじゃ、行きますね。",
+   "en": "Alright, let's go.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ハクオロさん？",
+   "en": "Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ああ、今行く。",
+   "en": "Yeah, I'm coming.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "さて‥‥な",
+   "en": "Now then...",
+   "pt": ""
+  }
+ ]
+}

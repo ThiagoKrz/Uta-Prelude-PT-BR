@@ -1,0 +1,126 @@
+{
+ "file": "ScriptTextData_80_15_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『全てはアムルリネウルカ・クーヤ様のために！』",
+   "en": "\"Everything is for our owlo, \\nKuuya Amrulineulka!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "本気で言っているのか？",
+   "en": "Are you saying that in earnest?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『当然！』",
+   "en": "\"Of course!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "剣を収め、ただちに退くのだヒエンよ！",
+   "en": "Sheathe your sword and withdraw this \\ninstant, Hien!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『なにをおっしゃる[大老*タゥロ]。このヒエン、今までにない充実感を感じておりまする』",
+   "en": "\"What are you saying!? I feel better \\nthan I've ever felt before!!\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『今ならあなたにも勝てる…そう思えるほどに！』",
+   "en": "\"To the point where I could even defeat \\nyou now!\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "この…大馬鹿者がっ！",
+   "en": "You... foolish boy!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ゲンジマル殿の孫というからどんな立派な[武人*もののふ]かと思っていたが…とんだ期待はずれであった。",
+   "en": "I assumed, as Lord Genjimaru's \\ngrandson, you would be a splendid \\nmononofu. How incredibly disappointing.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『何Ч』",
+   "en": "\"What!?\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "偽物の力に振り回されている腑抜け…だと言っているのだ。",
+   "en": "I am saying... you are a coward \\nwho wields false power.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『何とでも言うがいい！　所詮エヴェンクルガの者に我らの苦悩がわかるわけがない！』",
+   "en": "\"Say what you like! It is impossible\\nfor an Evenkurugan like yourself to\\nunderstand our pain and suffering!!\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "その考えが腑抜けだと！",
+   "en": "That manner of thinking is cowardice!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そこをおどきなさい。",
+   "en": "Step aside.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『そうはいきませぬ。これも大義のため、お許しを』",
+   "en": "\"I cannot. This is for a noble cause. \\nPlease understand.\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "大義？　…勝手な理想によって歪められた大義に何の意味がありましょうか。",
+   "en": "A noble cause? If your ideals are \\ndistorted so, how could any \"noble\" \\ncause of yours have meaning?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "お願い、お父様を返してっ！",
+   "en": "Please return our father to us!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『残念ですが[賢大僧正*オルヤンクル]を渡すわけには参りませぬ…帰られよ』",
+   "en": "\"My apologies, but I cannot hand over \\nthe Oruyankuru. Leave this place.\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "いやっ、お父様っЦ",
+   "en": "No! Give me back my father!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『情にとらわれて大義が見えぬか…\\n愚かなっ！』",
+   "en": "\"Are you so overcome by your emotions, \\nyou cannot see the noble nature of our \\ncause...? How foolish!!\"",
+   "pt": ""
+  }
+ ]
+}

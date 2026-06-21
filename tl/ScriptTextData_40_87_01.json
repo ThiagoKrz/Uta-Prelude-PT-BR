@@ -1,0 +1,54 @@
+{
+ "file": "ScriptTextData_40_87_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ンフフフフフ…\\nさあ、もう逃がさないわよ。",
+   "en": "Ahahahahahaha... \\nI won't let you get away this time.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "私の愛しいカルラ…！",
+   "en": "My dear Karulau...!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "相変わらず悪趣味ですわね。\\n私の手で[常世*コトゥアハムル]に送って差し上げますわ。",
+   "en": "You have poor taste as always. I'll \\ngladly send you to Kotuahamuru with my \\nown two hands.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "何ッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ンフフフフフ…\\n私がそうやすやすと他人に肌を触れさせると\\n思って？",
+   "en": "Hahahaha... Do you think I'd let \\nanother lay hands on me so easily?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "私に触れていいのはカルラだけ…",
+   "en": "Only my dear Karulau is allowed to \\ntouch me!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ク、どこまでも悪趣味な！",
+   "en": "Gah, that's not the time for this!",
+   "pt": ""
+  }
+ ]
+}

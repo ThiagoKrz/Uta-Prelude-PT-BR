@@ -1,0 +1,1145 @@
+{
+ "file": "ScriptTextData_40_73_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "さて、この辺りから[國境*くにざかい]だ。何が起こるか判らんから、気を付けた方がいい。",
+   "en": "Hmm, well, we should be on the border. \\nWe don't know what will happen, so be \\ncareful.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ぁ…？",
+   "en": "Ah...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "どうした。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ヒトの声‥‥",
+   "en": "Someone's voice...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "悲鳴のような‥‥",
+   "en": "It sounded like a scream...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "待てカルラ━━、\\nお前たちはここで待ってるんだ。",
+   "en": "Wait, Karulau--\\n...You all wait here!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あっ！",
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ハッ、ハッ、ハァ！　そらそら、どうした、足がふらついてるぜ。",
+   "en": "Hah-hah-hah! C'mon, what's wrong? You're shaking.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "久々の獲物だぁ、もっと楽しませてくれよぉ。",
+   "en": "It's been a long time since we caught \\nany prey. Entertain us.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あうっ！",
+   "en": "Aaaaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何だぁ、もう終わりかよ。",
+   "en": "What? Over already?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "じゃあ、仕方ねぇよなぁ。",
+   "en": "Well... guess that's that.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "あ‥‥ぁ‥‥‥‥",
+   "en": "Ah... ah...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "カルラ‥‥ッЧ",
+   "en": "Karulau...!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "あ？　何だぁ、テメェ等。",
+   "en": "Huh? Who are you?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "た、たすけ━━助けてください！",
+   "en": "H-Help--\\nPlease help!!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "おい見ろよ。コイツ、[はぐれ*・・・]だぜ。",
+   "en": "Hey, look here. This one's a stray.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ほぅ、コイツは‥‥",
+   "en": "Hmm? This one's...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "カルラの[躰*からだ]を舐めるように見つめる男。",
+   "en": "The men are looking Karulau up and down.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そんなことは気にもとめた様子はなく、\\nカルラは少女に微笑んだ。",
+   "en": "Karulau smiles at the girl, paying them \\nno heed.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "お行きなさいな。",
+   "en": "Run along.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "どうしまして？　お行きなさい。",
+   "en": "What's the matter? Run along.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ぁ‥‥ァ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "少女はカクカクと頷き走ってゆく。",
+   "en": "The girl nods and runs away.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あーあ、獲物が行っちまうぜ。",
+   "en": "Aw, man. Our prey got away.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "いいんじゃねぇか。\\nかわりに極上のが迷い込んできたんだからよ。",
+   "en": "It's OK. We found a better one... \\nShe got lost and found her way here.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ケケ━━違ぇねぇ。",
+   "en": "Heh, you're not wrong.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "なかなか活きが良さそうじゃねえか。\\nコイツは楽しませてくれそうだぜ。",
+   "en": "She looks full of energy, too. \\nLooks like we're gonna get some \\nentertainment out of her.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "今までのは簡単に壊れちまったからな。",
+   "en": "All the others broke down way too \\neasily.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ヒャハハハハハハハハ、どうした、逃げないのか。",
+   "en": "Hahahaha, what's wrong? \\nAren'tcha gonna run?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "カルラに下卑た笑いを浴びせる男達。",
+   "en": "The men are laughing vulgarly at \\nKarulau.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "知らないと言うことは、ある意味幸せかもしれん",
+   "en": "In some respects, ignorance is bliss...\\nIt may be best they don't know...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "自分達が『誰に』『何を』言って\\nいるのか…",
+   "en": "...who it is they're speaking to. \\nAs for what they're saying...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "私が奴等なら‥‥\\nいや、カルラを知る者なら、\\n決してあのような真似はしないものを",
+   "en": "If they knew who Karulau was, \\nthey would never dare.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "聞いてもよろしいかしら。",
+   "en": "Would you allow me to ask you \\na question?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ガハハハハハ、『よろしいかしら』だとよ。",
+   "en": "Hahahaha, \"would you allow\", she asks.\\nHow fancy.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "その血糊‥‥先程までに何人殺しまして？",
+   "en": "That bloodstain... \\nHow many people have you killed?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "さぁな。逃げ出そうとする奴等を片づけるのに、いちいち数えているとおもうか。",
+   "en": "Who knows? You think we keep count of \\nevery one of those bitches?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "まったく、女子供ばかりで張り合いがなかったぜ。",
+   "en": "Ugh, they were all so boring.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "クククッ━━女を[殺*や]るのが三度のメシより好きなくせによ。",
+   "en": "Heheh, but you're the one having all \\nthe fun, killing the women.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "愚か者め…",
+   "en": "What fools...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ハハハ━━",
+   "en": "Hahaha--",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ぁ？",
+   "en": "\\nAh?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "何が起こったか判らないといった表情のまま、縦真っ二つに分かれて地面に倒れる男。",
+   "en": "One of the men falls to the ground with \\na clueless expression on his face. \\nHis body is cleanly split in two.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "理解出来なかったのは、その男だけでは\\nなかった。",
+   "en": "He isn't the only one unable to \\ncomprehend the situation.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "他の男達もポカンと惚けたような表情で見つめていたが、やがて我に返ると慌ててカルラを取り囲む。",
+   "en": "The other men are staring blankly, but \\nafter regaining their senses, they \\nsurround Karulau in a panic.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "き、貴様ッЦ",
+   "en": "Y-You bitch!!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "あるじ様…目を[瞑*つむ]って‥‥",
+   "en": "Master, close your eyes.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "どういう意味‥‥",
+   "en": "What does she mean...?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ッЧ",
+   "en": "\\n...!!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "背筋が痺れる程の殺気。\\n一瞬にして辺りの空気が凍り付く━━",
+   "en": "The bloodlust in the air almost numbs my \\nspine. The surrounding air freezes one \\ninstant--",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "次の瞬間━━",
+   "en": "And in the next instant--",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『あああああああああああああああああああ\\nああああああああああああああッЦЦ』",
+   "en": "\"AAAAAAAAAAAAAAAAHHHHHHH!!!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "カルラの口から、凄まじい雄叫びがあがった。",
+   "en": "Karulau emits a terrifying scream.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "大気は震え、魂が凍り付くほどの壮絶な叫びだった。",
+   "en": "It's fierce enough to shake through the \\nair and chill one's soul.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "そして、それから始まったことは、戦いなどではない。",
+   "en": "What happens next isn't even a fight.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "それは、一方的な虐殺だ。",
+   "en": "It's a slaughter.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "首や胴体がまるで玩具のように回転しながら宙を跳ぶ者━━",
+   "en": "The first man's head spins through the\\nair like a flying top--sliced clean\\noff of his body.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "脳天から叩きつけられ身長が半分にも縮まった者━━",
+   "en": "The next is slammed head-first into\\nthe ground, crushed to half of his\\noriginal height...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "[躰*からだ]があらぬ方向に折れ曲がる者━━",
+   "en": "Another has his limbs bent and\\nstretched in impossible angles...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "首をねじ切られる者━━",
+   "en": "Yet another has his head twisted off...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "叩き付けられ、肉片となって飛散する者━━",
+   "en": "One more is beaten into such a fine\\npulp, that he turns to mist...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "我に返った者も腰を抜かしてバタバタと手足を動かすだけで、やがて頭を叩き割られ動かなくなった。",
+   "en": "One man regains enough of his senses to\\nfrantically flail his limbs around. A\\nwell-placed stomp to the head ends that.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "悲惨なのは、やっとの思いで\\n逃げて[し*・][ま*・][っ*・][た*・]者だ。",
+   "en": "Perhaps the most tragic one is\\nthe man who almost manages to escape.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "逃げてゆく者は、投げつけられた石つぶてに[躰*からだ]を貫かれ、[襤褸*ボロ]布のように転がる。",
+   "en": "While running away, his body is\\npierced by a pebble that sends him\\ntumbling forward like a ragdoll.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "木や岩陰に身を隠した者は、[そ*・][れ*・]ごと叩き斬られ地に転がる。",
+   "en": "One man hides behind a tree until he's\\nsmashed by a boulder. He, too, goes\\ntumbling from the impact.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "大人しくしていれば一瞬で楽になれたものを、即死できなかった為に、その命が尽きるまで悲鳴を上げながらのたうち回る羽目となった。",
+   "en": "If they had just accepted a quick,\\npainless death, they wouldn't have died\\nin such horrendous and agonizing ways...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "そして‥‥",
+   "en": "And then...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "最後には、今や物言わぬ骸となった[も*・][の*・]を\\n率いていた男だけが残った。",
+   "en": "The only one left is the leader of\\nthese men--well, corpses now.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "カルラの[躰*からだ]を舐めるように見つめ、下卑た笑いを浴びせたあの男だ。",
+   "en": "He is the man who was laughing and\\nvulgarly commenting on Karulau's body.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あの尊大な態度が、今や腰を抜かしてへたり込み、失禁で地を濡らしている。",
+   "en": "With his arrogant attitude shattered,\\nhe sinks to the ground, soiled by his\\nown cowardice.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "た、助け‥‥",
+   "en": "H-Help...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "助け‥‥て‥‥‥‥",
+   "en": "Help... me...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "そう命乞いをして‥‥助けてあげた人がいまして？",
+   "en": "Did you help any one of those people who \\nbegged for their lives just like you're \\ndoing now?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ヒッ━━",
+   "en": "Ahh--",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "もし、今までに見逃してあげた人がいたのなら‥‥助けてあげてもよろしくてよ。",
+   "en": "If you allowed even one to escape... \\nI may let you go.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ひ‥‥ひ‥‥た…た‥‥助けた‥‥何人も見逃した。",
+   "en": "*Pant* *pant*... S-Saved... let... some run away...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ほ‥‥本当だ…だから助けてくれЦ",
+   "en": "I-It's... the truth... \\nP-Please, help me!!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "そう…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "それなら見逃してあげる。",
+   "en": "Then I shall allow you to escape \\nas well.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ひへЧ",
+   "en": "Ehh!?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "どうしまして？　行ってもよろしくてよ。",
+   "en": "Hm? What could be the matter? \\nYou may go.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "へ‥‥へへ‥‥",
+   "en": "Heh... heheh...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "もしも━━",
+   "en": "If...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "へひ？",
+   "en": "Heheh... huh!?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "もしも、あなたの言うことが本当なら‥‥きっと見逃してくれますわ。",
+   "en": "If what you said was true... \\nI'm sure they'll let you escape.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "囲まれているようだな。かなりの数だ…",
+   "en": "It looks like he's surrounded.\\nThere's a lot of them...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "あら、逃げませんの？",
+   "en": "Oh, are you not making your escape?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "た、た、助け━━",
+   "en": "H-H-Help--",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "それとも‥‥今の言葉は嘘ですの。",
+   "en": "Or... were you lying?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "ヒ、ヒィィィィィィィィィィィィッЦ",
+   "en": "A-Ahhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "這うように逃げ出す男。",
+   "en": "The man escapes by crawling.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "男の姿が茂みの中に消え‥‥やがて遠くから悲鳴と何度も肉を突き刺す音が聞こえ‥‥\\n静かになった。",
+   "en": "He disappears into the thicket, but \\neventually, I hear the sound of \\nscreaming. Then... it became silent.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "やがて、こちらを包囲するように男達が姿を現した。",
+   "en": "A few men appear, surrounding us.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "そうか、[此奴*こいつ]等が例の叛軍のようだな",
+   "en": "It seems they're the rebel army I've \\nheard of.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "人垣が割れると、そこから一人の男が前に出てくる。",
+   "en": "One man cuts through the crowd to stand \\nbefore us.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "この男は…？",
+   "en": "This man is...?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥ん？　後ろにいるのは",
+   "en": "...Hmm? And the one behind him...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "男の後ろに、先程の少女が怖ず怖ずとした感じで立っている。",
+   "en": "Behind the man, the girl from earlier \\nstands up timidly.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "少女はこちらの視線に気付くと、ペコペコと何度も頭を下げた。",
+   "en": "The girl's eyes meet mine. She lowers \\nher head a few times, perhaps as thanks.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "どうやら、あの子が呼んできてくれたようだな。こちらから探す手間が省けたが、\\nさて…",
+   "en": "Seems like that girl called them. She \\nsaved me the trouble of having to do it.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "[こ*・][れ*・]をやったのは貴様等か。これだけの[輩*やから]を、たった二人でとはな…",
+   "en": "You were the ones who did this? For \\nonly two people to handle this many...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "貴様等‥‥何者だ。",
+   "en": "Who...are you?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "男の射るような視線。",
+   "en": "The man's gaze is extremely piercing.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "同時に、その視線から隠れるよう、\\nこちらの背にもたれ掛かってくるカルラ。",
+   "en": "At the same time, Karulau tries to \\navoid his eyes by hiding behind me.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "カルラ？",
+   "en": "Karulau?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "どうした、答えろ。",
+   "en": "What's the matter? Answer me.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ん？　この男…ギリヤギナ族…",
+   "en": "Hmm? This man... He's from the \\nGiriyagina tribe...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "まさか‥‥",
+   "en": "Could he be...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "我々は只の旅の者ですよ。\\nそう言う貴方は誰なんです。",
+   "en": "We are simple travelers. And, if I may ask, who are you to ask that?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "只の旅の者？　フッ、まぁいい…",
+   "en": "Just travelers, huh? Hmph, fine...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "本来なら答える必要のない質問だが、\\n汝等は我等が同胞を救ってくれた。\\n名乗らねばならん。",
+   "en": "It was a rhetorical question. You saved \\none of ours, so I'll introduce \\nmyself.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "俺の名は『デリホウライ』。\\n叛軍『カルラゥアツゥレイ』を率いる者だ。",
+   "en": "My name is Derihourai. I'm the one \\nleading the Karulawaturei rebellion.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "カルラゥアツゥレイ‥‥やはりな",
+   "en": "Karulawaturei... I see.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "カルラに似た面影の男。同じギリヤギナ族だろうが、それだけではないだろう",
+   "en": "He looks a lot like Karulau. They're \\nprobably from the same Giriyagina tribe, \\nbut that may not be all there is.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "カルラのこれまでの行動。\\nそして『カルラゥアツゥレイ』…",
+   "en": "Especially given Karulau's actions \\nthus far. And \"Karulawaturei\"...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "そういう事か",
+   "en": "That's why...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "次はこちらの質問に答えてもらう。\\n旅の者と言ったが、何故こんな処にいる。",
+   "en": "Now, I'd like for you to answer this \\nquestion... You said you're travelers, \\nso why are you here?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "ここでは今、[戦*いくさ]が起こっていること、\\n知らないとは言わせんぞ。",
+   "en": "There's a war going on. Don't tell me \\nyou didn't know that.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "貴様等、何が目的だ。",
+   "en": "What's your purpose here?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "目的…か。そうだな‥‥",
+   "en": "Purpose...huh. I see...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "我々は[戦*いくさ]を生業としていましてね。\\n戦いがあると聞き、貴方等にこの腕を買ってもらおうと思ったわけですよ。",
+   "en": "We make our living off of battles. We \\nheard there was a war, so we thought you \\nmight want to utilize our services.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "どうです、この腕を買ってもらえませんか。",
+   "en": "So, what do you say? Would you like \\nto hire us?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "[雇兵*アンクアム]というわけか。腕は確かのようだが、我等には必要のないものだ。",
+   "en": "So you're ankuamus, huh? Well, your\\nskills are obvious, but we don't\\nrequire your services.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "そうですか？　失礼ながら、あなた方は一人でも多くの兵が必要のはずですが。",
+   "en": "Is that so? Well, pardon me for saying \\nthis, but I believe you'll need as \\nmany warriors as you can get.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "おと～さん。",
+   "en": "Daddyyy...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "ダメったら、\\n待ってろって言われてたで━━あっЧ",
+   "en": "You can't just run off like that!\\nEspecially when I told you to wait--\\n*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "ふん、女子供を引き連れてか。\\n少々腕は立つようだが邪魔になるだけだ。",
+   "en": "You travel with women and children? \\nThey seem to have some skill, but \\nthey'll only get in the way.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "何でしたら、その女子供の腕を、\\nお見せしましょうか？",
+   "en": "If that's the case, then, do you want \\nto see what they're capable of?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "なに？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "アルルゥ、やっていいぞ。",
+   "en": "Go ahead, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ん～？",
+   "en": "Mm?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "あの、一体‥‥Ч",
+   "en": "Um, what is going on...!?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "ムックル。",
+   "en": "Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "『ヴォルルルルルル‥‥』",
+   "en": "\"Aroooooo...\"",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "ぬ…",
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "そして、この[娘*こ]は一流の[薬師*くすし]。",
+   "en": "And this girl is an expert healer.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "え？　え？",
+   "en": "H-Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "他にもエヴェンクルガの[武人*もののふ]や、オンカミヤリューの術士なども用意しております。",
+   "en": "We also have an Evenkurugan mononofu \\nand an Onkamiyaryu mage at the ready.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "どれも一騎当千の強者ばかり。",
+   "en": "Each one of them is a mighty warrior\\nwith the strength of a thousand men.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "[如何*いかが]です。これでも役に立たない女子供ですかな？",
+   "en": "What do you think? I wonder if you still \\nbelieve that women and children will \\nget in the way?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "ふ‥‥ん、成程な。\\n確かに少しは役立つかもしれん。",
+   "en": "Hmph, I see. I suppose they might be \\nslightly more useful than I assumed.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "だが、要らぬ世話よ。これは我々の戦い。何者かも知れぬ[輩*やから]の出る幕ではない。",
+   "en": "But this matter doesn't concern you. \\nIt's our fight, and it's no business of \\nstrangers like you.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "いずれここはいくさ場となる。即刻この場から離れることだな。",
+   "en": "In any case, this will become a \\nbattlefield. Leave immediately.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "行くぞ。",
+   "en": "Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "デリホウライの後を男達が続いて行く。",
+   "en": "The men follow Derihourai and leave.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "最後にあの少女がこちらに何度も頭を下げると、その後を追いかけていった。",
+   "en": "Finally, the girl bows her head a few \\nmore times and hurries after the men.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "だ、そうだ。どうするカルラゥアツゥレイ、お前の弟は礼も言わずに余計なお世話だと言って去ってったぞ。",
+   "en": "Well then. Karulawaturei, what now? Your \\nyounger brother left without saying \\nthanks and told us to mind our business.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "弟？　カルラさんの？",
+   "en": "Younger brother? Whose younger brother? \\nKarulau's?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "否定しないか。\\nまぁいい、私にとってカルラはカルラだ。それ以上のことを詮索する気はない。",
+   "en": "So you're not denying it? I mean, it's \\nfine. To me, Karulau is Karulau. I \\ndon't intend to ask more questions.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "だが、これからどうする━━ん？",
+   "en": "So what will we do now... Hmm?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "突然、繁みを掻き分け初老の男が姿を現すと、カルラの前で深々と土下座した。",
+   "en": "Suddenly, an elderly man makes his way \\nthrough the bushes, appears before us, \\nand throws himself in front of Karulau.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "この男‥‥確かデリホウライの隣に居た",
+   "en": "This man... I'm sure he was with \\nDerihourai...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "‥‥お久しぶりですわね、カトゥマウ。",
+   "en": "...It's been a while, Katumau.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "その言葉に、カトゥマウと呼ばれた男は\\nハラハラと涙を溢れさせる。",
+   "en": "In response to Karulau's words, the man \\nnamed Katumau begins crying.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "やはりカルラゥアツゥレイ様に御座いましたか。お久しゅう…お久しゅう御座いますЦ",
+   "en": "So it really IS you, Lady Karulawaturei! \\nIt has certainly been...such a long \\ntime!",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "約束を守ってくれましたのね。あの子をあそこまで‥‥本当に感謝していますわ。",
+   "en": "You've done well in keeping your \\npromise. Doing so much for that boy... \\nI am truly grateful.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "も、勿体ない…勿体ないお言葉‥‥\\nありがたき御言葉に御座います。",
+   "en": "I-I am unworthy of your words... \\nbut I am very grateful for them.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "カルラゥアツゥレイ様さえいらっしゃれば、恐るるものはありませぬ。\\nさぁ、デリホウライ様にもこのことを━━",
+   "en": "We have nothing to fear now that you \\nare here, Lady Karulawaturei. Come, \\nwe must tell Master Derihourai--",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "その言葉に、静かに首を振るカルラ。",
+   "en": "Karulau silently shakes her head.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "な、何故に御座いますか。\\n今こそカルラゥアツゥレイ様のお力が必要なのです！",
+   "en": "Wh-Why not!? We have need of you!",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "もうご存じと思いますが、このままでは我等の敗北は必至。",
+   "en": "You must already know, but our defeat \\nis imminent at our rate.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "口にはなさいませんが、この状況にデリホウライ様は焦っておられます。ですが我等が不甲斐ないばかりにままならず‥‥",
+   "en": "I do not mean to speak of this, but \\nMaster Derihourai is anxious about the \\nsituation and we have been of no help...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "今の私は、ただ一人の男の為に存在する、カルラという名の女。",
+   "en": "As of now, I am a woman named Karulau. \\nI exist for the sake of a single man.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "もう、カルラゥアツゥレイは存在しませんの。",
+   "en": "Karulawaturei no longer exists.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "そんな…",
+   "en": "That cannot be...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "『カトゥマウ、大変だЦ　デリホウライ様が進撃を開始なさると、みんなを━━』",
+   "en": "\"Katumau, it's awful! When Derihourai \\nstarted advancing, everyone--\"",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "行かれたのか！\\nいかん、何故お止めせなんだ！",
+   "en": "He has gone already!? No! \\nWhy did you not stop him!?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "お、俺にデリホウライ様を止められる\\nものか。",
+   "en": "Y-You think I can stop Derihourai!?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "とにかくデリホウライ様を追うのだ。\\n何としても、お止めせねば。",
+   "en": "W-We must go after Master Derihourai! \\nWe must stop him at all costs!!",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "カルラゥアツゥレイ様、何処へ━━",
+   "en": "Lady Karulawaturei, where are you--",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "散歩ですわ。",
+   "en": "Going on a walk.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "あるじ様、散歩に行くのでしたら、\\n私もお供いたしますわ。",
+   "en": "Master, if you're going on a walk, \\nlet me accompany you.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "そう言いながら、こちらの[躰*からだ]を\\n[引きずるようにして*・・・・・・・・・]歩き出す。",
+   "en": "As she says that, she walks out while\\ndragging me along with her.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "やれやれ、こういうのは素直でない…と言うのか、さて",
+   "en": "Man, is this what's called being... \\ncunning? Hmm...",
+   "pt": ""
+  }
+ ]
+}

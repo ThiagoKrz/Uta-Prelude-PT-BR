@@ -1,0 +1,713 @@
+{
+ "file": "ScriptTextData_00_04_07.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "エルルゥは…と。",
+   "en": "Eruruu... There she is.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "方薬の最中か。",
+   "en": "Ah, she's in the middle of making\\nmedicine.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あ…",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ああ、構わず続けてくれ。ちょっと寄ってみただけだ。",
+   "en": "Don't mind me. I'm just stopping by.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あ、はい。",
+   "en": "Oh, OK.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "へぇ…",
+   "en": "Interesting...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "方薬する手付きが随分と手慣れたというか、上手になった。以前はもっと、ぎこちない感じがしたのに。",
+   "en": "Looks like she's improved a lot\\nin handling medicine. She used\\nto be so much more hesitant.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あ、あの…何ですか？",
+   "en": "Ummm... Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いや、随分と腕を上げたなと思ってな。",
+   "en": "It's nothing. I was just thinking about\\nhow much you've improved.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "以前と比べて手慣れた感じだ。",
+   "en": "You seem more confident than before.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そ、そんな…わたしなんか、まだまだなのに。",
+   "en": "N-No... I'm still not that good.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そんなことはない。エルルゥのおかげで、みんな随分と助けられた。",
+   "en": "That's not true. A lot of people have you\\nto thank for saving their lives.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "もう一人前の[薬師*くすし]だ。",
+   "en": "You're a full-fledged healer.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "自分に自信を持っていいんじゃないか。",
+   "en": "You should be more confident\\nin your abilities.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そ、そんなこと…",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そんなこと、ないですよ～",
+   "en": "That's... That's not true...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "バサッ、ザバッ、ザバッ━━",
+   "en": "*Clang* *splash* *splash*...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ホントに、わたしなんて…",
+   "en": "In reality, compared to Grandma...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ザバッ、ザバッ、ゴリゴリゴリゴリゴリ━━",
+   "en": "*Clang* *splash* *crush*\\n*crush* *crush* *crush*...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "おばあちゃんに比べたらまだまだだし…",
+   "en": "...I have a long way to go.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "バサッ、ザバッ、ザバッ━━　ゴリゴリゴリゴリゴリ━━",
+   "en": "*Splash* *clang* *splash* *crush*\\n*crush* *crush* *crush*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥ぁ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "そんな、一人前の[薬師*くすし]なんて‥‥ふふ、　うふふふふふ。",
+   "en": "A full-fledged healer...?\\nHa... Hehehe... Hehehehehe.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ギュルルルルルルルルルルルルルルル━━",
+   "en": "*VROOOOOOMMM!*",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "高速回転。",
+   "en": "Suddenly, I hear something spinning\\nreally fast.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "エ、エルルゥ‥‥[そ*・][れ*・]は一体‥‥",
+   "en": "E-Eruruu... What... is that?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "エルルゥ、頼んでたヤツは出来て‥‥\\nッ━━う～…",
+   "en": "Eruruu, did you finish the thing\\nI asked you to make... Hrk... Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "どうしたオボロ、顔色が悪いな。",
+   "en": "Oboro, what's wrong?\\nYou don't look too well.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ああ、ちょっとな‥‥調子に乗って少し呑み過ぎた。",
+   "en": "I think I overindulged yesterday\\nand drank too much.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "何だ、お前が二日酔いとは珍しいな。",
+   "en": "What? It's rare for you to have\\na hangover.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "いや‥‥つい酌をされるままに。あの二人に酌をされると、どうも羽目を…",
+   "en": "No, it's just every time I drink\\nwith those two, it's always...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "あの二人？",
+   "en": "Which two?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『若様、どうぞ』",
+   "en": "\"Young master, here you are.\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『さすが若様、素敵な呑みっぷりです』",
+   "en": "\"As expected, you're incredible!\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『若様、どうぞこれを』",
+   "en": "\"Young master, here you are.\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『若様、もう一杯いかがですか』",
+   "en": "\"Young master, would you like another?\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あ└┐、あの二人…",
+   "en": "Oh... THOSE two...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "おまけに記憶がプッツリ途切れるし…",
+   "en": "And I don't recall some of what went \\non...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "余程馬鹿騒ぎしたみたいだ。朝になったら、みんなして素っ裸でぶっ倒れてた…",
+   "en": "Apparently, I wreaked some kind of \\nhavoc. In the morning, we were all lying \\non the roof... I had my mask on...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "物陰からオボロを心配そうに、かつ妙に火照った感じで見つめる視線が二対…",
+   "en": "From the shadows, two burning stares\\nare gazing at Oboro with concern.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あまり深く考えない方が‥‥いいか。",
+   "en": "I don't want to... think about it\\ntoo much.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ッッッ━━エルルゥまだか。",
+   "en": "Rgh... Eruruu, is it done yet?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "はい、もう少しで‥‥と。出来ました。",
+   "en": "Just a minute... OK, I'm done.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "う゛‥‥出来たって、そいつはさっきまで掻き混ぜていた[物体*・・]‥‥",
+   "en": "Urgh... By \"done,\" she can't mean\\nthat concoction she's been mixing...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "これ‥‥か？",
+   "en": "Is this it?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ハイ。さ、ぐっと飲んでください。",
+   "en": "Yes. Go on, drink it.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あ‥‥ああ‥‥",
+   "en": "Oh... Alright...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "オボロはそれを指ですくうと、怖ず怖ず舐める。",
+   "en": "Oboro dips a finger into the\\ndrink and cautiously licks it.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥ぐぇЩ",
+   "en": "...Bleurgh!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ベッ、ベッ、ベッ！　な、何だ[こ*・][れ*・]は。",
+   "en": "*Pbbt* *phhh* *ptooie!*\\nWh-What is this!?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "何って、二日酔いの薬ですけど。",
+   "en": "What do you mean?\\nIt's a cure for hangovers.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "う‥‥もう少し何とかならないのか。",
+   "en": "Ugh... Can you not improve the taste?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "えと‥‥ちょっと苦かったですか？",
+   "en": "Oh... Was it bitter?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "苦いなんてのはとっくに超越してる気がするが‥‥とにかくもう少し飲みやすくしてくれ。",
+   "en": "I think it's more than just bitter...\\nIs there any way you could\\nmake it taste better?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "飲みやすく‥‥",
+   "en": "Taste better...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "そうだ！",
+   "en": "I know!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "エルルゥが『ぽふ』っと手を合わせる。",
+   "en": "Eruruu claps her hands together.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "それなら飲みやすいようにハチミツを入れてみますね。",
+   "en": "I'll put in some honey\\nto make it taste better.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "アルルゥなんかも、ハチミツを入れると苦いお薬でも飲むんです。",
+   "en": "Even Aruruu will drink bitter\\nmedicine if there's honey in it.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "それでは、トロトロトロ～っと…",
+   "en": "All right. Let me pour some in...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "エルルゥがハチミツを注ぐと辺りに甘い香りが漂う。",
+   "en": "Eruruu pours some honey into the\\ndrink. The air immediately fills\\nwith a sweet aroma.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "薬とハチミツの香り。\\nそれは香りと香りが奏でる絶妙な調和音‥‥",
+   "en": "It's a strange mixture\\nof medicine and honey.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "う…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "んぐ…",
+   "en": "Nrgh...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "クハッ…",
+   "en": "Gah...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "こ、これは‥‥",
+   "en": "Th-This...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "え、えっと‥‥‥‥",
+   "en": "Uh, ummm...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "どうぞ。",
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "さて…",
+   "en": "Alright...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "と。",
+   "en": "\\nWell...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "あ、兄者、何処へ行く━━",
+   "en": "Ah, big bro, where are you--",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "い゛、いや、そろそろ…行かんとな。",
+   "en": "Oh, yes, I just... I think I have to go.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "に、逃げる気か‥‥",
+   "en": "A-Are you running away...?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "逃げるなどとは心外だな‥‥",
+   "en": "Not running away, per se...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "あの、無理しなくてもいいですから。",
+   "en": "Um, you don't have to take it.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "やっぱりわたし‥‥一人前には程遠いみたいです。",
+   "en": "I knew it... I'm nowhere near a skilled healer.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "いや、そんなことは…",
+   "en": "No, that's not...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "いいんです、判ってましたから。",
+   "en": "It's fine. I knew that already.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "オボロ、飲め",
+   "en": "Drink it, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "身振り手振りで合図を送る。",
+   "en": "I try to communicate to Oboro\\nusing hand gestures.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "お、俺に死ねと言うのかЧ",
+   "en": "Are you telling me to die!?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "身振り手振りで合図を返してくる。",
+   "en": "Oboro responds with hand gestures\\nof his own.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "人は、そう簡単に死なん",
+   "en": "People don't die THAT easily.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "だったら兄者が飲んでみろ",
+   "en": "Then YOU drink it.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ぬぐ‥‥",
+   "en": "Nrgh...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "情けない、それがこの國の漢の言葉か‥‥",
+   "en": "Pathetic. Are those the words\\nof a man from this country?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "もう少し骨のある男と思っていたぞ",
+   "en": "I thought you had more backbone\\nthan that.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "な、何をЦ　こんなもの━━",
+   "en": "Wh-What!? That's--",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "オボロ‥‥頼むからこんな簡単な挑発に乗るな",
+   "en": "Oboro... Come on. Don't get\\ntoo worked up about it.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "くは┻╋╋┳ッЦ",
+   "en": "Grahhh...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "け、結構な‥‥御手前‥‥むぶ。",
+   "en": "I-It's got quite... an interesting... urp.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "だ、大丈夫ですかЧ\\nもしかして、わたしの薬のせいで…",
+   "en": "A-Are you alright? It's because\\nof the medicine I made, isn't it...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "平気だ平気。急に眠くなったんだろ。別にエルルゥの薬のせいじゃないから気にするな。",
+   "en": "It's fine, really. I'm sure he just\\ngot really sleepy, that's all. It's not\\nthe medicine, so don't worry about it.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "眠くって‥‥",
+   "en": "Sleepy...?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "でも‥‥白目むいてます‥‥",
+   "en": "But... his eyes are rolling back\\ninto his head...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "眠る時は、大抵白目をむくものだ。",
+   "en": "It's normal for your eyes to roll back\\nwhen you're sleeping.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "なんだか、引きつけを起こしてるみたいなんですけど…",
+   "en": "He looks like he's having\\nconvulsions, though...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "ビクッ、ビクン、ビクン━━",
+   "en": "*Twitch*... *Twitch* *twitch*...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "時折、痙攣するものだ。",
+   "en": "Well, people... occasionally have\\nconvulsions when they...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "泡を吹いてるように…",
+   "en": "...I think he's foaming at the mouth.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "‥‥[涎*よだれ]だな。",
+   "en": "...Oh, that's just drool.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "オボロ、起きろ！",
+   "en": "Oboro, wake up!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "うおЧ",
+   "en": "Whoa...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ここは‥‥",
+   "en": "Where am I...?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "さっきまで花畑にいたと思ったんだが‥‥",
+   "en": "I thought I was in a heavenly\\nflower garden...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "す、少し疲れているんだろ。休んだらどうだ。",
+   "en": "You must be exhausted.\\nYou should get some rest.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "そう‥‥だな。そうさせてくれ。",
+   "en": "You're... right. I should do that.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "あの‥‥お花畑って‥‥",
+   "en": "Was... that flower garden...?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "夢‥‥だな、うん。",
+   "en": "Yep, it was just a dream.",
+   "pt": ""
+  }
+ ]
+}

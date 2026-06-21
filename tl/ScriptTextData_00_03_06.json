@@ -1,0 +1,257 @@
+{
+ "file": "ScriptTextData_00_03_06.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ユズハ、何をしているんだ",
+   "en": "What's Yuzuha doing?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "見るとユズハが部屋の隅にちょこんと腰掛け、小刀を手に何やら木の塊を削っている。",
+   "en": "I look over at Yuzuha, who's sitting\\nin the corner and appears to be\\ncarving a block of wood with a knife.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ユズハがこちらに気付いた様子はない。",
+   "en": "She doesn't seem to notice me at all.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "余程、集中しているみたいだな。いつもなら、部屋に入る前には気付くんだが。",
+   "en": "She must be really focused.\\nUsually she notices right away\\nif someone enters the room.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ユ━━…",
+   "en": "Yu--!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥と、刃物を持っている時に急に声を掛けるのはな。こちらに気付くまで待った方がいいな",
+   "en": "Whoops... Maybe I better not call out\\nto her while she's holding a knife.\\nI'll just wait until she notices me.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "しかし、さっきから何を彫っているんだ",
+   "en": "Hmm, I wonder what she's carving...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ユズハは[そ*・][れ*・]を指で触れ、なぞり、そして削ってゆく。",
+   "en": "Yuzuha traces the block with\\nher finger and continues carving.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "目が見えないとは思えないほど器用なものだ。",
+   "en": "She's so skilled with her hands.\\nI can't believe she's blind.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そして小刀を置くと、両手でそれをサワサワと触り、嬉しそうにそっと微笑んだ。",
+   "en": "Yuzuha puts the knife down and runs\\nboth of her hands around the block.\\nThen she smiles.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "人の頭程の大きさの‥‥いや、あれは人の顔を彫っているのか",
+   "en": "It's about the size of a person's\\nhead... That must be what she's\\ncarving.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ぁ‥‥ハクオロさま‥‥",
+   "en": "Oh... Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ごめんなさい…気付きませんでした‥‥",
+   "en": "My apologies... I didn't realize...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "いや、気にしなくていい。",
+   "en": "No, it's quite alright.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それより、熱心に何を彫っているんだ。人の顔…みたいだが。",
+   "en": "Anyway, what are you carving?\\nIt looks like... someone's head.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ハイ…これはハクオロさまです‥‥",
+   "en": "Yes... This is you, Lord Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "私の顔？",
+   "en": "Me?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "はい…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "そ、そうか…",
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "何か…こそばゆいような感じだ",
+   "en": "Why... do I kinda feel embarrassed...?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "しかし目が見えないのにここまで彫るとは…器用なものだな。",
+   "en": "But for someone who can't see\\nto be able to carve so skillfully...\\nIt's amazing.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ハクオロさま…",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "どうした。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "また‥‥お顔に触れてもいいですか…？",
+   "en": "May I... feel your face again...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "もっとよく…知りたいから‥‥",
+   "en": "I want... to be more familiar with it...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥ああ、ユズハがそうしたいのなら。",
+   "en": "...Of course. If that is your wish...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "頷くと、ユズハはおずおずと顔に触れてくる。",
+   "en": "Yuzuha nods and shyly\\ntouches my face.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "さわさわさわ…",
+   "en": "*Feel* *feel*...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "顔をそっと撫でられるのは結構くすぐったいな。",
+   "en": "It tickles a little...\\nHer hands are so soft...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "さわさわさわ…",
+   "en": "*Feel* *feel*...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "～‥‥",
+   "en": "......",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "さわさわさわさわさわ…",
+   "en": "*Feel* *feel* *feel* *feel*...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "└─┐‥‥",
+   "en": ".........",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "いや、結構どころか‥‥かなりくすぐったいぞ。",
+   "en": "No, not just a little...\\nThis tickles a lot.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ムズムズモゾモゾして‥‥クッ、ククッ、クヒヒヒ━━",
+   "en": "It feels so strange...\\nKh... Hehe... Hehehahaha!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "さわさわさわさわさわさわさわ…",
+   "en": "*Feel* *feel* *feel* *feel* *feel*...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ま、まだか‥‥まだなのか～‥‥",
+   "en": "Sh-She's still at it...?\\nWhen will this end...?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "さわさわさわさわさわさわさわさわさわさわさわさわさわさわさわさわさわさわ‥‥",
+   "en": "*Feel* *feel* *feel* *feel* *feel*\\n*feel* *feel* *feel* *feel* *feel*...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あ゛└─┐",
+   "en": "Ack!",
+   "pt": ""
+  }
+ ]
+}

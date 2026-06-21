@@ -1,0 +1,18 @@
+{
+ "file": "ScriptTextData_99_00_12.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "聖上、調練の準備、整いました。",
+   "en": "Your Majesty, preparations for battle \\nare ready.",
+   "pt": ""
+  }
+ ]
+}

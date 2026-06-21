@@ -1,0 +1,474 @@
+{
+ "file": "ScriptTextData_70_11_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ハウエンクア、何故あのような真似をした』",
+   "en": "\"Hauenkua, why would you do such a \\nthing?\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あのようなこと…とは？",
+   "en": "Whatever sort of thing do you mean, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『言わねば判らぬか。何故、エルムイを潰したと聞いておるのだ』",
+   "en": "\"Must I say it? Why did you crush \\nElemui?\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『あの者達は傀儡ゆえに、もはや戦う力など残っていなかった』",
+   "en": "\"The people there were puppets. They \\nhad no strength to fight on their own.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『抵抗しない者には手を出すなと、言ったはずだ』",
+   "en": "\"Did I not tell you to spare those who \\ndo not resist?\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ああ、何だ。そのことですか。",
+   "en": "Oh, did you truly mean that?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "甘い情けは後々怨恨を残します。そして、いずれ聖上の御命を狙う刺客になるでしよう。",
+   "en": "Compassion only leaves room for hatred to bloom. Eventually, they would call for your head, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "なれば、元から断ち切るのが道理…",
+   "en": "It's only logical to destroy the problem from the root...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『それで一族郎党皆殺しにした…というのか』",
+   "en": "\"That is your explanation for exterminating an entire tribe?\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "その通りです。すべては聖上の為に‥‥ね。",
+   "en": "Yes, exactly. Everything is for your \\nsake... Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ハウエンクア殿、聖上にその物言いは無礼であろう。",
+   "en": "General Hauenkua. Your words are \\ndisrespectful to our owlo.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "これが僕の喋り方さ。お前達も、よく知ってるだろ？",
+   "en": "That's simply how I speak. The rest of \\nyou know, right?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "なんと‥‥ヒエン殿、[其方*そなた]からも言ってやって下され。",
+   "en": "Oh, my. General Hien, please do \\nsomething about this.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ヒエン殿？",
+   "en": "General Hien?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『よい』",
+   "en": "\"It is fine.\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "しかし…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『[其方*そなた]の言い分は判った。厳命せなんだ我にも落ち度はある。この件、不問とする』",
+   "en": "\"I understand your point. It was also \\nmy fault for not giving clearer orders. \\nThis matter shall be disregarded.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『では、これにて━━』",
+   "en": "\"Now, with this--\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "聖上に恐れながら申し上げます。",
+   "en": "If I may, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『‥‥申してみよ』",
+   "en": "\"...Go ahead.\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "聖上、今こそ聖上の御力で全土を統一すべき時ではありませぬか。",
+   "en": "Your Majesty, is it not the time for \\nyou to unify the land with your power? \\nNow, more than ever?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "いずれまた、あのような[輩*やから]が現れるやもしれません。",
+   "en": "People like this could appear again.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "その時、敵意ある者により[同胞*はらから]に危害がおよぶやもしれませぬ。",
+   "en": "In that case, our brethren could be \\nexposed to danger by those with \\nmalicious intent.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ならばこそ、聖上のお力でこの全土を統一し、争いのない真の國をお築きになられるべきであります。",
+   "en": "That is why you must eliminate strife \\nby unifying the land underneath your \\npower, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "へぇ、たまにはいいこと言うじゃないか。",
+   "en": "Hmm, even you say things that make \\nsense once in a while.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "確かに、この全土を支配するのはどの部族なのかを知らしめるべきではあるね。",
+   "en": "It's true. We should let everyone know \\nwhich tribe deserves to dominate the \\nland.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ハウエンクア、自分達が目指すべきは統一だ。支配ではない。",
+   "en": "Hauenkua, our goal should be \\nunification, not domination.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "同じ事じゃないか、統一も支配もね。",
+   "en": "Isn't that the same thing?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "違う。",
+   "en": "They are not.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "違わないさ。",
+   "en": "But they are.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『静まれ、余は━━』",
+   "en": "\"Quiet, I--\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ハウエンクア、貴様は民を一つに纏める事と、支配する事が同じだというのか！",
+   "en": "Hauenkua, are you saying that unifying \\nthe people and domination over the \\npeople are one and the same!?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "同じさ。僕達シャクコポルの下で一つになるんだからね。",
+   "en": "Yes, they are! They'll become one with \\nShakukopolu under our rule anyway...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『静まれ！』",
+   "en": "\"Quiet!\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "自分達は導くのであって支配するわけではない。",
+   "en": "We are guiding the people, not \\ndominating the people.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "それが支配だということに、どうして気付かないんだい。",
+   "en": "Why can't you realize it's just \\nthe same thing?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『静まれ！』",
+   "en": "\"Quiet!\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "気付かないのではない！　貴様がそう思いこんでいるだけだ。",
+   "en": "It is not a matter of \"realizing\"! \\nThat is only what you want to believe!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "それはヒエンの事じゃないのかい。",
+   "en": "I could say the same of you, Hien.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『っ‥‥』",
+   "en": "\"Ugh...\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "静まれィ、御前であるぞЦ",
+   "en": "Silence! You are in the presence of Her \\nMajesty!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "━━━━",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "っ‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "どうぞ、御言葉を。",
+   "en": "Please continue, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『う、うむ』",
+   "en": "\"Y-Yes.\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『皆の言い分は判った。だが余は、國土を広げるより、國そのものを盤石なものとすることが先決と考えている』",
+   "en": "\"I understand your concerns. However, I \\nbelieve solidifying the nation takes \\nprecedence over expansion.\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "では、まだ國は盤石ではないと。",
+   "en": "You are saying, then, that our country \\nhas yet to be solidified.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『そうだな‥‥少なくとも、余はそう思う』",
+   "en": "\"That is correct. At the very least, \\nthat is what I believe.\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『今日の所はここまでだ。皆の者、下がるが良い』",
+   "en": "\"That is all for today. Everyone, \\nyou may retire for the day.\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "聖上━━",
+   "en": "Your Majesty--",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "聖上の御言葉が耳に入らなかったのか。\\n分を[弁*わきま]えよ。",
+   "en": "Did you not hear our owlo? Know your \\nplace.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "御意。",
+   "en": "\\nAs you will.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『余も下がる。しばらくの間、誰も近付けるでない』",
+   "en": "\"I shall also retire. Do not approach \\nme for a while.\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "御意に。",
+   "en": "As you will.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "『サクヤ』",
+   "en": "\"Sakuya.\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ハ、ハイッ！",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『いつものを頼む』",
+   "en": "\"Please prepare the usual.\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ハイ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "お呼びですか。",
+   "en": "Thou calledest for me?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ふふふ、首尾はどうだい。",
+   "en": "Hahaha, how are the results looking?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "はい、こちらを。",
+   "en": "Have a look.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ふふふ、これだけ壊れにくいと[弄*いじ]り甲斐があるだろう。",
+   "en": "Hahaha, it must be so freeing to work with such sturdy materials.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "頑丈なだけが取柄なんだから、こんな時くらい役に立ってもらわないとね。",
+   "en": "There's merit in just being tough, so \\nwe should make sure it proves itself \\nuseful in time.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『ウォォォォォォォォォォォォォォォォ、\\nあ゛ぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ\\nあがぁぁぁぁぁぁぁぁぁぁぁぁぁЦЦ』",
+   "en": "\"Graaaaaaaaahhhhhhhh!!!!\\nAaaaaahhhhhhhhhhhhhh!!!!\\nRaaaaaahhhhhhhhhhhhhh!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "クックックック、\\nさぁ、これからどんどん楽しくなっていくよ‥‥",
+   "en": "Hehehe, now things are starting to get \\ninteresting...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "判ってるね。動かないのなら動かしてあげればいいんだってこと。",
+   "en": "You get it, right? If it doesn't move, \\njust make it move.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "はい、お任せを。",
+   "en": "Yes, leave it to me.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "楽しく楽しく‥‥ね。",
+   "en": "Lots and lots of fun... hehehe...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ふふふふふ‥‥",
+   "en": "Hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "クククク‥‥アハハハハハハハハハハハハハハハハハハハハハハЦ",
+   "en": "Hahahaha... ahahahahahahahahahahah!!",
+   "pt": ""
+  }
+ ]
+}

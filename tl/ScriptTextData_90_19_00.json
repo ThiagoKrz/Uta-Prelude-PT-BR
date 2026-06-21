@@ -1,0 +1,378 @@
+{
+ "file": "ScriptTextData_90_19_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ここって、何処まで続くんでしょうか…",
+   "en": "How long is this passageway...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "かなり奥まで来たようですが、\\nこの様子ですと、まだ先に続くのかも知れません。",
+   "en": "\"It appears we have traveled a fair distance, but it seems it may continue farther...\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あれから何も現れないのはいいんですけど…",
+   "en": "I hope we don't run into anything \\nelse...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "少し寒くありませんか？",
+   "en": "Isn't it a little cold?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "待て。",
+   "en": "Wait.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "カミュ‥‥いや、ムツミなのだな。",
+   "en": "Camyu... No...\\nMutsumi.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ハクオロさん？",
+   "en": "Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "やっぱり、来てしまったの…",
+   "en": "So you came anyway...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "戻ってこい。みんな、お前の帰りを待っている。",
+   "en": "Come back with us. Everyone's waiting.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "駄目…",
+   "en": "I can't.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ならば、お前を束縛してるものから解放するまで。",
+   "en": "Then I'll have to release you from \\nyour bonds.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "どうしてもと言うのなら。",
+   "en": "If you insist.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "排除しなければならない。",
+   "en": "Then I must remove you.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "待ってЦ",
+   "en": "Wait!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "待って…",
+   "en": "Wait...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "お願い、目を覚まして。",
+   "en": "Please... wake up.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "[私*わたくし]の可愛いカミュに戻って‥‥",
+   "en": "Please return to being my adorable \\nsister...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "あの子は‥‥あれは私の影。",
+   "en": "That girl is only my shadow.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "私の中に存在する、幾多の人格の一つ。",
+   "en": "She's one of the many personas that \\nresides in me.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "私が目覚めて、カミュという人格は消滅したの。",
+   "en": "When I awakened, \"Camyu\" was extinguished.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "いいえ‥‥いいえЦ",
+   "en": "No... No!!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あなたはカミュ‥‥[私*わたくし]の、たった一人の可愛い妹。",
+   "en": "You're Camyu... my sister!! \\nMy adorable little sister!!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "お願い‥‥",
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "カミュЦ",
+   "en": "Camyu!!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "カミュ┻╋┳Ц",
+   "en": "Camyu--!!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "邪魔です、お退きなさいЦ",
+   "en": "You're in my way! Move!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『ククッ‥‥』",
+   "en": "\"Haha...\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『クキキキキキキキキキキキキキキィィ\\nィィィィィ━━Ц』",
+   "en": "\"AHAHAHAHAHAHAHAHAHAHAHA--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "━━Щ",
+   "en": "!!?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『き～さ～マァァァЦ』",
+   "en": "\"YOU... LITTLE...!!\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『余計な真似はするな』",
+   "en": "\"Do not do anything unnecessary.\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『[五月蠅*うるさ]いな。どうせ[殺*や]るなら、何時やったって同じだろ』",
+   "en": "\"Ugh, how annoying. If we're going to \\nkill them anyway, it doesn't matter \\nwhen we do it...\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『それは、あの御方が望むところではない。己の分を[弁*わきま]えることだ』",
+   "en": "\"This is not what he wants. \\nKnow your place.\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『チッ…』",
+   "en": "\"Tch...\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『ふん。ああそう‥‥",
+   "en": "\"Hm, I... ",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "かいЦ』",
+   "en": "SEE!!\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『クァ━━』",
+   "en": "\"Gah--\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『チッ‥‥』",
+   "en": "\"Tch...\"",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『この先、何人たりとも通すわけにはまいりませぬ。どうか、お引き取り願いたい』",
+   "en": "\"No one is allowed to pass. \\nPlease head back.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "そんな文句より、お前にはこちらに尋ねなければならないことがあるはずだ。",
+   "en": "I believe there's something you should \\nbe asking us.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "『‥‥‥‥いえ、ありませぬ』",
+   "en": "\"...No. Nothing.\"",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あるはずだ。",
+   "en": "There has to be something.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『ありませぬ』",
+   "en": "\"There is nothing.\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "[巫山戯*ふざけ]るなЦ",
+   "en": "Don't play the fool!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "妹をあれだけ悲しませておいて━━\\n心配してくれる妹がいながら、何も聞くことはないだとЧ",
+   "en": "Your younger sister is so upset... She \\nis so worried about you, and yet, you \\nhave nothing to say!?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『あ゛あ゛あ゛あ゛あ゛あ゛あ゛あ゛あ゛あ゛┻╋╋┳ッ\\nЦ』",
+   "en": "\"AAAAAAAAAAAHHHH--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『ゴチャゴチャ[五月蠅*うるさ]いんだよぉぉぉぉぉぉぉぉЦ』",
+   "en": "\"JUST SHUT UP ALREADY!!\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "『いいから[殺*や]らせろ、すぐに、今すぐにィィィィЦ』",
+   "en": "\"LET ME KILL THEM NOW!! RIGHT NOW!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『斬り刻ませろ、嬲らせろ、[腸*はらわた]引きずり出させろォォォォォォォォォЦ』",
+   "en": "\"LET ME KILL THEM!! LET ME SLICE THEM UP!! LET ME OPEN THEM UP AND RIP THEIR GUTS OUT ONE BY ONE!!\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『アハハハハハハ、アハハハハハハハハハハハハハハハハハハハハハハハハ━━ЦЪ』",
+   "en": "\"AHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA!!\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "クッ━━",
+   "en": "Kgh--",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "『では‥‥参るЦ』",
+   "en": "\"Here I come!!\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ヒエンЦ",
+   "en": "Hien!?",
+   "pt": ""
+  }
+ ]
+}

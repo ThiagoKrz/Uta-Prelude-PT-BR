@@ -1,0 +1,588 @@
+{
+ "file": "ScriptTextData_50_21_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "━━以上を、謹んで御献上させていただきます。",
+   "en": "This concludes my most humble report.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "それを聞いていた男が黙って杯を突き出すと、ポナホイは慌ててそれに酒を注ぐ。",
+   "en": "The man who was quietly listening \\nsuddenly stuck his cup out. Panicked, \\nPonahoi filled the cup with sake.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "この男━━ポナホイは、[皇*オゥルォ]とは名ばかりの、\\nほんの数部族をまとめるだけの小國の[皇*オゥルォ]であり、",
+   "en": "Ponahoi was the owlo of a small country \\nonly in name.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "目前にいる威風堂々たる偉丈夫━━カンホルダリの支配欲を満たす為に祭り上げられた、傀儡の[皇*オゥルォ]であった。",
+   "en": "The large, imposing man in front of him \\nwas Kanhordari, who installed Ponahoi as \\na puppet owlo.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "足りねえな。",
+   "en": "Not enough.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "は？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "女が足りねェ。",
+   "en": "There aren't enough women, idiot.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "し、しかしこれ以上は無理でございます。",
+   "en": "B-But any more... is impossible...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ふん‥‥女が足りないのなら、足りるように男共を皆殺しにしてやってもいい。",
+   "en": "Well, if there aren't enough women, \\nthen just kill all of the men.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "す、すぐに、すぐに用意させていただきますので、そればかりは！",
+   "en": "I-I-I'll find more r-right away!\\nP-Please, don't...!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "グハハハハハ、冗談だ。",
+   "en": "Hahahaha... I'm just kidding.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "冗談なものか‥‥この男ならやる。絶対にやる",
+   "en": "As if he would joke... If it's this guy, \\nhe'll do it. He'll definitely do it.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "俺様に感謝しろ。漁師だった手前が、そうして[皇*オゥルォ]の座にいられるのも、この俺様のおかげなんだからよ。",
+   "en": "You should be grateful to me. It's \\nthanks to me that you're an owlo, \\ninstead of staying a lowly fisherman.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "誰もそんなものになりたいなどと一言も言ってないのに",
+   "en": "But I never said I wanted to be owlo...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ポナホイは苦悩していた。いや、苦悩しない日などなかった。",
+   "en": "Ponahoi was troubled. Not a single day \\npassed where he wasn't.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "目の前の男からは下僕のように━━いや、下僕として扱われ、それに対して何も言えない日々。",
+   "en": "The man in front of him treated him as a \\nslave. Ponahoi was forced to put up with \\nit without being able to say anything.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そんなポナホイに容赦なく罵声を浴びせる民。",
+   "en": "He was mercilessly bombarded with criticism by his citizens.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "しかし誰もポナホイに代わろうとする者はいない。",
+   "en": "Yet, not a single person tried to take \\nhis place.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ましてや、カンホルダリに刃向かう者など皆無であった。そんなことをすればどのような目に遭うか。",
+   "en": "None dared oppose Kanhordari. Everyone \\nknew what would happen if they tried to \\nstand against him.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "時々ポナホイの脳裏に、捻り殺されたというのに、とても安らかだった前皇の死顔が思い浮かぶ。",
+   "en": "Sometimes, Ponahoi thought of the \\npeaceful face of the previous owlo, even \\nthough he had been strangled to death.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "もちろんで御座います。今こうしておられますのも、すべてカンホルダリ様のおかげ。",
+   "en": "O-Of course! That I'm here today at all \\nis all thanks to you, Emperor \\nKanhordari.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "おい。",
+   "en": "Hey.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "は、はい、何で御座いましょう。",
+   "en": "Y-Yes? What is it?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "女にくれてやる[あ*・][れ*・]はどうした。",
+   "en": "What about that thing I gave to that \\none woman?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "女共がねだりおってな‥‥ふん、可愛いものよ。",
+   "en": "Women like that... \\nHmph, they're pretty cute.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "あれ‥‥は、はい、しばらくお待ち下さい。",
+   "en": "O-Oh... Y-Yes, please wait just a \\nmoment.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "お呼びで御座いますか、ハイ。",
+   "en": "You called for me, yes?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "先日頼んでおいた織物はまだですかな。",
+   "en": "Do you have the item I asked for \\nthe other day?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ハイ、それでしたら只今取り寄せているところでありますので、今しばらくお待ちの程を。",
+   "en": "I was just about to put in an order, \\nyes, so please wait a while for it.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥遅い。",
+   "en": "...So slow.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "た、確か特等級のチャッカ織りがあったではありませんか。それなら…",
+   "en": "I-Isn't it a chakka-woven item of \\ne-exceptional quality? If so, then...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "誠に申し訳御座いませんです。\\nあれはクンネカムン皇への献上品で\\nありましてハイ。",
+   "en": "My sincerest apologies... It is often \\ngifted to the owlo of Kunnekamun, \\nso...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "クンネカムン…？",
+   "en": "Kunnekamun?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "で、では、すぐに取り寄せられないのか。",
+   "en": "Th-Then you can't obtain it immediately?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "残念ではありますが、いかんとも…ハイ。",
+   "en": "Unfortunately... yes.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "二等級の物で宜しければ、すぐに取り寄せが出来ますが、ハイ。",
+   "en": "If you would be satisfied with a second-\\nrate item, then I could order one right \\naway, yes.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "この俺様は‥‥二等級がお似合いということか？",
+   "en": "You think second-rate suits... me?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "いえ、決してそのようなことは、ハイ。",
+   "en": "No, I would never suggest such a thing, \\nyes.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ふん、ならばその特等級をこっちによこせ。糞蟲などより俺様に相応しい。",
+   "en": "Hmph, then bring me only the best. \\nSomething that suits me, not... \\nsome maggot.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "申し訳御座いませんが、それだけはご勘弁下さい、ハイ。",
+   "en": "My deepest apologies. Please forgive me, \\nyes.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "なにを言いなさるか。悪いことは言わない、それをカンホルダリ様に献上なさい。",
+   "en": "What are you talking about? For your own \\nsake, please give it to Emperor \\nKanhordari.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "私共に一番大切なものは信用でありますです。一度約束したものを━━うぐっЧ",
+   "en": "Trust is the most important thing to us \\nmerchants, yes... A promise once made--\\nugh!?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "カンホルダリは片手でチキナロの首を掴むと、易々と持ち上げる。",
+   "en": "Kanhordari grabbed Chikinaro's neck with \\none hand and lifted him up with ease.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ゥ‥‥うぐ‥‥",
+   "en": "U-Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "その約束とかは、手前の屁のような命よりも大切か。",
+   "en": "Tch, is that promise more important \\nthan your useless life?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ハ…ハイ‥‥大切に御座いますです‥‥",
+   "en": "Y-Yes... V-Very... important...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ふん、そうか‥‥ならば━━",
+   "en": "Hmph, really...?\\nThen--",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "お、お待ち下さい。ここは、ここはその寛大な御心で、どうか、どうか━━",
+   "en": "P-Please wait, yes. I beg you. Please \\nshow a magnanimous heart, yes.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥ふん。",
+   "en": "...Tch.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ゴホッ、ゴホッ、ゴホッ‥‥",
+   "en": "*Cough* *cough* *cough*...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "まあいい。あの糞蟲共の下がり物では、価値が下がるというもの。",
+   "en": "Whatever. A parasite that leeches off \\nmaggots has no value anyway.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "そ、そうでございますとも。",
+   "en": "Y-Yes, exactly.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ささ、あちらに女共が待っておりますから。",
+   "en": "Now, u-um, the women are waiting over \\nthere...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ふん、糞蟲共め‥‥",
+   "en": "Hmph, those maggots...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "遅くまでお疲れ様です。はい、お茶どうぞ。",
+   "en": "You must be tired from working late. \\nHere's some tea...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ああ、いつもすまない。",
+   "en": "Ah, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "どういたしまして。",
+   "en": "You're welcome.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "シケリペチム、クッチャ・ケッチャ、ナ・トゥンク…",
+   "en": "Shikeripechim, Kucca Kecca, \\nand Na Tuunk...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "他國も含め、未だ世に[戦*いくさ]は絶えない",
+   "en": "War continues to rage...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "近隣諸國との友好関係もウルトに尽力してもらっているものの未解決のままだ",
+   "en": "I asked Uly to help us in forming \\nfriendly relations with our neighbors, \\nbut it remains unresolved...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "クッチャ・ケッチャ[皇*オゥルォ]を毒殺した━━親ッさん達を死なせた真犯人も見つかっていない",
+   "en": "Kucca Kecca's owlo was poisoned, and we \\nhaven't found the true culprit behind \\nTeoro and everyone else's deaths...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "問題が尽きる事などない、か…",
+   "en": "Problems never end, do they...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "どうかしました？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "いや…",
+   "en": "Ah, it's nothing...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "報告します！　クッチャ・ケッチャを煽動した者の足取りを掴みました。",
+   "en": "Reporting! We've finally caught the \\ntrail of those who incited Kucca \\nKecca's attack on us!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "！",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "そうか、話は朝堂で聞こう。エルルゥ、皆を集めてくれ。",
+   "en": "I see. I'll hear the details in the \\nmain hall. Eruruu, gather everyone.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "は、はい。",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "シケリペチム…",
+   "en": "Shikeripechim...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "…ニウェ。",
+   "en": "...Niwe.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "あいつか！",
+   "en": "That bastard!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "やはりクッチャ・ケッチャと我々を戦わせて相互に弱った所を叩く、という戦略でしょうか。",
+   "en": "It would seem Niwe's scheme was to pit us against Kucca Kecca and strike us both when we were weakened.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "いや、おそらく違うだろう。そんなことをしなくても、シケリペチムには我が軍を圧倒する十分な兵力がある。",
+   "en": "No, that can't be right. Shikeripechim \\nhad enough military might to defeat us \\neven before...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "つけいる隙も今までに何度でもあったろう。",
+   "en": "They could have taken advantage of this \\nat any moment.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "それに、なにより[戦*いくさ]を好むといわれているあの[皇*オゥルォ]がこのようなまわりくどい[策*て]を使うことはあるまい。",
+   "en": "There's no reason for an owlo who loves \\nwar more than anything to use such an \\nindirect strategy.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "するってぇと…",
+   "en": "Which means...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "判らん。何かしらの意味があるのか、あるいは[弄*もてあそ]ばれたか…",
+   "en": "I don't know. Is there a reason behind\\nit, or is he simply playing with us...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "では、クッチャ・ケッチャは━━オリカカン皇は、ただ利用されただけだとЧ",
+   "en": "Then Kucca Kecca--are you suggesting \\ntheir owlo was simply used as a \\nmeans to an end!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "何の為に‥‥ッ！　クッチャ・ケッチャの民は何の為にッЦ",
+   "en": "For what reason...! Why did the people \\nof Kucca Kecca...!!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥ソポク姉さんも‥テオロさんも‥‥‥",
+   "en": "Sopoku... Teoro...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "また、すでに遠征の為の軍備も進んでおりました。",
+   "en": "It appears preparations for an invasion \\nhave already begun.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "再度侵攻は時間の問題かと思われます。",
+   "en": "It may only be a matter of time before \\ntheir next attack.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "聞いての通りだ。近いうち、防衛戦に出なくてはならないだろう。各々準備を怠るな。",
+   "en": "It's just as you've heard. We'll be \\nentering a defensive battle soon. \\nDon't neglect your preparations.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "『ハッ！』",
+   "en": "\"Yes, sir!\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "親ッさん…ソポクさん‥‥",
+   "en": "Teoro... Sopoku...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "私はこの國の[皇*オゥルォ]…",
+   "en": "I am the owlo of this country...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "私怨で軍を動かすことなど、断じてやってはならないこと‥‥‥",
+   "en": "I cannot deploy an army for a personal \\ngrudge...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "だが、もう一人の自分が‥‥ドス黒い炎が‥‥奴を殺せと囁き続ける…",
+   "en": "But another side of me--the black flames in my heart whisper over and over to kill him.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "憎しみに囚われてはいけない‥‥か",
+   "en": "I cannot let hatred grab ahold of me... \\nright?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "エルルゥにあんなことを言っておきながら、自分がこの[様*ざま]か",
+   "en": "Even though I said that to Eruruu, I...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "再び[あの男*ニウェ]と相見えたとき、私はこの衝動を抑えられるのか",
+   "en": "When I face Niwe again, will I be able \\nto curtail this impulse?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "file": "ScriptTextData_02_00_11.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふぅ、やっと一段落したか",
+   "en": "Phew... I can finally take a\\nbreather...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "こんな日は、\\n窓際で酒菜をつまみつつ、\\n一杯やるに限るな",
+   "en": "On a day like this, nothing feels\\nbetter than enjoying the view from\\nthe window with some sake.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『おと～さん』",
+   "en": "\"Daddy...?\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "っとЧ",
+   "en": "Oomph--!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん└┐\\n",
+   "en": "Mmm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "スリスリスリ…",
+   "en": "*Drag* *drag* *drag*...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "どうした、いきなり。",
+   "en": "What's gotten into you?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "おと～さん、お仕事終わった。\\nだからアルルゥと一緒にいる。",
+   "en": "Daddy's all done with work.\\nSo, stay with Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "…ああ、そうだったのか",
+   "en": "Ah, so that's it...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "アルルゥは何かをするわけでもなく、\\nただ足や尾をユラユラさせて、\\n膝の上に寝そべっている。",
+   "en": "It seems like Aruruu doesn't want to do\\nanything. She's just lying across my\\nlap, gently flailing her legs and tail.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "退屈ではないかと思ったが、\\nそうでもないらしい。",
+   "en": "Normally, I'd think she must be bored,\\nbut it doesn't seem like she is.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "みんなとは仲良くしてるか？",
+   "en": "Have you become friends with anyone?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ユズっちとカミュち～、\\n一緒にハチミツ食べた。",
+   "en": "I had honey with Yuzucchi and Cammie.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ウルお姉ちゃん、くだものくれた。",
+   "en": "Uly gave me some fruit.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "カルラお姉ちゃん、酒菜くれた。",
+   "en": "Karulau gave me snacks.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "トウカお姉ちゃん、お菓子くれた。",
+   "en": "Touka gave me sweets.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうか。",
+   "en": "They did?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "なんか、みんな食べ物のことばかりだな…",
+   "en": "It sounds like everyone gave her food.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "まぁ、仲良くやっているようで良かった…\\nん？",
+   "en": "Well, I'm glad she's getting along\\nwith them... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "エルルゥはどうした？",
+   "en": "What about Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "お姉ちゃん、\\n苦いの飲ませたり、しみるの塗るから、\\nヤ。",
+   "en": "Sis keeps making me drink bitter things.\\nIt always tastes icky.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "苦いの？　ああ、薬のことか。",
+   "en": "Bitter? Oh, it must be medicine.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "アルルゥは\\n結構無茶なことを平気でするからなぁ…",
+   "en": "That's because Aruruu is always\\ngetting into some kind of trouble...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "しかし、\\nそれはみんな、アルルゥの為なんだぞ。",
+   "en": "Aruruu, you do understand that she makes\\nyou drink it for your own good, right?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "む～",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "お姉ちゃんのこと、嫌いか？",
+   "en": "Do you not like your sister?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ふるふる…",
+   "en": "*Shakes head*...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "大好きなんだろう。",
+   "en": "You love her, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "エルルゥもアルルゥのことが大好きなんだよ。だから、アルルゥが大変なことにならないよう、薬を飲ませる。",
+   "en": "Eruruu loves you, too. That's why\\nshe's making you take medicine...\\nso that nothing bad happens to you.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "それでアルルゥに嫌がられても。",
+   "en": "Even if it makes you want to stay away\\nfrom her.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "判るだろう？",
+   "en": "You understand, right?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥あふ～",
+   "en": "*Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "何だ、眠いのか。",
+   "en": "Getting sleepy?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "んぅ～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "さすがに、こんな話は退屈だったらしい。",
+   "en": "Looks like she ended up getting bored\\nof our conversation.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "頭を撫でていると、\\nアルルゥの[瞼*まぶた]が\\n段々と重くなってゆくのが分かる。",
+   "en": "As I stroke Aruruu's head, I can almost\\nfeel her eyelids growing heavy.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

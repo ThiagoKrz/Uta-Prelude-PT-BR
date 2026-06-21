@@ -1,0 +1,372 @@
+{
+ "file": "ScriptTextData_20_46_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ぶはァ└┐！",
+   "en": "Nyahaha! ",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "　騒がしいにゃも。[朕*ちん]の昼寝の邪魔をするとは、許せんにゃもよ。",
+   "en": "How noisy, nyeh. I can't forgive anyone who disturbs my nap, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "な、なんにゃもЧ",
+   "en": "Wh-What!?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "何が起きてるにゃもЧ",
+   "en": "What's going on, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『叛軍に城門を破られました。もはや、落ちるのも時間の問題でしょう』",
+   "en": "\"The rebel army has destroyed the \\ncastle gate. It is only a matter of \\ntime until we fall.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ベナウィЧ",
+   "en": "Benawi!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "　どうして、おみゃあがここに━━",
+   "en": "\\nWhy are you here--!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "にゃも、にゃもり、叛軍とはどういうことにゃもЧ",
+   "en": "Wh-What do you mean the rebel army, \\nnyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ヌワンギは、何をしてるにゃも！",
+   "en": "What is Nuwangi doing, nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "残念ながら、ヌワンギは先の合戦にて敗退しました。行方は依然として不明であり、おそらくは‥‥",
+   "en": "Unfortunately, Nuwangi was defeated in \\nthe last battle. His whereabouts are \\nstill unknown for the time being.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あ、あの役立たずにゃもめ…",
+   "en": "That good-for-nothing...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "皆殺しにゃも！",
+   "en": "Kill everyone, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "その薄汚い[輩*やから]をさっさと皆殺しにするにゃもよЦ",
+   "en": "Kill everyone in that filthy mob \\nimmediately, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "御言葉ですが、疲弊しきった我が軍では彼らの勢いを止めることは出来ません。",
+   "en": "With all due respect, we do not have \\nthe forces to halt their momentum.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "もはや陥落は時間の問題かと。",
+   "en": "It's just a matter of time until we \\nsurrender.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "にゃ…にゃも？",
+   "en": "H-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "その瞬間、インカラ皇の髪がハラハラと舞い落ちる。",
+   "en": "At that exact moment, Emperor Inkalla's\\nhair starts falling out.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "い、いいわけするにゃも！　刺し違えてもなんとかするにゃもよЦ",
+   "en": "Don't make excuses! If they sacrifice \\nthemselves, they'll make it one way or \\nthe other, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうにゃも、一人につき一人、刺し違えればいいにゃもよ。",
+   "en": "Yes, yes. They should just take each \\nother out.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "そうすれば、最後には[朕*ちん]の軍の勝利にゃも。",
+   "en": "If they do, then it's our victory in \\nthe end, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "その為に、兵達に死ね…と？",
+   "en": "You would tell our soldiers to die? \\nFor... that?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "[朕*ちん]を守る為に命を投げ出すのは\\n当然にゃもよ。",
+   "en": "It's only natural for them to sacrifice \\ntheir lives for the country, nyeh!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "よいにゃもЦ",
+   "en": "It's settled now!!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "何してるにゃも。おみゃあも、とっとと行くにゃもЦ",
+   "en": "What are you doing!? Go at once, nyeh!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "御意…",
+   "en": "As you wish...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "むっ？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "待っていたのか。",
+   "en": "Were you waiting for us?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "待て、オボロЦ",
+   "en": "Oboro, wait!!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "オォォォォォォォォォッЦ",
+   "en": "Haaaaaaahhhhhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "グッ━━",
+   "en": "Nngh--!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "下がれ、オボロ。",
+   "en": "Stand down, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "[此奴*こいつ]は俺の獲物だ！",
+   "en": "He's mine!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥邪魔です、退きなさい。",
+   "en": "...You're in my way. Step aside.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "な━━？",
+   "en": "Huh--?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "貴方とのお遊びは、もう終わりです。",
+   "en": "Our game is already over.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "どきなさい。",
+   "en": "Move out of my way.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥お遊び？",
+   "en": "...Game?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "お遊びだとЧ",
+   "en": "This is a game to you!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ふ…[巫山戯*ふざけ]るな┻╋┳ッЦ",
+   "en": "What did you just say--!!?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "下がれ、オボロ！",
+   "en": "Stand down, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "いやだ！",
+   "en": "No! ",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "　こいつだけは俺が！　俺が━━",
+   "en": "He's mine! I--",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "オボロЦ",
+   "en": "Oboro!!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "うッЧ",
+   "en": "Urgh...!?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "下がるんだ‥‥",
+   "en": "Stand down...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "う‥‥く‥‥",
+   "en": "Ugh... Tsk...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "わかった‥‥‥",
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ここまで来てしまったのですね。",
+   "en": "So you've made your way here.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "退いては…くれないのだな。",
+   "en": "I assume you won't back down...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "残念ですが。",
+   "en": "Unfortunately not.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "最後に一つだけ聞かせて下さい。",
+   "en": "Please allow me one last question.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "貴方は…何者です？",
+   "en": "Who... are you?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "…なに？",
+   "en": "...What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥いえ、聞かなかったことに\\nしてください。",
+   "en": "...No, please pretend I didn't ask that.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "これが最後です。",
+   "en": "This is the end.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "行くぞЦ",
+   "en": "Let's go!!",
+   "pt": ""
+  }
+ ]
+}

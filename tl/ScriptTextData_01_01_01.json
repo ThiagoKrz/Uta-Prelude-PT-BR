@@ -1,0 +1,504 @@
+{
+ "file": "ScriptTextData_01_01_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『あの、わたし用事があるから…』",
+   "en": "\"Um, I have something I need to\\ntake care of...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『待てよ。まだ返事を聞いてないぜ』",
+   "en": "\"Wait. Eruruu, you haven't given me an \\nanswer yet.\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ん？　今のは…",
+   "en": "Huh? What was that...?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『は、放して』",
+   "en": "\"L-Let go.\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "オレは、\\nこんな辺境の藩主で終わるつもりはねぇ。\\n必ず、必ず[皇*オゥルォ]にまで登り詰めてやる。",
+   "en": "I... have greater plans than just being \\nthe lord of the outskirts. I promise \\nI'll be owlo someday.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そしたらエルルゥ、\\nオマエは皇后になるんだ。",
+   "en": "I'll make you my wife, Eruruu. You could \\nbe the owlo's wife.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "美味いメシに美味い酒、\\n奇麗な着物を着て毎日遊んで暮らせる。",
+   "en": "You'd live a luxurious life, eating \\ndelicious food and wearing beautiful \\nclothing.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "都や宮廷の華やかな暮らしだ。\\nオマエが望めば、どんな贅沢な暮らしも、\\nどんな望みだって叶えてやる。",
+   "en": "A glamorous life in the capital and castle.\\nAnd you can live as extravagantly as you\\nwant. I'll make any wish of yours come true.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "だからエルルゥ、俺と一緒に来い！",
+   "en": "Come with me, Eruruu!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "エルルゥ！",
+   "en": "Eruruu!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "何故だ、何が気にいらねぇЧ",
+   "en": "Why? What's there not to like?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "オマエはこんな辺境で、\\n泥にまみれながら惨めに終わる気なのか。",
+   "en": "Are you happy with being covered in dirt \\nand living a sad life in this pathetic \\nvillage?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "い、痛い…",
+   "en": "Th-That hurts...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "オレはオマエのためを思って言ってンだ！",
+   "en": "I'm saying this because I care about you!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "だったら、その手を放したらどうだ。",
+   "en": "Then why don't you let go of her hand?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あっ。",
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "今、お前がしているのは\\nエルルゥの為じゃない。\\n自分の気持ちを押しつけてるだけだ。",
+   "en": "What you're doing right now isn't caring\\nfor Eruruu. You're just forcing your own\\nfeelings on her.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "またテメェか～…\\n一度見逃してやれば、いい気になりやがって。",
+   "en": "You again! You've gotten cocky after \\nI let you off the hook last time.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "このオレ様に、そんな口を利いて、\\n覚悟は出来てんだろうな。",
+   "en": "After mouthing off like that, you better \\nbe ready to go.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ヌワンギ、やめて。",
+   "en": "Nuwangi, stop.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "待ってろエルルゥ、\\n今この男をブッ殺してやるからな。",
+   "en": "Wait right there, Eruruu.\\nI'll kill this punk right now.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "やめてったら！",
+   "en": "I said stop!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ギュ└┐ッЦ",
+   "en": "*Squeeezzzeee!*",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "グェ└─┐Ц",
+   "en": "Aaaghhh!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あ、ゴメン…",
+   "en": "Oh, sorry...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "お、オレを殺す気か～Ч",
+   "en": "A-Are you trying to kill me!?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "い、今、首を絞めていなかったか？",
+   "en": "W-Was she choking him?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "だ、だから、ケンカはやめてったら。",
+   "en": "I told you to stop.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ハクオロさんは、\\n病床から起きられるように\\nなったばかりだし…",
+   "en": "Hakuowlo's only just recently recovered...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ヌワンギだって、この間の腕の怪我、\\nまだ治ってないんでしょЧ",
+   "en": "And your arm hasn't fully healed from its injury, has it, Nuwangi?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ヘッ、オレの[躰*からだ]は、\\n他のヤツらと違ってヤワにゃ出来てねぇ。",
+   "en": "Hmph, I'm no weakling, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "見てな。",
+   "en": "I'll show you.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そう言ってヌワンギは、\\n側に立っていた木の前に立つと\\n腕を振り上げる。",
+   "en": "Nuwangi stands next to a tree\\nand swings his arm at it.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "まさか、あれを叩き折るつもりか。\\n大人の腕ほどもある‥‥\\nしかも生木だぞ",
+   "en": "He's not trying to break it, is he?\\nThat tree is huge and healthy.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "らァЦ",
+   "en": "Hrrrah!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "どうだエルルゥ、オレの力はよ！",
+   "en": "How's that, Eruruu!? Aren't I strong?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "（ぷらん…）",
+   "en": "*Byoing*...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ヌワンギの腕が、かつてない方向に折れ曲がる。",
+   "en": "Nuwangi's arm bends in a direction\\nthat it really isn't meant to go.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "元の位置に戻した。",
+   "en": "Nuwangi tries bending his arm back\\ninto its correct position.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "（ぷらん…）",
+   "en": "*Byoing*...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "再び、別のかつてない方向に折れ曲がった。",
+   "en": "But it bends in another completely\\nwrong direction.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ヌワンギ‥‥？",
+   "en": "Nuwangi...?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ヘ…ヘヘ‥‥何でも…ねぇぜ‥‥",
+   "en": "Heh... Heheh... It's no big deal...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "でも‥‥今の‥‥",
+   "en": "But... that doesn't look...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "な、何でもねえってよ！",
+   "en": "I-I said it's nothing!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『騒がしいね、何を騒いでるかぇ？』",
+   "en": "\"What's all the ruckus about?\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "（ビクッ━━Ц）",
+   "en": "Urk--!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "そ、その声は…",
+   "en": "Th-That voice...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "おや？　ヌワンギかぇ。\\nずいぶんと久しぶりじゃな。",
+   "en": "Hm? Oh, it's you, Nuwangi.\\nIt's been quite some time, hasn't it?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "う‥‥ぅ‥‥‥‥",
+   "en": "Urgh... Hrgh...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "お前がここを出ていって以来かい。\\n随分と大きくなったの。\\nもう、寝小便のクセは治ったかぇ？",
+   "en": "Yes, since you left this place.\\nYou've grown a bit, eh? Have you\\nfinally stopped wetting the bed?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "うぅぅ‥‥‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "あれ？　ちょっと前まで週に一度は‥‥\\nヌワンギ、おばあちゃんには\\n会わなかったの？",
+   "en": "Wait... Until just recently, weren't you \\nhere visiting Grandma once a week?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "エ、エルルゥ！",
+   "en": "E-Eruruu!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "じゃあ何かぇ？　\\n何度も来とって一度も顔を見せんとは、\\nどういう了見だえ？",
+   "en": "What's this now? So you've come around \\ncountless times, but never bothered to \\nshow your face? What are you up to?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "うあ‥‥う、う、う、うるせぇ、\\nダマレよババァ！",
+   "en": "Rgh... Sh-Shut up, you stupid hag!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ヒッ━━",
+   "en": "Uhhh...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "本気で…言ったのかぇ？",
+   "en": "...Excuse me?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "い━━いや、今のは‥‥",
+   "en": "N-No... That was just...!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "赤ん坊の頃、病弱なあの子に代わって、\\n毎日アンタを背負ってあやし━━",
+   "en": "When you were a baby, I carried you\\nand took care of you every day,\\nin place of your ill mother...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "オシメを替え、[子守歌*ユカウラ]を歌ったワシが‥‥\\nヴァ・ヴァ・ア？",
+   "en": "I changed your diapers and sang you\\nlullabies... and you have the nerve to\\ncall me a STUPID HAG!?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "そ、そうだ、急用を思い出した！　\\nまたなエルルゥЦ",
+   "en": "I-I just remembered I gotta do \\nsomething! See ya later, Eruruu!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "おいテメェ！　これだけは言っといてやる。",
+   "en": "...Wait, wait, wait. One thing before \\nI go...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "エルルゥはオレ様の女だ。\\nちょっかいを出すんじゃねぇぜ。",
+   "en": "Eruruu is MY woman. Don't you dare\\nlay a finger on her, worm.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "あ…",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "あの男‥‥元々ここの者なんですか？",
+   "en": "Did he... really used to live here?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "あぁ‥‥",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "[流行病*はやりやまい]で跡継ぎがいなくなったとかでの、\\n[元服*コポロ]を迎える前に連れてかれたのさ。",
+   "en": "He was taken away before his coming of \\nage. They said their heir was lost to \\nan epidemic.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "じゃが、最近はあまりいい噂を聞かないねぇ。",
+   "en": "However, I haven't heard any good things\\nabout him lately.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "エルルゥ？",
+   "en": "Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "幼い頃は、兄妹のように過ごしてきたんじゃ。\\n変わってく姿を見るのは辛いんじゃろうな。",
+   "en": "Nuwangi and Eruruu grew up together. \\nI'm sure it's hard for her to see what \\nhe's become.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あの男とエルルゥが‥‥？",
+   "en": "That guy...?",
+   "pt": ""
+  }
+ ]
+}

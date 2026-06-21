@@ -1,0 +1,156 @@
+{
+ "file": "ScriptTextData_20_21_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロ殿、私共ワッカイの民も\\nこの陣に加わりたく思い、駆けつけて\\n来ました。",
+   "en": "Lord Hakuowlo, the Wakkai people and I \\nrushed here in our haste to join your \\ncamp.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "我々の傘下に加わると言うならば、\\nすべてこちらの指示に従うことを血判状に\\n誓ってもらうことになる。",
+   "en": "If you choose to join under our banner,\\nthen you must pledge a blood oath to\\nfollow any order we give you.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "それが出来ない者達は‥‥必要としない。",
+   "en": "Those who are unwilling to do so...\\nwill not be needed.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "それでもよろしいか？",
+   "en": "Do you find those terms acceptable?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "それは‥‥‥勿論です。",
+   "en": "...Of course.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "証に私共の男衆を連れてきました。いずれも屈強の猛者ばかり、どうぞ使ってやって下され。",
+   "en": "As proof, I've brought my retainers \\nwith me. They are strong and fearless\\nfighters. Please use them as you wish.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "有り難く、お預かりします。",
+   "en": "I gratefully accept their service.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ユタフ、エプカラ、サン、ワッカイ‥‥\\n今日だけで四つの集落が集まりましたね。",
+   "en": "Four villages have gathered just \\ntoday... Yutafu, Epukara, San, and \\nWakkai...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "やっぱ、何の関係もない集落が襲われたことが効いてんだろうなぁ。",
+   "en": "A completely unrelated village getting \\nattacked really scared them into \\njoining us, huh?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "でッЧ　何すんだカアちゃん。",
+   "en": "Huh!? What are you doing, Ma?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "お黙り、このお馬鹿。",
+   "en": "Shut up, you idiot.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "い、痛ぇって、カアちゃん。",
+   "en": "O-Ow, ow, Ma!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "兄者、今戻ったぞ。",
+   "en": "Big bro, I just returned.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "よし。ではみんな聞いてくれ。",
+   "en": "OK, everyone, please listen.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "これが、今現在の戦況だ。",
+   "en": "This is the current battle situation...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そして、この先の戦況を有利にするには邪魔な関がいくつかある。",
+   "en": "In order to gain a favorable situation,\\nwe will need to overcome a few gates.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "特にここ、タトコリの関だ。ここを叩けば、分断されていた集落とも連携が可能となり有利となる。",
+   "en": "Especially this one, the Tatokori Gate.\\nIf we strike here, we will be able to\\nunite with villages on the other side.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ここは[関手*つうこうりょう]を巻き上げる為に造られた関だ。それほど強固ではない。",
+   "en": "The gate was constructed to charge a\\ntoll as another way to extort money.\\nIt isn't very sturdy.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "とはいえ、闇雲に突っ込んで増援でも来られては厄介な上、向こうにこちらの手の内を読まれてしまう。",
+   "en": "That being said, if they send excessive\\nreinforcements, we'll have a prolonged\\nbattle, which may reveal our hand.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "そこで、多方に陽動を仕掛け敵兵力を分散。その間に本隊が防壁を破壊する。",
+   "en": "Therefore, we'll set diversions to\\ndisperse their forces. Meanwhile,\\nour main forces will breach the gate.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "決行は明朝の日の出。",
+   "en": "We will commence the attack tomorrow\\nmorning at sunrise.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "行け！",
+   "en": "Let's go!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "「「応ッЦ」」",
+   "en": "\"Yes!\"",
+   "pt": ""
+  }
+ ]
+}

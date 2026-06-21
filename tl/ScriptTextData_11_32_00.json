@@ -1,0 +1,354 @@
+{
+ "file": "ScriptTextData_11_32_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "プハーッ‥‥",
+   "en": "Haaah...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "クソ━━",
+   "en": "Dammit...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "チクショウ、チクショウ━━、何でこんな事になっちまったんだよ。",
+   "en": "Dammit, dammit--how did it come to \\nthis!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "オレじゃねぇ…オレが悪いんじゃねぇ‥‥オレがやったんじゃねぇんだ‥‥",
+   "en": "It wasn't me... I wasn't... I didn't \\ndo it...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "オレが‥‥‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "貴様が‥‥ヌワンギか。",
+   "en": "Are you... Nuwangi?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "な、何だテメェЧ",
+   "en": "Wh-Who are you!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "キサマに名乗る名など無い。",
+   "en": "You are not worth telling.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "━━Ч",
+   "en": "--!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "━━ひッЧ",
+   "en": "Hyaah!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ぐあッ！",
+   "en": "Agh!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ひぎッЦ",
+   "en": "Nngg!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "死ね！",
+   "en": "Die!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ヒッ━━",
+   "en": "Ahhh--!!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ふぁ～‥‥おい、交代の時間‥‥",
+   "en": "Hwa... Hey, time to switch...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "お、おい、どうした‥‥",
+   "en": "H-Hey, what... happened?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ヒッЧ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "死んで‥‥‥‥",
+   "en": "He's dead...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "て、敵襲┻╋┳！",
+   "en": "E-Enemy attack--!!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "チッ━━！",
+   "en": "Damn!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ハ、ハヒィ！",
+   "en": "H-Hyaaahh!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "しまっ━━待て！",
+   "en": "Shit--wait!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "糞ッ、何処に消えた…",
+   "en": "Dammit, where did he disappear to...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『ヘッ、どこを捜してやがる』",
+   "en": "\"Heh, where are you looking!?\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ふん、死ぬ覚悟を決めたのか。",
+   "en": "Hmph, are you ready to die?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "死ぬのはテメェだ、馬ァ鹿が。",
+   "en": "You're the one who's going to die, \\nmoron!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何ッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ククク━━形勢逆転‥‥ってやつだなぁ。ああ？",
+   "en": "Hahaha, what's this called again... \\nThe tables have turned, huh!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "忍び込んだ鼠というのは、そいつにゃもか。",
+   "en": "This is the rat that snuck in, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "親父。",
+   "en": "Old man.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ハッ━━探す手間が省けたぞ。",
+   "en": "Heh, you've saved me the trouble.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ぷヒヒヒヒ、随分と活きのいい鼠にゃも。今宵は退屈せずにすみそうにゃもよ。",
+   "en": "Nyeheheheh, this rat's got a lot of \\nenergy. It looks like tonight will be \\nentertaining, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "なめるなッЦ",
+   "en": "Don't underestimate me!!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "[殺*シャ]┻╋╋┳ッЦ",
+   "en": "Die--!!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ッ━━",
+   "en": "Agh--!!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "にゃも～。おみゃあごとき若造が、この國で最も賢く、優雅で、気高く、強い[武人*もののふ]のワシに勝てるとでも思ったにゃも？",
+   "en": "Bravo, young man, but did you think you \\ncould defeat me? The nation's wisest, \\nmost noble, and strongest mononofu?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ふん、最も愚かで、下劣で、\\n臭みの強い『肉』の間違いじゃないのか？",
+   "en": "I think you meant \"dumbest, most despicable piece of smelly trash\".",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "にゃぷ、にゃぷぷぷぷ、面白い余興を\\n思いついたにゃもよ。",
+   "en": "Nyeheheheh, I've thought of \\nsomething fun.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "今のは。",
+   "en": "That just now...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "もしかして若様が…",
+   "en": "Could it be... the young master--?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "若様━━",
+   "en": "Young maste--",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "待ちな。俺達の目的を忘れたんじゃないだろうな。",
+   "en": "Wait, you haven't forgotten our goal, \\nright?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "それは…",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "アンちゃん。",
+   "en": "Brother.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ああ、もう一度説明する。",
+   "en": "Alright, let me explain the plan one\\nmore time.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "まず少人数で内部に侵入。",
+   "en": "First, a few of us will sneak inside.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "誰でもいい。誰か一人がここまで辿り着き、ここにある門を開ける把手を回し、門を開放する。",
+   "en": "Someone, it doesn't really matter who,\\nmust make their way to the controls on\\nthe other side of the gate.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "門を開ければ、外にいるみんなが押寄せてくる手筈だ。",
+   "en": "Once the gate is open, everyone who\\nwas waiting outside will rush in.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "そして、一気にここを制圧する。",
+   "en": "Then, we'll have taken complete\\ncontrol of this area.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "だが…実際は言葉で言う程容易いわけではない",
+   "en": "But... it won't be as easy as it seems.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "出来ることなら、せめて[戦*いくさ]をするだけの足固めをする時間が欲しかった",
+   "en": "I would've preferred to have more\\ntime to prepare for this battle.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そこにいるのは誰だ！",
+   "en": "Who's there!?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "━━迷っている暇はない",
+   "en": "...Looks like we're out of time!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "行くぞ！",
+   "en": "Let's go!",
+   "pt": ""
+  }
+ ]
+}

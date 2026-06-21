@@ -1,0 +1,324 @@
+{
+ "file": "ScriptTextData_40_89_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "姉上様‥‥",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "姉上様なんですね？",
+   "en": "You're my older sister, aren't you?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "姉上様‥‥‥姉上様Ц",
+   "en": "Sis... Sis!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何のことですの？",
+   "en": "What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "えЧ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "私を誰かと間違えているようですけど、人違いですわ。",
+   "en": "It seems you've mistaken me for someone \\nelse. I'm not your sister.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "何を‥‥何を言って‥‥僕だよ！　デリだよ！",
+   "en": "What... What are you saying...!? \\nIt's me! It's Deri!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "子供の頃、離ればなれになった弟の━━",
+   "en": "I'm your younger brother. We were \\nseparated as children--",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "覚えてませんわ、そんな昔のこと。",
+   "en": "I wouldn't remember something from \\nso long ago.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "う、嘘だ！　どうしてそんな事を！",
+   "en": "Y-You're lying! Why would you say that!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "黙りなさいЦЦ",
+   "en": "BE QUIET!!!!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "━━っЩ",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あなた、何しにここへ来ましたの。",
+   "en": "What have you come here for!?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "それは…でも姉上様…",
+   "en": "But... Sis...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "今この時も、多くの[同胞*はらから]が戦っていますわ。",
+   "en": "Even now, your comrades are still \\nfighting.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "その[同胞*はらから]の為に、あなたにはまだやる事があるのではなくて？",
+   "en": "Isn't there something you have yet to \\ndo for the sake of your comrades?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "でも…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "目先の事に目を奪われ目的を忘れるような男が、私の‥‥何なのですの？",
+   "en": "Someone who is distracted by immediate \\nevents and forgets his own objectives... \\nWhat could that person ever mean to me?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お行きなさい。",
+   "en": "Go on.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "お話なら、その後でも出来ますわ。",
+   "en": "We can talk later.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "姉上様‥‥",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "判った‥‥行ってくるよ。だから約束だよ、何処にも行かないって。",
+   "en": "I understand... I'll be back. It's a \\npromise, OK? I'll be right back!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ええ、約束。",
+   "en": "Yes, it's a promise.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『オォォォォォォォォォォォォォォォЦ』",
+   "en": "\"Yeeeaaahhhhhhhhhhhh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『ギリヤギナのデリホウライ、\\n怨敵スオンカスを討取ったりЦЪ』",
+   "en": "\"I, Derihourai of the Giriyagina, have defeated\\nour mortal enemy, Suonkasu!\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『俺達は自由だЦ\\nもはや何人も俺達を縛り付けることは\\n出来んЦ』",
+   "en": "\"We are free now!! No one can confine \\nus any longer!!\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『今ここに、カルラゥアツゥレイの樹立を宣言するЦ』",
+   "en": "\"I hereby declare the establishment of \\nthe country, Karulawaturei!!\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『オォォォォォォォォォォォォォォォォォォ\\nォォォォォォォォォォォォォォォォォЦ』",
+   "en": "\"Yeeeaaahhhhhhhhhhhh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "さ～てと、帰りましょうか。",
+   "en": "Alright, shall we return home?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "え？　でも、待ってるって‥‥",
+   "en": "Huh? But... didn't he say to wait...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "そんなこと、言いましたかしら。",
+   "en": "Did he say to wait?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そんな‥‥約束って‥‥",
+   "en": "But you promised...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "エルルゥ様。",
+   "en": "Lady Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そっと首をふるウルト。",
+   "en": "Uly shakes her head gently.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "でもそんなの、悲しすぎます！",
+   "en": "But that's too sad!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "カルラさんは‥‥カルラさんは馬鹿です、大馬鹿です！",
+   "en": "Karulau... You're an idiot! You're... \\nYou're a huge idiot!!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "そうですわね。\\n時々自分でもそう思うときがありますわ。",
+   "en": "Yes, you're right, Eruruu. There are \\ntimes when even I think so, myself.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そんなのって‥‥",
+   "en": "But that's...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "エルルゥ‥‥ありがとう。",
+   "en": "Thank you... Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥いいんだな？",
+   "en": "...Is everything taken care of?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ええ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "何なら残っても‥‥",
+   "en": "If you want to stay...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "いや、何でもない。",
+   "en": "\\nNever mind.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "では、帰ろうか。私達が帰るべき場所へ。",
+   "en": "Well, shall we go home now?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『姉上様、何処にいるんですか姉上様Ц』",
+   "en": "\"Sis, where are you? Sis!!\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『何故━━何故ですか、\\n約束したのにЦ』",
+   "en": "\"Why--\\nWhy did you...!? \\nYou promised...!!\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『やっと‥‥やっと会えたのに‥‥』",
+   "en": "\"Just when I finally found you again...\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『姉上様ぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ\\nぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁЦЪ』",
+   "en": "\"Siiiiiiiiis!!!!\"",
+   "pt": ""
+  }
+ ]
+}

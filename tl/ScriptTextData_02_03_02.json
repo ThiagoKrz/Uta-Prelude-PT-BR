@@ -1,0 +1,264 @@
+{
+ "file": "ScriptTextData_02_03_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『おと～さん』",
+   "en": "\"Daddy...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "二人一緒か。もう、すっかり仲良しだな",
+   "en": "They're together. They must already\\nbe close friends.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "二人そろって何処へ行くんだ？",
+   "en": "Where are the two of you off to?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ユズハちゃんトコ。",
+   "en": "Yuzuha's.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そうだ、おじ様も一緒に行こうよ。",
+   "en": "Oh, right! You should come, too, Uncle!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "オ━━\\nちょ、ちょっと待ってくれ。\\n『おじ様』ってもしかして‥‥",
+   "en": "Unc--wait a minute!\\nAre you calling me...?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "うん。\\nアルちゃんのお父さんだから、\\n『おじ様』でしょ？",
+   "en": "Yeah! You're Aruruu's daddy, so I \\nshould call you \"Uncle\", right?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いや、それは…",
+   "en": "Um, well...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "おじ様とは丁寧ではあるが\\n言い換えればオジサンなのであって‥‥",
+   "en": "Uncle could be a term of endearment,\\nbut it can also be used to call\\nsomeone old...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "オジサン‥‥私がオジサン‥‥",
+   "en": "Old... I'm officially an old man...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "おと～さんも一緒。",
+   "en": "Daddy, come, too.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そう言って腕を引っ張ってくる。",
+   "en": "As she says this, she starts tugging\\nmy arm.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あ…ああ、すまない。\\nまだ[政*まつりごと]が残っててな。\\n後で行くから、二人で先に行っててくれ。",
+   "en": "U-Uh, sorry. I still have matters of\\nstate to attend to. I'll drop by later,\\nso you two go on ahead.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ホント？",
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ああ、必ず行くよ。",
+   "en": "Yeah, I promise.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ん。",
+   "en": "...'K.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "それじゃ、おじ様、絶対だよ。",
+   "en": "OK, Uncle, you promised.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "オジ‥‥",
+   "en": "\"Uncle\"...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『おじさま┻╋┳っ、",
+   "en": "\"Uncle--!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "\\nはやく来てね┻╋╋┳っ！』",
+   "en": "\\nCome onnnnnn--!\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "だから私は、おじ様では━━",
+   "en": "Like I said, I'm not an uncle...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『クスッ…』",
+   "en": "\"Haha...\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あ、ごめんなさい。つい…",
+   "en": "Oh, I'm sorry. I laughed without \\nthinking...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "元気な妹君ですね。",
+   "en": "Your little sister sure is lively.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "はい。とっても元気で、可愛い妹です。",
+   "en": "Yes. She's my very energetic and \\nadorable younger sister.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ムントなどは、\\nもう少しお[淑*しと]やかにと言ってますが、\\nあの年頃は元気なのが一番です。",
+   "en": "Munto and the others say she should be \\nbetter behaved, but I think it's best \\nfor her to be energetic at this age.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "そうですね。\\nあの人見知りの激しいアルルゥが、\\nすっかりうち解けて…",
+   "en": "You're right. Aruruu normally suffers\\nfrom extreme stranger anxiety, but she\\ncompletely opened up to her.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "同じ年頃ということもあるのでしょうが、\\nあの明るい性格によるところも\\n大きいのでしょう。",
+   "en": "Being at around the same age might have\\nsomething to do with it, but you can't\\ndiscount her cheerfulness.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ここへ来て‥‥\\n本当に良かったと思っています。",
+   "en": "I'm very glad we came here.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ハクオロさ━━",
+   "en": "Hakuowlo--",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あっ。",
+   "en": "\\nAh!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あ‥‥いえ、何でもないんです。",
+   "en": "Um... No, it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "失礼します。",
+   "en": "Excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "エルルゥ、兄者を知らな━━",
+   "en": "Eruruu, do you know where big bro is--",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "う～‥‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ぅあ‥‥いや‥‥なんでもないです‥‥",
+   "en": "Ah... Uh, never mind...",
+   "pt": ""
+  }
+ ]
+}

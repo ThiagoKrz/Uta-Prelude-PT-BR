@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_98_98_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "「特殊な勝利条件のステージ」について。",
+   "en": "[About Stages With Special Victory Conditions]",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "このステージは、目的ポイントにムティカパを誘導するのが戦闘の勝利条件となります。",
+   "en": "Guide Mutikapa to the destination marker \\nin order to complete this stage \\nsuccessfully.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "戦闘の勝利条件はステージによって様々です。よく確認して挑みましょう。",
+   "en": "Victory conditions depend on the stage. \\nBe sure to confirm when playing.",
+   "pt": ""
+  }
+ ]
+}

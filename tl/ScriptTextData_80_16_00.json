@@ -1,0 +1,294 @@
+{
+ "file": "ScriptTextData_80_16_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『グ‥‥クッ‥‥』",
+   "en": "\"Agh... ugh...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "お父様Ц",
+   "en": "Father!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "む‥‥ぅぅ‥‥",
+   "en": "Mghh... Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "お父様、しっかりして！",
+   "en": "Father, hold on!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "その声は…カミュか‥‥",
+   "en": "That voice... Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "お父様ぁ…",
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "御父様、よくご無事で‥‥",
+   "en": "Father, you are safe...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ウルトリィ‥‥心配をさせてしまったな。",
+   "en": "Ulthury... I caused you worry.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いえ‥‥生きてらしただけで‥‥\\nそれで‥‥",
+   "en": "No, all that matters is your survival... \\nand...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "大きくなったと思っていたが‥‥まだまだ子供だの…",
+   "en": "I thought you had grown up, but... \\nyou are still just a child \\nin some ways...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "はい…まだ未熟者ですから‥‥",
+   "en": "Yes... I... I am still your child, \\nafter all...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ははは‥‥そうか‥‥",
+   "en": "Hahaha... I see...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "初にお目にかかります、[賢大僧正*オルヤンクル]。\\n私は━━",
+   "en": "Pleased to meet you, Oruyankuru.\\nI am--",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そうか‥‥貴方が。",
+   "en": "I see... It is you.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "会えて嬉しく思います、トゥスクルの[皇*オゥルォ]よ‥‥",
+   "en": "I am pleased to meet you, \\nowlo of Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "御身自らが来て下さるとは感謝の…ゴホッ、ゴフッ━━",
+   "en": "For you to personally come here...\\nwell, you have my gratitude...\\n*Cough*...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "話は後ほど。今はここから出る事を。",
+   "en": "Let us speak later. It's time to \\nget out of here.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうだよお父様、はやく帰ろ。ねっ、ムントだって心配して待ってるんだよ。",
+   "en": "That's right, Father. Let's go home. \\nC'mon, Munto's worried about you, too.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "うむ‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『う‥‥ぅ‥‥』",
+   "en": "\"Urgh...\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥馬鹿者が。",
+   "en": "...What a fool.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "偉大すぎる祖父への劣等感。それ故に意固地になっていた‥‥といったところか。",
+   "en": "It seems Hien walked down a dark path \\nbecause he felt inferior to his \\nimposing grandfather...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "[賢大僧正*オルヤンクル]も救い出したことだ。早々に、ここから立去った方がいいだろう。",
+   "en": "We've rescued the Oruyankuru. We better \\nget out of here right away.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ついでだ、そこで伸びている駄々っ子も連れて行くか。いささか手こずらせてくれたがな。",
+   "en": "Hien gave us a little trouble, didn't \\nhe? But we might as well bring him \\nwith us.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "かたじけのう…御座います。",
+   "en": "I thank you... very much.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ッ‥‥",
+   "en": "Ack...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ハクオロさん？",
+   "en": "Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "い、いや、何でもない。",
+   "en": "I-It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "何だ、今の感覚は‥‥",
+   "en": "What was that feeling just now...?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ッ━━",
+   "en": "Ack--",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "現れたか…",
+   "en": "You... \\nYou are here...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あなたは‥‥",
+   "en": "You are...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "もしかして‥‥ディーなの？",
+   "en": "Dii? Is that you...?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "どうしてここに‥‥いえ、今まで何をしてたのですか。",
+   "en": "Why are you... No. \\nWhat have you been doing until now?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "待たれよЦ",
+   "en": "Halt!!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ゲンジマル？",
+   "en": "Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "まだ足りませぬか…",
+   "en": "Have you not had... enough...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "まだ弄び足りませぬか┻╋╋┳ッЦЪ",
+   "en": "HAVE YOU NOT TOYED WITH US LONG ENOUGH!?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あっ、ディーЧ",
+   "en": "Huh!? Dii!?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "今のはどういう意味だ。",
+   "en": "What is going on?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "何時までもここに居られませぬ。早々に引き揚げた方が宜しいかと。",
+   "en": "We cannot stay here any longer. \\nIt would be best to withdraw. Quickly.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ゲンジマル‥‥",
+   "en": "Genjimaru...",
+   "pt": ""
+  }
+ ]
+}

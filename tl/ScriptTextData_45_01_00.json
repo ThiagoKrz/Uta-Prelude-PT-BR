@@ -1,0 +1,480 @@
+{
+ "file": "ScriptTextData_45_01_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "成程な。そんな事があったか。",
+   "en": "So that's what happened.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あのインカラに娘がな‥‥",
+   "en": "Inkalla's daughter did that...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そうですね、そろそろ出頭してくる\\n頃合いでしょうか。",
+   "en": "Yes. I imagine it would be about time \\nfor her to make her appearance.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふむ‥‥しかしベナウィ、\\nそうやって理由を付けてまで\\n私の仕事を増やすのは、どうかと思うが。",
+   "en": "Hm... but Benawi... don't you think it's \\nunfair to make something up like that \\njust to increase my workload?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "気のせいです。",
+   "en": "That is simply your imagination.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "いや、しかしな…",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "私がそのような事をするように見えますか？",
+   "en": "Does that appear to be my intention?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "いや、実際やっているんだが…",
+   "en": "No...\\nBecause you're actually doing it...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "クスッ‥‥",
+   "en": "Hehe...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "それでは行ってくるから、留守番しっかり頼んだえ。",
+   "en": "Alright, I'll be on my way. Make sure to \\ntake care of everything while I'm gone.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "は～いЦ",
+   "en": "We will!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "お姉様、お気を付けて。",
+   "en": "Safe travels, Big Sis.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "むふふ～、お姉様いつもよりとっても綺麗ですよ～。女は恋をすると美しくなるって、ホントだったんですね～",
+   "en": "Heheheh, Big Sis is even prettier than \\nusual. It must be true that women become \\nmore beautiful when they're in love.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "な‥‥か、からかっているのかいや。",
+   "en": "Wha... A-Are you making fun of me!?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "からかってなんか、いませんよ～。\\nホントにそう思ってるんですから。",
+   "en": "Not at all!! We really think you look \\nprettier!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そ、そう‥‥何処か、\\n可笑しなところないかぇ？",
+   "en": "R-Really...? There isn't anything off?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "大丈夫ですよ。\\nお姉様、とっても輝いてますもん。",
+   "en": "You look great! You're glowing, Big Sis!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "お姉サマお姉サマ、そのオ弁当、\\n持ってっちゃうノ？",
+   "en": "Big Sis, Big Sis, are you gonna take \\nthat boxed lunch with you?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ぁ‥‥ああ、みんなの分も、\\nちゃんと置いてあるから、後で食べるんだぇ。",
+   "en": "Ah, well... I set aside food for all of you\\nas well, so be sure to eat later.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ウン！",
+   "en": "We will!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "あっ、もしかしてそのお弁当、クロウ様に？",
+   "en": "Oh, are you going to take that boxed \\nlunch to Lord Kurou?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ぅ‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "お姉様、頑張ってください。\\n想いはきっと届きますから。",
+   "en": "Good luck, Big Sis. I'm sure your \\nfeelings will get through to him.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "な、何を‥‥別にこれは‥‥\\nもぅ、いややわ‥‥",
+   "en": "Wh-What are... It's not like... Come on, \\nthat's enough...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "えへへ～、頑張ってくださいね。",
+   "en": "Heheheh, good luck!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "頑張っテくださイ～",
+   "en": "Good luck!!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "お前達‥‥おおきになぁ。",
+   "en": "Thank you... everyone.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "では、行ってくるぇ。",
+   "en": "Well, I'm off.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "コホン━━ア、アルルゥ、それにカミュ殿、ユズハ殿。",
+   "en": "Ahem. A-Aruruu, Princess Camyu, and \\nLady Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "あ、トウカ姉さま。",
+   "en": "Oh, it's Touka.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "え、ええと、実は珍しい御菓子を頂いてな。よかったら、みんなでお茶を━━",
+   "en": "U-Um, I received some sweets. If it \\nsuits you, would you all have tea--",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ここにいやしたか、小さな姐さん。\\n探しやしたぜ。",
+   "en": "Oh, there you are, Aruruu. I was\\nlooking for ya.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "んぅ？",
+   "en": "Mm?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "今期収穫したハチミツです。\\nよかったら御賞味お願いできやせんか。",
+   "en": "It's just some honey we harvested this \\nseason. Do you want some?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ちょ━━クロウ殿。\\n[某*それがし]が先に話していたのだ、\\n口を挟まないでいただきたい。",
+   "en": "Wa--Lord Kurou! I was speaking first. \\nPlease do not interrupt me.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "お嬢さん方も、どうです。",
+   "en": "What about the rest of you?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "っ、聞いてないのか！",
+   "en": "D-Did you not hear me!?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "あ、食べる～。ハイ、ユズっちも。",
+   "en": "Ooohh, I wanna eat some... Here you go, \\nYuzucchi.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ありがとう‥‥",
+   "en": "Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "はむッ‥‥むく‥‥チュパ━━",
+   "en": "*Chomp* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ん～、これ美味しい～",
+   "en": "Mmm... Yummy...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "はい‥‥とっても‥‥",
+   "en": "Yes... very...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "どうです、小さな姐さん。",
+   "en": "How's it taste, Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ん～‥‥‥‥まぁまぁ。",
+   "en": "Hmm... OK.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "そうすかЧ　いやあ、そう言って\\nもらえると頑張ってきた甲斐があるって\\nもんですぜ。きっと[彼奴等*あいつら]も喜びやす。",
+   "en": "Really? Heh, it feels worth the effort \\nwhen you say that. I'm sure everyone \\nelse will be happy, too.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "もしかしてこのハチミツ、クロウ兄様が？",
+   "en": "Is it yours, Kurou?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "おう、総大将からいくつか養蜂畑を\\n預かってな。コイツはそこで採れたものさ。",
+   "en": "Yeah, His Majesty put me in charge of a \\ncouple apiaries. This is from one of \\nthem.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ふ‥‥ふん、『まぁまぁ』と言われて\\n喜ぶとはな。",
+   "en": "H-Hmph, to be so pleased with such an\\nunenthusiastic endorsement.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ふっ、判っちゃいないねぇ。\\nハチミツに関しちゃ、小さな姐さんの舌は\\n誰よりも厳しいんだ。",
+   "en": "Heh, you really don't get it. When it \\ncomes to honey, Aruruu's got higher \\nstandards than anyone else.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "その口から『まぁまぁ』の言葉が出れば、それこそ皇族に献上したっておかしくない\\n出来栄えなんだぜ？",
+   "en": "When she says \"OK\", it means it's good \\nenough to present to royalty.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ぅ‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ねぇねぇ、これだけなの？　もうちょっと食べたいなぁ。",
+   "en": "Hey, hey, is this all? I wanna eat some \\nmore...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "じゃあ、よかったら養蜂畑を\\n見に来やせんか。取れたてのハチの巣を\\n御馳走しやすぜ。",
+   "en": "Why don't you come take a look at the \\napiaries? You can have as much fresh \\nhoney as you want.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ん。",
+   "en": "'K.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "やたッ、行く行く～",
+   "en": "OK! Let's go, let's gooo!!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "んじゃ、行きやすか。",
+   "en": "Alright, we'll be off.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "はい‥‥",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "え‥‥あ‥‥ちょ‥‥",
+   "en": "Um... ah... waaa...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "いやいや悪いねぇ。んじゃ、失礼しやすぜ。",
+   "en": "Sorry. Well, if you'll excuse us...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あ‥‥あぅ‥‥‥‥‥‥",
+   "en": "A-Agh...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "はぁ‥‥一体何処へ‥‥トウカ、ユズハを知らないか？　おそらくアルルゥ、カミュと一緒だと思うんだが。",
+   "en": "Huh...? Where did she... Touka, do you \\nknow where Yuzuha is? She's most \\nlikely with Aruruu and Camyu, but...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ん？　どうした、呆けた顔して。",
+   "en": "Hm? What's the matter? Why do you look \\nso dumbfounded?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "何があったか知らんが、そんなことより\\nユズハを見なかったか？\\nアルルゥ、カミュと一緒だと思うんだがな。",
+   "en": "I don't know what happened, but forget \\nabout it. Have you seen Yuzuha? She's \\nmost likely with Aruruu and Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "クケ┻╋┳ッЦ",
+   "en": "GAAAAAAHH!!!!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "えひゃい！",
+   "en": "Ack!!!!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "わ、若様ーッЧ",
+   "en": "Y-Young master!?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "はやく、ハチミツ。",
+   "en": "Hurry. Honey.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "うぃッス、ちょいと待ってて下さい。",
+   "en": "OK, OK, just wait a minute, please.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "　ゾクッ━━",
+   "en": "*Whoosh!*",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "んぁ？　何だ？　なんか、急に寒気が‥‥\\nっていうか、誰かに見られているような‥‥",
+   "en": "Huh? What was that? I felt a chill all \\nof a sudden... Like the feeling that \\nsomeone's watching me...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "　キョロキョロ━━",
+   "en": "*Turn* *turn*...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "どしたの？",
+   "en": "...OK?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "いえいえ、何でも。",
+   "en": "Yeah, yeah, it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "‥‥まぁ、気のせいか。",
+   "en": "...Meh, it's probably just my \\nimagination.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "クロウ様……",
+   "en": "Kurou...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "あちしというものがありながら、そんな小娘共なんかにィ└┐",
+   "en": "Even though he has someone like me \\nwaiting, he's still surrounded by \\ngirls...",
+   "pt": ""
+  }
+ ]
+}

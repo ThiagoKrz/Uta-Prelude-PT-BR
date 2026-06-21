@@ -1,0 +1,210 @@
+{
+ "file": "ScriptTextData_99_60_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "１勝",
+   "en": "Cleared 1 time.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "２勝",
+   "en": "Cleared 2 times.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "３勝",
+   "en": "Cleared 3 times.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "４勝",
+   "en": "Cleared 4 times.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "５勝",
+   "en": "Cleared 5 times.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "６勝",
+   "en": "Cleared 6 times.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "７勝",
+   "en": "Cleared 7 times.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "８勝",
+   "en": "Cleared 8 times.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "９勝",
+   "en": "Cleared 9 times.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "１０勝",
+   "en": "Cleared 10 times.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "１１勝",
+   "en": "Cleared 11 times.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "１２勝",
+   "en": "Cleared 12 times.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "１３勝",
+   "en": "Cleared 13 times.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "１４勝",
+   "en": "Cleared 14 times.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "１５勝",
+   "en": "Cleared 15 times.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "１６勝",
+   "en": "Cleared 16 times.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "１７勝",
+   "en": "Cleared 17 times.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "１８勝",
+   "en": "Cleared 18 times.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "１９勝",
+   "en": "Cleared 19 times.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "２０勝",
+   "en": "Cleared 20 times.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "２０勝以上",
+   "en": "Cleared more than 20 times.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "パターン１を",
+   "en": "Pattern 1",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "、\\n敵のランクは最高です\\n拠点の移動コマンドでランクを初期化[できます*　]",
+   "en": "Enemy rank is at maximum. You can reset \\nthe enemy rank via the move command from \\nthe base.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "パターン１を",
+   "en": "Pattern 1",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "中、\\n拠点の移動コマンドでランクを初期化[できます*　]",
+   "en": "You can reset \\nthe enemy rank via the move command from \\nthe base.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "パターン１を",
+   "en": "Pattern 1",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "中、\\n拠点の移動コマンドでランクを初期化[できます*　]",
+   "en": "You can reset \\nthe enemy rank via the move command from \\nthe base.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "パターン１を",
+   "en": "Pattern 1",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "中、\\n拠点の移動コマンドでランクを初期化[できます*　]",
+   "en": "You can reset \\nthe enemy rank via the move command from \\nthe base.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "パターン１を",
+   "en": "Pattern 1",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "、敵のランクが上がります\\n拠点の移動コマンドでランクを初期化[できます*　]",
+   "en": "Enemy rank has increased. You can reset \\nthe enemy rank via the move command from \\nthe base.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "パターン１を",
+   "en": "Pattern 1",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "中、\\n拠点の移動コマンドでランクを初期化[できます*　]",
+   "en": "You can reset \\nthe enemy rank via the move command from \\nthe base.",
+   "pt": ""
+  }
+ ]
+}

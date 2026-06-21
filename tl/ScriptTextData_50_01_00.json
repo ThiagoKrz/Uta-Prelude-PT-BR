@@ -1,0 +1,912 @@
+{
+ "file": "ScriptTextData_50_01_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロ皇には\\n毎度御[贔屓*ひいき]いただき\\n感謝の極みに御座います。",
+   "en": "As always, I am extremely grateful for \\nyour valued patronage, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "本日は大変珍しき品が手に入りましたので、\\n是非、[皇*オゥルォ]にお目通しをと参上した次第です。",
+   "en": "I've brought an extremely rare item \\ntoday, yes, so please take a good look.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "チキナロは\\n毎度の長い長い世辞の文句を述べながら、\\n何やら[駕籠*カゴ]を差し出してきた。",
+   "en": "Chikinaro proceeds with his lengthy \\ngreeting as usual and unveils \\na cage of some kind.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "その中には…",
+   "en": "Inside the cage...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『クルルルルゥ└┐』",
+   "en": "\"Kulululu!\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "わぁ、かわいい‥‥",
+   "en": "Ohh, it's so adorable...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "その[駕籠*カゴ]の中に入れられていたのは、手になんとか乗るくらいの大きさの真っ白な動物。",
+   "en": "Inside the cage is a pure white animal\\nsmall enough to sit on a hand.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "これは…？",
+   "en": "What's this?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "もしかしてミキューム…",
+   "en": "Could this be... a mikyuum?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ミキュームって、\\nもしかして霊獣って言われてる‥‥\\nあの？",
+   "en": "A mikyuum? Aren't those sacred beasts?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[私*わたくし]も初めてですから\\n詳しいことは分かりませんが、\\nおそらく。",
+   "en": "This is the first time I have ever seen one. I am not certain, but it seems likely.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ハイ、左様で御座います。\\nさすが博識でらっしゃる。",
+   "en": "Yes, yes, you are correct. You are \\ntruly very knowledgeable.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "初めて見た…ホントにいたんだ。",
+   "en": "It's the first time I've seen one, \\ntoo... Wow, they really exist.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そんなに珍しいものなのか？",
+   "en": "Is it really that rare?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "はい。何でも…\\n人が足を踏み入れることが出来ないほどの\\n渓谷に住んでいるとか。",
+   "en": "Yes, I hear humans cannot set foot in\\nthe valleys they live in.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それだけでなく、大切にすれば幸運を呼ぶとか、災いから護ってくれるとか‥‥とても不思議な言い伝えがある生き物なんです。",
+   "en": "Tradition holds that a mikyuum, if treated\\nwith love, will bring its owner luck and\\nprotection from disaster.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そう言えば、おばあちゃん‥‥\\nその肝は、どんな病気にも効く薬になるって\\n言ってたような…",
+   "en": "Now that I think about it, I remember \\nGrandma saying its liver can be an \\neffective medicine against any illness.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "[如何*いかが]で御座いましょう。",
+   "en": "What do you say?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "このような品は滅多に手に入るものではありません。この機会を逃してしまいますと次は無いかもしれませんですよ、ハイ。",
+   "en": "Such a creature is very hard to come by. \\nIf you let an opportunity such as this \\npass, there may not be a next time, yes.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "[如何*いかが]も何も‥‥\\nいくら珍しいといっても\\n必要ないものだからな",
+   "en": "What do I say...? We don't need one, \\nno matter how rare it is.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "[生物*なまもの]なら既に一匹、大飯喰らいもいるし",
+   "en": "We already have one glutton.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "モリモリ、ガツガツガツ━━",
+   "en": "*Chomp* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『ヴォ？』",
+   "en": "\"Awr...?\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "折角で悪いが━━",
+   "en": "Thanks for--",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『買うぞ！』",
+   "en": "\"I will purchase it!\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "オボロさん？",
+   "en": "Oboro?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "エルルゥ、\\nその肝がどんな病気も治る薬だというのは\\n本当か！",
+   "en": "Eruruu! Is it true that its liver can cure any illness!?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "だったら、ユズハの病はどうなんだ。",
+   "en": "If it's true, then could it be used \\nto treat Yuzuha!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "えЧ　えっと‥‥薬だというのはホントみたいです。おばあちゃんも、そう言ってたから…",
+   "en": "Huh!? Um, it's possible, since Grandma said so...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "でも、『どんな病気もたちどころに』とまではさすがに‥‥それに、ユズハちゃんの場合は普通の病とは違いますから。",
+   "en": "But it might be too much to say it can cure\\nabsolutely anything... Yuzuha's illness\\nis more complex than a normal one.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "それでも、合併症を鎮めることは出来ますから、症状はかなり良くなると思いますけど。",
+   "en": "Even then, it should be able to \\nalleviate complex cases, so I think \\nher symptoms might ease a lot.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥そうか、少しでも良くなるんだな。",
+   "en": "...I see. But even so... it would help\\nat least a little.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "こいつの…\\nこいつの肝があれば━━",
+   "en": "And all we need... is this little guy's liver...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『キュィ━━Ч』",
+   "en": "\"Kyuu--!?\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あ～、いけませんです、\\nそれをそんな血走った目で見たら━━",
+   "en": "Oh, this is no good, yes. If you look \\nat it with such a frenzied look on \\nyour face--",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "キャッЧ",
+   "en": "Aaahh!?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ッア━━Ц",
+   "en": "AAHH--!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "クッ、耳が━━Ц",
+   "en": "Ah, my ears--!!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あ、あれは普段大人しいのですが、身に危険を感じると、こうして特殊な鳴声で過剰な防衛行動を起こすのです、ハイ。",
+   "en": "Th-These creatures are usually very \\ndocile, but it'll scream like that in \\ndefense when it senses any danger, yes.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "[駕籠*カゴ]が壊され、中からミキュームが飛出す。",
+   "en": "The cage breaks, and it flies out.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『クルルルルル└┐！』",
+   "en": "\"Kulululu!\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ま‥‥待て、コノッЦ",
+   "en": "W-Wait, you little...!!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ッ└┐、耳が…大丈夫か二人とも。",
+   "en": "Gah, are your ears OK, you two...?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ハイ、なんとか大丈夫で御座いますです。",
+   "en": "Yes, yes, I'm fine... somehow.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "いや、お前ではなくて…",
+   "en": "Not you...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "エルルゥ、ウルト、平気か。",
+   "en": "Eruruu, Uly! Are you OK?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "はい、[私*わたくし]は‥‥突然で驚きましたけど。",
+   "en": "Yes... I was surprised, but...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "エルルゥは…",
+   "en": "Eruruu, are you...?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "うあぅぅぅぅ└┐…",
+   "en": "Auughh...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "頭を抱えてクラクラと揺れている。",
+   "en": "Eruruu's clutching her head and shaking.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "まぁ大丈夫…だな、きっと",
+   "en": "Well, she should be fine... right?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "あの～…お代の方を…",
+   "en": "Um... About the payment, yes...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "な━━いや、しかし…",
+   "en": "What--uh, but...!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ですが、あの時お止めしたのに逃してしまったのは、そちら様でありますです。",
+   "en": "Well, even though you stopped agitating it, you were the ones who let it escape...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "それではあんまりに、あんまりに御座いますです、ハイ。",
+   "en": "The price is too high... Too high, I say, yes.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "このままでは私共は一家で首を[括*くく]る事に。\\nうぅぅぅ…",
+   "en": "We cannot absorb this loss, yes. \\nUuugh... Oh, at this rate, my family \\nand I will have to...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "そのわりには…悲しんでいるように見えないんだが。",
+   "en": "All things considered... \\nyou don't look upset...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "しかしオボロの奴め‥‥",
+   "en": "But Oboro...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ちなみに、お代は━━\\n勉強いたしまして、\\nこのようになりますです、ハイ。",
+   "en": "Hmm, as for the payment... According\\nto my calculations, this is what you\\nmust pay, yes.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "チキナロはそう言いながら手を握ってくると、\\n上から布をかぶせる。",
+   "en": "Chikinaro clasps my hand and covers it \\nwith a cloth.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "壱、十、百、千━━",
+   "en": "1, 10, 100, 1000--",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "━━ちょっと待て、何だその額はЦ",
+   "en": "H-Hold it! It's how much!!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "それだけあれば、数年は遊んで暮せるぞ。",
+   "en": "At that price, you could live off \\none sale for years...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "そう[仰*おっしゃ]られましても‥‥それだけの値打ちものでありますし、元手もかかっておりますので、ハイ。",
+   "en": "Even if you say so, that is what it's \\nworth at the very least, yes, and since \\nI invested in it...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "だが━━",
+   "en": "But--",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ええい、\\nならば[あ*・][れ*・]を捕まえれば文句はないな。",
+   "en": "Agh, then if we catch it, you'll have \\nno objections, right?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "文句など、と、とんでもありませんです、ハイ。",
+   "en": "O-Objections...? N-Not at all, yes.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ユズっち、ホントに外へ出て大丈夫？",
+   "en": "Yuzucchi, is it really OK for you to be outside?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ハイ…だいじょうぶです…",
+   "en": "Yes, I'm all right...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "あれ？　何だろ‥‥",
+   "en": "Huh? What's this...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『クルル～‥‥』",
+   "en": "\"Kululu...\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "何処へ‥‥何処へ逃げた～",
+   "en": "Where... Where did it go!?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥‥‥‥‥あそこかぁ！",
+   "en": "...Over there!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "アハハ、ちっちゃくてかわいい～",
+   "en": "Ahaha, it's so small and cute!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "ほら、ユズっち。",
+   "en": "Here, Yuzucchi!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "　スリスリスリ‥‥",
+   "en": "*Drag* *drag* *drag*...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "うふふ、くすぐったい…",
+   "en": "Heehee... it tickles...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ね、このコ何て名前かな。",
+   "en": "Hey, what do you think we should name it?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "‥‥ガチャタラ。",
+   "en": "...Gachatara.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ガチャタラ。",
+   "en": "Gachatara.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ガチャタラって‥‥",
+   "en": "Gachatara, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "もっとカワイイ名前がいいよ。",
+   "en": "We should give it a cuter name, though...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ガチャタラ。",
+   "en": "Gachatara.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "『クルルッ』",
+   "en": "\"Kululu!\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ほら、ガチャタラ。",
+   "en": "Here, Gachatara.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "う…う～ん、\\nアルちゃんがそう言うなら。",
+   "en": "Hmm... OK, if you really like it, Aru.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ガチャタラ、おいで。",
+   "en": "Gachatara, come.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "『クルッ‥‥キュЦ』",
+   "en": "\"Kulu... kyuu!!\"",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "こんな所に逃げてきたのか。",
+   "en": "So it made it all the way here...?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "お兄さま‥‥？",
+   "en": "Big brother...?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "『キューッ、キューッ、キュ┻╋┳ッЦ』",
+   "en": "\"Kyuu, kyuu, kyuuuu--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "アルルゥ、\\nいい子だから、\\nそれをこっちに寄越してくれないか。",
+   "en": "Aruruu, you're a good girl. Could you \\nhand that beast over to me?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "そうだ‥‥\\n沢山のハチの巣と交換しよう。\\nいいだろ？",
+   "en": "Ah, yes. I'll give you honeycombs in \\nexchange, is that OK?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "『クキュ└─┐‥‥』",
+   "en": "\"Kyuu...\"",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "‥‥‥‥ダメ。",
+   "en": "...No.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "な…何故。",
+   "en": "Wh-Why?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "ガチャタラ、殺されるって言ってる。",
+   "en": "Gachatara says you're gonna kill it.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "ええッЧ　このコ…殺しちゃうの。",
+   "en": "Whaaat!? You're... gonna kill this little thing!?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "ク…ちょ、ちょっと肝を抜くだけだ。",
+   "en": "Urk... I-I just need to borrow its liver\\nfor a minute...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ちょっとって、そんな事したら死んじゃう！\\nダメだよそんなの、絶対にダメЦ",
+   "en": "A little bit!? It'll die if you do \\nthat! You can't! You absolutely can't!!",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥そいつの肝は貴重な薬になる。",
+   "en": "...Its liver is used to make a very rare and potent medicine.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "おクスリ？",
+   "en": "Medicine...?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "そうだ。その意味を‥‥判ってくれ。",
+   "en": "Yes. Please, I hope... you understand.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "で、でも‥‥",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "う└─┐",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "判らないです‥‥",
+   "en": "I don't understand...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ユズハ？",
+   "en": "Yuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ユズハは…\\nそんなことをしてまで…\\n治りたくはないです‥‥",
+   "en": "I don't want to do that... \\njust to be cured...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "な、何を言ってるんだ。",
+   "en": "Wh-What are you saying?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "お兄さまから‥‥\\nとても嫌な感じがするの‥‥",
+   "en": "You're scaring me... big brother...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "そんなお兄さま‥‥嫌い‥‥",
+   "en": "I don't like it... when you're like this...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "カ━━ЦЦ？",
+   "en": "Ack--!!!!?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ここへ逃げてきたのか‥‥\\nん？　\\nオボロ、何を惚けてるんだ。",
+   "en": "Oh, it ran here... \\nHuh? Oboro, why are you so down?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "まぁいい。それよりアルルゥ、そいつをこっちに渡してくれないか。",
+   "en": "OK, whatever. Aruruu, can you give me \\nthe animal you're holding?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "[駕籠*カゴ]から逃げ出して困っていたんだ。",
+   "en": "It escaped and caused me trouble.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "もしかして、\\nおじ様もこの子の生き肝を抜く気なの。",
+   "en": "Are you gonna take its liver, too, Uncle?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "生き肝？　ああ違う違う。それは売り物なんで返さなければならないんだ。",
+   "en": "Take its liver? Oh, no, you've got it \\nall wrong. Chikinaro brought it to sell, \\nso we have to return it.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "‥‥‥‥や。",
+   "en": "...No.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "ア、アルルゥ？",
+   "en": "A-Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "や。\\nガチャタラ、アルルゥと一緒。",
+   "en": "Gachatara stays.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "ガチャタラ？",
+   "en": "Gachatara?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "この子。",
+   "en": "Uh-huh.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "これまたムックルといい、\\nけったいな名を…",
+   "en": "This is like Mukkuru all over again. \\nWhat a bizarre name...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "あの～",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "ああ、すぐ済むから、ちょっと待っててくれ。",
+   "en": "Ah, I'll work this out right away. \\nPlease wait.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "いえ、もう名前を付けてしまったんですね、\\nハイ。",
+   "en": "No. I see you have already given it a name, yes.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "ミキュームは名前を付けると刷り込まれて、\\nその人を主人と認識してしまうのです、ハイ。",
+   "en": "A mikyuum will remember its name once \\ngiven one and will recognize the giver \\nof the name as its master, yes.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "‥‥‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "少し宜しいでしょうか、ハイ。",
+   "en": "Please let me have it for a moment, yes.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "そう言ってアルルゥからガチャタラと名付けられた[そ*・][れ*・]を摘み上げると、この場から離れる。",
+   "en": "Saying that, he takes Gachatara from \\nAruruu and begins to leave.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "『キュ～、クルキュ└─┐Ц』",
+   "en": "\"Kyuu, kulu, kyuuuuu!!\"",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "ミキュームは嫌がるようにジタバタ暴れる。",
+   "en": "The mikyuum is thrashing about wildly.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "そして手を放すと、一目散にアルルゥの元に駆寄り身を擦り寄せる。",
+   "en": "Chikinaro lets go of the mikyuum, which \\nflies towards Aruruu at full speed.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "これではもう、売り物になりませんです。買い取っていただくしかありませんです、\\nハイ。",
+   "en": "I can no longer sell it to anyone else. \\nThere is no choice but to carry out the \\ntransaction, yes.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ぐ‥‥いや、それは。",
+   "en": "Agh... U-Um, that's...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "行こ。",
+   "en": "Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "うん。\\nじゃぁ、今度はユズっちの部屋で遊ぼ。",
+   "en": "OK. Let's play in Yuzucchi's room this time!",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "ハイ‥‥",
+   "en": "All right...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "おいで、ガチャタラ。",
+   "en": "C'mon, Gachatara.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "『キュイ』",
+   "en": "\"Kyuu!!\"",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "コ、コラ━━",
+   "en": "H-Hey--",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "毎度、有難う御座いますです、ハイ。",
+   "en": "As always, thank you very, very much \\nfor your business, yes.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "クハ━━",
+   "en": "*Sigh*...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "file": "ScriptTextData_99_00_81.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "聖上、目安箱にこのようなものが。",
+   "en": "Your Majesty, we have a request.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？　どれ‥‥",
+   "en": "A request...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "内容は、キママゥによる被害が深刻化しており、聖上にその退治をお願いしたいとのことです。",
+   "en": "The damage caused by the kimamaus is \\nintensifying. They wish for you to \\neliminate the kimamaus, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "聖上？",
+   "en": "Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "またか‥‥またなのか‥‥",
+   "en": "Again...?\\nThey're asking me... again?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "収穫量が増えたことで、それを狙うキママゥが増え、更に被害が広がっているものと思われます。",
+   "en": "Due to the increase of the crop yield, \\nthe number of kimamaus present and the \\nresulting damage has increased as well.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "最近では、森に住むはずのキママゥが人里の近くに巣を構えているとの報告も。",
+   "en": "There are also reports of kimamaus \\nbuilding nests near towns, instead of \\ntheir natural habitats.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ならば、私に報告するまでもなく、退治する為の兵を向かわせれば済むことだろう。",
+   "en": "There's no need to report this. \\nIt could easily be taken care of \\nby sending soldiers to deal with it.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "以前と違い、それが出来ないほど人手が不足しているなんてことは無いはずだ。",
+   "en": "It's different this time. There should \\nbe enough manpower.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "それが、何度か兵を向かわせたのですが素早く狡賢いキママゥに翻弄されるばかりで、ままならないとのこと。",
+   "en": "Soldiers have been deployed several \\ntimes, but the kimamaus are outwitting \\nthem. Nothing has been accomplished.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ここは何卒、キママゥ退治の第一人者として名高い聖上にお願いしたいと、そうしたためられております。",
+   "en": "That is why the request has made its \\nway to you. It should be nothing to \\nthe ultimate kimamau wrangler.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何だその、キママゥ退治の第一人者というのは。",
+   "en": "...What do you mean... \"ultimate \\nkimamau wrangler\"?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "お耳にしておりませんか。今や聖上の名はキママゥ退治の名手として三國に鳴り響いております。",
+   "en": "Have you not heard? Your Majesty's \\nreputation as the ultimate kimamau \\nwrangler is known across three nations.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "何だそれは‥‥ていうか鳴り響かなくていい。",
+   "en": "What in the...? They shouldn't be \\nspreading that around. It's not \\nworthy of fame.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "そして人々は敬意を込め、キママゥ皇ハクオロと褒め称えております。",
+   "en": "The people sing praises of the Kimamau \\nOwlo with the utmost respect, sire.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "いや、それは絶対、褒めてないだろう。",
+   "en": "No, that's definitely not... praise...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "では聖上、そろそろお支度の程を。",
+   "en": "I must make arrangements, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "だから‥‥ハァ‥‥判った。行けばいいのだろう、行けば。",
+   "en": "*Sigh*... Fine, I'll go if I have to...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "キママゥ皇‥‥",
+   "en": "The Kimamau Owlo...",
+   "pt": ""
+  }
+ ]
+}

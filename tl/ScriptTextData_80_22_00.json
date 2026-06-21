@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_80_22_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "[賢大僧正*オルヤンクル]を受け継いだウルトリィの声が各地へと広まってゆく。",
+   "en": "After inheriting the title of \\nOruyankuru, Ulthury spread word \\nacross the land.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あるものは没落した一族を再建する為。\\nあるものは肉親の仇の為。あるものは\\n野心の為に…",
+   "en": "Some joined for the sake of rebuilding \\ntheir fallen tribes, while others joined \\nfor vengeance. Others, for ambition...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "様々な思惑はあれど、オンカミヤムカイの\\n名の下に、叛クンネカムン勢力として\\n立ち上がる。",
+   "en": "Though the intentions of the people \\ndiffered, they formed an alliance \\nunder Onkamiyamukai's name.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "クンネカムンの力は依然として強大ではあったが、戦いが各地に拡大したことで、要で\\nあるアヴ・カムゥによる守りが手薄となり、",
+   "en": "Kunnekamun was still mighty, but they \\nhad expanded too wide and were spread \\ntoo thin to defend every territory.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "多方からの侵攻を抑えきれず、次第に後退していった。",
+   "en": "Unable to defend itself against\\ninvasion from multiple directions,\\nKunnekamun was gradually forced back.",
+   "pt": ""
+  }
+ ]
+}

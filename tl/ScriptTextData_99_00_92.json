@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_99_00_92.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "報告しますЦ",
+   "en": "Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "集落がインカラ皇残党に襲撃を受けているとのことです。",
+   "en": "The village is under attack from \\nthe remnants of Inkalla's regime!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "急ぎ、派兵をЦ",
+   "en": "We must hurry and dispatch soldiers \\nto aid them!",
+   "pt": ""
+  }
+ ]
+}

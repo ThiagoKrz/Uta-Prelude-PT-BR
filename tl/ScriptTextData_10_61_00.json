@@ -1,0 +1,882 @@
+{
+ "file": "ScriptTextData_10_61_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ハクオロ、起きんかぇハクオロ。",
+   "en": "Hakuowlo, are you awake? Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ぅ‥‥",
+   "en": "Erm...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "誰だ…",
+   "en": "Who is it...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ハクオロ…",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "うおっЧ\\n",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "（ビクッ━━━━Ц）",
+   "en": "\\n*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "目が覚めたかぇ？",
+   "en": "Are you awake?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "さ、覚め‥‥ました。",
+   "en": "Y-Yeah... I'm awake.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ハ～ッ、ハ～ッ、！　し、心臓が━━\\n逆に‥‥永眠するとこだった…",
+   "en": "Phew... My heart--on the other\\nhand--may be on the verge of\\ngoing to sleep forever...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "何か言ったかぇ？",
+   "en": "Did you say something?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "い、いえ、別に…",
+   "en": "U-Um, no, I just thought it.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "それで‥‥まだ真っ暗じゃないですか。こんな夜中にどうしたんです。",
+   "en": "But... isn't it still pitch black\\noutside? What are you doing up in\\nthe middle of the night?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "これから出かけるから、お前さんも仕度をするんじゃ。",
+   "en": "I'm about to head out, so start getting \\nready.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "出かけるって…何処へです。",
+   "en": "Heading out...? Where?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "あの子と、もう一度会う約束をしたんじゃろ。一緒に行くつもりなら、とっとと仕度せい。",
+   "en": "You promised to see Yuzuha again, right?\\nIf you're going to come along, then\\nhurry up and get ready.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あの子…",
+   "en": "That girl...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "小指を見る。結ばれた髪は、まだ切れていない。",
+   "en": "I look at my pinky. It still has\\nher hair tied around it.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『おまじない‥‥』",
+   "en": "\"A spell...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "おまじない‥‥か。",
+   "en": "A spell... huh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "おばあちゃん、どうしたの？",
+   "en": "Grandma, what are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ん～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "起こしてしまったかぇ。ちょいとハクオロと出かけてくるよ。",
+   "en": "Sorry for waking you up. Hakuowlo and I \\nare going out for a while.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "明け方には戻るから、二人は留守番をしてておくれ。",
+   "en": "We'll be back by morning, so please look \\nafter the house.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "出かけるって、こんな夜遅く‥‥",
+   "en": "Going out? At this hour...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ああ！",
+   "en": "\\nAh!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "どうした？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何を…怒った顔してるんだ。",
+   "en": "Why... do you look so angry?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "別に怒ってなんかないです！",
+   "en": "I'm not angry!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "行こ、アルルゥ。",
+   "en": "Let's go, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ん└┐…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "行ってらっしゃいませ！",
+   "en": "Goodbye!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "お、怒ってるじゃないか…",
+   "en": "Sh-She seems angry to me...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "しかし、いいんですか？　あのオボロという男‥‥自分に来て欲しくないようでしたが。",
+   "en": "But, is this really OK?\\nIt seemed like that Oboro guy...\\ndidn't want me to come.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ええんじゃよ。妹思いは結構じゃが、あれは過保護すぎるて。",
+   "en": "It's fine. He loves his sister, but he's \\njust being too overprotective.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "今のあの子に本当に必要なのは話相手さね。",
+   "en": "What she really needs right now is \\nsomeone to talk to.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "話相手というなら、自分よりエルルゥの方がいいんじゃないですか？",
+   "en": "If that's the case, wouldn't it be\\nbetter to take Eruruu instead?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "歳も近いし、何より同じ女の子だ。",
+   "en": "They're about the same age,\\nand they're both girls.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "いずれは…の。",
+   "en": "Eventually...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そう呟いたトゥスクルの複雑そうな表情。",
+   "en": "Tuskur looks concerned as she whispers\\nthat.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "そういえばあの子、目が‥‥",
+   "en": "By the way, is that girl...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "幼い頃‥‥発作を起こしたときにの。命は取り留めたが、光を失ってしもうた。",
+   "en": "She had a seizure when she was a baby. \\nShe survived, but lost her eyesight.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あの子の病は‥‥",
+   "en": "That girl's illness...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "[躰*からだ]中の[神様*オンカミ]が、いがみ合い、争う病さね。",
+   "en": "It's an illness where the gods are \\nfeuding.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "[躰*からだ]の中で、[神様*オンカミ]が争っとるんじゃ。たまったものではないよ。",
+   "en": "The gods are battling in her body. It's \\nunbearable.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "[神様*オンカミ]が…？",
+   "en": "The gods...?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "しかし遅いね‥‥いつまで待たせる気だい。",
+   "en": "Hmm, it's late. How long is Oboro going \\nto make us wait?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『待たせました』",
+   "en": "\"Sorry for the wait.\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "やっと来たかぇ。",
+   "en": "You're finally here.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『すみません、手間取りま━━\\nあ、あんたはЦ』",
+   "en": "\"My apologies, I was delayed--\\nY-You!!\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『なんであんたがここにいるんだ。まさか\\n一緒に来る気じゃないだろうな！』",
+   "en": "\"Why are you here? There's no way I'd \\nallow you to come with us!\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "何か‥‥予想通りというか、そこまで邪険にしなくてもな",
+   "en": "Just as I thought... but he doesn't\\nneed to be so mean about it.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ワシが連れていくと言うんじゃ。何か文句があるのかぇ？",
+   "en": "I'm the one who brought him here. Are \\nyou objecting?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『ですけど━━！』",
+   "en": "\"B-But--!\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "文句が…あるのかぇ？",
+   "en": "Are. You. Objecting.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『う‥‥』",
+   "en": "\"Ugh...\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "『わ、分かりました…』",
+   "en": "\"U-Understood.\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "『貴様、もしユズハに邪な真似を━━』",
+   "en": "\"If you do anything to Yuzuha--\"",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "さっさとせんか！",
+   "en": "Hurry up!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『ハ、ハイ！』",
+   "en": "\"Y-Yes!\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "何か…随分印象が変わってきているような‥‥",
+   "en": "For some reason... his demeanor\\ncompletely changed...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "それでは失礼します",
+   "en": "Please allow us.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "足元に気を付けて下さい。",
+   "en": "Please watch your step.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『気を付けなくていいぞ。そのまま谷底へ転落してくれたら手間が省ける』",
+   "en": "\"That's unnecessary. It would save me a \\nlot of trouble if you fell into the \\nravine.\"",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "わ、若様…",
+   "en": "Y-Young master...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ハクオロさま…？",
+   "en": "Lord Hakuowlo...?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "心なしか、この間より顔色が良さそうだ",
+   "en": "Her complexion looks a little better\\nthan last time.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『おまじない』…叶いました‥‥",
+   "en": "The spell worked...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ユズハはそう言って小指を見せる。",
+   "en": "Yuzuha raises her pinky finger.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "そこには髪が、まだ切れることなく結ばれたままだった。",
+   "en": "The strand of hair is still tied\\naround it.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ああ、そうだな。",
+   "en": "Oh, right.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ユズハの手を取ると、その指先を小指に触れさせる。",
+   "en": "I take her hand, and put my pinky up\\nto her finger tips.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ユズハは手探りで小指を確かめると、嬉しそうに微笑んだ。",
+   "en": "Yuzuha feels around, and upon checking\\nmy pinky, smiles happily.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "わ、若━━何をするつもりですか！",
+   "en": "Y-Young master, what are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "は、放せ。ユズハが、ユズハがこの男にィ━━！",
+   "en": "L-Let go of me! This man is--",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ダメですってば！",
+   "en": "Young master, stop!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ユズハ、その男から━━ウグЧ",
+   "en": "Yuzuha, get away from him--argh!!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "何だ、後ろが騒がし‥‥い？",
+   "en": "What's making all that racket behind\\nme...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "振り向くと、何故かオボロがグッタリと床に伏している。",
+   "en": "When I turn around, I see Oboro\\nslumped over, lying on the floor\\nfor some reason.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "その隣には、オボロの口元に布を押し当てているトゥスクル。",
+   "en": "Next to him, I see Tuskur pressing\\na cloth against Oboro's mouth.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "な、何‥‥してるんです？",
+   "en": "Wh-What... are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "こんな所で眠りこけて、仕方ない奴じゃの。ホレ、さっさと運び出さんか。",
+   "en": "How rude of him to fall asleep on the \\nfloor. Come, won't you help move him \\nelsewhere?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "は、はいっ",
+   "en": "O-Of course.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ワシは茶でも馳走になっとる。お前さんはユズハの相手をしとるとええ。",
+   "en": "I'm going to make myself some tea. Go \\ntalk with Yuzuha, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "は、はぁ…",
+   "en": "Uh... alright.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "さて、今日は何をしようか。",
+   "en": "Well, what should we do today?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "そうだな‥‥ユズハは、どんなことが好きだい？",
+   "en": "Oh, right... What do you like to do,\\nYuzuha?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "好きなこと‥‥？",
+   "en": "\"Like to do\"...?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ああ。友達と遊んでる事とか。",
+   "en": "Yeah, like when you're playing with\\nfriends or...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "トモダチ‥‥",
+   "en": "\"Friends\"...?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "トモダチって‥‥何ですか…？",
+   "en": "What are... friends?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "何って━━友達は友達だろう。",
+   "en": "Huh!? You know, friends.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "まさかこの子、『友達』の意味が‥‥",
+   "en": "Does she really not know what friends\\nare...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "『今のあの子に本当に必要なのは話相手さね』",
+   "en": "\"What she really needs right now is \\nsomeone to talk to.\"",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "どうか…しました…？",
+   "en": "Is something... wrong...?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "‥‥いや、何でもないんだ。",
+   "en": "...Oh, uh, not at all.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "そういうことだったのか…",
+   "en": "So that's what Tuskur meant...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "友達というのは‥‥そうだな。",
+   "en": "Well, a friend is... OK!",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "一緒に遊んだり、一緒に何かに励んだり、普段親しくしてたり‥‥ん～、言葉にするとなると結構難しいな。",
+   "en": "They're someone you play or work with.\\nAnd you get closer with them over\\ntime... Hmm, it's hard to explain.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "一緒に‥‥",
+   "en": "Get closer...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "お兄さまの‥‥ことですか？",
+   "en": "Do you mean... like my brother?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "いや、普通、兄妹は友達とは言わないな。",
+   "en": "No, you usually don't count siblings\\nas friends.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "トゥスクル様ですか…？",
+   "en": "Do you mean Lady Tuskur...?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "トゥスクルさんは‥‥あの人なら『マブダチじゃよ、カッカッカ』なんて言いそうだが、立場的には友達とは違う。",
+   "en": "She... might say something like, \"We're\\nclose friends, bwahaha,\" but based on\\nher position, it's a little different.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ニナィ…ホコロは‥‥トモダチですか…？",
+   "en": "Are... Ninai and Hokoro... friends?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "それは…誰だい？",
+   "en": "Who and who, now...?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "いつも側にいてくれる…人達です…",
+   "en": "They are people... who are always\\nby my side...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "もしかして入れ違いに、うやうやしく頭を下げていった女性達か",
+   "en": "Is she talking about those respectful\\nwomen who bowed their heads as I passed\\nby?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "あの様子からして、多分この子の付き人といったとこか…",
+   "en": "From what I can tell, they seem more\\nlike her attendants.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "大切に想われているみたいだったが、『トモダチ』と問われたら、おそらく違うだろう",
+   "en": "They seem to deeply care about her,\\nbut if I asked if they were her\\nfriends, they'd probably say no.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "オボロの側にいる少女達…『ドリィ』『グラァ』といったな。多分あの子達も同じだ",
+   "en": "And I bet the same could be said\\nof those girls by Oboro's side...\\nDorry and Guraa.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "いくら幼い頃より病に呪縛されていたとはいえ、その言葉も知らないとは、あまりにも不憫な",
+   "en": "Even given her condition since such a\\nyoung age, to not know that word...\\nis really sad.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ハクオロさまは…トモダチですか？",
+   "en": "Lord Hakuowlo... are you a friend?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "ん‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "トモダチでは‥‥ありませんか？",
+   "en": "Aren't we... friends?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "自分が‥‥？",
+   "en": "Me...?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "‥‥そう‥‥そうだったな",
+   "en": "...Hey... that's right!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "‥‥‥‥ああ、友達だ。自分達は友達だったな。",
+   "en": "...Yeah, we are friends, aren't we?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "よかった‥‥‥",
+   "en": "I'm glad...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ハクオロさま‥‥もっと…あの子達のことを話してほしいです‥‥",
+   "en": "Lord Hakuowlo... I would like to...\\nhear more about those girls...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "あの子？",
+   "en": "\"Those girls\"?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "エルルゥさまと…アルルゥさまのこと‥‥",
+   "en": "About... Lady Eruruu and Lady Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "そうか‥‥うん、そうだな。",
+   "en": "Oh... sure. Of course.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "エルルゥとアルルゥのことを話す。",
+   "en": "I tell her about Eruruu and Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "ユズハがそれを、どんな思いで聞いているのかは分からない。",
+   "en": "I'm not sure why Yuzuha wants me to\\ntell her about them.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "憧れか‥‥[羨望*せんぼう]か‥‥それとも‥‥",
+   "en": "Is it because she looks up to them...?\\nOr envies them...? Or what...?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "ただ、ユズハは嬉しそうに話にじっと耳を傾けた。",
+   "en": "Yuzuha simply listens intently to\\neverything I say.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "それで、またエルルゥとアルルゥの追いかけっこが始まってな。",
+   "en": "And then, Eruruu started chasing\\nAruruu all over again.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "多少色づけしてあるが、構わんだろ",
+   "en": "I embellished the story a little,\\nbut that's fine, right?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "それでこの子が喜んでくれるならエルルゥも許してくれるはずだ",
+   "en": "As long as it'll make Yuzuha happy,\\nI'm sure Eruruu will forgive me.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "多分‥‥",
+   "en": "Probably...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "クスッ━━楽しそう‥‥",
+   "en": "Hee hee! How fun...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "追いかけっこ‥‥してみたいな‥‥",
+   "en": "I want to play... a chasing game...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha....",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "そうだ。いつか二人に会わせてあげよう。",
+   "en": "That does it. I want you to meet them\\nsomeday.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "ホントですか…？",
+   "en": "Really...?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ああ、本当だ。",
+   "en": "Yes, really.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "トモダチに…なれますか？",
+   "en": "Will we... become friends?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "もちろんだとも。",
+   "en": "Of course you will.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "嬉しそうにそっと微笑むユズハ。",
+   "en": "Yuzuha laughs happily.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "トモダチ‥‥か",
+   "en": "Friends... huh?",
+   "pt": ""
+  }
+ ]
+}

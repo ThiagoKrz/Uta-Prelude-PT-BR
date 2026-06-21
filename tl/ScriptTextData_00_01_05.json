@@ -1,0 +1,246 @@
+{
+ "file": "ScriptTextData_00_01_05.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロさん、ちょっといいですか？",
+   "en": "Hakuowlo, do you have a moment?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ああ、別に構わないが‥‥‥って、何をしてるんだアルルゥ。エルルゥの背中に隠れたりして。",
+   "en": "Oh, sure, but... Aruruu, what are you\\ndoing? Why are you hiding behind\\nyour sister?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "え、ええと…",
+   "en": "Uh... Um...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ほら、アルルゥ。",
+   "en": "Come on, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "渡すんでしょ？",
+   "en": "You're going to give it to him, right?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "う～",
+   "en": "Mrgh...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "大丈夫。ほら…",
+   "en": "It's all right. Go on.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "トン━━",
+   "en": "*Push*...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あぅ…",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "エルルゥに背中を押され、ヨタヨタと前に出てくる。",
+   "en": "Aruruu hobbles forward\\nat Eruruu's pushing.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "う～‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "さっきから二人して、何してるんだ？",
+   "en": "What are they doing?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "どうした？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "何故かアルルゥは、[躰*からだ]をモジモジソワソワと動かしている。",
+   "en": "For some reason, Aruruu seems\\nvery restless.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "アルルゥ、ガンバレ。",
+   "en": "You can do it, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ШЫ",
+   "en": "???",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "っと？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "突然、何かを押しつけられる。",
+   "en": "An object is pushed toward me.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "それと同時に、アルルゥは逃げるように外に出てってしまった。",
+   "en": "And then Aruruu bolts outside,\\nas if she's trying to escape.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥何だったんだ？",
+   "en": "...What was that all about?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "クスッ━━、あの子ったら恥ずかしがっちゃって。",
+   "en": "Hehe... She's being shy.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "一体何を━━",
+   "en": "I wonder why...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "押しつけられたものを広げてみる。それは、どこかで見覚えのある少しいびつな模様の[帯*トゥパイ]…",
+   "en": "When I examine the object, I find a\\nfamiliar-looking fabric. It's a tupai\\nwith a slightly warped design.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そうだ、この間アルルゥが織っていた…",
+   "en": "Oh, right. Aruruu was sewing this\\nthe other day.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あの子、ハクオロさんにって頑張って織ったんです。",
+   "en": "She worked hard to make this for you.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "嬉しかった。",
+   "en": "I feel extremely happy.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "胸の奥が熱く、締め付けられる。",
+   "en": "I feel a surge of warmth,\\nswelling up in my heart.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "アルルゥにありがとうって言っておいてくれ。",
+   "en": "Please tell Aruruu I said thank you.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "早速、使わせてもらうよって。",
+   "en": "I'll use this right away.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ハイ。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "アルルゥ、ありがとうって。",
+   "en": "Aruruu, he said thank you.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あっ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "なんだ、物陰から覗いてたのか。",
+   "en": "Ah, so you were peeking from the\\nshadows...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "クスクスクス━━",
+   "en": "*Giggle*...",
+   "pt": ""
+  }
+ ]
+}

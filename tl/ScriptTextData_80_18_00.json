@@ -1,0 +1,444 @@
+{
+ "file": "ScriptTextData_80_18_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『失礼します』",
+   "en": "\"Excuse me...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あの、[賢大僧正*オルヤンクル]様がお目覚めになりまして、それでハクオロさんに来ていただきたいと…",
+   "en": "\"Um, the Oruyankuru's woken up, and he's \\nasking for you, Hakuowlo...\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "そうか、お目覚めになったか。",
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "よくぞお越し下さいました…",
+   "en": "Thank you for coming...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "衰弱し、横になっていた[賢大僧正*オルヤンクル]が、よろめきながら寝床から起きあがる。",
+   "en": "The Oruyankuru is struggling to get up.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "本来ならこちらから出向かねばならぬ所、お呼び立てして申し訳ありませぬ。",
+   "en": "It would normally be proper for me to \\ncall upon you instead. My deepest \\napologies for having you call upon me.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "いえ、それよりまだ横になっていた方がよろしいのでは。",
+   "en": "No, it's more important you rest.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ハクオロ様の[仰*おっしゃ]るとおりです。ここはお言葉に甘えて、あまり無理をなさらないほうが。",
+   "en": "It is exactly as His Majesty says. You \\nshould heed his advice, as it would be \\nbest if you did not overexert yourself.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "そうだよ。そんな無理したら…",
+   "en": "He's right, Father. If you push yourself \\ntoo much...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ハクオロ皇の心遣いに感謝を。ですが、感謝を述べるのに横にはなれませぬ。",
+   "en": "I am grateful for your consideration, \\nEmperor Hakuowlo, but I cannot convey my \\ngratitude from a sickbed.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "この通り、あらためて礼を言わせていただきたい。",
+   "en": "Please accept my formal gesture of \\nthanks.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そう言うと、[賢大僧正*オルヤンクル]は深々と頭を下げる。",
+   "en": "The Oruyankuru bows his head deeply.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "礼など不要です。[賢大僧正*オルヤンクル]をお救いしたのは訳あってのこと。実は…",
+   "en": "Your gratitude is unnecessary... \\nThere was a reason we rescued you, \\nyou see...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そう言いかけたところで、手でその先の言葉を遮られる。",
+   "en": "Waabe raises his hand and cuts me off \\nhalfway.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "カミュ、これからハクオロ皇と大切な話がある。しばらく外で遊んできなさい。",
+   "en": "Camyu, I have something important to \\ndiscuss with Emperor Hakuowlo. Please \\nplay outside while we do so.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "え、でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥うん、それじゃあ行ってくるね。",
+   "en": "OK... I'll go.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "カミュ？",
+   "en": "Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "続きを‥‥ですな。",
+   "en": "We may continue now.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "その先は言わずとも判っておるつもりです。幾多の部族を纏める為の、声が必要なのですな。",
+   "en": "You need not say the rest. I believe I \\nknow what is on your mind. You need a \\nvoice to unite the other tribes.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "どうか、お力添えを。",
+   "en": "Please lend us your assistance.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ふむ…ですがそれは、もはや私の役目ではありませぬ。",
+   "en": "However... that is no longer my duty.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ウルトリィ。",
+   "en": "Ulthury.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "今より[其方*そなた]に[賢大僧正*オルヤンクル]の位を譲る。",
+   "en": "I now pass the title of Oruyankuru \\nto you.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "これより[其方*そなた]がオンカミヤムカイを統べるのだ。",
+   "en": "From now on, you shall be the one to \\ngovern Onkamiyamukai.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "[私*わたくし]が━━",
+   "en": "I--",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そんな、[私*わたくし]のような未熟者が、そのような大役を。",
+   "en": "I cannot... An inexperienced person\\nsuch as myself... for such an important\\nduty...?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "本来、[賢大僧正*オルヤンクル]は女が受け継ぐべきもの。時期相応といえるだろう。",
+   "en": "The title of Oruyankuru has traditionally \\nbeen held by a woman. I suppose you could \\nsee this as the perfect time.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "民は活力を求めておる。力衰えた私より、[其方*そなた]であるべきなのだ。",
+   "en": "The people seek youthful vigor. As I am \\ngrowing weak, you would be a better \\nleader for them.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ですが‥‥それでしたら[賢大僧正*オルヤンクル]を\\n名乗るべきは[私*わたくし]などではなく。",
+   "en": "However... if that is the case, then the \\none who should take up the role of \\nOruyankuru is not I.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "始祖様の血を色濃く受け継ぐカミ━━あっ！",
+   "en": "It should be the one who inherited more \\nfrom the progenitor of our bloodline, \\nCa--AH!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "継いでもらえるな？",
+   "en": "You will succeed me, will you not?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "承知いたしました。",
+   "en": "I understand.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "うむ。",
+   "en": "Good.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥すまぬ。最後に辛い役目を押し付けてしまったな。",
+   "en": "Please... forgive me for foisting this \\ndifficult duty upon you.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "いいえ、それが[私*わたくし]の役目と思っていますから。",
+   "en": "No, Father. It is my duty as well.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "始祖様の血か‥‥‥‥",
+   "en": "The progenitor...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "カミュ‥‥",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "聞いていたのですね。",
+   "en": "You overheard, didn't you?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ごめんなさい…ごめんなさいお姉様‥‥",
+   "en": "I'm sorry... I'm so sorry, Sis...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "カミュのせいで‥‥お姉様が‥‥",
+   "en": "It's all my fault... that you...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "カミュが‥‥嫌がったから‥‥",
+   "en": "It's because... I didn't want to...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ホントはお姉様‥‥医学士に‥‥",
+   "en": "You really wanted to study medicine...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ふふっ、いいのですよ。",
+   "en": "Heehee, it is alright.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "お姉様ぁ‥‥",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "そういうことか‥‥",
+   "en": "So that's what was going on...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "では、ハクオロ皇。後はこのウルトリィが、\\n[皇*オゥルォ]のお力になりましょう。",
+   "en": "Emperor Hakuowlo. Ulthury shall aid you.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "感謝いたします。",
+   "en": "You have my gratitude.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "これで、やっと肩の荷が下りた‥‥",
+   "en": "A heavy burden has been lifted off my \\nshoulders...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そう呟くと、ワーベは崩れるように床に倒れた。",
+   "en": "Waabe mumbles, then falls onto the bed.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "お…とう…さま？",
+   "en": "F-Father...!?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "これでもう‥‥",
+   "en": "Now... I no longer...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "思い残すことは無い‥‥",
+   "en": "I no longer have... any regrets...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "そう呟くと、ゆっくりと瞳が閉じてゆく。",
+   "en": "He slowly closes his eyes.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "まさか━━",
+   "en": "It can't be--",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "そんな‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ヤダ‥‥そんなのヤダよ‥‥",
+   "en": "No... You can't...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "んご└─┐‥‥",
+   "en": "*Snore*...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "んゴゴゴゴゴ└┐…ひゅるるるる‥‥",
+   "en": "*Snore* *snore*...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "がゴゴゴゴゴ└┐…ふしゅるるる‥‥",
+   "en": "*Snore*...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "殴ってもいいか、コレ。",
+   "en": "Is it OK if I give him a punch, Ulthury?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "は、はぁ‥‥お手柔らかに。",
+   "en": "Y-Yes, but please... gently.",
+   "pt": ""
+  }
+ ]
+}

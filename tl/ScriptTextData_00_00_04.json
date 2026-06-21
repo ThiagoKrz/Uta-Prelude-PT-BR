@@ -1,0 +1,114 @@
+{
+ "file": "ScriptTextData_00_00_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ここは‥‥",
+   "en": "Is this...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ここはもしかして畑が‥‥\\nいや、畑か何かを作ろうとしたのか。",
+   "en": "Did this used to be a field...? Were\\npeople trying to grow something here?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "え‥‥どうして判ったんですか？",
+   "en": "Huh...? How did you know?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ほとんど風化しているが、\\nあちこちに掘り返したり手を入れた跡が残っているからな。",
+   "en": "It's pretty worn out, for the most part.\\nI also see signs of the soil being\\nturned over throughout.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "しかし、この状態からして駄目だったのか。",
+   "en": "From the looks of it,\\nit didn't work out.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥はい。前に何度か畑を作ろうとしたことがあったんですけど、どうしてもうまくいかなくて。",
+   "en": "...Yes. We attempted to harvest crops\\nmultiple times, but our endeavors always\\nfailed.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "いくら水をまいてもぜんぜん駄目で、\\n育ったとしても痩細ったのしか出来なくて。",
+   "en": "No matter how much we watered them,\\nthey never grew bigger than tiny sprouts.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "この土‥‥",
+   "en": "This soil...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "成程な、\\nこんな土では、いくら水をまいても、\\nすぐに吸い込んでしまう",
+   "en": "There's no doubt. No matter how much\\nwater it gets, the soil will always\\nsuck it all up.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "しかも、こうも痩せていては作物は満足に育たないだろう",
+   "en": "And with soil this barren,\\nnothing will grow properly.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "だから、結局諦めるしかなくて‥‥\\nそのままなんです。",
+   "en": "So we had to give up.\\nAnd we just left it like this.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何度も手を加えた跡‥‥\\nきっと、最後まで諦めきれなかったんだな",
+   "en": "It's evident they tried many times...\\nI'm sure they refused to give up until\\nthe very end.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "だが‥‥‥これなら何とかなるかも知れない",
+   "en": "But... maybe something can be done...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "それでは、そろそろ行きましょうか。",
+   "en": "Anyway, shall we go?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ああ。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "恩返しと言うわけではないが、やってみるか‥‥‥",
+   "en": "It wouldn't exactly be repaying\\nmy debt... but I'll give it a try.",
+   "pt": ""
+  }
+ ]
+}

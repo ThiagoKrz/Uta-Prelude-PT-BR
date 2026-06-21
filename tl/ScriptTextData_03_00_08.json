@@ -1,0 +1,1350 @@
+{
+ "file": "ScriptTextData_03_00_08.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥ベナウィ。",
+   "en": "...Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "はっ、ここに。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あの子‥‥フミルィルの両親とその一族が来るのは明日なのだな。",
+   "en": "About that child... Fumirul. Her parents\\nand one of the tribes are coming\\ntomorrow, right?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "はい、そのように申しつけてあります。",
+   "en": "That is what I instructed them to do, \\nyes.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "すまなかったな。[侍大将*オムツィケル]であるお前にあのような役目を頼んで。",
+   "en": "Sorry, this isn't really the kind of\\ntask a samurai general should have to\\ndeal with...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "いえ、相手を威圧するには効果的な事かと。",
+   "en": "No, it was indeed an effective tactic \\nto convince them.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "[侍大将*オムツィケル]率いる一団が口状を突付けに来たんだ。さぞ、慌てふためいただろうな。",
+   "en": "I'm sure there was quite a panic when a samurai general showed up with his troops and delivered a verbal decree.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "はい。[些*いささ]か、お人が悪いと思わせるくらいには。",
+   "en": "Yes, it was so awkward that one might almost imagine my suffering to have been your intent.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "すごかったですぜ。一族の頭が涙と鼻水垂らしながら土下座してきやしてね。",
+   "en": "That was something else... The chief of\\nthe whole tribe was kneeling in front of us\\nwith tears and snot running down his face.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "しがみついて命乞いされた時は、ほとほと困りはてやしたぜ。",
+   "en": "When they clung onto us and started \\nbegging for their lives, I was kind of \\nstuck on what to do...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ちょっと待て。あの子が無事に両親と一緒にいられるよう威圧するのが目的だったが、いくら何でもそこまで怯えはしないだろう。",
+   "en": "Wait, the goal was to convince them\\nto welcome back the parents and child,\\nnot scare them out of their minds.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "いえ、その前に散々脅されていたみたいでしてね。",
+   "en": "Nah, it looked like they felt really \\nthreatened before that.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何を言われたか知りやせんが、呪いは嫌だとかどうとか…",
+   "en": "I dunno what they'd been told, but they \\nkept going on and on about not wanting \\nto be cursed or something...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そいつはもしかして…",
+   "en": "Don't tell me she...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "やれやれ、カルラめ‥‥",
+   "en": "Karulau...!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あの、大変です！",
+   "en": "Um, I have bad news!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ウルトリィ様を探しているんですけど、\\nどこにもいないんです。",
+   "en": "I'm looking for Princess Ulthury, but \\nshe's nowhere to be found.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "フミルィルちゃんの姿もどこにもなくて。",
+   "en": "I don't see Fumirul anywhere, either.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そうか。",
+   "en": "\\nI see.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "そうかって‥‥どうしてそんなに落ち着いてるんですかЧ",
+   "en": "\"I see\"...? How can you be so calm!?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "二人のことが心配じゃ‥‥",
+   "en": "Aren't you worried about them...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "なんとなく‥‥",
+   "en": "Somehow... ",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "なんとなく、こうなる気はしていた。",
+   "en": "I had a feeling this would happen.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ハクオロさん…？",
+   "en": "Hakuowlo...?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "行くぞ。ベナウィ、クロウ。",
+   "en": "Benawi, Kurou, let's go.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "はっ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ういっス。",
+   "en": "Yes, sir.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "行くって、どこへ…",
+   "en": "Where are you going...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "既に手は打ってある。気の毒だが、いくらウルトでも赤子を抱いて逃げ切れるものではない。",
+   "en": "We prepared for this. As heartbreaking\\nas it is, Uly may not be allowed to run\\naway clutching the baby.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "カルラ、お前も一緒に来るのだろう。",
+   "en": "Karulau, you're coming with us, right?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "カルラさん…",
+   "en": "Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あの聡明なウルトが、こうも身を焦すとは…",
+   "en": "Simply put, Uly has become consumed\\nby love...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "エルルゥ。情愛とは‥‥",
+   "en": "Eruruu, love is...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "\\n母とは美しくも‥‥悲しいものなのだな。",
+   "en": "\\nBeing a mother is a beautiful thing...\\nbut it can bring sadness as well.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ━━",
+   "en": "Ha... Ha... Ha...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ここまで来れば、もう…",
+   "en": "I've made it this far, so they surely \\nwouldn't...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あ～う└┐",
+   "en": "Ehhh...!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "大丈夫ですよフミルィル。何があっても、あなたは[お母さん*マーマ]が守りますから。",
+   "en": "It's OK, Fumirul. No matter what \\nhappens, your mama will protect you.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『ずいぶんと勝手な[言草*いいぐさ]だな』",
+   "en": "\"That's rather selfish of you to say.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ハッ━━Ч",
+   "en": "Huh--!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そんな、どうしてもう━━",
+   "en": "No, how did you already--",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『まだ気付かないか』",
+   "en": "\"Haven't you noticed yet?\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "まさか…結界。",
+   "en": "It's not possible... Magic...?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『そうだ。あんたはただ、同じ場所をグルグルと回っていただけだ』",
+   "en": "\"Exactly. You've been running around in \\ncircles this whole time.\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『普段のあんたなら、こんな技には引っ掛からなかっただろうが‥‥』",
+   "en": "\"You normally wouldn't have fallen for \\nsuch a trick...\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『愛は盲目か、あんた程の女がな』",
+   "en": "\"I never knew you were the type of woman to be so blinded by love.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "━━",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "申しわけありません。",
+   "en": "Our apologies.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ここから先は、お通しできません。",
+   "en": "We cannot let you go any further.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『追い掛けっこはここまでだ。もうここから逃げることは出来ん』",
+   "en": "\"It's time to end this chase. There is \\nno escape for you.\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "どうして‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "どうしてですか‥‥",
+   "en": "Why won't you...?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "どうしてそっとしておいてくれないのですか。[私*わたくし]はただ、この子と静かに暮らしたいだけなのに。",
+   "en": "Why won't you let this be? I only want \\nto live in peace with this child.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "『その気持ち、わからんでもない。だが、兄者の命令は絶対だ』",
+   "en": "\"I understand how you feel, but big bro's orders are absolute.\"",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『ならば、あんたに何と思われようが構わん。俺は兄者に従うまでだ』",
+   "en": "\"I don't care what you think. I follow \\nhis orders.\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ハクオロ様の‥‥",
+   "en": "His Majesty's...?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "嘘です！　あの方が、そんなことを！",
+   "en": "You lie! He would never do such a thing!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ハクオロ様も、この子を愛して下さってます。それなのに‥‥それなのにそんなことを言う筈がありません！",
+   "en": "His Majesty adores this child, too! \\nHe... he has no reason to give such \\norders!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "『兄者には兄者の考えがある』",
+   "en": "\"Big bro thinks differently.\"",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "嘘です！　嘘ですЦ　嘘ですЦЪ",
+   "en": "You lie! You lie!! YOU LIE!!!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "いや、本当だ。",
+   "en": "No, he speaks the truth.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ハクオロ様‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "その理由はウルト、あなたが一番よく知っているのではなくて。",
+   "en": "Don't you know better than anyone\\nelse why the child must be returned?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "カルラ…",
+   "en": "Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "確か、子を返す約束をしましたわよね。",
+   "en": "You promised to return the child,\\ndid you not?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "その約束は、どうなりまして？",
+   "en": "What happened to that promise?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ダメだよお姉様、こんなことЦ",
+   "en": "Don't do it, Sis!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "いつまで駄々っ子してますの。さぁ‥‥",
+   "en": "How long will you act like a spoiled\\nchild? Now...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "すみません、わたしがもっとはやく相談してたら、こんな事にならなかったのに。",
+   "en": "I'm so sorry... If I'd talked to her \\nsooner, this wouldn't have happened.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "エルルゥのせいでは、ありませんわ。これはウルト自身の問題だから。",
+   "en": "It's not your fault, Eruruu. This is\\nsomething Uly has to deal with herself.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "さあ…その子を‥‥",
+   "en": "Now... the child...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ЦЦ",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "カルラが手を差し出した瞬間だった。",
+   "en": "The moment Karulau holds out her hand...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ウルトを中心に大気がゆらめいたかと思うと、身が千切れんばかりの衝撃が襲いかかる。",
+   "en": "It feels like the very air around Uly\\nis trembling. A shockwave blasts us\\nall, threatening to rip us to shreds.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "クッ━━",
+   "en": "Krgh--!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "　ズザザザザザ┻╋╋┳ッЦ",
+   "en": "*Craaash!!*",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ッう‥‥やってくれますわね。",
+   "en": "Ugh... Now you've done it...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "カルラさん、大丈夫ですか！　キャ━━Ч",
+   "en": "Are you alright, Karulau!? Aaahh--!?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "な‥‥糞ッ、なんだこの揺れは‥‥",
+   "en": "Wh--dammit, what is this...?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "まさか、ウルトリィ殿。",
+   "en": "It cannot be... Princess Ulthury...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "地に亀裂が走り、裂けるとそこから何本もの石柱が突出してくる。",
+   "en": "The ground splits open, and several\\nstone pillars jut up from the fissure.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "コリャ…また‥‥",
+   "en": "This is bad...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "まさか‥‥これって‥‥お姉様、こんなの使っちゃダメェЦ",
+   "en": "Don't tell me... This is... \\nSis, you can't use it!!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "だれ‥‥",
+   "en": "Who...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "[私*わたくし]かラ‥‥この子を奪ウのハ‥‥ダレЦЪ",
+   "en": "Who dares... snatch this child... \\nfrom me!?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ウルト…",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "その姿は、いつもの慈愛に満ちたウルトリィのものではなかった。",
+   "en": "Ulthury is no longer her usual loving and compassionate self.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "まるで‥‥そう、その愛故に憎悪を\\nむき出しにする[禍日神*ヌグィソムカミ]。",
+   "en": "It's as if... all of her love has been inverted into pure hatred.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "おねぇ‥‥さま…？",
+   "en": "Sis...?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ふ…ふふふっ‥‥",
+   "en": "Heh... hehehe...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ふふふふふふふふふふふふふふふふふ‥‥",
+   "en": "Hehehehehehehehehe...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "あはははははははははははははははははははははははЦЪ",
+   "en": "Ahahahahahaha!!!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "カルラ姉様…？",
+   "en": "Karulau...?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "だからあなたって大好き。今のあなた、とっても素敵ですわよ。",
+   "en": "This is what I love about you. You are\\nabsolutely magnificent right now.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "カ、カルラ姉様━━",
+   "en": "K-Karulau--",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "さぁ、始めましょうか。",
+   "en": "So, shall we begin?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "いけません、彼女は目的を忘れています。このままですと…",
+   "en": "You mustn't. She has forgotten her objective. If this continues...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "あの、それって‥‥",
+   "en": "U-Um, you mean...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "やめろ‥‥",
+   "en": "Stop...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "っ‥‥くそ‥‥何だ‥‥頭が‥‥",
+   "en": "...! ...Shit! ...My head...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ッ‥‥止め‥‥なければ‥‥あたま‥‥\\nわれ‥‥‥",
+   "en": "...! I must... stop this...\\nMy head... will explode...!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "カエシテ‥‥",
+   "en": "Return...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "やめろ‥‥",
+   "en": "Stop...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "カエシテ‥‥ワタシノ‥‥",
+   "en": "Return... my...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "やめろ‥‥‥",
+   "en": "Stop...!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "カエシ…テ‥‥ワタシタチノ‥‥‥",
+   "en": "Return... our...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "やメ‥‥ろ‥‥‥",
+   "en": "Stop...!!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "『━━おじ様Ц』",
+   "en": "\"Uncle!!\"",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "おじ様、お願い、お姉様達を止めてЦ\\nこのままだと、このままだと大変なことになっちゃうЦ",
+   "en": "Uncle, please stop them!! If we leave \\nthem alone, things are gonna get \\nreally bad!!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "ヤメロ━━",
+   "en": "Stop--!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "渡サナイ…",
+   "en": "...will not hand over...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "コノ子ハ渡サナイЦ",
+   "en": "I WILL NOT HAND OVER THIS CHILD!!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "あぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ\\nぁぁぁぁぁぁぁぁぁぁぁッЦ",
+   "en": "Aaaaaagggggghhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ヤメロッЦ",
+   "en": "Stop!!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "━━Щ",
+   "en": "!!?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "━━Щ",
+   "en": "!!!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "静{W8}マ{W8}レ{W8}‥{W8}‥",
+   "en": "Be{W8} qui{W8}et{W8}...{W8}...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "あ‥‥ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "っ‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ハ‥‥ハクオロ‥‥さん？",
+   "en": "H-Haku... owlo...?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥っЧ",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "何だ、私はいま何を‥‥",
+   "en": "What did I do just now...?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "いや、それよりウルトは━━",
+   "en": "No--more importantly, Uly...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "ウルト…",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "ズザッ！",
+   "en": "*Thud!*",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "正気に…戻ったか。",
+   "en": "Has her sanity... returned?",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "イヤ‥‥この子は‥‥",
+   "en": "No... This child...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "ウルト…",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "来ないで…",
+   "en": "Don't... come...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "来ないで下さい‥‥",
+   "en": "Please don't come closer...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "この子を‥‥この子を愛しているんです。",
+   "en": "This child... I love this child...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "この子と一緒に…居たいんです‥‥",
+   "en": "I want to be... with her always...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "ハクオロ様は…\\nこの子がお嫌いなのですかЧ",
+   "en": "Your Majesty... Do you hate her!?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "大好きだ‥‥",
+   "en": "I love her...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "私を…[お父さん*パーパ]と呼んでくれた。嫌いなはずがないだろう。",
+   "en": "She called me... Papa.\\nI could never hate her.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "でしたら…",
+   "en": "If so...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "ならばこそ‥‥本当の親に返すべきだ。",
+   "en": "But, that is why... we must return\\nher to her actual parents.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "この子の為を想えばこそ、両親の元へ…",
+   "en": "If you care about what's best for her, you must return her to her parents...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "━━Ц",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "その子を失うことが辛いのなら、その母親の気持ちも痛いほどわかるだろう。",
+   "en": "If it's difficult for you to give\\nup this child, then surely you can\\nunderstand how her mother feels.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "この子の母親は、捨てたくて捨てたのではない。そうしなければ、この子の命が危なかったからだ。",
+   "en": "She didn't give her up because she\\nwanted to. Had she not, the girl's\\nlife would've been in danger.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "すでに問題は解決した。",
+   "en": "But now, that danger has passed.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "二度とこの子が、母親から奪われるようなことは無いだろう。",
+   "en": "This child will never be taken\\naway from her mother again.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "ウルトリィ…",
+   "en": "Ulthury...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "この子は‥‥お前が手渡すんだ。",
+   "en": "You must hand over this child...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "ビクッЦ",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "本当にその子を愛しているのなら、その手で母親に渡さなければならない。",
+   "en": "If you truly love this child, you must\\nfreely hand her back to her mother.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "ハクオロ様‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "出来るな？",
+   "en": "Can you do that?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "ああっ、フミルィルЦ",
+   "en": "Oh, Fumirul!!",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "母親は最初おずおずと‥‥そして存在を確かめるようにギュッと抱きしめ、頬をすり寄せる。",
+   "en": "At first, her mother is hesitant to\\napproach... But then, her instincts take\\nover and she hugs her child tightly.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "もう二度と‥‥手放してはなりませんよ。",
+   "en": "You must never let go of her... \\never again.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "ハイ！　何とお礼を申し上げたら‥‥このご恩は、このご恩は決して忘れません。",
+   "en": "Of course! How can I ever thank you...?\\nI... I shall never forget your kindness!",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "おかげで、私達親子が一緒に暮らせることが出来ます。",
+   "en": "Thanks to you, we can now live together \\nas a family.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "数々の非礼を働いたというのに、\\nこのような御心遣い‥‥\\n本当にありがとうございました。",
+   "en": "Even though we caused so much trouble \\nfor you, you've been so considerate of \\nus... We're truly thankful to you.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "[私*わたくし]は‥‥何もしておりません。お二方の想いが、そうさせたのです。",
+   "en": "I... didn't do anything. It was your \\nlove that made it so.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "あぅ└┐",
+   "en": "Ehhh...!",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "マ～‥‥マ～マ‥‥",
+   "en": "Ma... Mama...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "しゃべった！　しゃべったよ！",
+   "en": "She talked! She talked!!",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "この子、私のことマーマって…",
+   "en": "She's calling me mama...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "ああ、やっぱりわかるんだなぁ！",
+   "en": "Yeah, she really understands!",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "マ～マ、マ～マ…",
+   "en": "Mama, Mama...",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "はい、なぁに？",
+   "en": "Yes, what is it?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "マーマ‥‥\\n何かを掴もうと宙をさまよう小さな手。",
+   "en": "\"Mama\"...\\nWhile calling for her mother, the baby\\nwaves her arms in the air.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "その指先にあるもの、それは‥‥",
+   "en": "Reaching towards...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "一瞬、ウルトリィの[躰*からだ]がこわばる。",
+   "en": "For a moment, Ulthury's body stiffens.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "服を握りしめるその手が、真っ白に染まる…",
+   "en": "Her hands are gripping her own\\nclothes so tightly, her knuckles\\nare pure white...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "それでは私達はこれで失礼します。本当に、ありがとうございました。",
+   "en": "Alright. We'll take our leave then. \\nTruly, thank you so very much.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "本当に‥‥ありがとうございました。",
+   "en": "Thank you... Really, thank you so much!",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "ぁ‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "はい？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "フミル‥‥その子を…大切に。親子仲良く、力を合わせて暮らすのですよ。",
+   "en": "Please treasure Fumi--this child. Love \\none another and live together in \\nharmony.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "はい！",
+   "en": "We will!",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "さようなら…",
+   "en": "Farewell...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "さよなら‥‥[私*わたくし]の…フミルィル‥‥",
+   "en": "Goodbye... my Fumirul...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "ハクオロ様‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "よく‥‥耐えたな。",
+   "en": "You... handled that well.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "辛い想いをさせて、すまなかった。",
+   "en": "Sorry for forcing you to suffer so much.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "いいのです。心の中では…こうしなければならないことは分かってましたから。",
+   "en": "It is alright. In my heart... I knew \\nit would turn out like this.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "ハクオロ様には感謝しています。こうしなければ[私*わたくし]、一生後悔していました。",
+   "en": "I am grateful to you, Your Majesty. \\nHad I not done this, I would have \\nregretted my actions forever.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "これで…良かったのです…",
+   "en": "This is... for the best...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "ウルト。",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "もう‥‥いいんだ。",
+   "en": "It's... alright now...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "え…？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "もう我慢する必要はない。",
+   "en": "You don't need to hold back anymore.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "よく‥‥耐えた。辛かったろう‥‥",
+   "en": "You... handled this well.\\nIt must have been excruciating...",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "手を伸ばし、そっとウルトリィを抱きしめる。",
+   "en": "I open my arms and gently embrace\\nUlthury.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "娘をあやす時のように、そっとそっと髪を撫でる。",
+   "en": "I gently stroke her hair, the same\\nway a loving father would to soothe\\nhis daughter.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "‥‥‥‥‥ッЦ",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "┻╋╋┳Ц",
+   "en": "*Sob* *sob*...!!!! *Sob* *sob*...!!!!",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "返して下さい！　あの子を‥‥フミルィルを返してЦ",
+   "en": "Return her to me! My child... \\nGive Fumirul back to me!!",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "痛いほど悲痛な嗚咽と叫び声。",
+   "en": "She cries through her pain and sadness.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "握りしめた手は、まるで駄々っ子のように力無く胸を叩いてくる…",
+   "en": "She pounds her clenched fists against my chest like a spoiled child.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "後悔したっていい‥‥",
+   "en": "It's fine if I'd come to regret it...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "それでも、それでもあの子と一緒にいたかったのに━━",
+   "en": "Even if I did... even then, I only \\nwanted to be with her--",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "ref_ja": "かえして‥‥‥かえ…して‥‥‥‥",
+   "en": "Give her... back...",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "ref_ja": "そこには…いつもの聡明で物静かな女性の姿はなく…",
+   "en": "She is not, in this moment, her usual serene and wise self...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "ref_ja": "愛娘を失い‥‥泣き崩れる一人の母親の姿があった。",
+   "en": "She's now a mother... breaking down\\nafter losing her beloved daughter.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "ref_ja": "ウルト‥‥",
+   "en": "Uly...",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "ref_ja": "あの子は、決してお前のことを忘れたりはしない。",
+   "en": "That child will never forget\\nwhat you did for her.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "ref_ja": "たとえ、大きくなって記憶から失われたとしても、その温もりと香りは‥‥いつまでも覚えている。",
+   "en": "Even if she grows up and can't remember\\nyou, she will always remember your\\nwarmth and smell... forever.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "ref_ja": "ずっと…ずっとだ‥‥",
+   "en": "Forever... and ever...",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "ref_ja": "━━━━━━━━━━━━━━━━━━\\n━━━━━━━━━━━━━━━━Ц",
+   "en": "*Sob* *sob*...!!!! *Sob* *sob*...!!!!",
+   "pt": ""
+  }
+ ]
+}

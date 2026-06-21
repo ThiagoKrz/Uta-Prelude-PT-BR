@@ -1,0 +1,60 @@
+{
+ "file": "ScriptTextData_10_34_22.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "「戦績」について。",
+   "en": "[About Battle Results]",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "戦闘終了後、獲得した経験値とＢＰが各ユニットに加算され、取得したアイテムが表示されます。",
+   "en": "After finishing a battle, the EXP and BP\\nearned by each unit will be calculated,\\nand rewards will be shown.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "「ＢＰ」は、消費することでユニットの能力値を上昇させることができます。",
+   "en": "You can spend BP to increase the stats\\nof your units.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "戦績後や拠点、戦闘準備画面の「ＢＰ割り振り」コマンドでユニットにＢＰを割り振り、能力値を上昇させます。",
+   "en": "From the base or battle preparation\\nscreen, select \"BP allocation\" to spend\\nyour units' BP and increase their stats.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "入手したアイテムを使用するためには「装備」コマンドでユニットに装備させる必要があります。",
+   "en": "In order to use items that you've\\nobtained, your units need to equip\\nthem using the \"equip\" command.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "特典やコンテンツ購入などで「衣装」が変更可能になった場合は＜衣装＞スロットが追加表示されます。",
+   "en": "Once you have alternate costumes,\\neither via unlocking them or from DLC,\\na \"costume\" slot will be available.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "＜消耗品＞アイテムを装備していると、戦闘時に「道具」コマンドが表示されます。使用したいアイテムを選んでください。",
+   "en": "When you have equipped items, the \"item\"\\ncommand will be available in battle. You\\nmay then choose to use your items.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "＜装備品＞の中には、装備することによって、「道具」コマンドで技が使用可能になるものもあります。",
+   "en": "Depending on what you have equipped,\\nyou may also gain access to skills\\nthrough the \"item\" command.",
+   "pt": ""
+  }
+ ]
+}

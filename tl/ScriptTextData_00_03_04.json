@@ -1,0 +1,438 @@
+{
+ "file": "ScriptTextData_00_03_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『じゃあ、アルちゃんも見たことないの？』",
+   "en": "\"You haven't seen it before, Aru?\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『ん』",
+   "en": "\"Mmm.\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『う～ん、どうなってるんだろ？』",
+   "en": "\"Hmmm. What could it be?\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "どうした、二人して。",
+   "en": "What's up, you two?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あ、おじさま。",
+   "en": "Ah! Uncle!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ちょうどよかった。今ね、アルちゃんと、おじさまのお話ししてたんだ。",
+   "en": "Perfect timing. Aru and I\\nwere just talking about you.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "私の？",
+   "en": "About me?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ねえ、おじさまの素顔って、どんなの？",
+   "en": "What does your face look like?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "は？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "おじさまって、どんな顔をしてるのかなって。",
+   "en": "We were wondering what\\nyour face looked like.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "私の顔？",
+   "en": "...My face?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "どんなのって…見ての通り、こんなのだが。",
+   "en": "I don't understand the question.\\nIt looks exactly like it always does.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そうじゃなくて、そのお面の下ってどうなってるの？",
+   "en": "No no, we're talking about\\nunderneath the mask.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "さて‥‥自分でも見たことないからな。",
+   "en": "Oh, I dunno... I've never seen what\\nI look like underneath it, either.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "見たいな～、おじさまの素顔、とっても見たいな～",
+   "en": "I wanna see. I'd love to\\ntake a peek under there...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そう言われてもな‥‥これは外れないんだ。",
+   "en": "Even if I wanted to show you...\\nthe mask won't come off.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ホント～？",
+   "en": "Reallyyyyyy?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "じゃぁ、アルちゃん、そっち持って。",
+   "en": "Aru, wait here.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お、おいおい、何を…",
+   "en": "H-Hey, wait! What're you--!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ん└┐！\\n",
+   "en": "Nnng!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "（引き━━）",
+   "en": "*Pull*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ん└┐！\\n",
+   "en": "Nnngh!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "（[捻*ねじ]り━━）",
+   "en": "*Twist*...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "う゛└─┐ッЦ\\n",
+   "en": "Urgh!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "（夢の合体技、三回転半捻り━━）",
+   "en": "Dream combo move, Triple Full Twist!!!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ギュ━━━━ッ\\n",
+   "en": "*Squeeezzzeee!*\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ギリギリギリ━━Ц",
+   "en": "*Grind* *grind*...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "イダダダダダダッ━━",
+   "en": "Ow ow ow ow ow ow!!!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ダメ、ホントに取れないや…",
+   "en": "It's no use. It really won't come off...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ッッ━━、いきなり何て事をするんだ",
+   "en": "Grrr... What in the world was that for!?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "待ってて。",
+   "en": "Wait here.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "アルちゃん？",
+   "en": "Aru?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "借りてきた。",
+   "en": "I borrowed these.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "そう言ってアルルゥは「何か」をカミュに手渡す。",
+   "en": "Aruruu hands \"these\" over to Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "そっかぁ、アルちゃん頭いい。",
+   "en": "Oh, I see. You're so smart, Aru.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ん└┐",
+   "en": "Mmm!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "そして二人は、その手の━━[鑿*ノミ]や[鋸*ノコギリ]を握りしめ、無邪気に微笑んだ。",
+   "en": "The two of them don innocent smiles\\non their faces as they grasp the\\nchisel and saw.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ね～、おじさまぁ？",
+   "en": "Ready, Uncle?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "きゃっほぅ。",
+   "en": "Woohoo!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "い゛Ч",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "じょ、冗談ではない━━",
+   "en": "Th-They're not kidding...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "そ、そうだ、これから私は用事があったんだ、うん。",
+   "en": "Oh! I JUST remembered something\\nimportant that I have to do today.\\nYeah...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ダダッ━━",
+   "en": "*Flee!*",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『おと～さん？』",
+   "en": "\"Daaaddyyy?\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『ああ━━、待っておじさま！』",
+   "en": "\"Awww! Uncle, wait!\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "だ、誰が待つかー！",
+   "en": "Wh-Who's gonna wait around for THAT!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "待ってよおじ様～",
+   "en": "Uncle, c'monnn...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "クッ━━",
+   "en": "Urgh...!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "おと～さん、待つ。",
+   "en": "Daaaddyyy, wait!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "うおЧ",
+   "en": "Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ねぇ、おじ様ぁ～",
+   "en": "Hey, Uncle.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ぬあЧ",
+   "en": "Nyragh!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ‥‥ここまで来れば‥‥",
+   "en": "*Huff* *huff* *huff* *huff*...\\nI think I lost them...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "『お～じ～さ～ま└┐』",
+   "en": "\"UNNNCLEEE!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『待つ└┐』",
+   "en": "\"Wait!\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "う‥‥う‥‥‥",
+   "en": "Urgh... Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "うおああああああああああああああッЦ",
+   "en": "AAAAAAGGGGGGHHHHHH!!!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥‥あ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "起きた。",
+   "en": "...He's awake.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "おじ様ってば、こんな所で寝たら、風邪ひくよ。",
+   "en": "Uncle, you'll catch a cold\\nsleeping out here.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "寝ていた‥‥？",
+   "en": "I was sleeping...?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "いくら起こしても起きないんだもん。",
+   "en": "You wouldn't wake up,\\nno matter how much we tried.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "そ‥‥そうか、夢‥‥か。",
+   "en": "I-I see... So, it was all a dream...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ふぅ‥‥嫌な夢をみた‥‥",
+   "en": "Phew. More like a nightmare...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ねぇ、おじ様。",
+   "en": "Hey, uncle.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "おじさまにね‥‥お願いがあるの‥‥",
+   "en": "I have a favor to ask you...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "お願いって‥‥その後ろ手に持っているモノは‥‥",
+   "en": "A favor...? What's that you're\\nholding behind your back?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "あのね‥‥",
+   "en": "Ummm...",
+   "pt": ""
+  }
+ ]
+}

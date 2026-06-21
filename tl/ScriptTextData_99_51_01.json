@@ -1,0 +1,40 @@
+{
+ "file": "ScriptTextData_99_51_01.bin",
+ "columns": {
+  "ja": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "【真・荒ぶるもの大行進】\\n荒ぶるもの大行進の演習版です\\n特典版とは異なる点があります",
+   "en": "[True - Where the Wild Things March] \\nThis is the Training version, which \\ndiffers from the Special Battle version.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "・育てたユニット、装備で出撃します\\n・最大出撃可能ユニット数は１１です\\n・ハクオロの変身イベントは有りません",
+   "en": "Deploy a maximum of 11 units with their current level, stats, and equipment. Hakuowlo will not be transformed.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "・パターンにより難易度が異なります\\n・勝利回数により敵ランクが上昇します\\n　経験値取得に活用してみて下さい",
+   "en": "The difficulty will vary by deployment \\npattern and will increase each time the \\nstage is cleared. Spend your EXP wisely.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "アイテム保持、条件付き、隠し増援がいます\\n",
+   "en": "There will be items, conditions, and hidden reinforcements. ",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "【入手可能戦利品】には表示されません、\\n全てのパターンを戦って探してみてください",
+   "en": "[Obtainable Rewards] will not be displayed. Battle various patterns to find them.",
+   "pt": ""
+  }
+ ]
+}

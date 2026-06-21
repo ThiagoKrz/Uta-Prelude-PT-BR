@@ -1,0 +1,84 @@
+{
+ "file": "ScriptTextData_70_54_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "チィィッ、こいつ等━━",
+   "en": "Uuurghh... These things--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "まだなの、これ以上…もう持たないよ。",
+   "en": "It's not over? I can't... hold out any \\nlonger...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あと少し…",
+   "en": "Only a little...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "あともう少しだけ━━",
+   "en": "Only a little longer--",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "まだなの、これ以上…もう持たないよ。",
+   "en": "It's not over? I can't... hold out any \\nlonger...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "これはちょっと不味いかしらね。",
+   "en": "This might be quite difficult.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "クッ━━",
+   "en": "Aghh--",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "チィィッ、こいつ等━━",
+   "en": "Uuurghh... These things--",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いけません、このままでは━━",
+   "en": "This cannot be... At this rate--",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『お前たち、雑魚を相手に何を遊んでるんだい』",
+   "en": "\"Why are you playing around with small \\nfry?\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『こんなもの、こうすればいいんだよ』",
+   "en": "\"This is how you should be handling \\nthem.\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "━━ッЧ",
+   "en": "!?",
+   "pt": ""
+  }
+ ]
+}

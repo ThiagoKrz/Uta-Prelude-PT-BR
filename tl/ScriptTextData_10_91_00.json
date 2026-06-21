@@ -1,0 +1,546 @@
+{
+ "file": "ScriptTextData_10_91_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "さてと、今日は━━ん？　",
+   "en": "Alright, today--huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "見ると、集落の中程辺りで、\\nなにやら人だかりが出来ている。",
+   "en": "I notice that a throng of people are\\nstanding near the center of the village\\nfor some reason.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何だ？",
+   "en": "I wonder what's going on...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『ええい邪魔だ、どけ！　道をあけろЦ』",
+   "en": "\"Hey, you're in the way. Move it! Make \\nway!!\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何でえ、あんたら。いきなりやって来て。",
+   "en": "What's going on with ya, coming around \\nhere all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "控えろ、御前であるぞ！",
+   "en": "Stand back. Don't you know who's here? \\nIt's Lord Sasante!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ここの[村長*むらおさ]を、すぐにここへ連れてこい。",
+   "en": "Bring the village chief right away.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "おや、ワシに何かぇ？",
+   "en": "Hm? What do you need?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "貴様がこの村の[村長*むらおさ]かЧ",
+   "en": "Are you the chief of this village?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "いかにも。で、何の用じゃな？",
+   "en": "Indeed. What do you want?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "恐れ多くも、\\n我等が偉大なる藩主ササンテ様が、\\n直々にお話になられる。頭を下げよ。",
+   "en": "Hmph, Lord Sasante would like to speak \\nwith you directly. Bow your head.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "頭を下げよ、聞こえないか！",
+   "en": "Bow your head. Did you not hear me!?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ぷふ┻╋┳",
+   "en": "Nyeheheh...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ぷん、\\n死に損ないが、まだ生きとったにゃも。",
+   "en": "Hmph, this old hag... Still alive, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "生憎じゃったね。",
+   "en": "Sorry to disappoint you.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "前にコソコソと持っていった痔の薬は、\\n効いたのかい。",
+   "en": "Did the hemorrhoid medicine work well?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ぬぅぅ～‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "それで、ここに何の用だい。\\nまたろくでもない事じゃろ。",
+   "en": "Well, why are you here? \\nUseless, good-for-nothing...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "おみゃあ等、\\n聞くところによると、\\nずいぶん羽振りがいいにゃも。",
+   "en": "I hear this village has become quite \\nprosperous, nyeh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "何が言いたいんじゃ。",
+   "en": "Get to the point already.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "なのに、おみゃあ等はそれを隠し、\\n[租*ぜいきん]を誤魔化していたにゃも。\\nこれは許されることではないにゃもよ。",
+   "en": "You were trying to avoid taxes by hiding \\nthis. Of course, I can't let that \\nhappen.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "冗談言いでないよ。この大所帯‥‥\\nやっと、みんなが\\n食ってゆけるようになったんじゃ。",
+   "en": "Stop joking. With this number of \\npeople... We've only just gotten to the \\npoint where everyone can get by.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "租なら、毎回お前さん達が、\\nなけなしの蓄えを持って行くじゃろ。",
+   "en": "If you want to talk about taxes, then what about how you take away our meager supplies every time?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ワシの所から持って行く薬を、\\nどれだけの値をふっかけて売っぱらっとるか\\n聞かせてもらいたいもんじゃな。",
+   "en": "The medicine you get from me. I'd like \\nto know how much you inflate the price \\nand sell it off for.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "この無礼者め、誰に向かっての言い草か！",
+   "en": "You rude hag, who do you think you're \\nspeaking to!?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "よいにゃも。\\n所詮、死に損ないの戯言にゃもよ。",
+   "en": "It's fine. This is just how old hags \\nspeak, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "結局、何が言いたいんじゃ。",
+   "en": "Get to the point.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "租を誤魔化していたのは\\n許せないにゃもが‥‥\\n話によっては許してやらんでもないにゃも。",
+   "en": "I cannot allow this misrepresentation \\nof taxes, but depending on how this \\nconversation goes, nyeh...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "まずは、誤魔化していた租をすべて払ってもらうにゃも。そうにゃも‥‥かれこれ十年分は払ってもらうにゃもん。",
+   "en": "First, you will pay your misrepresented \\ntaxes. That should be about ten years' \\nworth, nyeh.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ちょっと待て！　\\n十年分たぁ、どういうことだЧ",
+   "en": "Wait up! Whaddya mean, ten years' \\nworth!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "おみゃあ等は、ワシを騙しとったにゃも。\\n当然にゃもよ。",
+   "en": "You were trying to swindle me out of my \\ntaxes. It's only right.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "[巫山戯*ふざけ]んな━━",
+   "en": "You're full of--",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "テオロ、黙っといで。",
+   "en": "Teoro, shut your mouth.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "[村長*むらおさ]！",
+   "en": "Chief!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "黙っとれЦ",
+   "en": "Be quiet!!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "っ‥‥",
+   "en": "Unn...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "それと、にゃぷぷぷ‥‥",
+   "en": "And... nyeheheheheh...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "何でもおみゃあ等‥‥\\n鉄を造ってるという噂にゃもん。",
+   "en": "I've also heard a rumor that you've been \\nmaking iron...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "それを都に持っていったそうにゃも。\\nいけないにゃも～、\\n勝手にそんなことをしたら。",
+   "en": "And that you've been taking it to the \\ncapital. Oh, to do that on your own, \\nnyeh...?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "鉄は造るにも売るにも、\\nワシの許可がいるにゃも。\\nそれを黙ってるとは、打ち首ものにゃも。",
+   "en": "My permission is needed for that. \\nWithout it, the punishment is \\ndecapitation.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "許して欲しいか？　\\n許して欲しいにゃもね～？",
+   "en": "Do you want me to pardon you, nyeh? \\nYou want a pardon, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥まだ[毟*むし]り足りないのかい。",
+   "en": "...Haven't you taken enough?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "にゃぷ、にゃぷぷぷ～",
+   "en": "Nyeheheheheheh...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "これからは、鉄も納めてもらうにゃも。\\nもし、払えないのにゃら‥‥\\n分かっとるにゃも？",
+   "en": "From now on, you will pay in iron, nyeh. \\nIf you don't, well, you know what will \\nhappen, no?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "[村長*むらおさ]、なんで奴等の言うことなんか。",
+   "en": "Chief, why are we going along with this?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あそこで首を縦に振らなんだら、\\n難癖を付けられて、\\nここを焼き払われとったよ。",
+   "en": "If I don't agree, they'll find more to \\ncomplain about and burn our village \\ndown.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あの場合、ワシらに断ることなど\\n出来はしなかったんじゃ。",
+   "en": "That is why.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "すみません‥‥",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "お前さんが何を謝るかぇ。",
+   "en": "Why are you apologizing?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "鉄を造ったりするのには\\n許可がいるなんてこと、知りませんでした。\\n知っていれば‥‥",
+   "en": "I didn't know we needed permission to\\nmake iron. Had I known...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ンな許可など、ありゃせんよ。",
+   "en": "It was never necessary.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "でっち上げじゃ。\\nワシらから搾り取る為に、そう言ったまでさ。",
+   "en": "It's a lie. He said it so he could \\nextort us.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "では、どうしてそのことを…",
+   "en": "Then, why do we...?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "[彼奴等*あやつら]がそう言えば、\\nそれがまかり通る世の中だからね。\\n言えば、かえって揚げ足を取られる。",
+   "en": "Whatever he says, the world must accept. \\nThey take any chance they get to take \\nadvantage of others.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "『クク‥‥ククククク‥‥』",
+   "en": "\"Haha... hahahahaha...\"",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "どうした？　\\n雁首揃えて慌てふためいたりしてよ。",
+   "en": "What's the matter? There's all this \\ncommotion here!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ヌワンギ‥‥\\nまさか━━テメエの仕業かЦ",
+   "en": "Nuwangi... Don't tell me--you're the \\none who did this!?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ヘッ…",
+   "en": "Heh...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "そんな口を利かない方が、身の為だぜ。\\n何しろ、これからここはオレ様が治めることになったんだからなぁ！",
+   "en": "You might want to keep your mouth \\nshut... because I'm the one who's in \\ncharge around here now!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ま━━、これがオレ様の実力ってヤツだ。",
+   "en": "This is how powerful I am!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "テメエ等は、\\n黙ってオレ様の為に働いてりゃいいんだよ。",
+   "en": "Just shut up and get to work.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "どうだエルルゥ、オレ様の力は。",
+   "en": "What do you think about that, Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ひどい‥‥",
+   "en": "How horrible...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥へ？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "みんな…一生懸命だったのに‥‥",
+   "en": "Everyone... worked so hard, but...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "エ、エルルゥ？",
+   "en": "E-Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "それなのに‥‥",
+   "en": "Even though...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "それ…なのに‥‥",
+   "en": "Even... though...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ヌワンギのバカ┻╋╋┳ЦЪ",
+   "en": "Nuwangi! You idiot--!!!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "エ、エルル‥‥エルルゥ┻╋┳Ц",
+   "en": "E-Eruruu... Eruruu--!!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "なぜだ‥‥俺はお前の為に‥‥",
+   "en": "Why...? I did this all for you...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "お前さん、相変らず馬鹿だね。そんなことして誰が喜ぶと思ってるんだい。",
+   "en": "You're as dumb as ever, I see. Did you \\nthink doing this would make her happy?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "な…何を‥‥俺様の何が‥‥",
+   "en": "What are you talking about!? What did I \\ndo wrong!?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "グ‥‥チクショウ━━Ц",
+   "en": "Gah... Dammit!!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ふぅ、そしてここにもう一人の馬鹿。",
+   "en": "*Sigh*... And there's another idiot over \\nhere, too.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "そうこちらを睨んでくる。",
+   "en": "She glares at me while saying that.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "自分が…？",
+   "en": "Me...?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "何をボ～っと突っ立ってるのさ。",
+   "en": "Why are you standing there like that?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "こんな時こそ優しく包み込んであげなきゃ駄目でしょう。",
+   "en": "You've got to comfort her at a time like \\nthis!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "それは、しかし…",
+   "en": "That's... Well...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ハァ、どうしてウチの男共はこう…",
+   "en": "Ugh... Why are the men around here \\nso...?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

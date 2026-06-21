@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_80_27_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "やめておけ…お前と争う気は無い。",
+   "en": "Stop... I have no intention of \\nfighting thee.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "何を言っているっЧ",
+   "en": "What did you say!?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "わからぬか…では、問題無い程度に相手してやろう。",
+   "en": "Thou art unaware...? Then I shall \\nengage in light battle...",
+   "pt": ""
+  }
+ ]
+}

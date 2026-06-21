@@ -1,0 +1,648 @@
+{
+ "file": "ScriptTextData_30_91_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『よく来たな。待っていたぞ』",
+   "en": "\"I am glad you came. I have been \\nwaiting.\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ふぁ‥‥",
+   "en": "*Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『何だ、眠いのか？』",
+   "en": "\"Are you fatigued?\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ああ、最近ろくに寝てなくて‥‥\\nくは└┐…",
+   "en": "Yeah, I haven't been sleeping well\\nlately... *Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『そうか。余は眠くない』",
+   "en": "\"I see. I am not fatigued.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "その一言で終りか…",
+   "en": "He must not know what else to say...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『ゲンジマル、\\nしばらく席を外しているがよい』",
+   "en": "\"Genjimaru, you may leave us.\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いえ、[皇*オゥルォ]の身を御守りするのが\\n[某*それがし]の務めなれば。",
+   "en": "I must refuse. It is my duty to protect \\nmy owlo.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『余は[皇*オゥルォ]としてここに来ているのではない。\\nいいから外すがよい』",
+   "en": "\"I did not come here as an owlo. It is \\nfine. Leave us.\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "しかし、聖上の身に万が一のことが\\n無いとは言い切れませぬ故。",
+   "en": "But Your Majesty, we cannot disregard\\nthe slightest possibility that\\nsomething could happen.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『くどいぞ、余の命が聞けぬか』",
+   "en": "\"How persistent. You disobey my direct \\norder?\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥御意に。では何かございましたら、\\nすぐにお呼び下され。",
+   "en": "...As you wish, Your Majesty. If you \\nhave need, pray call for me \\nimmediately.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ハクオロ皇、貴方様が信用に値する方と見越して、この場を離れまする。",
+   "en": "Owlo of Tuskur. I... shall place my \\ntrust in you and leave this place.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "万が一‥‥",
+   "en": "If anything should happen...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『ゲンジマル！』",
+   "en": "\"Genjimaru!\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ハ‥‥では、ごゆるりと。",
+   "en": "Yes, Your Majesty. I will now take my \\nleave.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "静かな物腰とは裏腹に、斬るような視線…クーヤの身に何かあったら、間違いなく殺されるな",
+   "en": "Contrary to his quiet demeanor, he shoots\\nme a look that could kill... If anything\\nhappens to Kuuya, I'm a dead man.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『あの者が失礼したな。\\nまったく、どうも年寄りは心配性でいかん』",
+   "en": "\"How rude. Good grief, the elderly \\ncannot help but fuss needlessly.\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それだけクーヤの身を案じているんだ。\\nあまり邪魔者扱いするのは\\n気の毒な気もするが。",
+   "en": "He's just worried about your safety,\\nKuuya. If you treat him like an\\nannoyance, he'll feel bad, but...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『そうかもしれぬ‥‥そうかもしれぬが、\\n年中付きまとわれる身にもなるがよい』",
+   "en": "\"Perhaps... Perhaps... How about you \\nexperience being shadowed endlessly \\nfor once?\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『いいかげん、うんざりもしてこよう』",
+   "en": "\"I am sure you would be quite fed up \\nwith it as well.\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『それに、今宵はそなたと二人だけで、\\nゆるりと語りたい気分なのだ』",
+   "en": "\"Besides, I was in the mood for a \\nleisurely chat with you tonight.\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "私と？",
+   "en": "With me?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『迷惑か？』",
+   "en": "\"Is it a bother?\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "いや、そういうわけではないが…",
+   "en": "No, that's not what I meant. But...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『ならば、よいであろ』",
+   "en": "\"Then, it is fine.\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "男同士、二人だけ‥‥\\nこれには何か深い意味があるのだろうか…",
+   "en": "Two men together... I imagine there\\nmust be some deeper meaning to this,\\nbut damn if I know...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『一つ聞いても良いか？』",
+   "en": "\"May I inquire about something?\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『そなたは何故、\\nそのような仮面をしておるのだ？』",
+   "en": "\"Why do you wear such a mask?\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『外れぬ面とは聞いてはいるが、\\n本当に外れぬのか』",
+   "en": "\"I have heard you are unable to remove \\nit, but is that really the truth?\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ああ、何度か外そうとしたんだがな、\\n駄目だった。",
+   "en": "Yeah. I've tried several times to take\\nit off, but it's no use.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『ほほう‥‥どれ？』",
+   "en": "\"Haha... May I see?\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "グイ┻╋╋┳ッЦ",
+   "en": "*Pull*...!!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あだだだだだだだッЦ　\\nひ、引っ張るなЦ",
+   "en": "Ow ow ow ow!! D-Don't pull so hard!!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『ふむ…本当に外れないのだな』",
+   "en": "\"Hm... It really is unremovable, \\nis it not?\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あ、あのな…",
+   "en": "U-Um, yeah...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『一度そなたの素顔を\\n見てみたいと思ったのだが‥‥残念だ』",
+   "en": "\"I thought I would like to see your face \\nunobscured, just once... \\nHow unfortunate.\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "それを言うなら、\\nクーヤも素顔を隠してるだろうに。",
+   "en": "Don't you think it's ironic to say that\\nwhile your face is also obscured, Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『余も…？』",
+   "en": "\"I, as well?\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『‥‥‥ああ、そう言えばそうであった』",
+   "en": "\"...Ah, now that you have brought \\nit up, you are correct.\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『滅多に人前で外さぬから、つい忘れていた。\\n許すが良い』",
+   "en": "\"I rarely remove it in front of others, \\nso I had completely forgotten. \\nForgive me.\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ふわっ…",
+   "en": "*Rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "な‥‥",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "これで、良いであろ？",
+   "en": "Now, then. How is it?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "お‥‥女？",
+   "en": "You're... a woman?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "女？",
+   "en": "Woman?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "余のどこが男だ。見れば分かるであろ。",
+   "en": "What about me is mannish? \\nYou can see for yourself.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そなた、余を侮辱しているのか。",
+   "en": "Are you trying to insult me?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "いや…そういうわけではないが‥‥\\nしかし‥‥",
+   "en": "No... that's not what I meant...\\nIt's just...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "まさか、\\n今の今まで余を男だと思っていたのではあるまいな？",
+   "en": "You cannot mean, you believed me to be \\na man until just now?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "それは…その‥‥だな…",
+   "en": "Well... you see... Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "そうなのか？",
+   "en": "Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ぐ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そうなのだな。",
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "いや‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "失礼な男だ。\\n余は一度でも自分を男と言ったか？",
+   "en": "How rude of you. Did I ever say \\nI was a man?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "それはそうだが‥‥だったら、\\n何故そんなまぎらわしい格好をしている。",
+   "en": "Well, you're right, but... Why are you\\nwearing such misleading clothing?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "そんな恰好をしていれば、\\n誰だって男か女かなどの区別はつかん。",
+   "en": "Because of that, I couldn't really\\ntell if you were a man or a woman.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "これか？",
+   "en": "This?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ふむ、これはそうだな…",
+   "en": "Hm, I suppose you are correct.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "虚栄‥‥いわば[外連*ハッタリ]だな。",
+   "en": "Vanity, I suppose. A bluff.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "[外連*ハッタリ]？",
+   "en": "A bluff?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "うむ。\\nただでさえ、余の部族は軽く見られがちだ。",
+   "en": "Yes. My tribe is already disrespected.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "なのに、その頂点に立つ者が\\nこのような小娘では、\\n威厳もなにもないであろうからな。",
+   "en": "And someone of my build is not imposing \\nor formidable in the least.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "情けない話であるな。余が未熟者でさえなければ、このようなものを被らずともよいものを…",
+   "en": "How pathetic. If only I had more \\nexperience... I would not have to \\nwear this.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "道理で妙に仕草が幼いというか、姿に似つかわしくないと思ったが、まさかあの中身がこんな美しい娘だったとは‥‥",
+   "en": "No wonder I thought her actions were\\nsomewhat \"un-man-like\"... But I never\\nthought a girl was under there...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "てっきり強面の男だとばかり思っていた",
+   "en": "I thought she was an aggressive man\\nthis whole time...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ああ‥‥夜風が肌にあたって気持ちいい。",
+   "en": "Ah... The evening breeze feels nice.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "今宵もまた、心地よい夜よな。",
+   "en": "Tonight is another pleasant evening, \\nis it not?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "惜しむらくは、ここにサクヤの[楽*がく]が無いことか…",
+   "en": "It is a pity Sakuya is not here to \\nentertain...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "サクヤがおれば、更に素晴らしい時と\\nなったものを。",
+   "en": "If Sakuya were here, it would be an\\neven more magnificent time.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "のう、ハクオロ。[其方*そなた]は━━",
+   "en": "Hakuowlo, are you--?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "ハクオロ？",
+   "en": "Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ハクオロ！",
+   "en": "Hakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "━━Ч",
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "あ‥‥ああ、どうした？",
+   "en": "S-Sorry, what happened?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "どうした、ではない。[其方*そなた]、余の話を\\n聞いていたのか？",
+   "en": "Nothing happened. Were you not listening \\nto what I was saying?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "うお？　あ…いや‥‥ああ、もちろんだ。",
+   "en": "Oh, uh... n-no... I mean, yeah,\\nof course I was.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "まさかとは思うが、余といるのが、\\nつまらぬと言うのではなかろうな？",
+   "en": "This surely cannot be, but are you \\nimplying that it is boring to spend \\ntime with me?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "い、いや、そんなことはないが。",
+   "en": "N-No, not at all.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "こんな[表情*かお]をするんだな…",
+   "en": "So this is what she looks like, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "その不機嫌そうな表情でさえ、愛くるしく見える少女。",
+   "en": "She looks lovely, even with that\\ndispleased expression on her face.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "この少女がクンネカムン皇…？",
+   "en": "This girl is the owlo of Kunnekamun...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "皇としての威厳のために顔を隠していると言ったが、それも納得できるような\\n気がする",
+   "en": "She said she hides her face in order to\\nassert authority as an owlo... I guess\\nI can relate to that.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "再びクーヤに見取れそうになるのを\\n振り払いつつ、そんなことを考える。",
+   "en": "I focus on those thoughts to keep\\nmyself from being mesmerized by\\nKuuya's beauty once again.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "疑わしげな眼差しでこちらを見つめていた\\nクーヤだが、やがてふと微笑んだ。",
+   "en": "Kuuya looks at me with a doubtful\\nexpression on her face, but she\\neventually breaks out into a smile.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "そうか。ならば良い。",
+   "en": "I see. Fine.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "だが、余の話の途中に呆けていたのだ。相応の罰は受けてもらうぞ。",
+   "en": "But you were inattentive in the midst \\nof our conversation. Prepare \\nyourself for a suitable punishment.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ば、罰？",
+   "en": "P-Punishment?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "そうよな‥‥ではハクオロ。\\n[其方*そなた]のことを話してもらおうか。",
+   "en": "Now, Hakuowlo. Could you please tell me \\nabout yourself?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "私のこと？",
+   "en": "About myself?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "うむ。遠慮無く話せ。",
+   "en": "Yes. Withhold nothing.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "と言われてもな。この間も色々と話したような…",
+   "en": "That's easier said than done. It seems\\nlike we've already talked about all\\nkinds of things...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "なに、もっと話せばよい。もっと余に\\n話すことがあろう？",
+   "en": "What? Tell me more, then. Do you not \\nhave more to share with me?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "いや、もっととか言われてもな…",
+   "en": "Um, you say you want more, but I don't\\nknow what else I can tell you...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "遠慮をするな。さぁ。",
+   "en": "Hold your tongue no longer. Speak.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "遠慮も何も。まぁ、いいか…",
+   "en": "Hold my tongue? That's not...\\nNever mind, here goes...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "そうだな。何から話すか…",
+   "en": "Alright, then what should we talk\\nabout...?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "今宵は少し、長くなりそうだな",
+   "en": "It seems like tonight will be a long one.",
+   "pt": ""
+  }
+ ]
+}

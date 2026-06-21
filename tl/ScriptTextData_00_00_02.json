@@ -1,0 +1,198 @@
+{
+ "file": "ScriptTextData_00_00_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『おと～‥‥さん？』",
+   "en": "Da... ddy?",
+   "pt": "Pa... pai?"
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": "Hã?"
+  },
+  {
+   "id": 2,
+   "ref_ja": "ぁ‥‥",
+   "en": "Oh...",
+   "pt": "Ah..."
+  },
+  {
+   "id": 3,
+   "ref_ja": "この[娘*こ]は‥‥",
+   "en": "This girl is...",
+   "pt": "Essa garota é..."
+  },
+  {
+   "id": 4,
+   "ref_ja": "アルルゥ、どうしたの？",
+   "en": "Aruruu, what's wrong?",
+   "pt": "Aruruu, o que foi?"
+  },
+  {
+   "id": 5,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": "Aruruu..."
+  },
+  {
+   "id": 6,
+   "ref_ja": "あっ、ハクオロさんは、アルルゥと顔を合わせるのは初めてでしたよね。",
+   "en": "Oh, this is your first time meeting\\nAruruu, isn't it, Hakuowlo?",
+   "pt": "Ah, essa é a primeira vez que você vê a\nAruruu, não é, Hakuowlo?"
+  },
+  {
+   "id": 7,
+   "ref_ja": "妹のアルルゥです。",
+   "en": "This is my younger sister.",
+   "pt": "Esta é minha irmã mais nova."
+  },
+  {
+   "id": 8,
+   "ref_ja": "ちがう‥‥さんじゃない‥‥",
+   "en": "No... Not him...",
+   "pt": "Não... não é ele..."
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ…",
+   "en": "Oh...",
+   "pt": "Ah..."
+  },
+  {
+   "id": 10,
+   "ref_ja": "ふぅ、まいったな。\\nやはり、あんな事をしたから嫌われたか…",
+   "en": "Ah, this is bad. I guess she hates me\\nnow because of what I did...",
+   "pt": "Ah, que situação. Acho que agora ela me\nodeia por causa do que eu fiz..."
+  },
+  {
+   "id": 11,
+   "ref_ja": "え？　何か言いました。",
+   "en": "Huh? Did you say something?",
+   "pt": "Hã? Você disse alguma coisa?"
+  },
+  {
+   "id": 12,
+   "ref_ja": "いや、何でもないんだ。",
+   "en": "No, nothing.",
+   "pt": "Não, não foi nada."
+  },
+  {
+   "id": 13,
+   "ref_ja": "あの子‥‥\\nハクオロさんがお父さんの服を着てたから、\\nきっと驚いたんです。",
+   "en": "That girl...\\nI'm sure she was surprised after\\nseeing you in our father's clothes.",
+   "pt": "Aquela garota...\nTenho certeza que ela se assustou ao\nver você com as roupas do nosso pai."
+  },
+  {
+   "id": 14,
+   "ref_ja": "この服を？",
+   "en": "These clothes?",
+   "pt": "Estas roupas?"
+  },
+  {
+   "id": 15,
+   "ref_ja": "そう言えば、\\nエルルゥの親父さんを見かけないな。",
+   "en": "Now that you mention it,\\nI haven't seen your father.",
+   "pt": "Agora que você falou,\neu não vi o seu pai por aqui."
+  },
+  {
+   "id": 16,
+   "ref_ja": "お父さんは…亡くなりました。\\nお母さんもアルルゥを産んですぐに…",
+   "en": "Our father... passed away. Our mother is \\ngone also. Right after she gave birth to \\nAruruu, she...",
+   "pt": "Nosso pai... faleceu. Nossa mãe também\nse foi. Logo depois de dar à luz à\nAruruu, ela..."
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": "..."
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうだったのか…すまない。",
+   "en": "I didn't know... I'm sorry.",
+   "pt": "Eu não sabia... me desculpe."
+  },
+  {
+   "id": 19,
+   "ref_ja": "いいんです。もうずっと前…私たちが幼い頃の事ですし。",
+   "en": "It's OK. It happened a long time ago...\\nwhen we were really young.",
+   "pt": "Tudo bem. Faz muito tempo...\nquando a gente ainda era bem pequena."
+  },
+  {
+   "id": 20,
+   "ref_ja": "ただ、いきなりだったから、ちょっと驚いちゃって。",
+   "en": "\\nBut, it kind of startled me, too.",
+   "pt": "\nMas, confesso que também me assustei um pouco."
+  },
+  {
+   "id": 21,
+   "ref_ja": "驚いた？",
+   "en": "Startled?",
+   "pt": "Se assustou?"
+  },
+  {
+   "id": 22,
+   "ref_ja": "お父さんの服を着た時に気付いたんですけど、ハクオロさんの後ろ姿って、お父さんにそっくりなんです。",
+   "en": "As soon as you put on those clothes,\\nit struck me that you look a lot like\\nour father from behind.",
+   "pt": "Assim que você vestiu essas roupas,\npercebi que, de costas, você se parece\nmuito com o nosso pai."
+  },
+  {
+   "id": 23,
+   "ref_ja": "たぶん、それでおばあちゃんも…",
+   "en": "Grandma must've also...",
+   "pt": "A vovó também deve ter pensado o mesmo..."
+  },
+  {
+   "id": 24,
+   "ref_ja": "ハクオロって、お父さんの名前なんです。",
+   "en": "Hakuowlo was our father's name.",
+   "pt": "Hakuowlo era o nome do nosso pai."
+  },
+  {
+   "id": 25,
+   "ref_ja": "そうだったのか…",
+   "en": "I see...",
+   "pt": "Entendo..."
+  },
+  {
+   "id": 26,
+   "ref_ja": "すみません、\\n何だかしんみりしちゃいましたね。",
+   "en": "...I'm sorry.\\nI've become so emotional.",
+   "pt": "...Me desculpe.\nAcabei ficando sentimental."
+  },
+  {
+   "id": 27,
+   "ref_ja": "それじゃ、今度は何処へ行ってみますか？",
+   "en": "Anyway, where should we go next?",
+   "pt": "Enfim, pra onde a gente vai agora?"
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥ん？",
+   "en": "...Hm?",
+   "pt": "...Hã?"
+  },
+  {
+   "id": 29,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": "Ah..."
+  },
+  {
+   "id": 30,
+   "ref_ja": "お父さん‥‥か",
+   "en": "Their dad... huh?",
+   "pt": "O pai delas... né?"
+  }
+ ]
+}

@@ -1,0 +1,840 @@
+{
+ "file": "ScriptTextData_60_31_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "あうぅ‥‥",
+   "en": "Ooh...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "う゛ぅぅぅ～‥‥",
+   "en": "Ooohh...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "━━ぬわЧ　おのれ泥田坊Ц",
+   "en": "Gahh--!!\\nA swamp monster!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "モゾモゾと動く泥の塊がゆっくり近付いてくる。",
+   "en": "There's a chunk of mud approaching slowly \\nand unsteadily.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ヒック…ひどいでずよぉ‥‥",
+   "en": "*Sob*... You're so mean...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "なんだかしらないですけど‥‥えぐっ‥‥すごく屈辱的でず‥‥",
+   "en": "I don't really know why, but... it's so \\nhumiliating...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ん？　その声‥‥もしかしてサクヤか？",
+   "en": "Huh? That voice... Is that Sakuya?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ヒック‥‥もしかしなくてもそうでずよぅ‥‥",
+   "en": "*Sob*... Who else could it be...?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "どうしたんだ一体、そんな泥まみれになって。",
+   "en": "What happened to you...? \\nWhy are you covered in mud?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "えぐっ…クーヤ様の使いで…ヒック…今日は見つからないようにって…グシュ‥‥",
+   "en": "*Sob*... Kuuya ordered me... *Sob*... to come here without being seen... *Sob*...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そしたら…そしたら堀の中に落ちて‥‥うぅぅぅ…",
+   "en": "So... So I crawled through the moat...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "あ‥‥ぁ、それは…大変だったな。",
+   "en": "Ah... Oh, that's... awful.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "そんなことをしなくても、衛士にはサクヤが来たら内密にここへ通すように言ってあるんだがな…",
+   "en": "She didn't need to go that far. I told \\nthe guards to look the other way if \\nSakuya shows up.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "えうぅぅぅぅぅ‥‥",
+   "en": "Uwaaaaaa...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "なんか面白いから黙っておこう…",
+   "en": "It's kind of funny, so I won't say \\nanything...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "久しいな、ハクオロ。嬉しく思うぞ。",
+   "en": "It has been a while, Hakuowlo. I am \\ndelighted to see you.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ああ、私もだ。",
+   "en": "Yeah. Me, too.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "どうかしたか？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "本当にそう思っているのか？",
+   "en": "Do you truly feel that way?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "あ？　ああ。",
+   "en": "Huh? Of course.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "それにしては、ずいぶんと素っ気ないではないか。再会の喜びを一言で返すとは。",
+   "en": "You seem disinterested. You did not \\nreturn a happy greeting for our \\nreunion.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "い‥‥いや、そうは言われてもな。だからといって、上辺だけの言葉をベラベラと並べるよりかは良くないか。",
+   "en": "N-No, I didn't know what to say. \\nBut even so, isn't it better \\nthan saying superficial words?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "それは[其方*そなた]の言うとおりだ。\\nだが‥‥ならばせめて、もう少しは嬉しそうな顔をするがよい。",
+   "en": "It is as you say, but... could you not \\nat least look a little happier to see \\nme?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥してないか？",
+   "en": "...Do I not look happy?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ない。",
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "それとも、やはり嬉しくないのか。",
+   "en": "Or... could it be that you are actually \\nnot happy to see me?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そんなことはないが‥‥",
+   "en": "That's not true.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "では‥‥こ、こうか？",
+   "en": "Then...\\nH-How's this?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ニカッ。",
+   "en": "*Smile*...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "わざとらしいな。嬉しそうというより、引きつっているようにしか見えん。",
+   "en": "That is forced. Rather than happy, it \\nonly appears forced and strained to me.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "む、むぅ…それでは。",
+   "en": "Mm... Is this better?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ニヘラ…",
+   "en": "*Grin*...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "[其方*そなた]、それは余を馬鹿にしているのか侮辱しているのかどちらだ？",
+   "en": "Are you attempting to make a fool of me, or are you insulting me? \\nWhich is it?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あ、あの、クーヤ様、いきなりそんなことを言われても。",
+   "en": "U-Um... Kuuya, you shouldn't be angry \\nwith him.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "それに、クーヤ様の方からは暗くてよく見えなかったみたいですけど、ハクオロ様は嬉しそうに微笑んでおりましたよ。",
+   "en": "You can't see too well from your side \\nbecause it's darker, but His Majesty \\nwas actually smiling happily.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "そ、そうなのか。",
+   "en": "I-Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ハイ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "そうか。うむ…ならば良い。",
+   "en": "I see. Hmm... if that is so, then... \\nfine.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "サクヤはそっと目配せすると、ニコリと微笑む。",
+   "en": "Sakuya winks at me and smiles.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ふぅ…この子には感謝だな",
+   "en": "Phew... I really owe her one.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "どうした。そんな所に立っていないで、はやく座るがよい。",
+   "en": "What is the matter? Do not stand over \\nthere. Come and sit. Quickly.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "あ、ああ。",
+   "en": "O-OK.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "クスッ…",
+   "en": "Hehe...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ぁ…い、いえ、何でも…",
+   "en": "Oh... n-no, nothing...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "それではクーヤ様、サクヤはあちらで控えておりますので、ご用があればお呼び下さい。",
+   "en": "Kuuya, I'll stand by over there, \\nso please call for me if you need me.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "うむ、御苦労であったな。",
+   "en": "Yes, thank you.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "いい子だな。",
+   "en": "She's a good person.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "余の友であるからな。",
+   "en": "It is because she is my friend.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "たった一人の‥‥心の許せる友である。",
+   "en": "The only friend... I can confide in.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "可笑しいか、配下の者を友などと。",
+   "en": "Is it strange for a subordinate to be \\nmy friend?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "いや…誰であろうと友は友だ。それでいいのではないか。",
+   "en": "No... It doesn't matter who. \\nA friend is a friend, right?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "そうか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "[其方*そなた]なら、そう言ってくれると思ったぞ…",
+   "en": "I thought you would say something like \\nthat...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ああ、そうだ言い忘れていた。戦果のことは聞いている。今度はこちらから祝わせてくれ。",
+   "en": "Oh, I forgot to say earlier, but I heard \\nabout what happened. Let me congratulate \\nyou for once.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ふふっ、言ったであろ。\\n我がクンネカムンに敗北は無いと。",
+   "en": "Hehe, did I not say? Kunnekamun cannot \\nbe defeated.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "そうだな、[其方*そなた]になら特別に聞かせてやろう。余が先鋒を駆ける様を。",
+   "en": "Well, since it is you, allow me to tell \\nyou myself... about how I led the \\nbattle.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "そう言うとクーヤは、何かを自慢する子供のように語り始める。",
+   "en": "Kuuya narrates the battle like a child \\nshowing off.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "[戦*いくさ]の様子を得意げに話すクーヤ。",
+   "en": "She boasts about everything that \\nhappened.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "だが━━",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "何か‥‥無理していないか",
+   "en": "This feels a little... forced.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "辛そうな感じがする",
+   "en": "Somehow, it feels painful.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "クーヤ。",
+   "en": "Kuuya.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "何だ、話の腰を折るでない。ここからが良い所だというのに。",
+   "en": "What is it? Do not interrupt my \\naccount. This is where it becomes \\ninteresting.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "そのくらいにしておいた方がいい。",
+   "en": "Why don't we stop here?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "辛い出来事は話せば楽になることもあるが、クーヤのそれは、心の中で反芻するだけだ。",
+   "en": "It can help to talk about painful \\nexperiences, but I think you're only \\nreplaying it over and over in your head.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "よけいに辛くなるだけだぞ。",
+   "en": "Which makes it all the more painful \\nfor you.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "何を言うか、余は━━",
+   "en": "What are you saying? I--",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "わずかな静寂。やがてクーヤは静かだが深いため息を吐いた。",
+   "en": "There's a short silence. After a while, \\nKuuya sighs quietly, but deeply.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "やはり‥‥[其方*そなた]には判るのだな。",
+   "en": "As expected... you do understand.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "そなた‥‥以前、[戦*いくさ]はしたくないと言ったな。",
+   "en": "Before... you said you did not want to \\nbattle.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ああ。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "‥‥許せ。",
+   "en": "...Forgive me.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "その時‥‥余は[皇*オゥルォ]たる者が何故そのような弱気なと思った。",
+   "en": "At the time, I thought... why would an \\nowlo think something so weak-hearted?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "それどころか‥‥臆病者とさえ‥‥",
+   "en": "I thought... if anything, you were even \\ncowardly.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "だが、違ったのだな。",
+   "en": "But I was wrong.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "これまで、余は[戦*いくさ]というものを経験したことがない。あれが余の初陣であったのだ。",
+   "en": "I have not experienced war until now. \\nThat was my first campaign.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "だからそれまで、[戦*いくさ]の本当の恐ろしさを知らなかったのだ。",
+   "en": "That is why I did not understand the \\ntrue horror of war.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "今なら、そなたの気持ちがよく分かる。",
+   "en": "Now, I truly understand your feelings.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "人を斬ったあの嫌な感触が‥‥血がこびり付いて離れない。",
+   "en": "That awful feeling of cutting someone \\ndown... unable to distance yourself \\nfrom the splatter of blood.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "民の命を背負い‥‥敵の命を奪い‥‥そして命を駒のように操る‥‥",
+   "en": "You carry the fate of your people, you \\ntake the lives of your enemies, and you \\ncontrol lives as if it were a game.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "それがどんなに辛いことか、戦いで上に立つ者の重みがどんなものか‥‥",
+   "en": "To know this pain... and to know how \\nmuch of a burden it is for those who \\nstand on top in war...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "不思議な男だな、[其方*そなた]は。余をこんな無防備にするとは‥‥",
+   "en": "You are an intriguing man. Even though \\nI am this vulnerable...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "こんな気持ちは‥‥はじめてだ。",
+   "en": "This is the first time... I have ever \\nfelt this way.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "なあ、ハクオロ…",
+   "en": "You know, Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "余は…",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "余は？",
+   "en": "You?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "余は‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "わっЧ",
+   "en": "AH!?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "あ、あのぉ‥‥",
+   "en": "U-Umm...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "サ、サクヤ、脅かすでない。",
+   "en": "S-Sakuya, do not frighten me so.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "すまぬが大事な話の途中である。用件なら後にするがよい。",
+   "en": "I apologize, but we are in the midst of \\nan important conversation. I shall deal \\nwith your matter at a later time.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "あのぉ‥‥",
+   "en": "Umm...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "だから、大切な話の最中だと━━",
+   "en": "I already told you, we are in the midst \\nof an important conversation--",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "そうですか、では是非聞かせていただきたいものですな。",
+   "en": "Is that so? Then, I would very much \\nlike to hear it.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "━━ゲ、ゲ、ゲ、ゲンジマルЦ",
+   "en": "G-G-G-Genjimaru!?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "どうなされた。さぁ、続きを。",
+   "en": "What could be the matter? Pray, \\ncontinue.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "それは‥‥いや、話はもう。",
+   "en": "Well... you see, the conversation has \\nalready...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "話が終わりでしたら丁度よろしい。",
+   "en": "If you have finished conversing, then I \\nhave arrived at the perfect time.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "では、ひとつ[某*それがし]が[皇*オゥルォ]たる者の気構えというものを、たっぷりお聴かせ進ぜよう。",
+   "en": "Now... Pray tell, what does it mean to \\nhave the attitude of an owlo?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "さ、さて、では私はこれで…",
+   "en": "W-Well, I suppose it's about time...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "ああっЧ",
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "ず、ずるいですよぅ。",
+   "en": "Th-That's cheating...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "何処へ行かれるのですかな。",
+   "en": "Where might you be going?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ぅぐ‥‥",
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "三者、そこに座られい！",
+   "en": "Sit right here, the three of you!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "むぅ、もうこんな時間か。まだ話すことは山のようにありますが、仕方ありますまい。",
+   "en": "Hm? Is it already so late? There is \\nstill so much I would like to speak \\nabout, but it appears we must leave.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "く‥‥ぅぅ、足が‥‥痺れて‥‥",
+   "en": "Gah... my leg is asleep...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "あぅ…うぅぅぅぅぅ‥‥",
+   "en": "O-Oww...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "二人とも、だらしがないぞ。あれしきの正座で根を上げるとは。",
+   "en": "The two of you are undisciplined. To \\ncomplain because you cannot endure \\nsomething so simple.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "あつつ…クーヤは平気なのか。",
+   "en": "Ow, and you're fine, Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "あたりまえであろ。あれしきのことで根を上げる余ではない。",
+   "en": "Of course. This is not something to \\ncomplain over.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "だってクーヤ様は、よくこうして━━",
+   "en": "But Kuuya, you're often--",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "サ、サクヤ、話すでない！",
+   "en": "S-Sakuya, stop speaking!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "‥‥‥‥ぷっ。",
+   "en": "...Heh.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "そ、[其方*そなた]も何が可笑しいのだЦ",
+   "en": "And you! What is so funny!?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "いや、クーヤもやはり女の子なのだなと思ってな。",
+   "en": "No, I was just thinking... \\nyou're pretty feminine, huh?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "何だそれは。余を馬鹿にしておるのかЧ",
+   "en": "What are you saying!? Are you mocking \\nme!?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "馬鹿になどしていない。ただ愛おしく感じているだけだ。",
+   "en": "I'm not making fun of you. I'm just thinking about what a cutie you are.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "クーヤの顔が真っ赤になってく。",
+   "en": "Kuuya's face turns bright red.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "え、ええい━━ゲンジマル、余は先に行っておるぞ。",
+   "en": "U-Uhh--Genjimaru, I shall return first.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "クスッ‥‥それではハクオロ様、失礼しますです。",
+   "en": "Hehe... Alright, Emperor Hakuowlo. \\nPlease excuse us.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "ああ。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "何だろうな‥‥この重たい気分は。",
+   "en": "What is this... heavy feeling?",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "さっきまでは、あんなに楽しかったというのに‥‥",
+   "en": "Even though it was so fun until \\njust now...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "file": "ScriptTextData_00_05_05.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "今日は、これで終わりか。",
+   "en": "Looks like we're done for today.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "これで…後は、ゆっくり出来るな。",
+   "en": "Now we can finally rest.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "お疲れ様で御座いました。後は私達にお任せを。",
+   "en": "Good work, everyone.\\nYou can leave the rest to us.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ああ。では、後は頼む。",
+   "en": "Alright, it's in your hands, now.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "御意に。",
+   "en": "Sure.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "こんなに早く、[政*まつりごと]から開放されるのも久しぶりだ",
+   "en": "It's been a while since I've been\\nreleased from our government work\\nthis early.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "今日は久々にゆっくり出来そうだ",
+   "en": "Looks like I can actually get some\\nrest today.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "おかえりなさいまし～",
+   "en": "Welcome home!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "食事になさいます？　[湯*トウ]になさいます？",
+   "en": "Would you like your meal first?\\nOr a bath?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "それとも‥‥[わ*・][た*・][し*・]？",
+   "en": "Or perhaps... little ol' me?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "人の部屋で何してる。",
+   "en": "What are you doing in my room?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "つれない殿方ですわ。健気にも主の帰りをお待ち申し上げておりましたのに。",
+   "en": "What a wet blanket... I was just\\nhappily awaiting your return.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "あのな‥‥",
+   "en": "That's not--! *Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "で、本当は何の用だ。",
+   "en": "So, why did you really come here?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "暇ですの。",
+   "en": "I'm bored.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "食っちゃ寝するのも飽きてきましたし、\\n暇つぶしに来ましたわ。",
+   "en": "I'm sick of just eating and sleeping\\nall day. I came to kill some time.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "こっちはお前の暇つぶしに付き合うほど暇ではないぞ。",
+   "en": "My schedule isn't as free as yours.\\nI can't just kill time.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "さぁ、あるじ様。遠慮なさらず、お座りになって。",
+   "en": "Now, now, my lord, there's no need\\nto be modest. Please, sit.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "人の話を聞け。第一、遠慮も何も、ここは私の部屋だ。",
+   "en": "Hey, you should listen when someone's\\ntalking to you. And I'm not being\\nmodest. This is my room.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "どうぞ、まずは一献。",
+   "en": "Come on, it's fine.\\nHere, have some sake.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥やれやれ、相変わらず強引と言うか",
+   "en": "...Geez. She sure is assertive.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "それでも嫌味を感じさせないのは、\\nその性格なのだろうな",
+   "en": "But then again, she doesn't make me\\nfeel bad. Maybe it's because of her\\npersonality...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "なみなみと注がれた盃の中身を一気に\\n飲み干す。",
+   "en": "I easily down the cup of sake\\nthat she poured for me.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そら、返盃だ。",
+   "en": "Alright, your turn.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "空になった盃を突き出すと、そっと微笑み受け取る。",
+   "en": "She smiles slightly as I hand\\nthe empty cup back to her.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ほふ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ここは‥‥いい所ですわ。",
+   "en": "This is... a nice place.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "食事は美味いし、寝心地はいいし‥‥",
+   "en": "The food's good, it's comfortable...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "何より。",
+   "en": "...And above all...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "クビッ━━",
+   "en": "*Gulp*",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "━━ほふ。お酒が絶品ですもの。",
+   "en": "...Phew. The sake is amazing.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "しかも呑み放題ですもの‥‥[常世*コトゥアハムル]というのは、こんな居心地かもしれませんわ。",
+   "en": "Plus, it's an all-you-can drink place.\\nKotuahamuru would be lucky to have all\\nthese accommodations...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "誰も好き勝手に呑んでいいなど一言も言ってないだろうに。",
+   "en": "No one said this was an\\nall-you-can-drink place...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "待てよ、最近酒壺の減りがはやいのは。",
+   "en": "Wait a second... Is that why the\\nbottles of sake have been vanishing\\nquicker than usual?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あれでしたら━━",
+   "en": "Oh, that...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ここですわ。",
+   "en": "It's all right in here.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "そう言って、ポンポンと腹の辺りを\\n叩くカルラ。",
+   "en": "Karulau pats her stomach contently.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『居候、三杯目にはそっと出し』という言葉がある。少しは遠慮をする気はないのか。",
+   "en": "Have you ever heard the saying,\\n\"On the first day a guest,\\non the third day a pest\"?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "あら、遠慮はしてますわよ。",
+   "en": "I see, well, I am a guest.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "蔵から持ち出す時は、三つ目からは、そっと持ち出してますもの。",
+   "en": "And while I was bringing out the sake,\\nI saw a few pests.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "意味が違えば、遠慮でもなんでもないぞ",
+   "en": "I don't think she understands what\\nI meant...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "はふ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "まぁいい。それよりカルラ…",
+   "en": "Whatever. Anyway, Karulau...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "何ですの？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "何故、盃が返ってこないんだ。",
+   "en": "Why aren't you handing the cup\\nback to me?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "あら‥‥忘れてましたわ。",
+   "en": "Oh... I forgot.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あのな…",
+   "en": "You know...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "では、御返盃を…",
+   "en": "Here. Your turn.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "クピッ━━",
+   "en": "*Gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "そう言いつつも、自分で盃の中を飲干し━━たかと思うと、首に腕を絡めてきた。",
+   "en": "Despite her words, she downs\\nthe sake herself, then suddenly\\nwraps her arms around my neck.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥な、何だ？",
+   "en": "Wh-What are you doing...?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ま、まさか‥‥",
+   "en": "Sh-She's not trying to...?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ん└─┐",
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ちょ、ちょっと待━━",
+   "en": "W-Wait a second...",
+   "pt": ""
+  }
+ ]
+}

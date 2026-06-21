@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_20_48_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ここ‥‥までですか‥‥",
+   "en": "This is it... huh...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "待て、逃げるかЦ",
+   "en": "Wait, he's running!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "追うな。",
+   "en": "Don't go after him.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "しかし兄者━━",
+   "en": "But, big bro--",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "追わなくていい。あの男は‥‥",
+   "en": "We don't need to chase him. He...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "file": "ScriptTextData_11_00_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "まずい、食料の残りが予想以上に少ない",
+   "en": "This isn't good. We have less food than\\nI expected.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "糞ッ、奴等の徴収さえなければ、こんな事には…",
+   "en": "Damn, if they hadn't taken our food,\\nwe wouldn't be in this situation...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "どうする‥‥このままだと倉が空になるのも時間の問題だ",
+   "en": "What should I do...? At this rate, the\\nwarehouse will be empty in no time.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "どうすれば‥‥",
+   "en": "What should I do...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『おーいアンちゃん、まだ起きてるのかЧ』",
+   "en": "\"Hey, brother, you still awake!?\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "親っさん？",
+   "en": "Teoro?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ちょいと、勝手に失礼するぜ。",
+   "en": "Lemme intrude for a little bit.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "どうしたんです、こんな真夜中に。",
+   "en": "What's so important, this late at night?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いや、すまねぇなぁ。\\nアンちゃんに[報*しら]せて━━ってより、見てほしいものがあってよ。",
+   "en": "Oh, sorry. I wanted you to see \\nsomething.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "見てほしいもの？",
+   "en": "\"See something\"?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ああ、悪いがちょっと来てくれねェか？",
+   "en": "Yeah, sorry about this, but can you \\ncome with me for a minute?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "それは構いませんが…",
+   "en": "Sure, but...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ふぁ‥‥どうしたんですか、こんな真夜中に。",
+   "en": "*Yawn*... What's the matter?\\nIt's so late...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "にゃむ‥‥",
+   "en": "Ahmmm...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "あ～、嬢ちゃんらを起こしちまったか。",
+   "en": "Oh, did I wake you up?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "なに、ちょっとばかりアンちゃんに用事があってな。",
+   "en": "I just had something I need my brother here to take care of.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "どこか…いくの？",
+   "en": "Are you... going somewhere?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "どこかって程でもねぇが、ちょいとそこまでな。",
+   "en": "It's not far, just over there.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "二人は戻ってお休み。あまり夜更かしすると、明日が辛いぞ。",
+   "en": "Go back to sleep, you two. If you stay\\nup too late, you'll have a rough day\\ntomorrow.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あ‥‥はい。アルルゥ、戻ろ。",
+   "en": "Ah, you're right. Aruruu, let's go.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ぷるぷるぷる…",
+   "en": "*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "エルルゥの言葉にアルルゥは首を横に振る。",
+   "en": "Aruruu shakes her head in response to\\nEruruu's instructions.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "アルルゥ？",
+   "en": "Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥アルルゥも行く。",
+   "en": "...Aruruu goes, too.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "は？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "行くって…",
+   "en": "\"Too\"?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "おと～さんが行くなら、アルルゥも行く～",
+   "en": "If daaaddy goes, Aruruu goes, too.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "もぉ、そんな眠そうな顔してワガママ言わないの。",
+   "en": "Ugh, with that sleepy face? Aruruu, stop \\nbeing childish.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "行くの～‥‥",
+   "en": "Goes...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "アルルゥは眠そうにヨタヨタと近づいてくると、ギュッと服をつかんでくる。",
+   "en": "Aruruu sleepily staggers over to me,\\nand tightly grabs ahold of my clothes.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "う…こ、困ったな…",
+   "en": "Ngh... Th-This girl...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "別にいいんじゃねぇのかい。どうせ、すぐそこだしなぁ。",
+   "en": "It's OK, I guess. It's just right \\nthere, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ホレ、こっちだ。",
+   "en": "C'mon, this way.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あれだよ、あれ。あれを見てくれや。",
+   "en": "That's it. That. Look at that.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あれは‥‥",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ああ、この間、あのクソ蟲共に持ってかれた、俺達のメシさ。",
+   "en": "Yeah, it's the food those assholes took \\nfrom us.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "戻ってきた？　何故‥‥",
+   "en": "It's back? How...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "もしかしてヌワンギが‥‥",
+   "en": "Could Nuwangi have...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "いや、そりゃあ違うだろうぜ。",
+   "en": "No, I don't think so.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "気持ちは分からんでもねえが…ヤツはもう昔のヌワンギじゃねぇ。",
+   "en": "It's not that I don't understand your \\nhopes, but... he's not the old \\nNuwangi anymore.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "昔の…あの頃の貧しかった生活を忘れてなかったら、これ以上俺達から絞り取ろうなんて考えもしなかったハズだ。",
+   "en": "If he hadn't forgotten how poor he used \\nto be back then, he wouldn't have \\ntried to take anything from us.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "忘れちまったのさ、贅沢な暮しに慣れちまってな。",
+   "en": "He's completely forgotten. He got too \\nused to his life of luxury.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "しかし、だとしたら誰が…",
+   "en": "But if that's the case, then who...?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "おばあちゃん？",
+   "en": "Grandma?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "あ…起きてきたの？",
+   "en": "Ah, are you awake?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ああ、年寄りは眠りが浅くてねぇ。",
+   "en": "Yes, the elderly sleep lightly.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "[村長*むらおさ]、実は━━",
+   "en": "Chief--",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ああ、話は聞いたよ。",
+   "en": "Yes, yes, I heard.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "きっと貧しいワシらを哀れんで、誰かが取り戻してくれたんじゃろ。",
+   "en": "Surely, someone took pity on us and \\nbrought it back.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "誰かは知らんが、ありがたい事じゃて。",
+   "en": "I don't know who would have done such a \\nthing, but I'm grateful.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "誰の仕業かも判らないのに、何故そこまで断言出来る…",
+   "en": "How can she make such an assertion\\nwithout knowing who did it?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "さぁ、ボサッとしとらんで運ばんかぇ。",
+   "en": "Now, let's stop dawdling.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ヨ～シ━━みんな、運ぶぞぉ！",
+   "en": "Alright! Let's get to work!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『お～う』",
+   "en": "\"Yeah!\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "これで当面の心配は無くなった。\\nだが、一体誰が‥‥んЧ",
+   "en": "Well, this solves our immediate problem,\\nbut who in the world...? Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "今の人影は‥‥",
+   "en": "That figure in the shadows was...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "どうかしたんですか？",
+   "en": "What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥いや、何でもないんだ。",
+   "en": "...Oh, it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "おと～さん‥‥",
+   "en": "Daaaddy...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "っと、そんな眠いのに我慢して。\\nさぁ、子供はもう寝る時間だ。",
+   "en": "Hey, I know you're sleepy, but hold on.\\nIt's time to put the children to bed.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ん└┐‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ほら、エルルゥも戻ろう。",
+   "en": "Come on, Eruruu. You should go back,\\ntoo.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "あ、ハイ。",
+   "en": "O-Oh, OK...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "\\n...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ム～？",
+   "en": "\\nUgh...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "それって、わたしも子供ってコトですか？",
+   "en": "\"It's time to put the children to bed.\" \\nDoes that mean I'm a child, too?\\nIs that what you think?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "い？　いや、別にそういう意味では…",
+   "en": "Oh, uh, no, I didn't really mean it\\nlike that...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "じゃあ、どういう意味ですか。",
+   "en": "Then what did you mean?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "どういう意味も何も、特に深い意味は‥‥ホ、ホラ、自分ももう寝るから。",
+   "en": "I, uh, didn't really mean anything by\\nit... H-Hey, look! *Yawn*... I'm going\\nto bed, too.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "む└┐",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ふぅ‥‥微妙な年頃なんだな",
+   "en": "*Sigh*... She's at that delicate age...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "確かあの影‥‥",
+   "en": "That figure...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "確かこっちの方だと思ったんだが‥‥\\n見失ったか",
+   "en": "I was sure it was over here, but...\\nI lost sight of him...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "っЧ　お前は‥‥",
+   "en": "...!? You...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "あの男、何故ここに‥‥まさか、あの男が",
+   "en": "Why was that guy here...?\\nCould he have...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "しかし、だとしたらあの男\\n━━奴は一体‥‥",
+   "en": "But, if it was him, why in the world\\nwould...?",
+   "pt": ""
+  }
+ ]
+}

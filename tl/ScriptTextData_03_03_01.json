@@ -1,0 +1,192 @@
+{
+ "file": "ScriptTextData_03_03_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あら‥‥どうぞ、お入りになって下さい。",
+   "en": "Oh, hello. Please, come in.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "中へ通されると、そこには先客がくつろぎながら酒を呑んでいた。",
+   "en": "As she leads me into her room, I see\\nthat she already has a guest, who is\\nrelaxing and drinking sake.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "もしかして、邪魔をしたか。",
+   "en": "Oh, am I interrupting?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふふっ、そんなことはありませんわ。\\nどうぞ、お座り下さいな。",
+   "en": "Hehe, no, not at all.\\nPlease have a seat.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "静かな‥‥",
+   "en": "It's awfully quiet...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ただ、静かな時間が流れてゆく‥‥",
+   "en": "The time is passing quite peacefully\\nhere...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "カルラとウルトリィは何を話すでもなく、ただゆったりとしていた。",
+   "en": "Karulau and Ulthury aren't even talking\\nabout anything. They're just relaxing\\ncomfortably.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "美味しいお酒ですわね。",
+   "en": "This sake is so delicious.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ええ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "やっと喋ったと思えば、たったそれだけの言葉が交わされただけで、再びゆったりと時間が流れだす。",
+   "en": "Just when I thought they might finally\\nstart talking, that's all they say\\nbefore calmly relaxing again.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "不思議な雰囲気だ。",
+   "en": "This feels really strange.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "会話の必要はない‥‥",
+   "en": "They don't need to talk...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "何の言葉も交わさないのに会話をしているような‥‥お互いが解り合っているような雰囲気。",
+   "en": "It feels like they completely understand\\neach other... Or like they're having a\\nconversation without saying a word.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そんな二人を見ていると、何故か気分がいい。",
+   "en": "And for some reason, I feel really at\\nease just watching them both do nothing\\ntogether.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "だから、黙ってそんな二人を\\n眺めていたが‥‥無粋な誘惑に勝てず、口を開いてしまう。",
+   "en": "So, I sit in silence, watching them...\\nEventually, I feel an overwhelming urge\\nto spoil the mood by opening my mouth...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "二人とも知り合いだったのか。",
+   "en": "So... do you two know each other?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "いや、この雰囲気からして、知り合いなどという程度のものではないのだろうな",
+   "en": "Judging by the atmosphere in the room\\nafter I asked that, the answer is\\nunequivocally, \"No.\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "しかし、片方は皇女。片方は[剣奴*ナクァン]。奇妙な組み合わせだが…",
+   "en": "After all, one is a princess and the\\nother is a gladiator. They make for\\nan unusual combination. However...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "はい。[私*わたくし]とカルラ━━",
+   "en": "Yes, Kar--",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ウルト。",
+   "en": "Uly.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "カルラはそう呼ぶと、片目を[瞑*つむ]って口元に人差し指を立てる。",
+   "en": "After speaking, Karulau closes one of\\nher eyes and puts her index finger up\\nto her lips.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "その目はまるで悪戯を楽しむように笑っていた。",
+   "en": "Her lip curls slightly upward while her\\neye is closed, making her expression\\nlook somewhat like a smile.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥なるほど。いい女は謎が多いか。",
+   "en": "...I see. A pretty woman hides many\\nsecrets, is that it?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ふふっ、その通りですわ。",
+   "en": "Hehe, precisely.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "少しからかったつもりが、いともあっさり返されてしまった。",
+   "en": "I was trying to tease her a little, but\\nshe easily turned it right around on me.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "そんなことより、一献[如何*いかが]。",
+   "en": "Never mind that. Would you like a\\ncup of sake?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そう言ってカルラは盃を投げてよこす。",
+   "en": "With that, she tosses a cup to me.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥いただこうか。",
+   "en": "...Sure.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "そうだな。今はただ、呑むとしよう。",
+   "en": "Very well, I'll just turn my\\nattention to drinking for now.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "久しぶりに、極上の酒となりそうだ。",
+   "en": "It occurs to me that it feels like\\nages since I've enjoyed a quality\\nsake like this.",
+   "pt": ""
+  }
+ ]
+}

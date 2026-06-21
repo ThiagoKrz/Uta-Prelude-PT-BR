@@ -1,0 +1,1188 @@
+{
+ "file": "ScriptTextData_98_26_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『オオオオオオオオオオオオオオЦЪ』",
+   "en": "\"AAAAAAAAAAAHHHHHHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『グ‥‥ぉ、何を━━』",
+   "en": "\"Guh... What art thou--\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『今だ、やれЦ』",
+   "en": "\"Now! Do it!!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『オ゛ォォォォォォォォォォォォォッЦ』",
+   "en": "\"AAAAAAAAAAAAHHHHHHHHHHHHHHHHH!!\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『まさか‥‥』",
+   "en": "\"Impossible...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『死なぬのなら、死ねぬのなら、二度と出られぬように封ずればいい！』",
+   "en": "\"If we cannot die... If we cannot die, \\nthen seal us away so that we may \\nnever escape!!\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『[地獄*ディネボクシリ]まで付き合ってもらうぞ！』",
+   "en": "\"We shall go to Denebokshiri together!\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『グ‥‥ゥゥ、何を[躊躇*ためら]っているЦ　ウルトЦ』",
+   "en": "\"Ngh... Grahh... Uly! Why art thou hesitating!?\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥ですが‥‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "始祖様‥‥",
+   "en": "The progenitor...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "お父様の言うとおりにしてあげて。",
+   "en": "Please do as my father says.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "[私*わたくし]に‥‥[私*わたくし]にも大罪を犯せと‥‥",
+   "en": "For me to... commit such a horrible sin...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "お怨みいたします‥‥[私*わたくし]は‥‥",
+   "en": "I-I cannot bear to...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "その罪、一緒に背負ってあげる。",
+   "en": "We'll bear that guilt together.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "だから、この子を返すね。",
+   "en": "I'll return her to you.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "可愛がってあげて‥‥",
+   "en": "Take care of her...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ただいま‥‥お姉様‥‥",
+   "en": "I'm back, Sis...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "カミュ‥‥？",
+   "en": "Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お姉様ぁぁЦЪ",
+   "en": "Sis!!!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『グ‥‥モウ‥‥』",
+   "en": "\"Agh... enough...\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『これでいい‥‥』",
+   "en": "\"This is it...\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『これで‥‥‥‥』",
+   "en": "\"This is...\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『本当に、そう思うか』",
+   "en": "\"Dost thou truly believe so?\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『━━Ч』",
+   "en": "\"--!?\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『我等が一所に留まるという事が何を意味するか』",
+   "en": "\"Dost thou not understand what it meaneth\\nfor both of us to be in one place?\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『どういう事だ‥‥！』",
+   "en": "\"What do you mean...!?\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『これでもまだ思い出せぬか』",
+   "en": "\"Hast thou still not recalled?\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ただいま。今戻ったぞ。",
+   "en": "I've just made it back.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "おかえりなさイ。",
+   "en": "Welcome back.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ふふ、よく寝ているな。",
+   "en": "Heh, she's sleeping well.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "寝てばっかりでス。",
+   "en": "She's always sleeping.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "寝る子は育つと言うからな。きっと元気な子に育つぞ。",
+   "en": "A sleeping child is growing. I'm sure \\nshe'll grow up to be rowdy.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "女の子だから、あまり元気すぎると困るですヨ。",
+   "en": "I hope she won't be too rowdy.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "はは、そうだな。",
+   "en": "Haha, you're right.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "そうだ…これを。",
+   "en": "Oh, this is for you.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "これっテ…",
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ミズシマさんが渡してくれた鍵だ。",
+   "en": "It's the key Mizushima gave us.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "もう必要のないものだが、お前の『おとうさん』がくれた大切なものだ。",
+   "en": "We don't need it anymore, but it's a \\ngift from your \"father\".",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "これをこうしてヒモで結んで、この子の首に掛けてあげれば…",
+   "en": "Take a string and tie it like this. \\nPut it around her neck...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "御守りみたいですネ。",
+   "en": "It's like a good luck charm.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ああ、この子が大きくなっても、ずっと大切にしてくれればいいんだがな。",
+   "en": "Yeah, I hope she'll be able to treasure \\nit forever even after she grows up.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "きっと大切にしてくれまス。",
+   "en": "I'm sure she'll take good care of it.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "きっと‥‥",
+   "en": "I'm sure...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "そうだな‥‥",
+   "en": "You're right...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "この子に…幸多からんことを‥‥",
+   "en": "I wish the very best... for this child.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "サンプルを回収しました。第二段階に移行します。",
+   "en": "We've retrieved the sample. \\nProceeding to stage two.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "返して‥‥返しテ‥‥",
+   "en": "Give her back...! Give her back!!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "赤ちゃん、私の、私達の‥‥！",
+   "en": "My baby... Our baby...!!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "失敗作の分際が、触るな！",
+   "en": "Don't touch me, failure!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "あうッ‥‥Ц",
+   "en": "Ahh...!!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ミコトЦ",
+   "en": "Mikoto!! ",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "　貴様等アッЦ",
+   "en": "You bastards...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "お迎えに上がりました、アイスマン。",
+   "en": "We've come for you, Iceman.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "我々と一緒に戻っていただきます。",
+   "en": "Come back with us.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥こんなことをされて、言う事を素直に聞くとでも思っているのか？",
+   "en": "...Do you really think we'll listen\\nobediently when you're doing shit\\nlike this!?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "お止め下さい。抵抗なされる場合は、強制的にでも連れてくるよう命令されています。",
+   "en": "Stop. We have orders to take you back. \\nWe are authorized to use force if you \\nresist.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "このアベル・カムルに素手で挑むほど愚かではありますまい。",
+   "en": "You're not foolish enough to challenge an Abel Kamul empty-handed, are you?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "か、返して‥‥わたしノ‥‥",
+   "en": "G-Give her back... my baby...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "しつこい。",
+   "en": "How stupidly stubborn!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ミコト！　ミコトぉぉぉぉぉぉぉぉぉぉЦ",
+   "en": "Mikoto!\\nMikotoooooooo!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "うおおおぉぉぉぉぉぉぉぉぉぉッЦ",
+   "en": "Ahhhhhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "目標、攻撃を開始。捕獲します。",
+   "en": "Commencing attack on target. Capturing.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "う‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『お目覚めかねアイスマン』",
+   "en": "\"You're awake, Iceman.\"",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "命令の手違いで、少々手荒な真似をしてしまったようだね。",
+   "en": "It looks like they disobeyed my orders \\nand were a little too rough with you.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "許してくれたまえ。",
+   "en": "Forgive us.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "お前等‥‥",
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ミズシマがキミに有ること無いこと吹き込んだようだが、信じないでくれたまえ。",
+   "en": "It appears Mizushima told you some half-truths. As you know, half-truths are half-lies, so don't believe him.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "我々としては、キミとは良き関係でいたいのだよ。",
+   "en": "We wish to maintain good relations with you.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "そのようなことを今更言うのか？",
+   "en": "You're saying something like this...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "あんな事をしておきながら‥‥！",
+   "en": "...after all you've done to me...!?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "だが正直、キミが戻って来てくれたおかげで助かったよ。",
+   "en": "Your return has really helped us.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "キミの居ない間、かわりに６３号を復元して研究を続けていたんだが、これがなかなかのじゃじゃ馬でね。",
+   "en": "We were able to restore Number 63 and \\ncontinue our research in your absence, \\nbut she's a little out of control.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "これでもう、６３号の方の計画は凍結できる。",
+   "en": "Now we can put a stop to it.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "見てくれたまえ、これを。キミの仮面の[複製品*レプリカ]だよ。",
+   "en": "Take a look at this. It's a replica of \\nyour mask.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "少し形が変わってしまったが、キミのものとほぼ同じ機能を備えている。",
+   "en": "The shape is somewhat different, but \\nit's equipped with mostly the same \\nfunctions as your mask.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "素晴らしいよ、これは。これをつけているだけで力が湧き上がる。",
+   "en": "This is so amazing. Just wearing it \\nmakes me feel the power coursing \\nthrough me...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "代謝能力や免疫力なども、これまでの比ではない。",
+   "en": "The metabolism, the immune system, \\neverything... Nothing can compare \\nto this.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "我々が再び地上の主となる日も近い。",
+   "en": "The day when we can return to the \\nsurface once more is approaching.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "だが、これにはまだ不鮮明なことが\\n多くてね。我々としては、是非とも\\nその謎を解き明かしたいのだよ。",
+   "en": "...But so much is still unclear to us. \\nWe really would like for you to help us \\nin solving these mysteries, Iceman.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ミコトは‥‥",
+   "en": "Mikoto...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ミコトは、娘はどうした！",
+   "en": "What have you done to my wife and \\nchild!? Where's Mikoto!?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ミコト？",
+   "en": "Mikoto?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ああ、あの実験体かね。",
+   "en": "Oh, you mean that Decoy.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "母胎となった貴重なサンプルだ。解体して大切に保管してある。",
+   "en": "She's a valuable sample now that she has \\nprocreated. We've disassembled her and \\npreserved her carefully.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "サン…プ‥‥解体…？",
+   "en": "Disassembled...?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "なぁに、気にすることはない。",
+   "en": "Ahh, there's nothing to worry about.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "あんなのが好みなら、同じものを十体でも二十体でも好きなだけ造ってやろうじゃないか。",
+   "en": "If that's the type of girl you like, \\nwe can make ten or twenty more for you.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "子供もキミと同様の特別な待遇を与えている。何も心配はいらない。",
+   "en": "Your child will receive the same \\nspecial treatment as you, so there's \\nabsolutely no reason to worry at all.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "な‥‥",
+   "en": "Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "お‥‥ぉ‥‥",
+   "en": "Oh... ohh...!!",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "『ソンナニ…』",
+   "en": "\"Thou yearnest...\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "『ソンナニ強イ肉体ガ欲シイカ…』",
+   "en": "\"Thou yearnest for a powerful body\\nso strongly...\"",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ひッ‥‥？",
+   "en": "Eeek...!?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "『ソンナニ死ナナイ[躰*カラダ]ガ欲シイカ…』",
+   "en": "\"Thou yearnest for a body that will\\nnever die...?\"",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "何だ‥‥何だこれは‥‥",
+   "en": "What...? What's happening...?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "『ナラバ‥‥』",
+   "en": "\"Then...\"",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "『ナラバソノ望ミ‥‥』",
+   "en": "\"Then... that wish...\"",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "『{W8}叶{W8}エ{W8}テ{W8}ヤ{W8}ロ{W8}ウ{W8}』",
+   "en": "\"Shall{W8} be{W8} granted{W8}...\"",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ひいいいいいぃぃぃッ！",
+   "en": "EEEEEEEEEK!!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "『未来永劫生キ続ケル、不死ノ[躰*カラダ]ニシテヤロウ！』",
+   "en": "\"Continue to live forever. \\nI shall make thy body immortal!\"",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "お‥‥ォ。",
+   "en": "O-Oohh...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "力が‥‥",
+   "en": "My strength...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "からダ‥‥が‥‥トケ…る‥‥",
+   "en": "My body... is... melting...?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "お{W8}…{W8}お{W8}‥{W8}‥",
+   "en": "Oh{W8}...{W8} oh{W8}...{W8}...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ォォォォォォォォォン。",
+   "en": "Ooooooohhh...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "オォォォォォォォォォン━━",
+   "en": "Oooooooooohhhh--",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "くそッ！　何だッ、何なんだこのドロドロしたのは━━！",
+   "en": "Dammit! What the hell is this thing!?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "たっ、助けて、喰われる‥‥ひいいぃぃいぃいいぃぃぃЦЪ",
+   "en": "H-Help, I'm gonna get eaten... \\nEEEEEEKK!!!!",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "だ、大丈夫か、マツオ┻╋┳ッЦ",
+   "en": "A-Are you alright, Matsuo--!?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "マ、マツオ‥‥Ц",
+   "en": "M-Matsuo...!!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "なっЧ　そんな…！　取り込まれて、中で溶かされている‥‥？",
+   "en": "What!? No...! They were absorbed...?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "こ、こんな生物がいるというのかЧこんな、ただの赤い肉塊のような生物が━━！",
+   "en": "Wh-What is that creature!?\\nA... red, living blob--!?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "いや、そもそも生物なのか？",
+   "en": "No, wait, is it even alive!?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "信じられん、信じられん‥‥‥",
+   "en": "I can't believe this...\\nI can't believe this...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "う、は、わ、ああああああああぁぁぁぁぁぁ‥‥",
+   "en": "Wh-Wh-Whaaaaaaaaaaaa...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "駄目だ、効かないッ‥‥Ц",
+   "en": "It's no use! It won't work...!!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "どうしたら、どうしたらいいんだЦ",
+   "en": "What should... what should we do!?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ぐえぇぇえぇ‥‥",
+   "en": "Gaaaaaaaaaaaahh...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "第６、第８研究室全滅ですЦ",
+   "en": "Labs 6 and 8 have been annihilated!!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "駄目です、歯が立ちません！",
+   "en": "It's no use! We can't do a thing!!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "母体、移動します！",
+   "en": "Move 3510's body!",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "投入したアベル・カムルはどうなったЧ",
+   "en": "What about the Abel Kamuls we dispatched!?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "応答ありません。",
+   "en": "No response!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "何で下からこんなモノが‥‥下の連中は何をやりやがったЩ",
+   "en": "Where did this thing come from...? \\nWhat the hell did those guys \\ndownstairs do!!?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "アマテラスが作動します！　照射まで\\n約３０秒！",
+   "en": "Activating Amaterasu! Thirty seconds \\nuntil we fire!",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "ちょっと待てЦ\\nこっちにはまだ人が残っているんだぞЦ",
+   "en": "Wait!! We still have people over here!!",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "まさかあいつ等、俺達ごと斬り捨てる\\n気かЦ",
+   "en": "Are they really going to abandon us!?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "停止信号‥‥駄目です、受け付けませんЦ",
+   "en": "Sending a stop signal... \\nNo, it won't go through!!",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "く、く、糞が┻╋┳ッ！　殺してやる！\\n殺してやるぅЦ",
+   "en": "D-D-Damn them--! I'll kill them...!\\nI'll kill them!!",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "ちょ、直撃しますЦ",
+   "en": "It-It's a direct hit!!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "イヤだ‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "イヤだ、死にたく━━\\nうああああああああああああああああЦ",
+   "en": "No, I don't wanna die--\\nAAAAAAAAAAAAHHHH!!!!!",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "‥‥‥‥ッ？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "ど‥‥どうした、何も起こらないのか。",
+   "en": "Wh-What's going on? Nothing's happening?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "『「コロシテヤル」』",
+   "en": "\"I'll kill them...\"",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "━━Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "なん‥‥ですか‥‥今の声‥‥",
+   "en": "What... what was that... voice...?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "『ソレガ汝等ノ次ノ願イカ』",
+   "en": "\"Was that not thy next wish?\"",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "他地区消滅。応答、ありません‥‥！",
+   "en": "All other districts have been destroyed. \\nNo response elsewhere!",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "馬鹿な‥‥",
+   "en": "Impossible...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "こ、この映像は‥‥た、大陸が！",
+   "en": "Th-This image is... th-the surface!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "故障じゃないのかЧ",
+   "en": "Is it malfunctioning!?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "し、しんじられん‥‥！",
+   "en": "I-I can't believe this...!",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "『「死ニタクナイ」』",
+   "en": "\"I don't wanna die...\"",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "『ソウカ‥‥汝等モ永遠ニ生キタイカ』",
+   "en": "\"Is that so... So thou wishest to live\\nfor all eternity...\"",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "ヒッ‥‥",
+   "en": "Eeek...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "い‥‥",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "いやだ‥‥",
+   "en": "\\nNo...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "『{W8}ソ{W8}ウ{W8}レ{W8}』",
+   "en": "\"As{W8} thou{W8} wishest{W8}.\"",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "いやだぁぁぁぁぁぁぁ。",
+   "en": "NOOOOOO!!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "ひぁЧ　[躰*からだ]が‥‥からだがぁぁぁぁぁぁぁ。",
+   "en": "AAAH!? My body... my bodyyyyyy...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "ひぃぃぃぃいいいいっ！",
+   "en": "EEEEEEEK!!",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "あぁぁぁぁぁぁぁ‥‥ぉぉ。",
+   "en": "Aaahh...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "そ、そんな‥‥！おぁあああああああ！",
+   "en": "It-It can't be...!\\nAAAAAAHH!!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}ォ{W8}ォ{W8}。",
+   "en": "...{W8}...{W8}...{W8}O-{W8}Oh{W8}.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "『クククク‥‥』",
+   "en": "\"Heheheh...\"",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "『クハハハハハハハハハ━━』",
+   "en": "\"Ahahahahaha--\"",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "『サァ、望ミヲ言エ』",
+   "en": "\"Come, state thy wish.\"",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "ヤメロ…",
+   "en": "Stop...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "ヤメロ‥‥",
+   "en": "Stop...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "誰カ止メテクレ。",
+   "en": "Someone, stop me...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "『カハハハハハハハハハハハハハハ』",
+   "en": "\"Ahahahahaha...\"",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "我ヲ‥‥止メヨ。",
+   "en": "Stop... me...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "ソレガ叶ワヌナラ。",
+   "en": "If that isn't possible...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "滅セヨ。",
+   "en": "Destroy...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "我ヲ滅セヨ！",
+   "en": "Destroy me...!",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "我ヲ滅セヨォォォォォォォォォЦ",
+   "en": "DESTROY MEEEEEEEEEEEEEEEE!!",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "『ウン…いいよ‥‥』",
+   "en": "\"Hm... alright.\"",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "『━━Ч』",
+   "en": "\"!?\"",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "ムツミ‥‥？",
+   "en": "Mutsumi...?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "『そうだよ』",
+   "en": "\"Yes.\"",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "『それが‥‥お父様の望みなら‥‥』",
+   "en": "\"If that... is what you wish for, Father...\"",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "『お父様の望みは‥‥わたしの望み‥‥』",
+   "en": "\"Your wish... is my wish, too...\"",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "『だから…』",
+   "en": "\"So...\"",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "『だから‥‥』",
+   "en": "\"That's why...\"",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "『アマテラス強制介入、照射準備』",
+   "en": "\"Overriding control of Amaterasu. \\nPreparing to fire.\"",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "『オ{W8}ト{W8}ウ{W8}サ{W8}マ{W8}を{W8}殺{W8}し{W8}て{W8}あ{W8}げ{W8}る{W8}』",
+   "en": "\"I'll {W8}kill {W8}you, {W8}my {W8}dear {W8}fa{W8}ther.{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "『さよなら』",
+   "en": "\"Goodbye.\"",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "『ダガ‥‥』",
+   "en": "\"However...\"",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "『ムツミモ我ヲ滅スルコトハ出来ナカッタ…』",
+   "en": "\"Mutsumi could not destroy me...\"",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "『ヤムナク…ムツミハ我ヲコノ地ニ封ジタ』",
+   "en": "\"Instead... she sealed me within this land.\"",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "『ダガ、封ジラレル前ニ分カレタ心ハソノ\\n後モ戻ル事ハナク、我等ハソノママ眠リニ\\nツイタ』",
+   "en": "\"But before we were sealed, we fell \\nasleep with a broken heart... \\nthat could never be mended...\"",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "『長キ眠リノ間、我等ノ分カレタ心ハ次第ニ\\nフタツノ独立シタ存在トナリ』",
+   "en": "\"As we slept through the years... \\nour broken heart gradually became two \\ndistinct entities...\"",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "『ソシテ我等ヘノ呪縛モ数百年ノ時ヲ経テ\\n次第ニ弱マリ、我等ハ眠リト目覚メヲ繰リ\\n返スヨウニナッタ』",
+   "en": "\"After hundreds of years, the seal grew \\nweaker, and we alternated between waking \\nand sleeping...\"",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "『目覚メテハ、地ニ[出*イ]デテ人ヲヨリ高ミヘト\\n[誘*イザナ]ウ為ニ干渉シ』",
+   "en": "\"While awake, we interfered so mankind \\ncould reach greater heights.\"",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "『力ヲ使イ果タシテハ再ビ深淵ヘト戻リ、\\n眠リニツイタ』",
+   "en": "\"After using all of our power, we \\nreturned to the abyss and slumbered.\"",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "『ダガ我等ハオ互イ、時ヲ同ジクシテ眠ル事ハナイ』",
+   "en": "\"But we did not sleep at the same time.\"",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "『{W8}ナ{W8}ゼ{W8}ナ{W8}ラ{W8}‥{W8}‥{W8}‥{W8}』",
+   "en": "\"Because{W8}...{W8}...{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "『{W8}我{W8}等{W8}ヲ{W8}同{W8}時{W8}ニ{W8}封{W8}ズ{W8}ル{W8}‥{W8}‥{W8}ソ{W8}レ{W8}ハ{W8}弐{W8}ガ{W8}壱{W8}ニ{W8}戻{W8}ル{W8}コ{W8}ト{W8}』",
+   "en": "\"{W8}To{W8} seal{W8} us{W8} together{W8}...{W8} \\nThat{W8} is{W8} two{W8} becoming{W8} one.\"",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "『{W8}我{W8}ハ{W8}‥{W8}‥{W8}』",
+   "en": "\"{W8}I{W8} am{W8}...{W8}...\"",
+   "pt": ""
+  }
+ ]
+}

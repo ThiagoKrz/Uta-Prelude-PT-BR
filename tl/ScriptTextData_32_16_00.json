@@ -1,0 +1,648 @@
+{
+ "file": "ScriptTextData_32_16_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "うぐッ！",
+   "en": "Ugh!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "クッチャ・ケッチャ皇、オリカカン…",
+   "en": "Orikakan, owlo of Kucca Kecca...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "本当に私の‥‥",
+   "en": "Are you really my...?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥フ‥‥フハハ‥‥",
+   "en": "...Heh... Hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "クハハハハハハハハハハハハハハハЦ",
+   "en": "Hahahahahahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "どうだ今の気分は‥‥",
+   "en": "How are you feeling now...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "己が妻を殺し‥‥子を殺し‥‥\\n余から全てを奪い、[晒*さら]し者にする。",
+   "en": "You killed your wife... killed your own \\nchild... You took everything from me \\nand disgraced me.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "さぞ、最高の気分なのだろうなЦ",
+   "en": "You must be ecstatic now!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "さぁどうした、殺すがいい。",
+   "en": "Come now. Kill me.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "我が妹にしたように貴様の手で殺すがいい、ラクシャインЦ",
+   "en": "Kill me yourself! As you killed my \\nyounger sister, Rakshain!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "違う…",
+   "en": "You're wrong...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "私はハクオロだ‥‥\\nラクシャインなどではない‥‥",
+   "en": "My name is Hakuowlo... not Rakshain...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "戯言を…",
+   "en": "Nonsense.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "記憶を失ったなどと言って騙そうなどと、そうはいかぬ。",
+   "en": "You think to lie about having lost your \\nmemories, but this ruse will not \\nfool me.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "違う…",
+   "en": "You're wrong...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "例え記憶を無くしたとて、貴様の罪は\\n消えぬわЦ",
+   "en": "And even if you've truly forgotten, \\nyour crimes will not disappear like \\nyour memories!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "違う…",
+   "en": "Wrong...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "違う‥‥",
+   "en": "Wrong...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "違う、私は━━…",
+   "en": "You're wrong, my name is...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『違いますЦ』",
+   "en": "\"Wrong!!\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "このヒトはハクオロさんです！\\nラクシャインなんてヒトじゃありませんЦ",
+   "en": "His name is Hakuowlo! He's not this \\n\"Rakshain\" person at all!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "小娘が何をほざくかЦ",
+   "en": "What are you blabbering about, little \\ngirl!?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "この男は卑怯で愚劣で非道な我が義弟よЦ",
+   "en": "This man is my fiendish brother-in-\\nlaw! He's a coward and a fool!!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥たは‥‥んですか？",
+   "en": "...you... different...?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あなたは‥‥違うんですか‥‥？",
+   "en": "Are you... any different...?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "それじゃあ、あなたは違うんですかЦ",
+   "en": "I said, are you any different!?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ぬぐ━━",
+   "en": "Ngh--",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何の罪もないヒト達を襲っておいて‥‥",
+   "en": "You've attacked innocent people...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "あなたが言うそのヒトと、\\nあなたの何が違うっていうんですかЦ",
+   "en": "How are you any different from the \\nperson you've been yelling about!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "返してください‥‥",
+   "en": "Give them back...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ソポク姉さんを‥‥テオロさんを‥‥みんなを‥‥",
+   "en": "Sopoku... Teoro... Everyone...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "わたしの家族を返してくださいЦ",
+   "en": "Give me back my family!!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "絞り出すような叫びだった。",
+   "en": "Her scream rings out like a deafening\\nroar.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "これまでエルルゥが見せたことのない、\\n痛々しいまでの叫び声。",
+   "en": "I've never heard Eruruu scream so\\nloudly, it hurts.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "その気迫に圧されたのか、\\n辺りはしんと静まりかえった。",
+   "en": "Everyone around her falls silent, as if\\nthey are overwhelmed by her emotions.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "な‥‥にを。",
+   "en": "What... are you...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "非道いのは‥‥非道いのは‥‥‥",
+   "en": "The fiendish one is...!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "エルルゥ、もうよすんだ。",
+   "en": "Eruruu, please stop.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "でも‥‥でも‥‥",
+   "en": "But... But...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "お前は憎しみに囚われてはいけない。",
+   "en": "You cannot let hatred grab ahold of you.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "勝手なことなのは判っている。\\nだが‥‥頼む。",
+   "en": "I know this is a selfish thing to ask,\\nbut... please.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ハクオロ…さん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥はい。",
+   "en": "...Alright.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ゴシゴシゴシ…",
+   "en": "*Scrub*...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "わたしは‥‥ハクオロさんを信じます。",
+   "en": "I'll believe in you, Hakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ハクオロさんは、\\nラクシャインなんてヒトじゃありません。",
+   "en": "Hakuowlo isn't this \"Rakshain\" person \\nat all.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "まだぬかすか！　余がラクシャインを\\n見間違えるとでも━━…Ч",
+   "en": "More nonsense! Are you suggesting that \\nI mistook him for Rakshain...!?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "そう言いかけたとき、オリカカン皇の表情が、信じられないようなものを見たように\\n呆然となる。",
+   "en": "The moment he says that, Emperor\\nOrikakan's expression changes, as if\\nhe finally considered the unthinkable.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "誰だ‥‥",
+   "en": "Who are you...?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "貴様は一体‥‥何者だЩ",
+   "en": "Who... in the world are you!!?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "違う‥‥ラクシャインではない‥‥",
+   "en": "No... You are not Rakshain...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "馬鹿な‥‥今さっきまでは確かに‥‥",
+   "en": "Impossible, until now... you... you...!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "これはどういう‥‥\\nそうか、影を使って余を謀る気だなЦ",
+   "en": "What is this!? ...I see. You intended \\nto use the shadows to deceive me!!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "出てこいラクシャイン！\\n今更、余の顔を見れぬと言うのでは\\nあるまいなЦ",
+   "en": "Show yourself, Rakshain! Do not tell me \\nyou are incapable of looking at me \\nnow!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "どうした、何故出てこぬЦ",
+   "en": "What's wrong!? Why do you not show \\nyourself!?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "やっぱり‥‥",
+   "en": "I was right...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "やっぱりハクオロさんはラクシャイン\\nなんてヒトじゃ‥‥",
+   "en": "Hakuowlo isn't Rakshain after all.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "人違いであろう筈がないЦ",
+   "en": "I could not have been mistaken!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "確かに、確かにここにラクシャインが\\n居たのだЦ　人違いなど━━",
+   "en": "I am sure... I am sure Rakshain was \\nhere!! I could not have been mistaken--",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "惑わされましたね。",
+   "en": "Could you have been deceived?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "━━━━Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "惑わされる？",
+   "en": "Deceived?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "相手に強い暗示をかけ、偽りの記憶や\\n映像を信じ込ませることです。",
+   "en": "A hypnotic spell was cast on him, and \\nhe was convinced by false memories \\nand images implanted in his mind.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "かけられた相手が、それを事実として\\n望めば望むほど術は解けにくくなります。",
+   "en": "The more he wishes for it to be the \\ntruth, the harder it becomes to break \\nfree from the spell.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "オリカカン皇は仇の存在を求め、\\nそれにつけ込まれた…と。",
+   "en": "Emperor Orikakan sought vengeance,\\nand the spell fed on that.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "だ、黙れЦ",
+   "en": "S-Silence!!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "余はそんなこと信じぬぞЦ",
+   "en": "I will not believe such a thing!!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "そんな戯言‥‥‥‥",
+   "en": "What nonsense...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "まさか‥‥",
+   "en": "Impossible...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "まさか、あの男‥‥",
+   "en": "Do not tell me... That man...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あの男？",
+   "en": "That man?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "お‥‥おのれェェェェェェェェェェ、\\nよくも余を謀ってくれたなЦ",
+   "en": "C-Curse youuuuuu! How dare you deceive \\nme!!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "あれは、すべて余を。",
+   "en": "...All that... to deceive me--",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "━━カッЧ",
+   "en": "\\nAgh!!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "クヘッ、カハッ、\\nゲェェェェェェェェェェェェェェェェェェ\\nェェェェェェェェェェェェェェェッЦ",
+   "en": "*Cough* *groan* *choke*...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "なッЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ぎぃぃぃぃ、ぎぃぃぃぃ、\\nぎひぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃぃЦ",
+   "en": "UGHHHH, guh, guuuuuuuuuhh!!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "毒矢━━聖上を御守せよЦ",
+   "en": "A poison dart--!\\nProtect His Majesty!!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "オリカカン皇…",
+   "en": "Emperor Orikakan...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "口から泡を吹いて‥‥\\n駄目だ、既に息をしていない",
+   "en": "He's foaming at the mouth... It's too\\nlate, he's no longer breathing.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "糞ッ━━やった奴は、まだ近くに潜んで\\nいるはずだЦ　貴様等、草の根分けてでも探し出せЦ",
+   "en": "Dammit... The bastard who did this must \\nstill be hiding nearby!! Search for him, \\neven if you have to uproot the grass!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "『ハッЦ』",
+   "en": "\"Yes, sir!!\"",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "これは一体…",
+   "en": "What is going on...?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "聖上、これを…",
+   "en": "Here, Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "これは‥‥針。吹矢か。",
+   "en": "This is... a dart... from a blowgun?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "オリカカン皇の首筋に刺さっていました。",
+   "en": "It pierced Emperor Orikakan in the neck.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "口封じ‥‥か。",
+   "en": "To silence him... huh?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "おそらくは…",
+   "en": "I suspect so.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "つまりは‥‥",
+   "en": "In other words...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "私も‥‥この男も‥‥踊らされていたと。",
+   "en": "This man... and I... were manipulated.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "何の為の‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "何の為の[戦*いくさ]だ…",
+   "en": "Why did we fight...?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "何の為に、みんなは‥‥",
+   "en": "Why did everyone...?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "ハクオロさん…",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ベナウィ、この[戦*いくさ]を画策した奴を、\\n何としてでも突き止めろ。",
+   "en": "Benawi, we must identify the person\\nresponsible for arranging this war,\\nby any means necessary.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "何としてもだЦ",
+   "en": "No matter what!!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "御意に。",
+   "en": "Of course.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "file": "ScriptTextData_43_03_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "にゃもっ━━",
+   "en": "Nyaaahh--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "グギ～‥‥",
+   "en": "Guu... gi...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "やれやれ、ちょいと手こずらせてくれたな。",
+   "en": "Oh, geez, you've been giving me a \\nhard time.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "クッ━━",
+   "en": "Urgh--",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あぃたたた‥‥\\nお嬢様～、どうしましょう～",
+   "en": "Ow, ow, ow, ow--\\nPrincess, what shall we dooo?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "こうなったら‥‥\\nノポン、アレは出来ておるかぇ。",
+   "en": "Since it's come to this... \\nNopon, is it ready?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "アレって‥‥まさかアレですかぁЧ",
+   "en": "You don't mean... \"that\"!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ですがアレはぁ━━",
+   "en": "B-But that's--",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "今使わんで、いつ使うんかいや。",
+   "en": "It's now or never! Come on--",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "かしこまりましたですよ。では━━",
+   "en": "Understood... Well, then--",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "おっと。",
+   "en": "Stop right there.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ぬひ‥‥",
+   "en": "Eep...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "もう同じ手は喰わん。\\nまさか二度も逃げられると思ったのか？",
+   "en": "I won't fall for the same trick twice. \\nDid you honestly think I'd allow you \\nto slip away again?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "お、お嬢様ぁぁ～",
+   "en": "P-Princeeeeeeeeess...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "く‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ゥギギッ！",
+   "en": "Gii... gii!!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あ‥‥いけないЦ　若様、離れてЦ",
+   "en": "...Oh, no!! Young master, stay back!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "━━何？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "　ブリッ、ムリムリムリムリッ━━",
+   "en": "*Plop*...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ギーッ！",
+   "en": "Gii!!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "　ヒュン━━",
+   "en": "*Swoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥ベチャ！",
+   "en": "\\n*Splat!*",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "うぶァЧ",
+   "en": "Gaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "　ヒュン、ヒュン、ヒュン━━‥‥‥‥",
+   "en": "*Swoosh* *swoosh* *swoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "　ベチャ、ブチュッ、ビチュ！",
+   "en": "*Splat!* *Splat!* *Splat!*",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "うっ、{W30}あぐっ、{W30}うべッ━━",
+   "en": "Ugh, {W30}ack, {W30}blegh--!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ああっ、若様が‥‥",
+   "en": "Ah, young master...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "若様が汚物まみれに‥‥",
+   "en": "The young master is covered in...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "グゲッ、ゲッ、ゲッ、ゲッ。",
+   "en": "Gehh, geh, geh...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "　ヒュン、ヒュン━━",
+   "en": "*Swoosh* *swoosh*...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "おのれッЦ",
+   "en": "Curse you!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "うばァЩ　め、目にィィ━━Ц",
+   "en": "Bah!!! M-My eyes--!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "わ、若様‥‥",
+   "en": "Y-Young master...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "まるで、どっかの誰かさんが憑依\\nしたみてえだ。まさか、あの姉ちゃんの身に何かあったとかじゃねぇだろうな。",
+   "en": "It looks like he's the one with bad \\nluck if Touka's not here. Don't tell me \\nsomething's happened to her, too...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "━━ィ、クシュンЦ",
+   "en": "Achoo!!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "う゛ぅ‥‥",
+   "en": "Urg...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あら、風邪ですの？",
+   "en": "Oh, have you caught a cold?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "いや、違うとは思うが、何か‥‥\\nムズムズと‥‥━━",
+   "en": "No, it is something different.\\nSomehow... itchy? ",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ィ、クシュン！",
+   "en": "A-Achoo!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "今だよッ！",
+   "en": "Now!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "お━━",
+   "en": "Hey--",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "追う必要はありません。",
+   "en": "There is no need to chase them.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "以前、この先にインカラ皇の\\n別邸がありました。彼女らの向かう先は、\\nおそらくそこでしょう。",
+   "en": "In times past, the royal villa was just \\nahead. Presumably, that is their \\ndestination.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ですが大将、そのまま逃げられでもしたらどうするんで？",
+   "en": "But General, what are we gonna do if \\nthey get away?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "大将、まさか‥‥",
+   "en": "General, don't tell me...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "何か策があるようでしたから、こちら側も体勢を万全にして行った方が良いでしょう。",
+   "en": "They have some sort of scheme in place. \\nIt would be better for us to be at our \\nbest.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "くぉぉぉ‥‥",
+   "en": "Guhhhh...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "わ、若様、大丈夫ですか？",
+   "en": "Y-Young master, are you alright?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "若様ぁ。",
+   "en": "Young master...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "まぁ、そうスね。",
+   "en": "Yeah, you're right.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "しっかし、あのちっこい姫さんが‥‥",
+   "en": "But that tiny princess from back in \\nthe day...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "そういえばカムチャタール様は子供の頃、クロウによく懐いていましたね。",
+   "en": "...When Princess Kamuchataal was young, \\nshe was fairly attached to you, Kurou.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "懐いてたっていうか、散々ワガママを\\n言われた気がしやすが‥‥",
+   "en": "Attached to me? It felt more like she \\nwas ordering me around all the time...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "まぁ、信頼してくれてたみたいでしたから、悪い気はしやせんでしたがね。",
+   "en": "But it felt like she trusted me, so I \\ndidn't get too upset about it.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "時の流れってのは‥‥残酷ですねぇ。",
+   "en": "Time has been so... cruel to her.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ええ‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ですがクロウ、判っているとは思いますが、私情は禁物です。",
+   "en": "However... I believe you are aware, \\nKurou, but personal feelings must be \\navoided.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ええ、判ってやす。判ってやすって‥‥",
+   "en": "Yeah, I know, I know...",
+   "pt": ""
+  }
+ ]
+}

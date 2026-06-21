@@ -1,0 +1,318 @@
+{
+ "file": "ScriptTextData_31_10_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どうぞ、これで少し休憩してください。",
+   "en": "Here, please have some tea. Take a \\nshort break.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ん‥‥ああ、すまない。",
+   "en": "Huh? ...Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Ahhh...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "おばあちゃんが、悩みで行き詰まった時、その事ばかりを考えてたら、かえって抜け出せないって言ってました。",
+   "en": "Grandma used to tell me that if I kept \\nthinking about something I was stuck \\non, I would remain stuck forever.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そんな時は、お茶でも飲んでくつろぐのが一番だって。",
+   "en": "At times like these, it's best to relax \\nand drink tea.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そうだな‥‥そうかもしれない。",
+   "en": "I see... There is some wisdom to that.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "はいっ。",
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Ahhh...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "一つ、妙な事がある。",
+   "en": "One thing is still bothering me.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "妙な事…ですかШ",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "クッチャ・ケッチャは、そのほぼ全体が平原となっているのは知っているな。",
+   "en": "Kucca Kecca knows that their region is\\nalmost entirely made up of plains.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "だから、奴等はその中を縦横無尽に駆けめぐる事が出来る。",
+   "en": "So, they're able to run around as much\\nas they please.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "だが一つだけ…",
+   "en": "However...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ここの山脈が深い渓谷となって國を半分に分断している。",
+   "en": "There is a deep gorge that divides\\ntheir country in half.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "もし反対側へ行こうとするなら下から遠回りをしなければならない筈だ。",
+   "en": "If you want to get to the other side, you need to take a detour around below.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "それなのに…だ。",
+   "en": "Despite this...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ドリィ、グラァ。",
+   "en": "Dorry, Guraa.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ハイ",
+   "en": "Yes, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "実は、敵の後を付けてその移動路を調べていたのですが。",
+   "en": "We tailed the enemy and investigated \\nthe routes they took.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ここで行き止まりの筈なのに、この辺りで何度か見失ってしまうんです。",
+   "en": "We lost sight of them multiple times \\naround this area, but it should \\nhave been a dead end.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "そしたら、いつの間にか向う側にその姿があったんです。",
+   "en": "They would suddenly appear on the other \\nside after that.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "渓谷の向こう側へは、かなり遠回りをしないと行けない筈なのに。",
+   "en": "But in order to reach the other side of \\nthe valley, the only possible route \\nshould have been a long detour.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "何処かに、向うに渡る橋か何かがある‥‥と、考えるのが自然なのだろうが、その場所が判らない。",
+   "en": "It's safe to assume they have a bridge\\nsomewhere that connects to the other\\nside... but, the question is, \"Where?\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "余程入り組んだ場所にでもあるのか‥‥",
+   "en": "Could the location be camouflaged...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "何処にあるかわからないんですか？",
+   "en": "You don't know where it is?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "隠れる所が無くて尾行し辛いんです。しかも足が速いですし。",
+   "en": "There was nowhere for us to hide, so it \\nwas difficult for us to tail them. \\nIn addition, they travel quickly.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "これ以上近付いては相手側に気付かれてしまいます。",
+   "en": "If we were too close behind, they would \\nhave noticed our presence.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "もし何かしら向こうに渡る手段があるのだとしたら、そこを抑えれば奴等の行動を半減する事が出来るというのに‥‥",
+   "en": "If they do have a way to cross to\\nthe other side, cutting it off will\\ngreatly restrict their mobility...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "何処だ‥‥何処にある。",
+   "en": "Where... could it be?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ココ。",
+   "en": "Here.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "アル━━",
+   "en": "Aru...? ",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "どうしたの、こんな擦傷だらけで。",
+   "en": "What happened!?\\nYou're bruised black and blue!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "う～",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ああ、動かないの。うまく塗れないでしょ。",
+   "en": "Don't move. It's hard to apply ointment.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "アルルゥ、『ここ』とはどういう意味だ。",
+   "en": "Aruruu, what do you mean by, \"Here\"?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ココに橋ある。",
+   "en": "Bridge here.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "橋が‥‥何故そんな事が判る。",
+   "en": "A bridge...? How do you know that?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "臭い追ってたら、橋あった。",
+   "en": "Followed scent to bridge.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ね～",
+   "en": "Right...?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "もぅ、無茶な事ばっかして…",
+   "en": "*Sigh*... She's always so reckless.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "おと～さん、アルルゥえらい？　えらい？",
+   "en": "Daaaddy, Aruruu did good, right? Right?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ああ、偉いぞ。",
+   "en": "\\nYeah, great job.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "だが、頼むからあまり危ない真似はしないでくれよ。",
+   "en": "But, please don't do anything too\\ndangerous.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "なでりなでり…",
+   "en": "*Pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "むふ～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "召集をかけろ。[出陣*で]るぞЦ",
+   "en": "Gather everyone up. Let's go!!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ハイッЦ",
+   "en": "Yes, Your Majesty!",
+   "pt": ""
+  }
+ ]
+}

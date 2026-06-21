@@ -1,0 +1,576 @@
+{
+ "file": "ScriptTextData_70_41_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "エルムイ、ノセシェチカ、そしてヌンバニとハップラプ‥‥",
+   "en": "Elemui, Noseshechika, and now... \\nNumbani and Happurapu...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "もう我慢できん！　何故我等はここまで他に虐げられなければならんのか！",
+   "en": "I can stand this no longer! Why must we be treated so cruelly by others!?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "我等に[戦*いくさ]の意志がなくとも、他國がそれを無視するなら意味がない。",
+   "en": "It doesn't matter if we have no desire \\nto fight. Others ignore this and attack \\nus anyway!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "これでは、聖上の言う國の基盤を造る事もままならぬではないか。",
+   "en": "At this rate, we'll never be able to \\nform the foundation of the country like \\nour owlo wants.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "やはりここは我等から攻め入って外敵を除き、國を安泰なものにするのが上策ではないか。",
+   "en": "We should invade our enemies and then \\nstabilize the country! Is that not the \\nbest course of action?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そうだ！　我々にはあのアヴ・カムゥがある！",
+   "en": "He's right! We have the Abh-kamus!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "我等が本気になれば、全土統一すら容易いこと。そうすれば我等シャクコポルが卑下されることもない。",
+   "en": "If we unleashed our full power, it would \\nbe easy to unify the land. Then our \\ntribe wouldn't be looked down upon.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "否、むしろ[大いなる父*オンヴィタイカヤン]に選ばれた民として敬われるべきなのだ。",
+   "en": "No... Rather, we would be revered as \\nOnvitaikayan's chosen ones!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "やはりここは、我等の力を示す時ではない\\nのか！",
+   "en": "Is now not the time to make a show of \\nour strength!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そうだ、我等が統べるのだ！",
+   "en": "Yes, we should rule!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "安寧な日々を我等自身の手で勝ち取る\\nのだЦ",
+   "en": "We shall fight to secure peaceful days \\nby our own hand!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "聖上に進言を。",
+   "en": "Tell the owlo.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そうだ、聖上に進言をЦ",
+   "en": "Yes, advise the owlo!!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ふふ‥‥",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "クックククク‥‥",
+   "en": "Hahahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "それで、話とは何だ。",
+   "en": "What did you want to speak about?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "まぁまぁ、そう焦らずに。",
+   "en": "Now, now, there's no need for such \\nimpatience.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "何かお飲物でもお持ちしましょう。誰か\\nおらぬか。",
+   "en": "Shall I bring you something to drink? \\nIs someone there?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "いや、手短にすませてもらいたい。",
+   "en": "No, I would like this to be brief.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "[大老*タゥロ]が出ている今、聖上の側に[居*お]るのが自分の役目。",
+   "en": "The Tauro is currently away. It is \\ntherefore my duty to be by our owlo's \\nside.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "まぁまぁまぁ。",
+   "en": "Now, now...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そうは言われても、特に何もありますまい。",
+   "en": "There is really nothing to speak of...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "まさか━━",
+   "en": "It couldn't be--",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "何処へ行かれるのですか。",
+   "en": "Where are you off to?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "は、話はまだ済んでおりませぬ。",
+   "en": "O-Our conversation is not over!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "[退*ど]け！　自分は聖上の御許に行かねばならぬ。",
+   "en": "Move! I must be by our owlo's side!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "[退*ど]けЦ",
+   "en": "Move!!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "まぁ━━",
+   "en": "Now--",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ギャッ！",
+   "en": "Agh!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "━━聖上Ц",
+   "en": "--Your Majesty!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『これは何の騒ぎか！』",
+   "en": "\"What is the cause of this disturbance!?\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "聖上！　ここにいる我等全員の命にかえて進言いたします。",
+   "en": "Your Majesty! We forfeit our lives if our words upset you, but please heed our counsel in regard to this matter!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『なに？』",
+   "en": "\"What?\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "どうか、どうか聖上の御力で我等に[寧日*ねいじつ]を、他族に脅かされることのない心安まる日々を！",
+   "en": "Please! I beg of you! With your \\npower... give us peaceful days \\nwithout the threat of other tribes!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『それはどういう意味か』",
+   "en": "\"What are you saying?\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "みんなが聖上に全土を統一してほしいって‥‥言ってるんですよ。",
+   "en": "Everyone wants Your Majesty to launch a \\ncampaign to unify the land, is what \\nthey're saying.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『━━Ч』",
+   "en": "\"!?\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『それは‥‥前に申したであろう、今は國を盤石にする時だと』",
+   "en": "\"That is... I have said this before! \\nNow is the time to solidify our \\ncountry!\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "盤石にするって‥‥それって何時までですかねぇ。",
+   "en": "\"Solidify the country\"? How long is \\nthat going to take?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "そんな悠長なことを言ってるから、他の國に攻められるんですよ。",
+   "en": "It's because we're so passive that \\nother countries think we're easy \\npickings.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『ぬ‥‥』",
+   "en": "\"Mm...\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "その通りであります！",
+   "en": "It is exactly as you say!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "我々がこうしている間にも、[國境*くにざかい]では\\n村人が[戦禍*せんか]に怯えているのですぞ。",
+   "en": "Even now, the villages on the \\noutskirts of the country are \\nfrightened over the ravages of war!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "我等にその意志がなくとも、他の國が攻めてきては、國の盤石などあり得ませぬ。",
+   "en": "Even if we have no desire to fight, \\nother nations will attack us! \\nSolidifying the country is impossible!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『だが、余は‥‥』",
+   "en": "\"However, I...\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "聖上、私はヌンバニと境を接する村の出身です。",
+   "en": "Your Majesty, I am from a village that \\nborders Numbani.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "彼の國の侵攻によって、村は焼かれ、私の一族郎党は皆殺しにされました。",
+   "en": "Due to that country's invasion, my \\nvillage was burned, and my entire \\nfamily was killed.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『Ц』",
+   "en": "\"!!\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "聖上、おそれながら進言いたします。守るだけでは、侵攻を待つばかりでは我等が臣民を救うことはできませぬ。",
+   "en": "Your Majesty, with all due respect... \\nWe cannot save our people by defending \\nourselves. Invasion is inevitable.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "我等が安心して暮らせる世を造るには、我等が上に立つ他ありません。",
+   "en": "In order to create a world in which we \\ncan live peacefully, we must be the \\nones on top.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "そして我等にはそれを成し遂げるだけの力、アヴ・カムゥがあるではありませんか。",
+   "en": "Do we not have the power to accomplish this with the Abh-kamus?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "聖上、後は聖上の御心ひとつでことは決まるのです。",
+   "en": "Your Majesty, it is your heart which \\nmust decide.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "聖上。",
+   "en": "Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "「「聖上Ц」」",
+   "en": "\"Your Majesty!!\"",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『余は‥‥』",
+   "en": "\"I...\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『余はそなた等の言に流されることは出来ぬ』",
+   "en": "\"I cannot be swept away by your words.\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ザワッ‥‥",
+   "en": "*Murmur* *murmur*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "「「せ、聖上！」」",
+   "en": "\"Y-Your Majesty!\"",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "『皆の者、余は決意した』",
+   "en": "\"Everyone... I have reached a decision.\"",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『余自らの意志で』",
+   "en": "\"I have decided by my own will...\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『余は』",
+   "en": "\"I...\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『余はこれより、この全土を統一する』",
+   "en": "\"Henceforth, I shall unite the land.\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "聖上！",
+   "en": "Your Majesty!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "聖上、これは何の騒ぎでありますかЦ",
+   "en": "Your Majesty, what is all of this \\ncommotion!?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "『ヒエン、[戦*いくさ]の準備をせよ。余は全土を統一する！』",
+   "en": "\"Hien, prepare for battle! We shall \\nunite the land!\"",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "何を言われる。聖上、甘言に惑わされてはなりませぬ。",
+   "en": "What are you saying!? Your Majesty, do \\nnot be fooled by their flattery!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "『惑わされてなどおらぬ。余は余の意志で決めたのだ』",
+   "en": "\"I am not being fooled. I arrived at \\nthe decision on my own.\"",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『全土へと報ぜよ！　このアムルリネウルカ・クーヤは、これより全土を統一すると！』",
+   "en": "\"Inform the land! Kuuya Amrulineulka, \\nowlo of Kunnekamun, shall henceforth \\nunite the entire land!\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ハハ┻╋╋┳ッЦ",
+   "en": "\"Y-Yes, Your Majesty!!\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "聖上！",
+   "en": "Your Majesty!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "『ハウエンクア』",
+   "en": "\"Hauenkua.\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ハハッ。",
+   "en": "Yes, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『まずは[其方*そなた]に働いてもらう。\\n支度を急がせるがよい』",
+   "en": "\"Prepare to move out. Make haste with \\nthe preparations.\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "ハ…承知。",
+   "en": "Understood... Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "おや、遅かったじゃないか。どうしたんだい。",
+   "en": "Oh, aren't you late? \\nWhat happened to you?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ハウエンクア、貴様‥‥",
+   "en": "Hauenkua, you...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "何を怖い顔してるんだい。",
+   "en": "Why are you making such a scary face?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ヒエンだって、こうなることを望んでいたんだろう。",
+   "en": "Didn't you want this, Hien?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "やり口が気に食わん。",
+   "en": "Your methods are unbearable.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "何のことだい？　ふふふふ。",
+   "en": "What are you talking about? Hahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "アハハハハハハハハハハハハハハ！",
+   "en": "Hahahahahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ヒエン。",
+   "en": "Hien.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "[大老*タゥロ]‥‥",
+   "en": "Tauro...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "戻られたのですか。",
+   "en": "\\nHave you returned?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "今着いた所だ。",
+   "en": "I have only just arrived.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "何をしていた。",
+   "en": "What have you been doing?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "その‥‥自分は‥‥",
+   "en": "That is...! I...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "令を発してしまった以上、もはや止められまい。",
+   "en": "Now that our orders have been issued, \\nwe may no longer prevent it.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

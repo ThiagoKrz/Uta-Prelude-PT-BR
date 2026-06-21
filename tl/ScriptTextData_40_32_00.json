@@ -1,0 +1,486 @@
+{
+ "file": "ScriptTextData_40_32_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ぬ└┐、こっちをこうすれば‥‥いや、\\nそうするとこっちが‥‥",
+   "en": "Hmm... if I do this--no, by doing that,\\nthen this...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "次は‥‥",
+   "en": "Next up is...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『どうぞ、お茶です』",
+   "en": "\"I made you some tea.\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ん。",
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ゲホッ、ゴホッ‥‥ペッ、ペッ！",
+   "en": "*Bleh!* *Cough!* *Puh!*",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ぃぎぎぎ━━な、何だこのナメッとしてヌルッとして苦くてしょっぱくて甘酸っぱいのは！",
+   "en": "Eggghhh! Wh-What's with this slimy,\\nbitter, salty, sweet-and-sour... swill!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "非道いですわ、せっかく煎れましたのに。",
+   "en": "How unkind of you. I went to a lot of\\neffort to brew that.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "カル━━何故お前が‥‥いや、それより何なんだ、これは。",
+   "en": "Karu--! Why did you--no, more\\nimportantly--what is this!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "何って、お茶ですわ。お気に召しませんの？",
+   "en": "What do you mean? It's tea.\\nIs it not to your liking?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "こんなのを気に召すわけがないだろう。",
+   "en": "What makes you think I would like this?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "第一、これのどこがお茶なんだ。",
+   "en": "First of all, can you even call this\\ntea?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ちゃんとしたお茶ですわ。疲れたと[仰*おっしゃ]ったから、闘士の間に伝わる元気の出るお茶を煎れましたの。",
+   "en": "Of course it's tea. You said you were\\ntired, so I brewed some energy-boosting\\ntea that's passed down in my country.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "お茶ッ葉と一緒にモッチョモと\\nホッコモッコを煎じたものですわ。",
+   "en": "It's brewed from tea leaves, mocchomo,\\nand hocco mocco.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "うぷ‥‥",
+   "en": "*Gag*...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それと、最後に愛の隠し味を少々。",
+   "en": "Plus a pinch of the secret love\\ningredient at the end.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "その隠し味というのは。",
+   "en": "What's the secret ingredient?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "それを言ってしまったら隠し味にはなりませんわ。",
+   "en": "If I told you, it wouldn't be much of\\na secret.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "それは、口では言えないモノという意味か？",
+   "en": "Hmm, does that mean it's something she\\ndoesn't know how to express with words?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "さぁ、まだまだありますから遠慮無く。",
+   "en": "Go on, I made plenty, so drink as much\\nas you'd like.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ふぐっ‥‥い、いい、遠慮する。",
+   "en": "*Bleh!* ...I think I'm good without it.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "卑しい[剣奴*ナクァン]が出す茶など、飲めませんの？",
+   "en": "Can you not drink it because a lowly\\nnakwan served it to you?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ぐ‥‥",
+   "en": "*Gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "そうですわね‥‥それが当然ですわね。",
+   "en": "Ah, I see... Of course, that's why.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "わ、分かった分かった。飲む、飲ませてくれ。",
+   "en": "F-Fine! OK, I'll drink it. Give it to\\nme.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ツーンとした香りが‥‥",
+   "en": "It has a pungent smell...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "くぎぎぎぎぎ‥‥",
+   "en": "*Bleh*...!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "まだまだありますから、遠慮はいりませんのよ。",
+   "en": "There's still plenty more, so there's\\nno need to hesitate.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "け、結構なお手前だった。",
+   "en": "Y-You're really skilled at making tea...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "カルラはいつもこんなの━━じゃなくて、これを飲んでいるのか。",
+   "en": "Karulau, do you always--I mean, uh,\\nhow often do you drink this?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "飲みませんわ、口に合いませんもの。",
+   "en": "I don't. You could say it's not my cup\\nof tea.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "失礼します、お茶が入りまし━━",
+   "en": "Excuse me, I brought some tea--!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あ。",
+   "en": "\\nOh.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "どうかなさいまして？",
+   "en": "Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "え？　あ、い、いえ…なんでも…",
+   "en": "Huh? Oh, n-no... Nothing's wrong...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "どうぞ、お茶です。",
+   "en": "Here's your tea.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "茶？",
+   "en": "Tea?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥うぷ。",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "い、いや、茶はもう…",
+   "en": "U-Um, I already have tea...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "え‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あら、お茶でしたらわたしが煎れてしまいましたの。差し出がましい真似をしてしまいましたかしら。",
+   "en": "Oh my, I already brewed some tea for\\nhim. Did I overstep my bounds?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "いえ、そんなことありませんから。",
+   "en": "No, not at all.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "む～！\\n",
+   "en": "Grr...\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "（ジロリ…）",
+   "en": "*Glare*...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "い゛Ч　あ…いや‥‥",
+   "en": "Uh!? Um... no...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "エルルゥの茶は美味しいなぁ、うん。",
+   "en": "Eruruu, your tea's delicious...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "何故そこで私を睨むんだ",
+   "en": "Why is she glaring at me from over\\nthere?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『定時報告、参上[仕*つかまつ]りました』",
+   "en": "\"I have arrived to deliver the \\nperiodic report!\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "あ、ああ。エルルゥ、頼む。",
+   "en": "A-Ah, Eruruu, please go ahead.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "あ、ハイ。",
+   "en": "Oh, yes, of course.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ほふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ふふっ、上手く逃げましたわね。",
+   "en": "Hehe, you did a good job, getting out\\nof that one.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "カルラ…わざとだな。",
+   "en": "Karulau... did you do this on purpose?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "だって、エルルゥってば可愛いんですもの。",
+   "en": "Well, Eruruu is just so adorable.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "あのな‥‥[迸*とばっち]りを喰らうこっちの身になってくれ。",
+   "en": "Um... the next time you want to rile\\nher up, please put yourself in my\\nshoes first.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "あの、報告します。特に変わったことはありませんけど、一つだけ‥‥",
+   "en": "Um, reporting. Nothing particularly \\nstrange has happened, but...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ナ・トゥンクと言う國で叛乱があったとのことです。",
+   "en": "It appears a rebellion has started in \\nthe country of Na Tuunk.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥ナ・トゥンク？",
+   "en": "...Na Tuunk?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ナ・トゥンクといえば、確か‥‥",
+   "en": "I'm sure I've heard that name before...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "なんでも隷属されていた人達が、反旗を翻したとか。",
+   "en": "The people who they enslaved have\\nraised the flag of resistance.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "カルラ、気になるのか？",
+   "en": "Karulau, does this concern you?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "何がですの？",
+   "en": "Why should it?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "‥‥いや、何でもない。聞かなかったことにしてくれ。",
+   "en": "...Oh, no reason. Just pretend I never\\nasked.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "気軽に聞ける話題ではなかったな",
+   "en": "I guess that's not something I should\\ncasually ask about...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ん└┐っ、何だか呑みたい気分ですわ。",
+   "en": "Hmm, I think I want a drink.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "聖上‥‥は、まだ[政*まつりごと]が残ってるみたいですし。",
+   "en": "Pardon me, Your Majesty... It appears\\nyou still have matters to attend to.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "エルルゥ、付き合ってくださらない？",
+   "en": "Eruruu, would you care to accompany me?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "さ、行きましょ。",
+   "en": "Come on, let's go.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "あ、あの…でもわたし、お酒とかあまり…あの‥‥",
+   "en": "U-Um, but I'm... not very good with \\nalcohol, you see...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "大丈夫ですわ。気にしませんもの。",
+   "en": "Don't worry. I don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ズルズルズルズル‥‥",
+   "en": "*Drag* *drag* *drag*...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "『あの└┐…』",
+   "en": "\"Umm...\"",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "[奴隷*ケナム]の叛乱‥‥か",
+   "en": "A slave rebellion...?",
+   "pt": ""
+  }
+ ]
+}

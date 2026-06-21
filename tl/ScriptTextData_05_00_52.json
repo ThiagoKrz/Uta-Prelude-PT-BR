@@ -1,0 +1,408 @@
+{
+ "file": "ScriptTextData_05_00_52.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "部屋に入ると、ユズハはこちらを向いて\\n嬉しそうに微笑む。",
+   "en": "Yuzuha looks over at me as I enter\\nher room, and she smiles.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "起きていたのか。",
+   "en": "I didn't wake you, did I?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "はい‥‥ハクオロさまが来てくれる時間だから‥‥",
+   "en": "No... This is the time you usually\\nvisit me, Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そうか。",
+   "en": "Oh, good.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "では、今日は何をしようか‥‥",
+   "en": "So, what do you want to do today?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "お話を‥‥",
+   "en": "Stories...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "また‥‥いろいろなお話を‥‥聞きたいです…",
+   "en": "I want... you to tell me...\\nmore stories...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "お話か‥‥ふ～む、そうだな。",
+   "en": "Stories... I see, OK.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "よし、今日は星神様の物語を話してあげよう。",
+   "en": "Well then, today, I'll tell you a\\nstory about a Hoshigami.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "星神様…？",
+   "en": "A Hoshigami...?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そう。星神様になった女の子の話なんか、どうかな。",
+   "en": "Yes, it's a story about a girl who became a Hoshigami.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "こくりと頷く。",
+   "en": "She nods.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そうか。それでは‥‥コホン。それは昔々のこと━━",
+   "en": "Alright then... *Ahem*...\\nOnce upon a time...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『そう‥‥それは昔の話。星神になった一人の少女の物語━━』",
+   "en": "\"Yep... this is an old tale.\\nIt tells the tale of a girl\\nwho became a Hoshigami...\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『とある集落に、とても仲睦まじい男と女が居た』",
+   "en": "\"Once upon a time, there was a village\\nwhere a man and woman had become very\\ndear to each other.\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『二人は幼い頃から身近におり、誰もがいつか一緒になるものと思い、そして二人もそう信じていた』",
+   "en": "\"Even from a young age, they were very\\nclose, and everyone thought they would\\nend up together, including them.\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『しかし、[戦*いくさ]が二人を引裂いた。男は兵としていくさ場に行かねばならなくなった』",
+   "en": "\"However, a war tore the two apart.\\nThe man became a soldier, and had to\\ngo off to fight.\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『男は女に言った。自分が戻ってきたら、一緒になろう…と』",
+   "en": "\"Before he left, he told the woman,\\n'When I return, let's be together\\nforever...'\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『だが、[戦*いくさ]は熾烈を極め、仲間は一人、また一人と倒れてゆく』",
+   "en": "\"But, the battles were fierce,\\nand one-by-one, his fellow\\nsoldiers fell.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『そして男も傷つき、敵陣の中で倒れてしまった』",
+   "en": "\"Eventually, the man was injured by\\nthe enemy.\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『もはやここまでか…』",
+   "en": "\"'Is this the end...?'\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『そう思い、意識が途絶えかけたその時‥‥何時にもまして星が輝いているのに気付く』",
+   "en": "\"With that thought, he began to black\\nout... All of a sudden, he noticed an\\nunusually bright star...\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『星の輝きは夜道を照らし、男は最後の力を振り絞り、一歩、また一歩と歩き出す』",
+   "en": "\"The star illuminated a safe passage\\nin the dark of night. Summoning the\\nlast of his strength, he trudged on.\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『とくに話しかけるように[煌*きら]めく一つの星が、不思議と男を励ました』",
+   "en": "\"He found the twinkling of the star\\nparticularly encouraging, almost as\\nif it was speaking directly to him.\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『そして男は、やっとの思いで故郷へ辿り着く』",
+   "en": "\"After what seemed like an eternity\\nof struggling, the man found his way\\nback home.\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『だが‥‥そこには女の姿はなかった』",
+   "en": "\"But... the woman was nowhere to be\\nfound.\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『男が女のもとを離れてすぐに、[流行病*はやりやまい]で亡くなっていたのだ』",
+   "en": "\"You see, soon after the man left the\\nwoman, she passed away from a disease.\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『男は知った。女は星となったのだと。あの時導いてくれた星は、愛する女が変った姿なのだと』",
+   "en": "\"The man knew... that the woman had\\nbecome the very star that--through\\nher love--had guided him home.\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『そして何年、何十年の月日が流れ‥‥男が旅立つ時』",
+   "en": "\"Years later, decades even,\\nthe man felt it was time to\\nset off on a journey.\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『男は強く願った。女の元へ行きたい。\\nもう一度女に会いたい‥‥と』",
+   "en": "\"His only wish was to see the\\nwoman he loved one last time...\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『その想いに心打たれた[大神*オンカミ]は、男の魂を天空へと解放した』",
+   "en": "His love for her deeply touched the\\nOnkami, who released the man's soul\\ninto the heavens.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『夜空を仰ぐといい』",
+   "en": "\"Now, when you look up at the night's\\nsky...\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『そこには、星となって[夫婦*めおと]となった男と女が、寄り添うように輝き続けていることだろう』",
+   "en": "\"You can see the man and woman, who--as\\nstars--became husband and wife, shine\\ntogether in an everlasting embrace.\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『ずっと‥‥ずっと‥‥』",
+   "en": "\"Forever... and ever...\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ユズハも‥‥",
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "━━ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ユズハもお星様に‥‥なれますか？",
+   "en": "I wonder... if I can become a star...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "そしたら今度は‥‥ユズハがみんなを‥‥照らしてあげられるのに‥‥",
+   "en": "If so... then I'll be able to guide\\neveryone I love...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ユズハのその言葉に一瞬咽がつかえる。",
+   "en": "My throat clams up for a moment.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そうだな、なれるかもしれないな。だがそれは、ずっとずっと先のことだ。",
+   "en": "I hope you're able to, but not\\nfor many, many years.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ユズハが恋をして、愛をはぐくみ、子を産み育て‥‥‥その後の事だ。",
+   "en": "You will need to fall in love, feel\\nthat love grow, and raise a child...\\nOnly after that...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "その言葉にユズハはちょっと困ったような笑みを浮かべる。",
+   "en": "Yuzuha responds to my words with a\\nslightly troubled-looking smile.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "自分が長くは生きられないことを知っている‥‥それらを全て受け入れている笑み。",
+   "en": "She knows she won't live a long life...\\nHer smile shows that she's already\\naccepted this harsh fate.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ずっとずっと先のことだ。",
+   "en": "That won't be for many, many years.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そっと頭を撫でながら、もう一度同じ事を耳元で囁く。",
+   "en": "I whisper that reiteration while\\ngently stroking her hair.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "必ず‥‥そうさせてみせる",
+   "en": "...I promise.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ユズハはハイ…と頷くと、心地よさそうに目を閉じた。",
+   "en": "Yuzuha nods in agreement,\\nthen contentedly closes her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ハクオロさま‥‥",
+   "en": "Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ハクオロさまの手‥‥くすぐったい‥‥",
+   "en": "Your hands... tickle...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "嫌か？",
+   "en": "Oh, I'm sorry.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "とっても‥‥いい気持ち‥‥",
+   "en": "No... I like how it feels...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "とってもいい気持ちで‥‥‥‥しあわせな気持ち‥‥‥‥",
+   "en": "It feels nice... I'm happy...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "すぅ‥‥すぅ‥‥すぅ‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "寝てしまったか",
+   "en": "I guess she fell asleep.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "さて、そろそろ‥‥",
+   "en": "OK, I better get going...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "クン━━",
+   "en": "*Tug!*",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "立ち上がろうとすると、袖が何かに引っ張られる。",
+   "en": "When I try to stand, I feel something\\npulling at my sleeve.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "いつの間にか、ユズハに袖を握られていた。",
+   "en": "I didn't notice Yuzuha had grabbed\\nhold of it.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "そうだな‥‥しばらくこうしているのもいいか",
+   "en": "Well... I don't really mind staying\\nhere for a while longer...",
+   "pt": ""
+  }
+ ]
+}

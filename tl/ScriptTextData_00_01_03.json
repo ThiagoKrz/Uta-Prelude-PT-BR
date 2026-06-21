@@ -1,0 +1,294 @@
+{
+ "file": "ScriptTextData_00_01_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "さてと、始めるか。",
+   "en": "Alright, let's begin.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "せぃの━━",
+   "en": "Ready? Aaand...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "[鍬*クワ]を振り上げ、力を込めて振り下ろす。",
+   "en": "I lift the hoe and bring it down\\nwith immense force.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そうしなければ耕せないほど、この地面は硬いのだ。",
+   "en": "The ground is incredibly tough to dig into.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ッ━━いたたたたた、",
+   "en": "Krgh... Ow ow ow ow...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "まいったな、まだ力を入れる度に[躰*からだ]が軋むか…",
+   "en": "\\nThis isn't good. My body still hurts\\nwhenever I do anything strenuous...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "いや、少し前までは動けなかったんだ。それに比べたら",
+   "en": "But compared to before, when\\nI couldn't move at all...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "それに、休み休みなら多少は力を入れても平気━━",
+   "en": "As long as I take enough breaks, I should be able to exert myself a lit--",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "カ━━クキキ━━Ч",
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "\\nこ、腰が━━破滅の音が━━",
+   "en": "\\nM-My back--!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "何でェ、アンちゃんまたやったのか。だから俺達に任しとけって言ったろに。",
+   "en": "Eh? Did yourself in again, didn't you? \\nI told you to leave it to us.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ッッッ━━しかし、みんなが働いているのに自分だけが働かないのは。",
+   "en": "Rrgh... But I hate sitting around\\nwhile everyone else is working...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "んで、また寝たきりになっちまったら世話ねぇって。",
+   "en": "Sure, but you'll cause us more problems\\nif you become immobile again.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ホレ、そいつをよこして、アンちゃんはどうするかの指示を出してくれや。",
+   "en": "C'mon, brother. You just hand that over \\nand tell us what we need to do, OK?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "う‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "それで、掘り返すのはこんなモンでいいんか？",
+   "en": "If I dig the dirt up like this, \\nis that good enough?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あ…いや、もっと深く。石や岩は出来るだけ取り除いて、固まった土は砕いて軟らかくするんです。",
+   "en": "No, you need to dig deeper. Try clearing\\nas many rocks as you can, and break up\\nthe hard dirt.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "おいおい、そこまでするのか。モロロってのは地面に埋めて水をやれば実るんだぜ。",
+   "en": "Whoa, wait a sec. We gotta do that\\nmuch? Mororo can grow just by burying\\nit in the ground and giving it water.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "他はともかく、こんな土地ではしっかりした土壌を作らないと作物は育ちませんよ。",
+   "en": "Maybe elsewhere, but you'll have to\\nmake the soil here more hospitable\\nor your crops won't grow.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ただ埋めるだけでは多分、芽が出てもすぐに枯れてしまうでしょうね。",
+   "en": "If you just plant it like this,\\nit'll probably start wilting as soon\\nas it sprouts out of the ground.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "何かよく判らねぇが、とにかく徹底的にやれって事かい。",
+   "en": "I don't really get it, but I guess\\nwe just gotta do it thoroughly.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "やれやれ、とんでもねぇ大仕事をサラッて言ってくれるなぁ。",
+   "en": "Sheesh. It's easy enough when you say \\nit like that, but it's really hard to \\ndo, y'know?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "それは‥‥",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "まぁ━━乗りかかった船だ。最後までつき合うさ。",
+   "en": "But I guess this is the ship we're\\nsailing. I'll stick with ya until the end.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "親ッさん‥‥",
+   "en": "Teoro...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "アンちゃんの言うとおりなんだよ。",
+   "en": "It happened just like you said, brother.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "━━は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "芽は出たが、すぐに枯れちまった。何度やってもな。",
+   "en": "The crops would sprout, but then\\nwilt up right away, no matter\\nhow many times we tried.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『お～し！　休憩終わりだぁ！』",
+   "en": "\"All right! Breaktime's over!\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "も、もう少し休ませて…",
+   "en": "C-Come on, just five more minutes...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『な～に生っちょろいこと言ってやがんでぇ。ダダこねてっと股の下にぶらさがってるモン、引っこ抜くぞ』",
+   "en": "\"Why're ya bitching like a spoiled brat?\\nSpeakinga wilting, your bellyaching's\\ngonna make ya wilt between your legs!\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "い、行くよ、すぐに行くから！",
+   "en": "A-Alright! I'm coming right now!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "やれやれ、人使いが荒いダニ。",
+   "en": "Geez, what a tyrant.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "だな。",
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あの…",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "なんじゃ。",
+   "en": "What's up?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "すみません、自分が言い出したせいでこんなことになって…",
+   "en": "I'm sorry. It's because of what I said\\nthat all of this is happening...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "なに謝っとるダニ。ワシらだってこの状況を何とかしようとしてたニ。お前さんが気にすることはないダニ。",
+   "en": "Why are ya apologizin'? We're trying\\nta do somethin' about this, too.\\nNothin' for ya to worry about.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "だな。",
+   "en": "Exactly.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "タァ。",
+   "en": "Taa.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あっ━━う、うん、そうだね。",
+   "en": "Oh... Y-Yeah, that's right.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『お┻╋╋┳い！』",
+   "en": "\"HEEEYYY!\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "いま行くダニよ。",
+   "en": "We're comin'.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "そいじゃアンちゃん、指示を頼むニ。",
+   "en": "See ya later then, brother.\\nWe're countin' on ya to help us out.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "みんな、ありがとうございます…",
+   "en": "Thanks, everyone.",
+   "pt": ""
+  }
+ ]
+}

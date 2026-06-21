@@ -1,0 +1,24 @@
+{
+ "files": 347,
+ "lines": 23683,
+ "no_en": [
+  "ScriptTextData_00_01_02.bin",
+  "ScriptTextData_00_04_06.bin",
+  "ScriptTextData_00_05_08.bin",
+  "ScriptTextData_01_04_01.bin",
+  "ScriptTextData_03_00_01.bin",
+  "ScriptTextData_03_00_04.bin",
+  "ScriptTextData_07_00_12.bin",
+  "ScriptTextData_07_04_00.bin",
+  "ScriptTextData_07_05_02.bin",
+  "ScriptTextData_08_00_50.bin",
+  "ScriptTextData_10_00_00.bin",
+  "ScriptTextData_10_07_00.bin",
+  "ScriptTextData_10_84_00.bin",
+  "ScriptTextData_30_92_00.bin",
+  "ScriptTextData_42_01_00.bin",
+  "ScriptTextData_70_43_00.bin",
+  "ScriptTextData_80_15_21.bin",
+  "ScriptTextData_90_12_00.bin"
+ ]
+}

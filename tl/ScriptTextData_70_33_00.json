@@ -1,0 +1,318 @@
+{
+ "file": "ScriptTextData_70_33_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『‥‥‥[彼奴等*あやつら]は何を考えている』",
+   "en": "\"...What are they thinking?\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『まさか、未だこのクンネカムンの力を知らぬわけはあるまい』",
+   "en": "\"It is impossible they remain unaware \\nof Kunnekamun's power.\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "知らないんじゃないの。未だ、聖上の御威光に気付かぬ[輩*やから]が多いということだよねぇ。",
+   "en": "Maybe they really don't know? It seems there are too many people who just can't see what's so glorious about you.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『ハウエンクアか』",
+   "en": "\"Hauenkua?\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ハウエンクア、口を慎め。",
+   "en": "Hauenkua, watch your tongue.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "それとも、知っていて僕達のような[穴人*あなひと]ごときに平伏したくないと思っているのか。",
+   "en": "Or do you think... even though they \\nknow about it, they refuse to bow down \\nto \"hole people\" like us?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ハウエンクアЦ",
+   "en": "Hauenkua!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "何を怒っているんだい？",
+   "en": "Why are you getting so mad?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いくら自分達で誤魔化そうと、今でも陰でそう呼ばれているのはヒエンも知っているんだろう？",
+   "en": "No matter how much we dance around it, \\npeople still call us that behind our \\nbacks. You know that, right, Hien?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "結局、僕達はその程度でしか見られていないのさ。",
+   "en": "In the end, that's what they think of \\nus.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "だから、[彼奴等*あいつら]も相応の報いを受けてもらったよ。",
+   "en": "I have to give them what they deserve...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『[其方*そなた]‥‥あの者達を』",
+   "en": "\"You... Those people...\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "もちろん皆殺しにしてきたに決まってるじゃないですか。",
+   "en": "Of course I killed them all. \\nKeep up, Hien.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "まさか、聖上が攻めてきた連中を見逃してやれなどと言われるわけないですし…ねぇ。",
+   "en": "There's no way you could possibly tell \\nus to let it go if someone attacks \\nus... right, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "でも‥‥どうして僕達は未だに虐げられなければならないのだろう。",
+   "en": "But I wonder why they're still treating \\nus like trash.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "僕達には、こんなに絶大な力があるのに。",
+   "en": "Even though we're so strong...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "その気になれば、この全土を手中に出来るだけの力があるのに。",
+   "en": "Even though we have the power to make \\neveryone one of us if we felt like it.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ハウエンクア殿の言うとおりだ。",
+   "en": "It's just like General Hauenkua says.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "我等にはアヴ・カムゥがある。恐れるものは何もない。",
+   "en": "We don't have anything to fear as long as we have the Abh-kamus.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "静まれ！　聖上の御言葉を忘れたか！",
+   "en": "Quiet! Have you forgotten the words of \\nour owlo!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "今は國の基盤を盤石のものとする時だ。",
+   "en": "Now is the time to solidify the \\nfoundation of our country.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "状況は刻々と変化するもの。それを進言するのも家臣の務めじゃないのかい。",
+   "en": "The situation changes every second.\\nIsn't it our duty as retainers to\\nadvise our master?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ク‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "聖上、どうか御言葉を…",
+   "en": "Your Majesty... your orders, please.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "聖上、[如何*いかが]なさいました？",
+   "en": "What's wrong, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『余の考えは…変わらぬ。動くことは、まかりならぬぞ』",
+   "en": "\"My thoughts on the matter... have not \\nchanged. We must not take action.\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "では、聖上は、このまま何もせずに[同胞*はらから]が傷つき辱めを受けようが構わないと？",
+   "en": "Hmm, then are you saying you don't mind \\ndoing nothing while our compatriots bear \\nthe pain and humiliation, Your Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ハウエンクア、貴様！",
+   "en": "Hauenkua, you--!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『そう‥‥言ってはおらぬ。余は‥‥』",
+   "en": "\"I am not... saying that. I...\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "何です？",
+   "en": "Well?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『余は‥‥』",
+   "en": "\"I...\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "貴公等、その様なことまで言われねば理解できぬ程、無能揃いか。",
+   "en": "Are you all so incompetent you are \\nunable to comprehend our owlo's heart \\nunless it is said plainly!?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『ゲンジマル』",
+   "en": "\"Genjimaru.\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "只今、戻り参上しました。",
+   "en": "I have just returned.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『うむ、ご苦労であった』",
+   "en": "\"Hm, well done.\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ッ‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "どうした。もう一度、言いたい事を申してみよ。",
+   "en": "What is the matter? Try saying what you \\nwanted to say once more.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "いえ‥‥そのような‥‥",
+   "en": "No... It was nothing important...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ただ、僕達はこのクンネカムンの行く末を考え、聖上の為、このクンネカムンの為、\\n身を賭して勤めております。",
+   "en": "We'll do our best and put our lives on \\nthe line for the future of Kunnekamun \\nand the sake of Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "どうかそれをお忘れ無きよう。",
+   "en": "Please never forget that.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "この身は聖上の為に‥‥",
+   "en": "My life is Your Majesty's.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『本日はこれまでだ。皆の者、下がるがよい』",
+   "en": "\"That is all for today. Everyone, \\nretire.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ふふ‥‥",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "『ハクオロ‥‥余はどうすればいい‥‥』",
+   "en": "\"Hakuowlo... What should I do...?\"",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "『こんな時‥‥[其方*そなた]ならどうする‥‥‥』",
+   "en": "\"At a time like this... \\nwhat would you do...?\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "『ハクオロ‥‥』",
+   "en": "\"Hakuowlo...\"",
+   "pt": ""
+  }
+ ]
+}

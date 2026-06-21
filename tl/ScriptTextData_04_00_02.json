@@ -1,0 +1,582 @@
+{
+ "file": "ScriptTextData_04_00_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ン└┐、ふぅ…",
+   "en": "Mmm... Phew...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "もうこんな時間か。\\n今日はこのくらいにしておくか",
+   "en": "It's already pretty late...\\nGuess I better call it a day.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "それにしても咽が渇いた。\\n茶は━━もう全部飲んでしまったか",
+   "en": "However, I am pretty thirsty.\\nOops, did I already finish my tea?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "誰か━━",
+   "en": "Hello...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "━━と、こんな時間に起きてるのは\\n衛士くらいなものか",
+   "en": "Oh, I guess the only people who would\\nstill be awake are the guards...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "仕方ない、水でも飲みに行くか",
+   "en": "Sucks to be me...\\nI guess I'll go get some water.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あ、おじさま…",
+   "en": "U-Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "カミュか。どうした、こんな時間に。",
+   "en": "Oh, Camyu? What are you doing up\\nthis late at night?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "うん、ちょっとノドが渇いちゃって。\\nだから…",
+   "en": "Mm, I'm just a little thirsty, so...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そう言ってカミュは[柄杓*ヒシャク]を口元へ持ってゆく。",
+   "en": "With that, Camyu lifts the ladle up\\nto her mouth.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "んく━━",
+   "en": "*Gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ふぅ…",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ん━━",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ふぅ…",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ、コクッ、\\nコクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...\\n*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "お、おい…いくら何でも飲み過ぎだ",
+   "en": "Um... No matter how thirsty you are,\\nthat's way too much...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そのくらいにした方が良くないか。\\n飲み過ぎだぞ。",
+   "en": "Maybe you better stop...\\nYou probably drank too much already...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あ…うん。\\nあと…もうちょっとだけね。",
+   "en": "Oh, right... Just a little more...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "コクッ、コクッ、コクッ、コクッ、コクッ、\\nコクッ、コクッ、コクッ━━",
+   "en": "*Gulp* *gulp* *gulp* *gulp*...\\n*Gulp* *gulp* *gulp* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥もうちょっとだけ？",
+   "en": "...That's \"just a little more\"?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "カミュ、もう止すんだ。\\nそんなに飲んで、腹でも壊したらどうする。",
+   "en": "OK, Camyu, that's enough.\\nIf you drink too much,\\nyou're gonna make yourself sick.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "う、うん‥‥",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ね、ね～え、あともう一杯だけ‥‥いい？",
+   "en": "H-Hey, can I just... get one more cup?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "どうしてもと言うなら止めはしないが‥‥\\nしばらく[厠*かわや]の中で生活するか？",
+   "en": "If you really want to, but...\\nas it is, you're probably gonna\\nspend all night in the bathroom...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "う゛━━",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "うぅ‥‥やめとく‥‥",
+   "en": "Uh... I'll stop...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "それが賢明だ。",
+   "en": "Wise choice.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "しかし、そんなに咽が渇くのか？",
+   "en": "But... were you really that thirsty?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "うん‥‥",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "飲んでも飲んでも、渇きが静まらなくて。\\nお腹が水でタプタプいってるのに、\\nもう咽がヒリヒリするくらい渇いてるの。",
+   "en": "No matter how much I drink... even if \\nI'm not hungry anymore because I drank \\ntoo much water, I'm STILL thirsty.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "最近なんだか具合も悪いし、\\nどうしちゃったんだろ…",
+   "en": "And I haven't been feeling well lately, \\neither. I wonder what's wrong...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "もしかして、\\nヘンな病気になっちゃったのかなぁ‥‥",
+   "en": "Don't tell me I've got some sort of \\nweird disease...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "う～む？",
+   "en": "Hmm...?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ッ‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "突然、カミュは腹を押さえてしゃがみ込む。",
+   "en": "Camyu suddenly holds her stomach\\nand crouches down.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "カミュ、どうした。",
+   "en": "Camyu, are you OK?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ぅ━━うぅ、おなか‥‥いたい‥‥",
+   "en": "U-Ugh, my stomach... hurts...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あんなに飲み過ぎるからだ。",
+   "en": "That's probably because you drank\\ntoo much.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "う‥‥うぅ～‥‥",
+   "en": "Uh... Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "大丈夫か、カミュ‥‥？",
+   "en": "Uh, you don't look so good...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "手を差しだそうとしたその時、\\nカミュの[躰*からだ]がゆらりと揺れ、\\nそのまま地面に倒れ込む。",
+   "en": "Camyu lurches to one side and collapses\\nbefore I can even reach out to help her.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "カミュЧ　\\nしっかりしろ、カミュЦ",
+   "en": "Camyu!? Camyu, hold on!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ヌルリ━━",
+   "en": "*Squelch!*",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "慌ててカミュを抱き起こすと、\\n指先にヌルリとした生温なモノが触れる。",
+   "en": "I scoop her up in a panic, and feel a\\nwarm, sticky substance on my fingers.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "真っ赤な雫━━",
+   "en": "It's a red liquid...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "カミュの内腿からは、\\n一筋の真っ赤な雫が滴っていた‥‥",
+   "en": "Red liquid is trickling down Camyu's\\nthigh.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ふぁ└─┐Ц　\\nふぅ、昨夜は慌ただしくて、\\nあまり眠れなかったな。",
+   "en": "*Yaaawwwnnn*...! Phew, last night was\\nso hectic, I could barely sleep.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あっ━━！",
+   "en": "Aaahh--!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "おはよう。\\nもう具合はいいのか。",
+   "en": "Good morning. Do you feel any better?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "お？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "『カミュ、何処へ行くのですか』",
+   "en": "\"Camyu, where are you off to?\"",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『あぅ！』",
+   "en": "\"Gah!\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "おはようございます、ハクオロ様。",
+   "en": "Good morning, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ああ、おはよう。",
+   "en": "Ah, good morning.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "昨夜は本当にありがとうございました。",
+   "en": "Thank you very much for last evening.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "いや━━まぁ、さすがに驚いたが、\\nとにかく大事にいたらなくて良かった。",
+   "en": "Um... Well, it was surprising, to say\\nthe least. I'm just glad it wasn't a\\nserious illness.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "はい。突然のことで驚きましたが‥‥",
+   "en": "Yes, I was surprised, as it was so sudden, but... ",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "\\nとても喜ばしいことです。",
+   "en": "It is a joyous event.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "カミュ、どうしたのです。\\nまさかあなたは、お礼が出来ないような、\\nそんな礼儀知らずな子だったのですか？",
+   "en": "Camyu, what's the matter? Do you lack \\nthe manners to give thanks?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『うぅ‥‥』",
+   "en": "\"Ugh...\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "お、おはよ‥‥",
+   "en": "M-Morning...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ああ、おはよう。",
+   "en": "Ah, good morning.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "そ、その‥‥",
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "カミュ。",
+   "en": "Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "で、でもぉ‥‥",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ふふふっ、きっと恥ずかしくて、ハクオロ様のお顔を見られないんですね。",
+   "en": "You must be embarrassed. You can't even \\nlook at Hakuowlo's face.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "お、お姉様…",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "最近、食欲がなかったり\\n咽の渇きを訴えたりしてましたから、\\nもしかしたらと思ってたのですけど…",
+   "en": "You've lost your appetite recently, and \\nyou complained about being thirsty. I \\nsuspected this was the reason...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "咽の渇き？",
+   "en": "Thirsty?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "はい、[私*わたくし]達オンカミヤリューの\\n女子は━━",
+   "en": "Yes, females of the Onkamiyaryu tribe, \\nlike us--",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "お姉様ったらぁ！",
+   "en": "Ugh, Sis!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ふふっ、それでは[私*わたくし]は先に行ってますから、カミュはちゃんとお礼を言うのですよ。",
+   "en": "Haha, I will take my leave. Camyu, be \\nsure to properly thank him.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "うぅ‥‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "何だい？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "み、みんなには内緒だよ！",
+   "en": "D-Don't tell anyone!",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "あ？　あ、ああ‥‥",
+   "en": "Uh, sure...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "あ、ありがと‥‥",
+   "en": "Th-Thanks...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "まぁ、何というか…",
+   "en": "So, what should I say?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ポリポリ‥‥",
+   "en": "*Scratch* *scratch*...",
+   "pt": ""
+  }
+ ]
+}

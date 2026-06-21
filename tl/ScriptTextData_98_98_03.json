@@ -1,0 +1,30 @@
+{
+ "file": "ScriptTextData_98_98_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "「必殺技」の使用について。",
+   "en": "[About Final Strikes]",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ユニットがレベルアップすると「必殺技」が使用可能になります。非常に強力な攻撃ですので状況を見極め、有効に活用しましょう。",
+   "en": "After leveling up, your units will be \\nable to use Final Strikes. These attacks \\nare powerful, so use them wisely.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "回復を主とする特殊ユニットは必殺技も体力回復系となります。",
+   "en": "Final Strikes will become Heal moves \\ninstead for Healer units.",
+   "pt": ""
+  }
+ ]
+}

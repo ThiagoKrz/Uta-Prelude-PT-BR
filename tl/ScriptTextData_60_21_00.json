@@ -1,0 +1,1386 @@
+{
+ "file": "ScriptTextData_60_21_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ん‥‥？",
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "何だ、外が騒々しいな。",
+   "en": "What's all that commotion outside?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『いたぞー、曲者だ！』",
+   "en": "\"The thief is over there!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『追えー、逃すな┻╋┳ЦЪ』",
+   "en": "\"After them! Don't let them get \\naway--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "曲者？",
+   "en": "A thief?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ‥‥",
+   "en": "Ha... ha... ha... ha...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "誰だ、この女の子は",
+   "en": "Who is this girl?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『禁裏の方へ向かったぞ！』",
+   "en": "\"They're headed to the imperial court!!\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『探し引きずり出せ！　\\n場合によっては斬り捨てても構わんЦ』",
+   "en": "\"Look around! Drag them out! Cut them down if you have to!\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ヒッ━━",
+   "en": "Aaahh--",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "どうしよう…どうしよう…どうしよう‥‥",
+   "en": "What to do...? What to do... \\nWhat to do...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "いきなり部屋に飛び込んできたかと思えば、\\nオロオロと慌てふためいてるな",
+   "en": "Someone suddenly bursts into my room, \\ncompletely flustered.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "こっちには気付いていないようだが",
+   "en": "It doesn't look like she's noticed me.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "クーヤ様ぁ、\\nやっぱりあたしには、\\nこんなことは無理ですよ└┐！",
+   "en": "Kuuya, I really can't do this!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "クーヤ？　そうか、あの耳‥‥",
+   "en": "Kuuya? Ah... those ears.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "クーヤがどうした？",
+   "en": "What did Kuuya do now?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ひゃ┻╋┳ンЦ",
+   "en": "Aaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "素っ頓狂な声を上げ、\\nヘニャヘニャと座り込む少女。",
+   "en": "The girl screams hysterically and \\ncollapses in exhaustion.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あ…あ…あわ…あわわ‥‥\\n",
+   "en": "Ah... ahh... wha... wha... wha...\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "（カクカクカクカク‥‥）",
+   "en": "*Babbling*...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "今度はカクカクしながら後退って‥‥",
+   "en": "She starts to retreat, babbling the \\nentire time.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ズルッ‥‥ゴン！",
+   "en": "*Slide*... *Crash!*",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "└─┐",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "後頭部をぶつけてうずくまってる",
+   "en": "She hit the back of her head, and now \\nshe's curled up on the floor.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "う～ん、面白い",
+   "en": "Haha, how funny.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『聖上、\\n夜分お休みの所、誠に申し訳ありませぬ』",
+   "en": "\"Y-Your Majesty! My apologies for \\ndisturbing you when you have already \\nretired for the evening!\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "━━Ц",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "どうした、騒々しいが。",
+   "en": "What's wrong? It's noisy.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『ハッ！　賊が侵入し、この禁裏にまで逃込んだとのこと』",
+   "en": "\"Yes, sir! A thief has snuck into the \\nimperial court!\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ほぅ、賊がな…",
+   "en": "Oh, a thief?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ぁ‥‥‥ぁ‥‥‥",
+   "en": "Ah... ah...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『して、何か異変は御座りませぬか！』",
+   "en": "\"Therefore, sire, has anything been out \\nof the ordinary!?\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そうだな。そう言えば先程、\\n何かが向こうへ逃げていったが‥‥\\nそうか、あれは賊だったか。",
+   "en": "Well, now that you mention it, I just \\nsaw someone running that way. So that \\nwas the thief, huh?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ぇ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "まだそう遠くへは行ってない筈だ。\\n追え。",
+   "en": "They're probably not very far. \\nYou should go after them.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『ハッ！』",
+   "en": "\"Yes, sir!\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "『追えーッ、逃がすなЦ』",
+   "en": "\"After them! Don't let them get away!\"",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "さて‥‥",
+   "en": "So...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ビクッ！",
+   "en": "*Shock!*",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ハハ、怖がらなくていい。\\nクーヤの使いなのだろう。",
+   "en": "Haha, there's no need to be afraid. \\nYou must be Kuuya's messenger, right?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ハ‥‥ハイ、ハイッ！　\\nもしかしてハクオロ様‥‥でありますか？",
+   "en": "Y-Yes, yes I am! Are you... \\nEmperor Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あたし‥‥じゃなくて、自分の名は\\nサクヤであります！",
+   "en": "I'm... The name's... I mean, my name is \\nSakuya!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "アムルリネウルカ・クーヤ様の命により、お迎えに参上[仕*つかまつ]り━━むぐッЧ",
+   "en": "Under the orders of owlo Kuuya \\nAmrulineulka of Kunnekamun, I have \\narrived to escor--nghh!?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "急に言葉が詰ったとおもうと、口を押え涙ぐんでいる。",
+   "en": "I thought she stumbled on her words,\\nbut she's holding her mouth and tearing\\nup.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "多分、慣れない言葉を使って舌を噛んだな‥‥あれは",
+   "en": "She must have bitten her tongue, tripping \\nover words she's not used to saying...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そうか、クーヤが呼んでるか。",
+   "en": "OK. Kuuya's calling for me?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "しかし、ゲンジマルならともかく、\\nそんな華奢な[躰*からだ]で、\\nよくここまで潜りこめたな。",
+   "en": "You're no Genjimaru, but good job \\nsneaking in here.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "すると、少女の[躰*からだ]が小刻みに震え、大きな瞳からはボロボロと涙があふれだす。",
+   "en": "After I said that, the girl starts \\ntrembling. Her large eyes are welling up \\nwith more tears.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "はひ…\\n[本当*ほんどう]に[殺*ごろ]ざれるがと思ったでずよ‥‥",
+   "en": "Ah... I really thought I was going to \\nbe killed...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ぅあ‥‥そ、そうか、ご苦労だったな。",
+   "en": "Oh, I see... Uh, s-sorry for all the \\ntrouble.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "うぅ‥‥ヒック‥‥えぐっ‥‥",
+   "en": "Uu... uuwaa... *Sob* *sob*...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ほら、これで涙を拭くといい。",
+   "en": "Here, why don't you wipe your tears with \\nthis?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "はひ‥‥ぐしゅっ‥‥‥うぅぅ‥‥‥‥‥プヒーン！",
+   "en": "*Sob* *sob*... *Honk!*",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ところで、ゲンジマルはどうした。\\nいつもならゲンジマルが来るところだが。",
+   "en": "By the way, where's Genjimaru? \\nHe's usually the one that comes.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あ、それが‥‥その‥‥",
+   "en": "Oh, that's... well...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "おじいちゃ━━\\nじゃなくて、[大老*タゥロ]には黙って出てきて…",
+   "en": "Grandfa--I mean, I snuck out... without \\nletting the Tauro know...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "黙って出てきた？　何でそんなことを。",
+   "en": "Snuck out? Why would you do something \\nlike that?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "クーヤ様、\\n[大老*タゥロ]からしばらくは外へ出ることを\\n禁じられてて、それで‥‥",
+   "en": "The Tauro has forbidden Kuuya \\nfrom leaving the castle for a while, \\nso...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "黙って出てきたと。",
+   "en": "You snuck out.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "はい…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "それで、サクヤ‥‥だったな。\\nだからゲンジマルの代わりに\\n付いてきたわけか。",
+   "en": "So... Sakuya, was it? That's why you're \\nhere instead of Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "どうした？",
+   "en": "What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "はひ‥‥[連れて*・・・]こられましたぁ。",
+   "en": "Yes... She brought me along.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "そ、そうか…",
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "やれやれ、クーヤも無茶なことをする",
+   "en": "Kuuya's done something really reckless, \\nhuh...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "となると、今頃は待ちくたびれている\\n頃か",
+   "en": "That means she's probably grown tired of \\nwaiting right about now.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "どうした。\\nこの仮面がそんなに珍しいか？",
+   "en": "What's wrong? Is it the mask?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "い、いえ、それもあるですけど…",
+   "en": "N-No. Well, there's that as well...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "…あるですけど？",
+   "en": "...\"There's that as well\"?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "あわ？",
+   "en": "Wha--?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "いっ、いえ～、\\n何でも、何でもないでありますよ！",
+   "en": "N-No, nothing! It's nothing at all!!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "そうか？",
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "遅い。待ちくたびれたぞ。",
+   "en": "You are late. I have grown tired of \\nwaiting for your arrival.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "す、すみません、すみません。",
+   "en": "S-Sorry, sorry.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "不機嫌なクーヤに\\n慌ててペコペコと謝るサクヤ。",
+   "en": "Sakuya apologizes to an upset Kuuya.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "サクヤが謝ることはない。\\n悪いのはハクオロだ。",
+   "en": "Sakuya, do not apologize. It is \\nundoubtedly Hakuowlo's doing.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "優しい目でサクヤにそう言った後、\\nジロリとこちらを睨む。",
+   "en": "Kuuya says kindly to Sakuya, but then \\nglares at me.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "そうであろ？",
+   "en": "Is it not?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "私かЧ",
+   "en": "My doing!?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ちょっと待て。\\nそもそも、この[娘*こ]を禁裏に忍び込ませる方に\\n無理がないか。",
+   "en": "Wait a minute, wasn't it unreasonable to \\nhave this girl sneak into the imperial \\npalace in the first place?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "そんなことはあるまい。\\nこのサクヤはゲンジマルの孫。\\nこの程度は容易い。",
+   "en": "Surely not. Sakuya is Genjimaru's \\ngranddaughter. A task of that degree \\nwould pose no difficulty for her.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ゲンジマルの孫？　この[娘*こ]が？",
+   "en": "This girl is Genjimaru's granddaughter?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "クーヤ様～、\\nおじいちゃ━━じゃなくて\\n[大老*タゥロ]さまと一緒にされても無理ですよ～",
+   "en": "Kuuya... Even if you compare me \\nto Grandfa--the... the Tauro, it's \\nimpossible for me...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "そう…なのか？",
+   "en": "Is that... so?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "そうでずよぉぉぉぉ～",
+   "en": "Yes... It's so...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ゲンジマルの孫であるなら、そのようなことは容易いと思っていた…",
+   "en": "Because you are Genjimaru's grandchild, \\nI thought something such as this would \\nhave been simple.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "うぅぅぅ～…",
+   "en": "Uuughh...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "ふむ、まあそうだとしても、\\n警護の者がいなければ良いではないか。\\nそれで問題なかろう。",
+   "en": "Hm, well, even so, it is fortuitous \\nthere were no guards. There was no \\nissue, yes?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "おいおい、無茶言うな…",
+   "en": "Hey, hey, that's not the problem...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "しかし、ゲンジマルは確かエヴェンクルガといったか、サクヤとは大分見た目が違うようだが",
+   "en": "Isn't Genjimaru an Evenkurugan? \\nHe and Sakuya don't look very similar...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "何を言っておる？",
+   "en": "What are you saying?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "我等が種は、ほとんど母親から受け継がれるものではないか。",
+   "en": "People usually inherit tribe characteristics from their mothers. Did you not know?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "そうなの…か？",
+   "en": "Is that... right?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "だから、よい女を室に迎えると言う事が、いかに大事なことか分かるであろ。",
+   "en": "Now you understand why it is so \\nimportant to marry a fine woman.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "では、私にも子ができたら、やはりこういう耳や尻尾が…",
+   "en": "So if I were to have a child, they'd also \\nhave ears and a tail...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "い、いかん、何を考えているんだ、私は…",
+   "en": "No, no, what am I thinking...?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "それにしてもサクヤ。",
+   "en": "However... Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "はぃ～",
+   "en": "Yes!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "その髪…その[腰まであった*・・・・・・]髪はどうしたのだ？",
+   "en": "Your hair... What has happened to your \\nhair? It once went down to your waist.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "髪…？",
+   "en": "Hair?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "そう言われ、サクヤは[肩までとどかない*・・・・・・・・]髪を触る。",
+   "en": "Hearing that, Sakuya touches her hair, \\nwhich doesn't even brush her shoulders.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "『止れ┻╋┳Ц\\n止らねば斬るぞ┻╋┳Ц』",
+   "en": "\"Stop--! If you don't stop, I'll cut \\nyou down!!\"",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "『も、もう斬ってるじゃないですか└┐！』",
+   "en": "\"Y-You're already cutting me!\"",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "『ならば待て┻╋┳Ц\\n待たねば斬るぞ┻╋┳Ц』",
+   "en": "\"Then, wait--!! If you don't wait, I'll \\ncut you down!\"",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ブルブル、ガタガタガタガタ━━",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "サクヤ、どうしたのだ？",
+   "en": "Sakuya, what is the matter?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "それで、今日はどうしたんだ。\\nわざわざ抜け出して来たのだから、\\n何か用事があるのではないのか。",
+   "en": "What's going on today? You went through \\nthe trouble of sneaking out, so is there \\nsomething you wanted to talk about?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "うむ、そのことか。\\nこれから忙しくなりそうなのでな。\\n残念だが、しばらく会えそうにないのだ。",
+   "en": "Hm? Oh, that? Well, things appear to be \\npicking up, you see. I will not be able \\nto meet with you for a while.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "それで、以前話していた事を\\n進めておこうと思ってな。",
+   "en": "I wanted to proceed with what we \\ndiscussed last.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "以前話していた事？",
+   "en": "What we discussed last?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "忘れたか。[其方*そなた]が我がクンネカムンから\\n室を迎えるという話だ。",
+   "en": "Did you forget? The discussion about \\nyou taking a wife from Kunnekamun.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "‥‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "ちょ、ちょっと待て。\\nその話、本気だったのか？",
+   "en": "W-Wait a minute. You were serious!?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "当たり前であろ。\\n余は、そんな冗談は好かぬ。",
+   "en": "Of course. I do not care for frivolous \\njokes such as those.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "それでな、このサクヤをそなたの室にと思ってな。",
+   "en": "Well, you see, I was thinking of \\nsending Sakuya as your bride.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "はい？",
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "そ、そんなの初耳ですっ！",
+   "en": "Th-That's the first I've heard--!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "うむ。\\nサクヤを[吃驚*びっくり]させようと思ったのだ。\\nどうだ、驚いたであろ。",
+   "en": "I wanted to surprise you, Sakuya. So \\nwhat say you? You must be surprised.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "[含*ふく]みの無い、嬉しそうなクーヤの笑顔。",
+   "en": "Kuuya smiles happily.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "[吃驚*びっくり]しすぎて硬直してる…",
+   "en": "Sakuya's so surprised she's gone \\ninto shock.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "どうだハクオロ。\\nこのサクヤほどの働き者の器量好し、\\n他にはそうおらぬぞ。",
+   "en": "What do you say, Hakuowlo? There is no \\nwoman as hard-working and beautiful as \\nSakuya.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "しかも、床上手だ。",
+   "en": "Not to mention... she is good in bed.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "床‥‥上手？",
+   "en": "Good... in bed?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "うむ、サクヤはすごいぞ。",
+   "en": "Yes, Sakuya is amazing.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "あ、あああの、クーヤ様━━Ч",
+   "en": "U-U-U-Um, Your Majesty--!?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "床上手‥‥",
+   "en": "Good in bed...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "サクヤを見る。\\nモヤモヤと『すごい床上手』な映像が…",
+   "en": "I look at Sakuya, but I can't even begin \\nto imagine that.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ぶんぶん、ぶるぶるぶるぶるぶる━━",
+   "en": "*Quiver* *quiver* *quiver*...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "それを消すように、\\n真っ赤になって首や腕を振るサクヤ。",
+   "en": "Sakuya's face flushes red. She shakes her \\nhead and hands as if that will erase \\nKuuya's words from my mind.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "サクヤが寝床を整えてくれると、\\nとてもよく眠れるのだ。",
+   "en": "When Sakuya prepares a bed, you will \\nsleep very soundly.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "クーヤ、\\nその『床上手』は‥‥\\n意味が合ってるようで違うぞ。",
+   "en": "Kuuya, when people say that, they're \\ntalking about something different.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "違う？",
+   "en": "Different?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "コクコクコクコクコクコクコク━━",
+   "en": "*Nod* *nod* *nod* *nod* *nod*...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "その言葉に何度も首を縦に振るサクヤ。",
+   "en": "Sakuya nods her head repeatedly.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "では、本当はどういう意味なのだ。",
+   "en": "Then, what does it mean?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "それは‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "そのっ‥‥",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "それは？",
+   "en": "Well...?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "あ～‥‥",
+   "en": "Uhh...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "まぁ、話せば長くなるから、\\nその話は後でゆっくり\\nサクヤから聞くといい。",
+   "en": "It'll be a long explanation if I'm the \\none to tell you, so just ask Sakuya \\nlater.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "え━━",
+   "en": "Huh--!?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "『ずるいですよ～』　\\nそう言いたげなサクヤの視線。",
+   "en": "Sakuya looks at me like she's caught me \\ncheating at cards.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "何か隠し事をしているみたいで\\n気にくわぬが…まぁ、良い。",
+   "en": "It appears you are trying to keep \\nsecrets from me. I do not care for \\nthis, but... fine.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "ふぅ…",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "それで、どうなのだ。",
+   "en": "So... what say you?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "何がだ？",
+   "en": "About what?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "何が…ではない。\\nサクヤを室に入れる話だ。",
+   "en": "Our discussion about marrying Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "あ‥‥",
+   "en": "Oh.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "あぅ…",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "まだその話が残っていたか。\\nすっかり忘れていた",
+   "en": "There's still more to discuss? \\nI completely forgot about it.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "いや、気持ちはありがたいが…",
+   "en": "Uh, I appreciate the thought, but...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "何故だ。\\nまさか、サクヤが気に入らんというのか？",
+   "en": "Why? Do not tell me you do not like \\nSakuya?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "そうではない。\\n確かに、この[娘*こ]は可愛いし、\\nクーヤの言う通り働き者なのだろう。",
+   "en": "That's not it. She's cute, and I believe \\nyou when you say she's a hard worker, \\nbut...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "しかし、物や動物ではないのだから、\\nポンポンと渡したりするものでは\\nないだろう。",
+   "en": "She's not an object. We shouldn't pass \\nher back and forth without asking her \\nwhat she thinks about it first.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "それは違うぞ。",
+   "en": "You have it quite wrong.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "[其方*そなた]、余がヒトを…\\nサクヤを物や動物と同じと考えてるとでも\\n思ってるのではあるまいな。",
+   "en": "Do not assume I think of people... of \\nSakuya... on the same level as objects \\nor animals.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "サクヤは余にとって大切な‥‥\\nそう、友である。",
+   "en": "To me, Sakuya is a very important... \\nfriend.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "なればこそ、余の許人などではなく\\n[皇*オゥルォ]の室へ入れてやりたいと願うのは\\n当然であろ。",
+   "en": "For that reason alone... more than her \\nskills as an attendant... it is only \\nnatural I wish for her to wed an owlo.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "クーヤ様‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "む‥‥う、クーヤの言いたいことは判った。",
+   "en": "Hm... I understand your point.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "だとしたら、この[娘*こ]が居なくなって\\n一番困るのは、クーヤではないのか。",
+   "en": "But in that case, if Sakuya leaves, then \\nwouldn't you find yourself in trouble?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "あ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "そ、そうであったな…",
+   "en": "Th-That is indeed true...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "確かに[其方*そなた]の言う通り、\\n余にはサクヤが必要…",
+   "en": "It is as you say.\\nI need Sakuya...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "すまぬ、この話は無かった事にしてくれ。",
+   "en": "My apologies. Pretend we never \\ndiscussed this.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "クーヤ様ぁ…",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "そのかわり、サクヤが欲しくなったら\\nいつでも言うが良い。\\n余と交代で側におくとしよう。",
+   "en": "Instead... Should you ever want Sakuya, you may ask me, and we can alternate having her at our sides.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "あ、あの、クーヤさまぁ？",
+   "en": "U-Um, Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "いっけない━━",
+   "en": "Oh, no--",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "どうした、急に大声を出して。",
+   "en": "What is wrong? You are shouting, \\nsuddenly.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "クーヤ様、もう帰る時間です。",
+   "en": "Kuuya, it's time to leave.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "そうか‥‥もうそんな時間か。",
+   "en": "I see... It is already that time.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "帰るか。",
+   "en": "Are you leaving?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "うむ‥‥名残惜しいが別れの時間だ。",
+   "en": "Mm... I would rather not, but it is \\ntime to part.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "そうか…",
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "先に言ったとおり、\\nしばらくは会えそうにない。",
+   "en": "It is as I said before. It appears I \\nwill be unable to see you for a while.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "だから、今日は[其方*そなた]に会えて良かった。",
+   "en": "That is why I am glad I was able to \\nmeet with you today.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "確か、そんなことを言っていたな。\\n何か会えない理由でもあるのか。",
+   "en": "That's right. You did say that... \\nIs there a reason why?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "うむ‥‥‥‥",
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "我等クンネカムンに邪な思いを持つ[輩*やから]が、何やら、きな臭い動きをしておるのだ。",
+   "en": "There are those who harbor ill-intent \\nagainst Kunnekamun. They intend to \\noverthrow our government.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "どうやら近々、[戦*いくさ]となるやもしれん。",
+   "en": "Apparently, before long... \\nthere could be war.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "余も、そろそろ決着を付けねばならぬと\\n思っていたところだ。",
+   "en": "I also believe it is about time I \\nsettled this dispute.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "[戦*いくさ]か…",
+   "en": "War, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "その様な顔をするな。\\n余のクンネカムンが万一にも\\n敗退することなどあり得ぬ。",
+   "en": "Do not look at me like that. Even if \\nthe worst comes, it is impossible for \\nKunnekamun to fall.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "我等には[大いなる父*オンヴィタイカヤン]より授かった\\nアヴ・カムゥがある。",
+   "en": "We have received the Abh-kamus from Onvitaikayan.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "アヴ・カムゥ？",
+   "en": "Abh-kamus?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "ふふっ‥‥\\nだが、[其方*そなた]の気持ちは嬉しく思うぞ。",
+   "en": "Haha, however... I am happy for your \\nsentiment.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "クーヤ…",
+   "en": "Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "それではハクオロ、また会おうぞ。",
+   "en": "Hakuowlo, let us meet again.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "それではこれで、失礼します。",
+   "en": "We'll take our leave now.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "あ‥‥ああ、またな。",
+   "en": "Ah, yeah... See you around.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "ぁ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "は、はい‥‥\\n（ペコリ…）",
+   "en": "Y-Yes... *Nod*...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "[戦*いくさ]とはな…",
+   "en": "A war, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "ref_ja": "蟲の鳴声が‥‥消えた",
+   "en": "The insects... are no longer crying.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "ref_ja": "な━━",
+   "en": "Wha--?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "ref_ja": "そして、[そ*・][れ*・]は現れる。",
+   "en": "Then... it appears.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "ref_ja": "邪魔な木々や岩を、\\nまるで小枝や小石のように薙払いながら。",
+   "en": "It's mowing down the trees and rocks in \\nits way, as if they were nothing more \\nthan shrubs and pebbles.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "ref_ja": "何だ‥‥これは！",
+   "en": "What... in the world is that?",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "ref_ja": "それは巨人であった。人の丈の何倍もある、鋼の鎧を身に包んだ巨人。",
+   "en": "It's gigantic and covered in bronze \\narmor.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "ref_ja": "巨人がゆっくりとこっちを向き、視線が合う。",
+   "en": "The giant shifts itself in my direction \\nand looks me in the eye.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "ref_ja": "まさか‥‥クーヤなのか。",
+   "en": "Is that... Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "ref_ja": "あれがクンネカムンの力━━",
+   "en": "So that's Kunnekamun's power...",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "ref_ja": "『アヴ・カムゥ』…",
+   "en": "The \"Abh-kamus\"...",
+   "pt": ""
+  }
+ ]
+}

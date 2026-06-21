@@ -1,0 +1,510 @@
+{
+ "file": "ScriptTextData_04_00_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "む…ぅ‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "どうも目が冴えて眠れない‥‥",
+   "en": "It's no use, I can't sleep...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "妙な感じだ‥‥\\n何かが落ち着かないと言うか、\\nやけに神経が高ぶった感じがする‥‥",
+   "en": "I have an unsettling feeling...\\nlike I can't relax...\\nI just feel really on edge.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ほぉ‥‥今宵は満月か‥‥",
+   "en": "Oh... there's a full moon tonight...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "この妙な気分も、\\n満月が原因なのかもしれないな…",
+   "en": "Maybe that's why I feel so strange...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ふぅ‥‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "それはともかく、\\n無理にでも寝ておかないとな。\\n明日が辛くなる‥‥",
+   "en": "Well, be that as it may, I better\\nforce myself to fall asleep.\\nTomorrow's gonna be rough...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "......",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ハッЩ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "朝‥‥？",
+   "en": "It's morning already...?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "カミュは‥‥いない…",
+   "en": "Camyu... isn't here...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あれはいったい‥‥？",
+   "en": "What was that...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "胸や首筋に手を触れる。\\n昨夜カミュに咬まれた場所だ。",
+   "en": "I touch my chest and the side of my\\nneck--the spot where Camyu was sucking\\nmy blood last night...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ん？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "無い‥‥咬まれた痕が無い？",
+   "en": "Nothing's there... There's not even\\na mark from where she bit me...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "どうなってる、何処にもないぞ。",
+   "en": "What's going on? How can there be\\nno trace at all?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "まさか‥‥‥夢？",
+   "en": "Could it... have all been a dream?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あれは夢だというのか‥‥",
+   "en": "Did I really dream the entire thing...?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "そうか‥‥夢だったのか‥‥",
+   "en": "...It must've been a dream...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "道理で変だと思った。\\nまさかあの子がな‥‥",
+   "en": "No wonder... There's no way all of\\nthose strange things could've...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ッ‥‥立ちくらみか。\\nそれにしても、やけに[躰*からだ]が重い‥‥",
+   "en": "Whoa, I feel a little lightheaded...\\nand my body feels extra sluggish...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "おはよう、おじさま。",
+   "en": "Good morning, Uncle.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "おじさま？",
+   "en": "Uncle?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "いつもの…カミュだな",
+   "en": "This is the same ol' Camyu, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "どうしたの、おじさま。\\nカミュ、どこかヘン？",
+   "en": "What's wrong, Uncle?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あ、いや…何でもないんだ。\\nおはよう、カミュ。",
+   "en": "Oh, um... nothing. Good morning, Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そうだ、やはり気のせいだな",
+   "en": "See? It was all just my imagination.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "アハッ、ヘンなの。",
+   "en": "Haha, you're weird.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "無邪気に微笑むカミュ。気のせいだろうか、その微笑みからこぼれた犬歯が、妙に鋭いような感じがした。",
+   "en": "Camyu smiles innocently. It may just be\\nmy imagination, but her smile is somehow\\nmaking her cuspids look unusually sharp.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "まさか‥‥な。",
+   "en": "No way... right?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『おじ…さま‥‥』",
+   "en": "\"Un... cle...\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『おじさま‥‥』",
+   "en": "\"Uncle...\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ん‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "な━━Ч",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "クスッ━━、やっと起きた…",
+   "en": "Hehe, you're finally awake...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "カミュ…？",
+   "en": "Camyu...?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "何をし━━ッЧ　\\nな…何だ、[躰*からだ]が━━\\n躰が動かないЧ",
+   "en": "What did you--!?\\nHuh!? My body--!\\nI can't move!!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "カ‥‥カ━━Ч",
+   "en": "Cam--! Cam--!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "声も…出せない‥‥",
+   "en": "I can't speak...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "一体‥‥何がどうなっている！",
+   "en": "What in the world... is happening!?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "おじさま‥‥",
+   "en": "Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "これは…いつものカミュじゃない…",
+   "en": "This isn't... the usual Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ね、おじさま‥‥",
+   "en": "Hey, Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "カミュね、ノドが渇いちゃった‥‥",
+   "en": "I'm thirsty...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "そう言いながらカミュは、\\n撫でるような手つきで胸元をはだける。",
+   "en": "As she says that, she gently bares\\nmy chest with her hands, then starts\\ncaressing it.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "だから‥‥いいよね？",
+   "en": "Is this OK?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "胸板のあたりに[口吻*くちづけ]。そして━━",
+   "en": "She gives my chest a kiss, and then...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "　カリッ━━！",
+   "en": "*Chomp!*",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ッ！",
+   "en": "Argh!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "皮膚に牙を引っかけると、そこに赤い雫が浮かび上がる。",
+   "en": "She sinks her fangs into my flesh,\\nand then a red liquid trickles out.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ぴちゃ…",
+   "en": "*Suck*...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ぴちゃっ‥‥ちゅっ…ちゅぷ‥‥",
+   "en": "*Suck* *suck* *suck*...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "浮かび上がった雫をすくい上げる舌先…",
+   "en": "Her tongue corrals the liquid\\nas it emerges...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "妖艶な熱い息と潤んだ瞳‥‥",
+   "en": "Her hot breath is bewitching,\\nand her eyes are watering...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ハァ‥‥ハァ‥‥ハァ‥‥",
+   "en": "*Heavy breathing*...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "これが本当に、あのカミュなのか？",
+   "en": "Is this really the same Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "これがあの無邪気な‥‥",
+   "en": "The sweet, innocent Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "美味しい‥‥",
+   "en": "Tasty...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "美味しいよ‥‥おじさまぁ‥‥",
+   "en": "It's tasty...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "そして首筋を這う舌の感触と熱い息。",
+   "en": "I feel the perplexing sensation of\\nher tongue and hot breath on my neck.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "まさか‥‥",
+   "en": "She can't be...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "『カミュ、やめろ！　やめるんだЦ』",
+   "en": "\"Camyu, wait! Stop!!\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "カハッ、ハーッ‥‥ハッЦ",
+   "en": "*Pant* *pant* *pant*...!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "駄目だ、声が出ないЦ",
+   "en": "It's useless... I can't even speak!!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ン‥‥",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "　サクッ…",
+   "en": "*Chomp!*",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "クッ！",
+   "en": "Agh...!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ジュル‥‥ジュルジュル‥‥",
+   "en": "*Slurp* *slurp* *slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "う‥‥ぐ‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "気が‥‥とおく‥‥",
+   "en": "I feel... faint...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ク‥‥‥意識が‥‥‥‥",
+   "en": "No... Losing consciousness...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "クスッ‥クスクスッ‥‥おじさまぁ‥‥",
+   "en": "Hehe... heheheh... Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "カ‥‥ミュ‥‥",
+   "en": "Ca...myu...",
+   "pt": ""
+  }
+ ]
+}

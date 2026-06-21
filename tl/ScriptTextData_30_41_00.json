@@ -1,0 +1,576 @@
+{
+ "file": "ScriptTextData_30_41_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『失礼いたします』",
+   "en": "\"Excuse me.\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "エルルゥが深々と頭を下げ、静々と歩いてくる。",
+   "en": "Eruruu gives a deep bow, and quietly\\nwalks over to me.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "最近、エルルゥの作法も様になってきたな",
+   "en": "Eruruu's been working hard on\\nimproving her manners lately.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "最初の頃は…",
+   "en": "At first, she was...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ご、ごご、ご報告いたしますっ！",
+   "en": "R-R-Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "姐さん、そっちじゃなくて、一礼してから、こっちに回って━━",
+   "en": "Not there, Eruruu. You gotta bow first, \\nthen turn this way--",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "え、えっと、こっちから━━あうっ！",
+   "en": "U-Um, from here--!? OW!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あ～‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "その頃から比べたら、格段の進歩だな",
+   "en": "Compared to back then, she's made a\\nstark improvement.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "まぁ‥‥‥‥時々、手と足が同時に出るのは愛嬌というところか",
+   "en": "However... It's cute to see when she\\noccasionally gets flustered.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "本日の御報告をいたします。",
+   "en": "Today's status reports!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "社の建設が人員不足により完成の遅れが予想されるとの事で、人員補充の要請がきております。",
+   "en": "Due to the lack of manpower, the shrine \\nconstruction is expected to be delayed. \\nThey've requested additional manpower.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そしてオンカミヤムカイからですが、[國師*ヨモル]様は今期中にお越しになられるとのことです。",
+   "en": "Furthermore, the yomoru from \\nOnkamiyamukai will be visiting later \\nthis season.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そうか。すぐにでも人足の補充を。\\n先日、移民してきた部族があったな。\\n彼らに、ここの作業を斡旋してやってくれ。",
+   "en": "I see, then send them more workers. A\\nnew tribe immigrated here yesterday.\\nPlease arrange for them to work on it.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "はい、そのように。",
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "次に、\\n『お姉ちゃんが寝言で笑ってた、ブキミ』\\nとのこと‥‥",
+   "en": "Next on the agenda is... \"My big sister was talking and laughing in her sleep! Yuck!\" ",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ってなにコレЧ",
+   "en": "Wait, what!?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ア～ル～ルゥ└┐Ц\\nまたこんなイタズラしてЦ",
+   "en": "A--RU--RUU!! Enough with the pranks \\nalready!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "あぅЧ",
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "待ちなさいЦ",
+   "en": "Stop right there!!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『コラ┻╋┳、待ちなさ┻╋╋┳いЦЪ』",
+   "en": "\"Hey!! I said stop!!\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "では、これにて散会します。皆さん、本日も頑張って下さい。",
+   "en": "...We shall adjourn for now. As always, \\nplease do your best, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『いゃあ、今朝も賑やかでありますなぁ』",
+   "en": "\"Today was really lively again, huh?\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『私など、あれがないと一日が始まった気がしなくて』",
+   "en": "\"Yeah, it's always a great start to my \\nday!\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『いや、まったく』",
+   "en": "\"They're really something, haha.\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "あ、頭が‥‥",
+   "en": "M-My head...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "おう、兄者か。",
+   "en": "Oh, big bro, it's you.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "どうだ、少しはここに慣れたか？",
+   "en": "So, have you gotten used to things\\naround here at all?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "はは、俺は俺だ。何処へ行っても変わりはしないさ。",
+   "en": "Yes. I'll always stay the same. I will \\nnot change, no matter where I go.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ふふ、そのようだな。",
+   "en": "Haha, I can see that.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "それで、他の者はどうだ。",
+   "en": "Well, what about the others?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "お前の仲間は、隊に加えられて窮屈な思いをしていたりしないか。",
+   "en": "Your companions joined the army, right?\\nDo they feel constrained or anything?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ハハ、あいつらが、そんな繊細なものか。",
+   "en": "Ha, they aren't as delicate as you \\nmight think.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ならいいんだが。特にあの双子は女の子だ。こちらから気を付けてやらんとな。",
+   "en": "If you say so... Since those twins are\\ngirls, I feel like I need to protect\\nthem, moving forward.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥双子の女の子？",
+   "en": "...The twins are what?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "誰だ、双子の女の子って。",
+   "en": "Who are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "誰だって、ドリィとグラァに決まってるだろうが。",
+   "en": "\"Who\"? Dorry and Guraa, of course.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥兄者、えらい勘違いをしてないか？",
+   "en": "...Are you sure you aren't mistaken, big bro?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "勘違い？",
+   "en": "Mistaken?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "若様。そろそろ警護の時間です",
+   "en": "Young master, it's time.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ああ、いいところに来たな。",
+   "en": "Ah, perfect timing.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "はい？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "兄者、こいつらは男だぞ。",
+   "en": "They're men, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥何だって？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "だから、男だ。",
+   "en": "I said they're men.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "な━━Ч",
+   "en": "Wha--!!?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "いや‥‥まさか、冗談だろう。",
+   "en": "...You're kidding, right?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "俺は冗談でこんな事言わないぞ。",
+   "en": "I do not joke about such things.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "男‥‥",
+   "en": "Men...?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "はい、男ですけど。",
+   "en": "Yes, I'm a man.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "お疑いでしたら確かめてみますか？",
+   "en": "If you doubt us, would you care to \\ncheck?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "確かめる？",
+   "en": "Check?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "どうしてもと[仰*おっしゃ]るのでしたら、脱ぎます\\nけど。",
+   "en": "If you doubt it, then we'll remove our \\nclothing.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "い゛━━Ч",
+   "en": "Uh--!!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "他の人はイヤですけど。",
+   "en": "Of course, we would never do this in \\nany other circumstance.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "兄者様になら僕達‥‥",
+   "en": "If it's you, then...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "い、い、いや、いいЦ",
+   "en": "N-N-No, I believe you!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "何故そこで頬を染める",
+   "en": "Why did they start blushing?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "そうですか…",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "何故そこで、残念そうな顔をするぅ！",
+   "en": "Why do they seem disappointed!?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "と、とにかく、女の子と間違えたりして、すまなかったな。",
+   "en": "A-Anyway, sorry for mistaking you for\\ngirls.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "いえ、僕達別に気にしてませんから",
+   "en": "It's fine. We don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "さて、二人とも行くぞ。",
+   "en": "Alright. We must be going.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ハイ",
+   "en": "Yes, young master.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "また後でな、兄者。",
+   "en": "Until next time, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "あ、ああ。",
+   "en": "R-Right...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "それでは。",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "失礼します。",
+   "en": "Excuse us.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "しかし‥‥男だったとは。",
+   "en": "...They're guys...?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "少し確かめたかった気も‥‥",
+   "en": "Now I kind of need to check...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "『何を‥‥確かめたかったんですか？』",
+   "en": "\"What were you going to check?\"",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "いや、あの二人が‥‥うおぁЧ",
+   "en": "Oh, if those two are really... Ah!!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "エ、エルルゥ、何時の間に。",
+   "en": "E-Eruruu, when did you get here?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "‥‥‥‥ハクオロさん、男の子が好みなんですか。",
+   "en": "...Are you interested in men, Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "い‥‥いい？",
+   "en": "Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "だ、大丈夫です、変わった趣味があっても\\n私、気にしませんから。",
+   "en": "I-It's alright. I don't mind if you are.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "い、いや、違うんだ。",
+   "en": "N-No, that's not what I meant.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "き、気にしませんから。",
+   "en": "I-I really don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "そうじゃないんだ。",
+   "en": "I'm telling you, it's not like that.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "男の人同士でも‥‥‥‥",
+   "en": "Even if you're interested in men...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "男の人同士‥‥‥‥",
+   "en": "Interested in men...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "男{W8}の{W8}人{W8}同{W8}士{W8}‥{W8}‥{W8}‥‥",
+   "en": "Inter{W8}est{W8}ed{W8} in{W8} men{W8}...{W8} ... {W8} ...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "エ、エルルゥ？",
+   "en": "Uh... Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "は、はいЧわ、私‥‥‥",
+   "en": "Y-Yes!? I-I...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "そ、そうだ！私、お洗濯しないと‥‥\\nじゃ。",
+   "en": "R-Right! I need to do laundry... See \\nyou later!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}ち{W8}が{W8}う{W8}ん{W8}だ{W8}‥{W8}‥{W8}‥‥",
+   "en": "...You've got it all wrong...!",
+   "pt": ""
+  }
+ ]
+}

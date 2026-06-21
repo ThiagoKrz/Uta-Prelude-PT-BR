@@ -1,0 +1,234 @@
+{
+ "file": "ScriptTextData_04_00_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『そうだね。\\nうん、クスクスクス…\\nやだ、そんなんじゃないよ』",
+   "en": "\"You're right. Yeah, hehehe... No, it's \\nnot like that.\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん━━誰か居るのか？",
+   "en": "Huh!? Is someone there?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『うん、ここは楽しいよ。\\nみんな面白いし、\\nカミュのこと特別扱いしないし…』",
+   "en": "\"Yeah, it's fun here. Everyone's \\ninteresting, and they treat me \\nlike family.\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『それにね、お友達が出来たんだ』",
+   "en": "\"And I made some friends.\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "この声はカミュか。誰と話しているんだ",
+   "en": "That sounds like Camyu...\\nShe must be talking to someone.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『うん、アルちゃんっていうんだ。あまり喋らない子だけど、一緒にいると、とってもこう‥‥う～ん、何て言ったらいいのかなぁ』",
+   "en": "\"Yeah, one's named Aru. She doesn't \\ntalk a lot, but when I'm with her, \\nit feels very... hmm, I don't know...\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『あったかいって言うのかな‥‥\\nずっと側にいたい感じがするよ』",
+   "en": "\"Warm, I guess... I feel like I wanna \\nalways be with her.\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『それにおじさま。\\nアルちゃんはお父様だって言ってるけど、\\nホントは違うみたい』",
+   "en": "\"And there's Uncle. Aru calls him \\n'Daddy', but he doesn't look like her \\nreal dad.\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『優しくてね、とっても大っきな人。\\nあ、背が大っきいって意味じゃなくて、\\nそんな感じがする人なの』",
+   "en": "\"He's nice, and he's really big. Not \\nhis size, but he gives that feeling.\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『アルちゃんがお父さんって言うの、\\n判る気がするな』",
+   "en": "\"I think I get why Aru calls him 'Daddy'.\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "柱の影でよく見えん。誰と話して…",
+   "en": "Because of the orientation of the\\ncolumn's shadow, I can't tell who\\nshe's talking to...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『うん、みんな‥‥大好きだよ』",
+   "en": "\"Yeah, I... really love everyone.\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『お姉様も、アルちゃんも、おじさまも、\\nエルルゥ姉様もユズっちも‥‥\\nみんなみんな大好き』",
+   "en": "\"Sis and Aru and Uncle and Eruruu... \\nand Yuzucchi, too... I really love \\nthem all.\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『でも‥‥』",
+   "en": "\"But...\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『こんなの知っても…\\nお友達でいてくれるかな‥‥』",
+   "en": "\"I wonder if we can stay friends \\nforever...\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『嫌いにならないでいてくれるかな‥‥』",
+   "en": "\"I wonder if they'll hate me someday...\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "どういう意味━━ん？",
+   "en": "What does she mean? ...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "カサカサカサ━━",
+   "en": "*Rustle, rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "キィ‥‥",
+   "en": "*Creak*...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "キィキィ‥‥キィ…",
+   "en": "*Creeeaaak* *creak*...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "何だ、この音",
+   "en": "What's making that sound?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ガサカサ…",
+   "en": "*Rustle, rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ギィ…キィキィ‥‥",
+   "en": "*Creeeaaak* *creak*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "何か‥‥いるのか？",
+   "en": "Is something there...?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "っとЧ",
+   "en": "Whoa!!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "あっЧ",
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "カサカサカサ┻╋╋┳…",
+   "en": "*Rustle, rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ど、どうしたのおじ様。\\nこんな所で。",
+   "en": "Wh-What are you doing here, Uncle?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あ、ああ。\\nいや…何か話し声が聞こえたから、\\n誰かと思ってな。",
+   "en": "Uh, oh, um, I thought I heard some\\nvoices, so I was curious to see who\\nit was.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "は、話し声って？　\\nやだ、おじさま。\\nここにはカミュしかいないよ。",
+   "en": "Voices? Come on, Uncle. I'm the only \\none here!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥‥‥本当だ、カミュしかいない",
+   "en": "...Is it really only Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "しかし…誰かと話をしてなかったか。\\n暗くてよく見えなかったが。",
+   "en": "Really...? It sounded like you were\\ntalking to someone, but it was too\\ndark to see.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ひ、独り言だよ、うん。",
+   "en": "I-I'm just talking to myself.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あ、そうだ、お姉様に呼ばれてたんだ。",
+   "en": "Oh, right. Sis called for me.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『それじゃあね、おじ様！』",
+   "en": "\"Bye, Uncle!\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "何をそんなに慌てて…",
+   "en": "Why was she in such a hurry...?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "しかし、さっきのはいったい…",
+   "en": "And what was she really up to...?",
+   "pt": ""
+  }
+ ]
+}

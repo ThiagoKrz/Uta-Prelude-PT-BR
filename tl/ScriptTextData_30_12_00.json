@@ -1,0 +1,240 @@
+{
+ "file": "ScriptTextData_30_12_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "やっぱり‥‥帰るのか。",
+   "en": "You're going back home after all,\\nhuh...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ああ、\\n今まで畑をほったらかしにしてたからなぁ。",
+   "en": "Yeah, we've neglected the field long \\nenough.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "みんなで、ここにいては‥‥くれないのか。",
+   "en": "Couldn't you all... just stay here?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "アンちゃん…",
+   "en": "Brother...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "いや、もうアンちゃんなんて\\n呼べないなぁ‥‥",
+   "en": "No, I can't call you that anymore...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "今まで通り、アンちゃんでいい。",
+   "en": "Actually, I would prefer that you do.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ありがとうよ…",
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "出来ることならアンちゃんと\\n一緒にいたいんだが…\\n俺等はあの村で生まれ、あの村で育ってきた。",
+   "en": "If I could, I'd stay here with you, \\nbrother, but... I was born and raised \\nin that village.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そして、死ぬときも…",
+   "en": "And when I die, I...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そう…だったな。",
+   "en": "...You've got a point.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "許されるなら、自分もそうしたかった…",
+   "en": "If I had a choice, I'd like to do that,\\ntoo.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "アンちゃん‥‥",
+   "en": "Brother...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "なぁに、いつでもいいから遊びに来いって。",
+   "en": "What? You can always come and visit!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ああ、待ってるでな。",
+   "en": "Yeah, we'll be waitin'.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "今度、酒もって遊びに来る。",
+   "en": "Bring sake when you visit.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "うん。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ありがとう、みんな…",
+   "en": "Thank you, everyone...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "んじゃ、元気でな！",
+   "en": "Alright! Take care, ya hear!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "達者でなぁ！",
+   "en": "Take care!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ああ、みんなも元気で。",
+   "en": "OK, and the same goes to each of you.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "エルルゥ、これを。",
+   "en": "Eruruu, this is for you.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "これって‥‥",
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "エルルゥにあげる。",
+   "en": "I'm giving it to you.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "でもこれ、ソポク姉さんが大切にしてた…",
+   "en": "But... Sopoku, this means so much to \\nyou...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "いいのよ。これからはエルルゥが大切にしてくれれば。",
+   "en": "It's fine. Eruruu, take care of it for \\nme.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ソポク姉さん…",
+   "en": "Sopoku...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "アルルゥ、\\nおかしなもの食べて、\\nお腹を壊さないようにね。",
+   "en": "Aruruu, don't go around eating sweets \\nand getting sick, OK?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ん。",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ちゃんと、お姉ちゃんとハクオロの\\n言うことを聞くんだよ。",
+   "en": "Make sure to listen to your sister and \\nHakuowlo.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "それじゃあ二人とも、元気でやるんだよ。",
+   "en": "Take care, you two.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "みんなが帰っていく‥‥",
+   "en": "Everyone's going back.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "淋しくなるな…",
+   "en": "We'll miss all of you...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ハイ…",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

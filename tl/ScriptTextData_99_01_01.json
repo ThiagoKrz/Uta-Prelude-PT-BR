@@ -1,0 +1,138 @@
+{
+ "file": "ScriptTextData_99_01_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "報告しやす。例のインカラの残党ですが、今朝方壊滅しやした。",
+   "en": "Reporting. The last of Inkalla's men were \\ndestroyed this morning.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "壊滅？　どういうことだ。",
+   "en": "Destroyed? What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "それが[彼奴等*やつら]、いつものように行商か何かを襲うつもりだったんでしょうが、その襲った相手が例の仮面の奴等らしく。",
+   "en": "It seems they planned to attack some \\nmerchants as usual, but apparently they \\nattacked those masked guys...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "仮面？　あのクンネカムンの民ですか‥‥",
+   "en": "Masked? The ones who... \\nthe people of Kunnekamun?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "それで返り討ち、か。",
+   "en": "So they were beaten at their own game, \\nhuh?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そんな生易しいモンじゃありやせんでしたがね。[彼奴等*やつら]の屍、誰一人まともな姿をしちゃいませんでした。",
+   "en": "It wasn't as easy a target as they \\nthought. Their corpses are mutilated \\nbeyond belief.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "散り際を誤る‥‥ああなっちまうと、哀れなもんですぜ。",
+   "en": "They died so horribly... I feel bad for \\nthem for ending up like that.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "莫迦が‥‥だからあれほど‥‥",
+   "en": "Those fools... We tried so hard \\nto stop them...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "若様‥‥",
+   "en": "Young master...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "っ‥‥[彼奴等*やつら]に相応しい末路だ！",
+   "en": "Tch, they met a fitting end!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "しかし‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "いまだ、死ぬことも出来ず彷徨っている者がいたか。",
+   "en": "That means the undead are still \\nwandering around.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "クロウ、その仮面の者達は今どうしてます。",
+   "en": "Kurou, what are those masked figures \\ndoing now?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ういッス、残党の隠れていた集落を襲った後、今のところそこから動こうとする様子はないようです。",
+   "en": "They attacked the village the last of \\nthem were hiding out in, but right \\nnow, they don't seem to be moving, sir.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そうですか。聖上、その仮面の者達、捨ておけばいずれは民を襲うものと思われますが。",
+   "en": "I see... Your Majesty, I imagine if we \\nleave them be, they may attack again \\nsooner or later.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "死なせてやることこそが、せめてもの救いか、ゲンジマル‥‥",
+   "en": "What was it, Genjimaru? \"We show mercy \\nby putting them out of their misery\"?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "オボロ、ベナウィ、クロウ‥‥[出陣*で]るぞ！",
+   "en": "Oboro, Benawi, Kurou...\\nLet's go!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "応ッЦ",
+   "en": "Understood!!",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "file": "ScriptTextData_00_03_07.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "お疲れ様です。どうぞ、お茶が入りました。",
+   "en": "You must be tired from today.\\nHere, have some tea.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ああ、ありがとう。",
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ベナウィさんも、どうぞ。",
+   "en": "Here's some for you as well, Benawi.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "すみません。では、お言葉に甘えまして。",
+   "en": "Thank you. You're very kind.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ふう‥‥やっぱりエルルゥの煎れてくれたお茶を飲むときが、一番くつろぐな",
+   "en": "Phew... Eruruu's tea is quite relaxing.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ‥‥あの、お茶菓子も作ってみたんです。",
+   "en": "Oh... I also made some snacks.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "作ったばかりですから、よかったら食べて下さい。",
+   "en": "They're fresh, so please take one\\nif you'd like.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ほぅ、これは美味そうだ",
+   "en": "Oh? These look delicious!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "チマクですか。懐かしいですね…子供の頃、よく母上がつくってくれました。",
+   "en": "Chimaku? How nostalgic... My mother\\noften made these when I was young.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "それでは一つ。",
+   "en": "Then I've gotta try one.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "はい。",
+   "en": "Here you are.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "総大将、そろそろ。",
+   "en": "General, it's almost time.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ああ、もうそんな時間か。",
+   "en": "Already?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "すまないエルルゥ、これは後でいただくよ。",
+   "en": "I'm sorry, Eruruu. I'll have this\\nsome other time.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "行っちゃった。",
+   "en": "\\nHe left...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "出来たてが美味しいのに‥‥",
+   "en": "They're better when they're fresh,\\nthough.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『おと～さん』",
+   "en": "\"Daaaddyyy...!\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "おと～さん？",
+   "en": "Daddy?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "せっかく一生懸命作ったのに‥‥",
+   "en": "I worked so hard to make them, too...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "お姉ちゃん、おと～さんは？",
+   "en": "Sis, where's Daddy?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "はぁ‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あ…チマク…",
+   "en": "Ooh...! Chimaku...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥‥そうだ、後でこれを油で揚げよっと。",
+   "en": "...Of course. I can fry these later.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "表面サクサク、中はトロ～リとして別の美味しさが‥‥ふふっ。",
+   "en": "They'll be crispy on the outside\\nand soft on the inside. It'll bring\\nout a new flavor... Hehe.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "はぐっ！",
+   "en": "*Chomp!*",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "モグモグ‥‥パク、モグモグ‥‥",
+   "en": "*Chew* *chew*...\\n*Chomp* *chew* *chew*...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "今度は‥‥食べてくれるよね。",
+   "en": "He'll eat it next time, right?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ん～",
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "パク、モグモグ‥‥パクパクパクパク‥‥ガツガツガツガツЦ",
+   "en": "*Chomp* *chew* *chew*...\\n*Chomp* *chew* *chew*...\\n*Gnaw* *gnaw* *gnaw*...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ハクオロさん、美味しいって言ってくれるかな‥‥",
+   "en": "I hope Hakuowlo will think they're good...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ズズズズ‥‥コクン。",
+   "en": "*Sluuurp!* ...*Gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ごちそうさま。",
+   "en": "That was yummy!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『おと～さ～ん』",
+   "en": "\"Daaaddyyy...!\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "よ～し、それじゃあ早速━━",
+   "en": "OK then! I'll get right to it--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ぅ？",
+   "en": "\\nHm?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "あ、あれ？",
+   "en": "H-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ない‥‥",
+   "en": "They're gone...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ここに置いてあったのに、どっかにいっちゃった‥‥",
+   "en": "They were right here...\\nWhere did they go?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "何で…どうして？",
+   "en": "What...? Why...?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "う└─┐‥‥Ч",
+   "en": "Urgh...",
+   "pt": ""
+  }
+ ]
+}

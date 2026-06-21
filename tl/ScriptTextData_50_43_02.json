@@ -1,0 +1,108 @@
+{
+ "file": "ScriptTextData_50_43_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "待ち焦がれたぞ…ワシを楽しませてみよ！",
+   "en": "I've waited too long now...\\nEntertain me!!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "貴様がベナウィか、聞いた事があるぞ。\\n三國一の槍の使い手とか…ならば、ワシを楽しませる事が出来るかЧ",
+   "en": "You must be Benawi... Said to be the \\nbest spearman in three countries. \\nWill you be able to entertain me!?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "お望みとあらば！",
+   "en": "If that is your wish!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "兄者はやらせんぞっ！",
+   "en": "I will not allow you to kill big bro!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "雑魚がっ、出しゃばるでないっ！",
+   "en": "Know your place, little fish!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "オンカミヤムカイの姫か…誰であろうと漢の戦いを止める事は出来んぞ！",
+   "en": "The princess of Onkamiyamukai... You \\ncannot stop the battles of men, no \\nmatter who you are!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "止められるとは思ってません。しかし、『調停者』としての責任は果たします！",
+   "en": "I may not be able to stop the wars of \\nmen, but I shall fulfill my duty as \\nmediator!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "それが邪魔だと言っておるのだ！",
+   "en": "And I am saying... your duty is in my \\nway!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "オリカカン皇の無念、[某*それがし]が代わりに晴らす！",
+   "en": "I shall dispel the last regrets of \\nEmperor Orikakan in his stead!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "クカカカカ！　なんの話だ？",
+   "en": "Kekehahahaha! What are you talking \\nabout?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "もう忘れたと申すか！",
+   "en": "Have you already forgotten!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "カッカッカッ…だとしたら？",
+   "en": "Kekehahaha... And what if I have?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "貴様あっЦ",
+   "en": "Y-You!!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "女ごときが漢の戦いに気安く首を突っ込むでないわЦ",
+   "en": "A mere woman should not carelessly \\nstick her nose into a battle between \\nmen!!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "性別などギリヤギナの戦いには関係無い事…。あなたの首で証明してみせましょうか？",
+   "en": "Giriyaginans do not find gender relevant \\nin battle. Shall I prove this by taking \\nyour head?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "クカカカカ！　…気に入った、やってみせよЦ",
+   "en": "Kekehahaha! ...I think I like you. \\nShow me what you've got!",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "file": "ScriptTextData_05_00_55.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "　シャリ、シャリ、シャク━━",
+   "en": "*Scrape* *scrape*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "そら、[剥*む]けたぞ。",
+   "en": "There, I've peeled it.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ありがとう‥‥お兄さま‥‥",
+   "en": "Thank you... Brother...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "お兄さま‥‥",
+   "en": "Brother...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "何だ？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "今日も‥‥アルちゃんカミュちゃんと遊んで‥‥とっても楽しかった‥‥",
+   "en": "I played... with Aru and Camyu\\nagain today... It was very fun...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "そうか。",
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "クスッ━━…",
+   "en": "Hee hee...!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "毎日…こんなに楽しいなんて‥‥夢みたい‥‥",
+   "en": "Every day... is so much fun!\\nIt feels like a dream...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "もう‥‥いつトゥスクルさまが迎えに来てくれても平気‥‥",
+   "en": "I feel like... I'll be ready whenever\\nTuskur comes to take me...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ユズハ、冗談でも、そんなことは言うな。",
+   "en": "Do not say such things, even if \\nyou're only joking, Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "お兄さま‥‥ホントなの‥‥",
+   "en": "Brother... I'm serious...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ユズハ。",
+   "en": "Yuzuha.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "クスッ‥‥でも違うの‥‥",
+   "en": "Hee hee... But it's different now...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "違う？",
+   "en": "Different?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ユズハは精一杯生きて‥‥もっとアルちゃんやカミュちゃんと‥‥いっぱいあそんで‥‥いっぱいお喋りするの…",
+   "en": "I want to live my life to the fullest...\\nand keep playing with Aru and Camyu...\\nand talk about all kinds of things...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "それが…ユズハの義務で…恩返しだか\\nら‥‥",
+   "en": "That's... my duty... and how I will\\npay them back...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ユズハ、さっきから何を…",
+   "en": "Yuzuha, what are you going on about...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ユズハが生きる為には‥‥とっても…とっても沢山のお金が必要だから…",
+   "en": "To keep me alive... we need...\\na lot--a whole lot--of money...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "な━━！",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "誰がそんなことを…",
+   "en": "Who said that...!?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "カルラさまが‥‥教えてくれました‥‥",
+   "en": "Lady Karulau... told me...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あの女━━Ц",
+   "en": "That woman--!!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "怒らないで…お兄さま‥‥",
+   "en": "Please don't be angry with her...\\nBrother...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ユズハが‥‥ユズハが教えてって…お願いしたの‥‥",
+   "en": "I... I asked her... to tell me...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そしたらカルラ様‥‥それを知ったら…ユズハに責任ができる‥‥それでも知りたいかって‥‥",
+   "en": "Lady Karulau... said I would have to\\nshare the responsibility... and asked\\nif I still wanted to know...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "それでも知りたいって答えたら‥‥カルラさま‥‥話してくれました‥‥",
+   "en": "I said, \"Yes\"... so Lady Karulau...\\ntold me...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "でも‥‥それを聞いて‥‥",
+   "en": "And then...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "みんなに‥‥ハクオロさまにとっても迷惑をかけてることを知って…ユズハが困ってたら‥‥カルラさま言いました…",
+   "en": "I felt very distraught... knowing that\\nI've caused everyone so much trouble...\\nespecially Lord Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "みんながユズハにそうしてやりたいからしているだけ‥‥気にすることはないって‥‥",
+   "en": "Then Lady Karulau said... everyone is\\ndoing it because they want to... and\\nthat I shouldn't worry about it...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "それで‥‥\\nそれだけ愛されているのだから‥‥\\n自分であきらめてはダメと言われたの‥‥",
+   "en": "And that...\\neveryone loves me so much...\\nso I can't give up...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "みんなの気持ちを裏切ったら‥‥駄目‥‥それがユズハの責任だって…",
+   "en": "I can't... betray everyone's feelings...\\nSo that's my responsibility...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "だから…トゥスクル様に迎えに来てもらうのは…自分の生き方に満足したとき‥‥",
+   "en": "Now... when Tuskur comes to take me\\nwith her... it will only be after I'm\\ncompletely satisfied with my life...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ユズハは‥‥自分の生き方に満足するまで‥‥死んでも死んじゃ駄目なの‥‥",
+   "en": "Only after I'm... completely satisfied\\nwith my life... Until then, I'll stay alive...\\neven if it kills me...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "クスッ━━死んでも死んじゃ駄目って‥‥何だかちょっと可笑しい…",
+   "en": "Hee hee... I can't die, even if I die...\\nThat sounds a little odd, doesn't it?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ユズハ‥‥",
+   "en": "Yuzuha...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "だからユズハは‥‥生きていた証を残したいです‥‥",
+   "en": "That's why... I want to leave something\\nbehind as proof that I lived...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ユズハが‥‥精一杯生きた証‥‥",
+   "en": "Proof that I... lived my life to\\nthe fullest...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "精一杯生きた‥‥証？",
+   "en": "Proof... that you lived your life to \\nthe fullest?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ハイ‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "赤ちゃん‥‥",
+   "en": "A baby...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ユズハ‥‥ハクオロさまの赤ちゃんを産みたい‥‥",
+   "en": "I... want to have Hakuowlo's baby...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "い゛ッ━━",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "お兄さま…？",
+   "en": "Brother...?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "い、いや、何でもない。気にするな。",
+   "en": "N-No, it's nothing. Never mind.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "あ、赤ちゃんかぁ‥‥ハ、ハハハ‥‥そうかぁ‥‥",
+   "en": "A-A baby, huh...? Haha... hahaha... \\nI see...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ハァ‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  }
+ ]
+}

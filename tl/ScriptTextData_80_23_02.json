@@ -1,0 +1,138 @@
+{
+ "file": "ScriptTextData_80_23_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『て、敵襲だっ！』",
+   "en": "\"E-Enemy attack!!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "遅いですわよっ！",
+   "en": "You're too slow!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『ここは通さんぞっ！』",
+   "en": "\"I will not let you past!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "申し訳ありませんが、無理にでも通ります！",
+   "en": "My apologies, but we shall force our way \\nthrough if we must!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『ここは通さんぞっ！』",
+   "en": "\"I will not let you past!\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "お願い、見逃してっ！",
+   "en": "Please let us pass!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『て、敵襲だっ！』",
+   "en": "\"E-Enemy attack!!\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[某*それがし]が道を拓きます！　みなさんは[某*それがし]の後へ！",
+   "en": "I shall clear a path! Everyone, please \\nfollow behind!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『て、敵襲だっ！』",
+   "en": "\"E-Enemy attack!!\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "兄者！　ここは俺にまかせて先に行ってくれ！",
+   "en": "Big bro! You can leave this to me!\\nGo on ahead!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『おのれ、行かせるものかっ！』",
+   "en": "\"You think I'll let the likes of you \\nthrough!?\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『アヴ・カムゥがある限り、クンネカムンに敗北はないっ！』",
+   "en": "\"As long as we have Abh-kamus, Kunnekamun cannot suffer defeat!\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "驕れる者はひさしからず…勝機が見えましたね。",
+   "en": "The prideful cannot last forever. \\nVictory is in our sights.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『アヴ・カムゥがある限り、クンネカムンに敗北はないっ！』",
+   "en": "\"As long as we have Abh-kamus, Kunnekamun cannot suffer defeat!\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "その高慢ちきな鼻っ柱、\\nへし折ってやるぜっ！",
+   "en": "I'll wipe that arrogant smile \\noff your face!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『ここを通すわけにはいかんのだ！』",
+   "en": "\"I will not let you past!\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "若様、僕に力を！",
+   "en": "Young master, give me strength...!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『ここを通すわけにはいかんのだ！』",
+   "en": "\"I will not let you past!\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "若様、僕に力を！",
+   "en": "Young master, give me strength...!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『アヴ・カムゥがある限り、クンネカムンに敗北はないっ！』",
+   "en": "\"As long as we have Abh-kamus, Kunnekamun cannot suffer defeat!\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "力押しで勝てる程、[戦*いくさ]とは甘くないものだ！",
+   "en": "War cannot be won simply through brute \\nforce.",
+   "pt": ""
+  }
+ ]
+}

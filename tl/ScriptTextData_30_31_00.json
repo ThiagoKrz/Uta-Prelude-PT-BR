@@ -1,0 +1,576 @@
+{
+ "file": "ScriptTextData_30_31_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "んぐんぐ、モグモグ━━おかわり！",
+   "en": "*Chomp* *chomp*... More!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "はい、どうぞ。",
+   "en": "OK, here you go.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "俺もだ。",
+   "en": "Me, too.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "こっちも頼みやす。",
+   "en": "I want more, too.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "朝と夜のこの時間‥‥まるでここはいくさ場だな",
+   "en": "These days, morning and evenings...\\nare almost like battlefields.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "そらよっと、戴きィ。",
+   "en": "Whoops, I'm taking that.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "おい、そいつは俺のだぞ。",
+   "en": "Hey, that belongs to me.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "悪いなぁ、早いモン勝ちだ。",
+   "en": "Too bad. First come, first served.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "返せッ！",
+   "en": "Give it back!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "おっと、させるかッ。",
+   "en": "Oh, no, you don't.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "くっ、このォ━━",
+   "en": "Kgh, why, you--",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ニャロメ━━",
+   "en": "You punk--",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ～‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "モグモグモグ…",
+   "en": "*Chomp* *chomp*...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ここって変わってるね。",
+   "en": "This place is weird.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "変わってる？",
+   "en": "\"Weird\"?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "姫様、お口にものを入れたまま話してはなりませぬ。",
+   "en": "Princess, you mustn't speak with your \\nmouth full.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ん～、ンクンク…ゴクン。",
+   "en": "Mm... *Munch* *munch* *gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥だって、ゴハンをみんなで食べるんだもの。",
+   "en": "...I mean, everyone eats together in \\nthe same room?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それに給仕さんがいないし、みんなで同じお皿のおかずをつつくし、みんなでお喋りするし、おかずを取り合ったりしてるし。",
+   "en": "There are no servers. Everyone takes \\nfood from the same plates, talks to each \\nother, and fights over food.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "もしかして、オンカミヤムカイの皇居では違うの？",
+   "en": "Is this different from the imperial \\npalace in Onkamiyamukai?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "うん、ゴハンの時にこんなに集まって食べないし、ゴハンは庖丁師さんがつくって給仕さんがお皿に取り分けるし。",
+   "en": "Yeah, there aren't as many people around the table, and the meals are made by the cook and served separately.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "あまりお喋りしたりすると叱られるし、おかずを取り合ったりするなんて、なかったから。",
+   "en": "And we get scolded for talking too much, \\nand no one fights over the side \\ndishes.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "え、えっと‥‥その‥‥そ、そうなの？",
+   "en": "U-Um... Uh... I-Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "わたし、そんなこと知らなかったから、てっきりこれでいいのかと思って…",
+   "en": "I had no idea, so I assumed this would \\nbe fine...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "構わんさ。食事はみんなで一緒に喰った方が美味い。",
+   "en": "Don't worry about it. Food tastes\\nbetter when you eat it with everyone.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "カミュはこういうのは嫌か？",
+   "en": "Camyu, do you not like the way we do it?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ううん、美味しいし楽しいから大好きだよ。",
+   "en": "Nope, I love it! The food is delicious, \\nand it's fun!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "それに、熱々のゴハンがこんなに美味しいなんて知らなかった。",
+   "en": "I also never knew hot meals would be so \\ntasty.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "熱々のって、カミュちゃんのとこのお食事は冷たいの？",
+   "en": "Hot meals? Do you eat your food cold in \\nyour country, Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "う～ん。最初は温かいんだけど。",
+   "en": "Nope. It's warm at first.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ゴハンの前にお祈りして、毒味の人が食べてみて‥‥食べる頃には冷めちゃってるから。",
+   "en": "But before we eat, we gotta pray, we \\ngotta have the food tasted for poison... \\nThe food gets cold by the time we eat.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ど、毒味？",
+   "en": "T-Tasted for poison?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "当然でございます。姫様の身に万が一のことがあっては一大事ですからな。",
+   "en": "Of course. It is of utmost importance \\nin the unlikely event something were to \\nhappen to the princess.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "でも、そう言って、ここでも毒味をしようとするんだもん。",
+   "en": "You say that, but you have the food \\ntasted for poison here, too.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ひ、姫様‥‥",
+   "en": "P-Princess...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "も、申し訳ありませんハクオロ皇。決してハクオロ皇を疑っているわけではなく、ただ心配で心配で…",
+   "en": "My apologies, Emperor Hakuowlo. Please do not misunderstand. I do not doubt you, I am simply worried...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ああ、気にしないでください。[僧正*ヤンクル]殿の気持ち、判らんでもないですから。",
+   "en": "Yes, please do not worry about it.\\nIt's not like I don't understand\\nyour concerns.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ムント、ここにいる間はこの國のしきたりに従いましょう。それが礼儀というものですよ。",
+   "en": "Munto, we should adhere to this \\ncountry's customs while we are here. It \\nis only polite.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "は、はあ。",
+   "en": "Y-Yes.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "やったー！それじゃ、おかわり！",
+   "en": "Alright! Then, gimme more!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "はい。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "それからの子供達は‥‥",
+   "en": "After that, the children...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "河原や森で遊び━━",
+   "en": "...left to go play by the river, and later in the forest...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "部屋で読書をし━━",
+   "en": "Then, they read books in their room...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "一緒の布団で寝━━",
+   "en": "...and slept in the same bed...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "短くも、楽しい毎日を過ごしていった‥‥",
+   "en": "It was just a short time, but they\\nspent every day of it in utter joy...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そして━━",
+   "en": "Until...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "短い間でしたが、お世話になりました。",
+   "en": "Thank you for your hospitality.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "御國へ戻られるか。",
+   "en": "Are you returning home?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ご迷惑でなければ、\\nもう少しゆっくりしていたかったのですが。",
+   "en": "If it was possible, I would have liked \\nto stay a while longer...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ゴホン！ゲホン、グホン、ゴホン！",
+   "en": "*Cough* *cough* *cough* *cough*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ふふっ…これ以上は\\n皆にいらない心配をかけてしまいますから、\\nそろそろ戻りませんと。",
+   "en": "Hehe, but if we stayed any longer, it \\nwould cause everyone unnecessary worry.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥皆が寂しがります。",
+   "en": "...We'll all miss you.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "はい、[私*わたくし]も‥‥",
+   "en": "Yes. I, too...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ウルトリィさま‥‥道中お気をつけて…",
+   "en": "Princess Ulthury... Have a safe trip...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ユズハ様も、お元気で。",
+   "en": "Lady Yuzuha, please take care as well.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ハイ…",
+   "en": "I will...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "あの、よろしければこれ‥‥\\n帰りの道中で召し上がって下さい。",
+   "en": "Um, if it's all right with you... \\nPlease eat this on the way back.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "こんなの、かえって失礼かと思ったんですけど、",
+   "en": "I thought it might be extremely rude of me to give you this... ",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "でも、こんな事しかできなくて‥‥\\nお口に合わなかったら…その…",
+   "en": "but it's all I can do. If it doesn't suit your tastes, um...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ありがとうございます。",
+   "en": "Thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "大切に、頂戴しますね。",
+   "en": "I appreciate your kindness.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah... ",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ハイ。",
+   "en": "Th-Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "アルちゃん。それじゃ‥‥またね。",
+   "en": "Alright, Aru... See you soon.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ほら、アルルゥ。",
+   "en": "Come on, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "楽しかったよ。",
+   "en": "It was fun.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "アルちゃんやユズっちとお友達になれて、\\nホントに嬉しかった。",
+   "en": "I'm really glad I became friends with \\nyou and Yuzucchi!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "一緒に本を読んで…\\n一緒にお昼寝して…\\n一緒にお風呂に入って‥‥",
+   "en": "We read books together... took naps \\ntogether... and baths together...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "いろんなコトして遊んで‥‥",
+   "en": "We had so much fun together...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "また今度も、遊びに来ていい？",
+   "en": "Is it OK if I visit again?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "‥‥‥コクン。",
+   "en": "...*Nod!*",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "うん！",
+   "en": "OK!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "また‥‥",
+   "en": "I'll...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "また来るね‥‥",
+   "en": "I'll come again.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ぜったいに…来るから‥‥",
+   "en": "I promise... I'll come back.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ん‥‥",
+   "en": "...'K.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "アルルゥ…",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ハクオロ皇…今後も、\\n永き良きお付き合いを、お願いできますか。",
+   "en": "Your Majesty... May I continue to ask \\nfor good relations between our \\ncountries?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "こちらこそ、お頼みします。",
+   "en": "That's also what I would request.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "互いの和と友好に。",
+   "en": "...Both peace and friendship.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ウィツァルネミテアの祝福があらんことを。",
+   "en": "May Uitsualnemetia bless you.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "それでは、また‥‥\\n[皇*オゥルォ]の息災をお祈りします。",
+   "en": "Until we meet again...\\nI pray for the owlo's health \\nand prosperity.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "また…淋しくなっちゃいましたね。",
+   "en": "It's... going to be quiet again, \\nisn't it?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "そうだな…",
+   "en": "That's right...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "アルちゃん‥‥元気出して‥‥",
+   "en": "Cheer up... Aru...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥‥うん。",
+   "en": "...'K.",
+   "pt": ""
+  }
+ ]
+}

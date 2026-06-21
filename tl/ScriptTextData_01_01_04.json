@@ -1,0 +1,264 @@
+{
+ "file": "ScriptTextData_01_01_04.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "そう、そしたら三番目の糸を二重に返してごらん。",
+   "en": "Exactly like that. Then double around\\nwith the third string.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥こう？",
+   "en": "...Like this?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "んむ、もっと強く、力を均一にな。",
+   "en": "Mmm. Stronger. But make sure\\nyou're consistent.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "木の棒に何重にも交差する糸の束。",
+   "en": "Lots of thread is being intertwined\\nover and over again on wooden rods.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "機織りか…",
+   "en": "They must be weaving...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ホレ、ここの模様がクサビ型になったろう？",
+   "en": "Do you see now? The design in a\\nwedge shape?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "後はそれを繰り返すんじゃ。",
+   "en": "Now you just repeat that.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "言われた通りに、ぎこちない手つきで機を織る。",
+   "en": "Aruruu keeps weaving with awkward\\nhand movements, just as she's told.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "お世辞にも器用とは言えないが、真剣に機を織ってゆく。",
+   "en": "I wouldn't say she's particularly good at weaving, but she's really focused and giving it her all.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "邪魔したか？",
+   "en": "Did I interrupt you?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ぷるぷるぷる…",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "慌てて首をふる仕草が可愛い。",
+   "en": "The way she's shaking her head so\\nquickly is kind of adorable.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そうか。で、何を作ってるんだい？",
+   "en": "So, uh, what are you making?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "黙ってしまった",
+   "en": "She's gone quiet.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "[帯*トゥパイ]を織っとるんじゃよ。ホレ、お前さんの使うてる[帯*トゥパイ]、もうかなり[綻*ほころ]びとる━━",
+   "en": "She's weaving a tupai. Look here. The \\ntupai you normally use is quite worn out \\nnow--",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ダメЦ",
+   "en": "No...!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "おや…",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "う～…",
+   "en": "Nnn...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "もしかして、内緒だったんかぇ。",
+   "en": "Oh, was it a secret?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そうかぇ…悪いことをしたの。",
+   "en": "I see... My apologies, Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そうか、自分に‥‥",
+   "en": "So it's for me...?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ありがとうな。",
+   "en": "Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "出来上がるのを楽しみにしてるよ。",
+   "en": "I'm looking forward to seeing it\\nwhen it's done.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ぽふっ、なでなで…",
+   "en": "*Pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "アルルゥの頭はフカフカして触り心地がいいな",
+   "en": "Her head is so soft and fluffy...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "なでなでなで…",
+   "en": "*Pat* *pat* *pat*...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ふにゃ‥‥‥",
+   "en": "Myah...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "さて、これ以上邪魔をするのも悪いか‥‥",
+   "en": "I shouldn't bother her anymore.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "行っちゃうの？",
+   "en": "You're leaving?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "ああ、あまり邪魔するのも悪いから。",
+   "en": "Yeah. I thought I should probably\\nget out of your hair.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

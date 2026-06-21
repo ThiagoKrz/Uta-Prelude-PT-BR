@@ -1,0 +1,102 @@
+{
+ "file": "ScriptTextData_99_00_71.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "聖上、用意ととのいました。",
+   "en": "Your Majesty, preparations are complete.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "兵達の調練か。",
+   "en": "A training drill for the soldiers?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ええ。ですがこれは、これまでと違い私達の為のものです。",
+   "en": "Yes, but this drill is different than \\nthe others and is primarily for \\nour sakes.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "俺達の？",
+   "en": "For our sakes?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "そうだ。日々激化してゆく[戦*いくさ]に備え、我等も‥‥いや、我等だからこそ厳しく鍛える必要がある。",
+   "en": "Yeah. The world gets more war-torn day after day, so we have to hone our skills.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "よって、今回は地の利のない平原にて行い、兵の規模も、これまで以上のものとする。",
+   "en": "We'll be on a plain with no terrain advantages, and the scale will be larger than we've ever faced.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "過酷なものとなるが、健闘を期待する。",
+   "en": "It will be brutal, but I expect a good battle.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ふッ、望むところ。",
+   "en": "Hm, as you wish.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "腕がなりやすぜ。",
+   "en": "Man, I'm itching to fight!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "エルルゥ、アルルゥ、お前達は‥‥",
+   "en": "Eruruu, Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "　ふるふる‥‥",
+   "en": "*Shakes head*...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "いえ、わたしもやります！",
+   "en": "No, I'll fight, too!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "調練とはいえ、わずかな油断が死につながる。気を引き締めて臨め！",
+   "en": "This may be a military exercise, but \\neven the slightest mistake will end \\nin death. Give it your all.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "応ッЦ",
+   "en": "Understood!!",
+   "pt": ""
+  }
+ ]
+}

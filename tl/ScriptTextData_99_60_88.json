@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_99_60_88.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "　{c1}{i1}{i1}{c-1}　最高ランク勝利パターン１　{c1}{i1}{i1}\\n",
+   "en": "{c1}{i1}{i1}{c-1} Cleared Pattern 1 on the highest rank.{c1}{i1}{i1}\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "　{c1}{i1}{i1}{c-1}　戦闘離脱自軍ユニット無し　{c1}{i1}{i1}\\n",
+   "en": "{c1}{i1}{i1}{c-1} None of your units escaped the battle.{c1}{i1}{i1}\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "　{c1}{i1}{i1}{c-1}　　　　　　　　　　　　　　{c1}{i1}{i1}\\n",
+   "en": "{c1}{i1}{i1}{c-1} {c1}{i1}{i1}\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "　{c1}{i1}{i1}{c-1}　　難易度設定『難しい』　　{c1}{i1}{i1}",
+   "en": "{c1}{i1}{i1}{c-1} Difficulty Setting: Hard {c1}{i1}{i1}",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "　{c1}{i1}{i1}{c-1}　　　　　　　　　　　　　　{c1}{i1}{i1}",
+   "en": "{c1}{i1}{i1}{c-1} {c1}{i1}{i1}",
+   "pt": ""
+  }
+ ]
+}

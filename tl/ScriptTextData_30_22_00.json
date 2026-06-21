@@ -1,0 +1,1302 @@
+{
+ "file": "ScriptTextData_30_22_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "さて、[政*まつりごと]の残りを片付けないと‥‥ん？",
+   "en": "Well, I guess I better resolve the\\nremaining affairs of state... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『く～‥‥すぴ～‥‥』",
+   "en": "\"*Snore*...\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何だ、この音…？",
+   "en": "Where's that sound coming from...?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『くか～‥‥すぴゅ～‥‥』",
+   "en": "\"*Snore* *snore*...\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "何処からか、妙に間の抜けた音が\\n聞こえてくる。",
+   "en": "I hear a strange, yet funny sound\\ncoming from somewhere.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "何処から━━",
+   "en": "Somewhere...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "女の子が、私の寝床で丸くなってる‥‥\\nって、誰だ、この子",
+   "en": "A girl is curled up on my bed...\\nWait a minute, who is she?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "その子は銀色に輝く髪の、まだあどけなさの残る美しい（？）少女だった。",
+   "en": "She has bright, silver hair, and an air\\nof innocence to her appearance... She\\nmay even qualify as pretty... Maybe...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "まぁ、実際に美しいかは、\\n寝顔でゆるみきってヨダレなんか垂らしてる状態では疑問なのだが",
+   "en": "Well, the true determining factor of\\nwhether she's pretty is whether that's\\nreal drool dribbling down her face.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "アルルゥと一つか二つくらい年上…\\nといったとこか。",
+   "en": "She looks to be about a year or two\\nolder than Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そして背中には[黒曜石*コクユカゥン]のような\\n漆黒の翼‥‥翼？",
+   "en": "And she has jet black wings, which\\ncould be described as obsidian.\\nWait... wings?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "翼というと、確かさっきのオンカミヤリュー族…",
+   "en": "...That means, without a doubt, she\\nmust be from the Onkamiyaryu tribe...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "しかし、何故私の部屋に…",
+   "en": "But... why is she in my room?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "く～‥‥すぴ～‥‥",
+   "en": "*Snore*...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ずいぶんと気持ちよさそうに寝てる所を悪いが、起こして聞いてみた方がいいな",
+   "en": "She's sleeping so soundly...\\nI feel bad, but I feel like I\\nshould wake her up and ask her...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "トントン━━",
+   "en": "*Tap* *tap*...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "指先で少女の肩をつついてみる。",
+   "en": "I try tapping her on the shoulder.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "くか～‥‥すぴゅ～‥‥",
+   "en": "*Snore* *snore*...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "トントントン━━",
+   "en": "*Tap* *tap* *tap*...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ん‥‥",
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "んぅ└─┐…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥起きないか",
+   "en": "...She's not waking up.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "お～い、起きてくれ。",
+   "en": "Hey... wake up.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ユサユサ…",
+   "en": "*Jostle*...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "もうちょっと‥‥\\nおねえさま…もうちょっとだけ‥‥",
+   "en": "Just a little longer... Sis... Just \\nlet me sleep a little...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "いや、私はお姉様では。",
+   "en": "I'm not your sister...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "モゾモゾモゾ…",
+   "en": "*Jostle* *jostle*...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あらら、丸まってしまった",
+   "en": "Ah! She curled up into a ball.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "もしも～し。",
+   "en": "Hellllllooo...!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ユサユサユサ…",
+   "en": "*Jostle* *jostle*...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ん～…あともうちょっと～…",
+   "en": "Mm... Just a little longer...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "だから、ちょっとではなくて。",
+   "en": "No, it's time to get up.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ユサユサユサユサ…",
+   "en": "*Jostle* *jostle* *jostle*...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ん└┐…？",
+   "en": "Mm...?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "女の子と目が合う。",
+   "en": "The girl's eyes meet mine.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "おはよう。",
+   "en": "Good morning.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "おはよ゛‥‥",
+   "en": "Good morning...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "あれ‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "おねえさま‥‥なんでおとこの人に‥‥なってるの‥‥？",
+   "en": "Sis... When did you... start looking \\nlike this?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "そう言いながら女の子は、寝惚けまなこをくしくしとこすった。",
+   "en": "As she's saying that, the girl rubs\\nher sleepy eyes.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "私はそのお姉さまとかではないんだが。",
+   "en": "I'm not your sister, but...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ふ～ん‥‥",
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あわっЧ",
+   "en": "Whoa!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "その瞬間、女の子は驚いたかと思うと視線から逃れるように部屋の隅へと移動する。",
+   "en": "The instant she realizes something's\\namiss, the girl recoils in shock to the\\ncorner of the room to escape my gaze.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "当然ながら、そっちへ視線を動かす。",
+   "en": "I instinctively shift my gaze to\\nfollow her.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "う‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "今度は反対側に移動。",
+   "en": "This time, she moves to the completely\\nopposite side of the room.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "こっちも視線を移動。",
+   "en": "I shift my line of sight again.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "え‥‥えと‥‥\\nもしかして、見えてたりして？",
+   "en": "Uh... Um... Can you see me?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "変な子だな。何を当たり前のこと\\n言ってるんだ",
+   "en": "She's a strange girl. Why is she asking\\nsomething so obvious?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "あ‥‥‥あはは‥‥‥‥‥",
+   "en": "Ah... Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『{W8}④{W8}…{W8}』",
+   "en": "\"{W8}④{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『{W8}⑦{W8}②{W8}…{W8}④{W8}①{W8}⑧{W8}‥{W8}‥{W8}』",
+   "en": "\"{W8}⑦{W8}②{W8}... {W8}④{W8}①{W8}⑧{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ッ━━何だこの耳鳴り",
+   "en": "...!? What's this ringing in my ears?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ふぅ、これでヨシっと…",
+   "en": "Phew, I feel better now...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ついて来たの、お姉様にバレたら大変な\\nコトになっちゃうよ。",
+   "en": "I'm in big trouble if my older sister finds out I followed her here.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "お姉様？",
+   "en": "Older sister?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ひゃうЧ\\n",
+   "en": "Aahh!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ま、まだ見えてるデスカЧ",
+   "en": "A-Are you still able to see me!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "何を当たり前のこと言ってるんだ。",
+   "en": "Why are you asking something that has\\nsuch an obvious answer?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "待てよ、お姉様って‥‥\\nもしかしてウルトリィ殿の妹君か？",
+   "en": "Wait a minute. By older sister...\\ndoes that mean you're Ulthury's\\nbaby sister?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "あ、う、ち、ちがうよ！",
+   "en": "Ah, uh, n-no!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "\\nカミュはお姉様の妹とかそんなんじゃ━━",
+   "en": "\\nI'm Camyu! I'm not Sis's baby sister or anything--",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "カミュ？",
+   "en": "Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "あうЧ",
+   "en": "Ahh!?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "君はカミュというのか。",
+   "en": "Your name is Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "あ‥‥あぅ‥‥‥",
+   "en": "U-Umm...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "それで、その妹君が私の部屋で何を━━\\nって、寝ていたんだよな。",
+   "en": "So, anyway, what's a princess's younger\\nsister like you doing in my room...?\\nOther than sleeping, that is...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "姉君と一緒でなくていいのかい？",
+   "en": "Shouldn't you be with your older sister?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "そ、それはそのォ‥‥",
+   "en": "Th-That's, um...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "バレたら大変ってことは、もしかして姉君に黙って付いてきたとか？",
+   "en": "You said you'd be in big trouble if\\nshe finds out you're here. Does that\\nmean you snuck all the way over here?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "そそそそそんなことないよ、ちゃんと一緒に来たんだよ！",
+   "en": "Th-Th-Th-That's not true! \\nI came with her!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ま━━それもそうだな。",
+   "en": "Well... that may be true.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "そ、そうだよ‥‥アハ、アハハハ。",
+   "en": "Th-That's right... Haha, hahaha.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "で、やっぱりウルトリィ殿の妹君か。",
+   "en": "So, you really are Ulthury's younger\\nsister?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "はうЦ",
+   "en": "Uh!?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "しかし、よくここまで入り込めたな。\\nこの禁裏は一番守りが厳重なんだが。",
+   "en": "I can't believe you snuck in here.\\nThe imperial palace is the most\\ntightly guarded place in the country.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "エヘヘ、ちょっと、影に潜り込んで‥‥",
+   "en": "Hehehe, well, I was hiding in the shadows. ",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "\\n禁裏Ч",
+   "en": "Wait, the imperial palace!?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "こ、ここ‥‥もしかして禁裏なのЧ",
+   "en": "Th-This is... the owlo's palace!?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "もしかしなくても禁裏だが。",
+   "en": "This certainly is the imperial palace.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "じゃあ‥‥おじ様って‥‥ここの[皇*オゥルォ]様？",
+   "en": "Then... Uncle... Are you the owlo here?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "おじ━━",
+   "en": "Uncle...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ま、まぁ‥‥一応そうなってるが。",
+   "en": "W-Well... for the time being,\\nthat seems to be the case.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "え、えへへっ…",
+   "en": "Eh... ehehe...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "引きつった笑いを浮かべながら後ずさる。",
+   "en": "She forces a laugh as she withdraws.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "それじゃ！",
+   "en": "OK, bye!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "何だったんだ、あれは…",
+   "en": "What... was that all about?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "なんか…また戻ってきたぞ",
+   "en": "And for some reason... she's back.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "『な、ななななななななにアレ┻╋╋┳ッЧ』",
+   "en": "\"Wh-Wh-What's that!?\"",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "[あ*・][れ*・]？",
+   "en": "What's what?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "少女は血相を変えながら部屋に飛び込んでくると、奥の[葛籠*ツヅラ]の中に入り込み、中から蓋をしめる。",
+   "en": "She dashes back into my room, jumps\\ninto the wicker hamper in the back,\\nand closes the lid from the inside.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "‥‥‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "『ヴォ？』",
+   "en": "\"Aroo?\"",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "ビクッ━━",
+   "en": "*Tremble*...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ああ‥‥[あ*・][れ*・]",
+   "en": "Oh, that...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "フンフンフンフン…",
+   "en": "*Sniff* *sniff* *sniff*...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "臭いを嗅ぎながら部屋の中をうろつくムックル。",
+   "en": "Mukkuru enters the room, sniffing for\\nher scent.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "やがてそれは、[葛籠*ツヅラ]の前で動きが止まった。",
+   "en": "He eventually stops in front of the\\nwicker hamper.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "フンフン‥‥フン？",
+   "en": "*Sniff* *sniff*... *Sniff?*",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "ブルブルカタカタカタ…",
+   "en": "*Tremble* *tremble* *bang*...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "『ヴォ～？』",
+   "en": "\"Aroo...?\"",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "『あにゃЧ』",
+   "en": "\"Aggghhh!?\"",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "[葛籠*ツヅラ]を叩くと、中から声が聞こえる。",
+   "en": "Mukkuru smacks the hamper with his paw,\\nwhich elicits a sound from the inside.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "『にゃふЧ　にゃむЧ』",
+   "en": "\"Agh!? Gah!?\"",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "『ヴォフ└┐ン』",
+   "en": "\"Arrroooooo...\"",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "どうやら、叩けば鳴る玩具と勘違いしたらしい。",
+   "en": "It seems like Mukkuru has mistaken\\nthe hamper for a squeaky toy.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ベシッ、ゴロゴロ└┐",
+   "en": "*Thwack!* *Roll*...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "『あ└─┐！』",
+   "en": "\"Ahhh...!\"",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "ベシッ、ゴロゴロ└─┐",
+   "en": "*Thwack!* *Roll*...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "『あ゛└─┐Ц』",
+   "en": "\"Ugh...!\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "『あにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃにゃぐЦ』",
+   "en": "\"Aaaaaagggggghhhhhh-unh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "最後の『ぐ』は舌を噛んだらしい。",
+   "en": "It sounds like she bit her tongue\\nat the very end.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "『ムックル～』",
+   "en": "\"Mukkuru...!\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "『ヴォ！』",
+   "en": "\"Aroo!\"",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "タタッ…",
+   "en": "*Thump* *thump*...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "ゴソゴソゴソゴソ…",
+   "en": "*Rustle* *rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "う‥‥うぅ～‥‥",
+   "en": "Uh... ugh...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "散々[玩*もてあそ]ばれボロボロになった[葛籠*ツヅラ]の中から、これまたボロ雑巾のようになったカミュ（？）が這い出てきた。",
+   "en": "Camyu(?) tumbles out of the hamper like a worn-out cloth, battered from Mukkuru's playful assault.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "なに‥‥あれ～‥‥",
+   "en": "What... was that...?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "何って‥‥ウチで飼ってるムックルだ。",
+   "en": "That... was our pet, Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "飼ってる‥‥って‥‥",
+   "en": "Your... pet...?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "『ヴォ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "あわっЧ",
+   "en": "Whaa--!?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "おと～さん。",
+   "en": "Daaaddy.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "『ヴォフ～』",
+   "en": "\"Aroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "アルルゥが中に入ってくると、ムックルはゴロリと寝ころび鼻をピスピス鳴らしながらアルルゥにじゃれつく。",
+   "en": "As Aruruu enters the room, Mukkuru\\nrolls over on his side and fawns for\\nAruruu while making snorting sounds.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "ん～、いいコ。",
+   "en": "Mmm... Good boy.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "『グロルルルルルル‥‥』",
+   "en": "\"Aroorooroo...\"",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "アルルゥが撫でると、ムックルは気持ちよさそうに咽を鳴らす。",
+   "en": "Aruruu strokes Mukkuru as he growls\\naffectionately.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "わ‥‥‥‥",
+   "en": "Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "少女は目を丸くして、その光景を見つめている。",
+   "en": "The girl watches them with her eyes\\nwide open.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "ね━━わたしカミュ。あなたは？",
+   "en": "Hey! I'm Camyu. What's your name?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "『ヴォ？』",
+   "en": "\"Aroo?\"",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "あ‥‥あはは‥‥",
+   "en": "Ah... ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "もしかして‥‥嫌われちゃったのかな‥‥",
+   "en": "Does she... not like me...?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "あわЧ",
+   "en": "Whoa!?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "ふむ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "あ、あの、えと━━",
+   "en": "Ah, uh, um--",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "エヘヘヘヘ‥‥",
+   "en": "Ehehehehe...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "『あの～、ハクオロさん…』",
+   "en": "\"Um... Hakuowlo...\"",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "ん？　どうしたエルルゥ。",
+   "en": "Huh? What is it, Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "『えっと…それが、ウルトリィ様が急な話があるとかで…』",
+   "en": "\"Um... Well, Princess Ulthury says she \\nhas an urgent matter to discuss...\"",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "あわわっЧ",
+   "en": "Whoaaa!?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "急な話？",
+   "en": "An urgent matter?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "『もし、お忙しいところ申し訳ありません』",
+   "en": "\"I apologize if you are indisposed.\"",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "『まさかとは思うのですが、そちらに銀色の髪をした女の子が御邪魔してはいないでしょうか？』",
+   "en": "\"It really couldn't be, but might there \\nbe a girl with silver hair causing \\ntrouble in there?\"",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "『先程、ここで感じるはずのない、とてもよく知った波動を感じたものですから』",
+   "en": "\"Just now, I felt something here I \\nshouldn't have... It was a very \\nfamiliar feeling to me.\"",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "銀色の髪…",
+   "en": "Silver hair...?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "ゴソゴソゴソゴソ…",
+   "en": "*Shuffle* *shuffle*...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "‥‥また[葛籠*ツヅラ]の中に潜り込んでる。",
+   "en": "...She's going back inside the wicker\\nhamper.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "しかも、ボロボロになってあちこちに空いた穴から、ニョッキリと翼が飛び出てる。",
+   "en": "And after Mukkuru's tender ministrations, feathers are visible sticking out from the loosened weaving here and there.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "空飛ぶ[葛籠*ツヅラ]だな‥‥まるで",
+   "en": "It almost looks like... a flying\\nhamper.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "失礼いたします。",
+   "en": "Excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "カミュ、出てらっしゃい。",
+   "en": "Camyu, please come out.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "ビクッ━━",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "え…えへへ‥‥",
+   "en": "Eh... Ehehe...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "カミュ…どうしてあなたが、ここにいるのですか。",
+   "en": "Camyu, what are you doing here?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "えっと‥‥どうして‥‥かな？",
+   "en": "Um... I wonder... good question, huh?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "隠れて‥‥ついて来たのですね。お留守番をしてなさいと、あれほど言いましたのに。",
+   "en": "You hid and followed me here, didn't \\nyou? I told you to look after our home, \\nbut even after that...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "だ、だって…お姉様ばっか外に出て‥‥ズルイ…",
+   "en": "B-But... you're always out... It's not \\nfair...",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "[私*わたくし]はオンカミヤムカイの使者として赴いているのですよ。遊びに来ているのではありません。",
+   "en": "I am here as an emissary of \\nOnkamiyamukai. I am not here for fun.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "だって…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "だって、お姉様がいないと‥‥つまらないんだもん。",
+   "en": "But when you're not home... it gets \\nboring.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "カミュ…",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "仕方のない子…",
+   "en": "...A lost cause, I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "お姉様…",
+   "en": "Sis...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "ハクオロ様‥‥大変見苦しいところを、\\nお見せした事、深くお詫びいたします。",
+   "en": "Your Majesty, you have my deepest \\napologies for allowing you to see \\nsomething so disgraceful.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "妹がとんだ御無礼を…",
+   "en": "My younger sister was extremely rude...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "ですが‥‥どのような理由であれ、禁裏に忍び込むなど許されることではありません。",
+   "en": "But regardless of the reason, \\nsneaking into the imperial palace \\ncannot be permitted.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "そしてそれは、全て監督不行き届きである、\\nこの[私*わたくし]の責任です。",
+   "en": "It was my complete lack of supervision \\nand my responsibility.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "どのような処罰も[私*わたくし]が負います故、どうかこの子には寛大な御心を。",
+   "en": "I will accept any punishment. I beg \\nyou to please show my sister a \\nmerciful heart.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "ダ、ダメだよ、そんなの━━！",
+   "en": "Y-You can't do that--!",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "処罰‥‥と言われてもな",
+   "en": "Is this... really cause for punishment?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "あの…",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "心配するな、判ってる。",
+   "en": "Don't worry, I understand.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "事情は大体判ったから、頭を上げてほしい。",
+   "en": "I understand your circumstances, more\\nor less. Please raise your head.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "こちらとしては、こんな事でとやかく言うつもりはない。",
+   "en": "I have no complaints for what happened.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "その[娘*こ]も客人として歓迎させてもらえないか。",
+   "en": "Can't this girl also be a welcomed\\nguest?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "カミュ、お礼を。",
+   "en": "Camyu, thank him immediately.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "ありがとうございます。",
+   "en": "Thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "[皇*オゥルォ]の寛大な御心に、感謝いたします。",
+   "en": "I am grateful for Your Majesty's mercy.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "ですが‥‥",
+   "en": "However...",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "ref_ja": "え゛‥‥？",
+   "en": "Eh...?",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "ref_ja": "このまま甘やかしては、他の者に示しがつきません。",
+   "en": "If you remain this lenient, it will set \\na bad example.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "ref_ja": "そ、そ、そんなことないよ！　付く、着く、突くってば！　エイッ、ぷすっ‥‥うわぁ、突かれた～",
+   "en": "Th-Th-That's not true! It's stuck with\\nme! It struck my very soul, see? *Poke!*\\n...Gah, I've been struck!",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "ref_ja": "ムント、遠慮はいりません。ここにいる間、この子をみっちりしごいてあげて下さい。",
+   "en": "Munto, please do not hold back. Put her \\nto work while we are here. Intensely.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "ref_ja": "はい、そのように。",
+   "en": "Yes, as you wish.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "ref_ja": "えぇ└─┐Ч",
+   "en": "Ehh!?",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "ref_ja": "さぁ、姫様。参りましょう。",
+   "en": "Come, Princess. Let us go.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "ref_ja": "ヤダヤダ、あんな退屈なの、\\nお姉さまぁ└─┐！",
+   "en": "I don't wanna... That's boring!! Sis!!",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "ref_ja": "ズルズルズルズル‥‥",
+   "en": "*Drag*...",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "ref_ja": "それでは、[私*わたくし]達はこれで…",
+   "en": "Well, we shall be on our way...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "ref_ja": "あ、ああ…",
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "ref_ja": "示しがつくに『突く』をかけるとは。\\nう～む、さすがはオンカミヤムカイの\\n姫君‥‥上手いな。",
+   "en": "To strike an example... Hmm, that's the Princess of Onkamiyamukai for you... She has a way with her sister.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "ref_ja": "そ、そうですね、アハハハ‥‥",
+   "en": "Y-You're right about that, ahahaha...",
+   "pt": ""
+  }
+ ]
+}

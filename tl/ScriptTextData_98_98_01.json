@@ -1,0 +1,144 @@
+{
+ "file": "ScriptTextData_98_98_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "戦闘指南にはシミュレーションパートについての様々な情報が記載されています。",
+   "en": "Various information regarding the \\nSimulation Phase can be found in \\nthe tutorial.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "戦闘に関して分からないことがあったら確認してみましょう。",
+   "en": "Be sure to check it if there is anything \\nyou are unsure about during combat.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ユニットの移動について。",
+   "en": "[About Unit Movement]",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ユニット行動時、マップ上に移動可能範囲が表示されます。移動したいマスにカーソルを合わせて○ボタンを押してください。",
+   "en": "During the movement phase, a unit's \\nrange will be visible on the map. \\nPress {g0} to confirm.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ユニット向き変更が可能な状態の時は、画面にボタン操作が表示されます。（設定により表示をオフにすることもできます）",
+   "en": "Controls will be displayed on the \\nscreen when it is possible to change \\nunit direction. (Turn off in settings.)",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "×ボタンを押しながら、方向キーの上下左右でユニットの向きを変更してください。×ボタンを離すと向き変更が確定します。",
+   "en": "Change the direction your unit is facing \\nwith {g12} while holding {g1}.\\nRelease to confirm.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "行動中のユニット（アクティブユニット）にカーソルを合わせて○ボタンを押すとコマンドメニューが表示されます。",
+   "en": "You can bring up the Command Menu by \\npressing {g0} with your cursor \\non a unit during the movement phase.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "「待機」を選択すると、ユニットの行動が終了し、次のユニットの行動となります。",
+   "en": "The unit will end its movement and move \\nonto the next unit's movement phase if \\nyou select the Wait option.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "敵ユニットへの攻撃「連撃」について。",
+   "en": "[About Chain Attacks]",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "攻撃可能マス（赤いマス）上に敵ユニットがいる場合、攻撃を行うことが可能です。",
+   "en": "When an enemy is standing on a red \\nsquare, it is possible to carry out \\nan attack.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "この画面では、自分が攻撃できる最大回数や敵に与えることのできる最大ダメージ予測値などを確認することができます。",
+   "en": "You can confirm predicted results (such \\nas maximum combo and maximum amount of \\ndamage you can deal) from this menu.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "攻撃開始後、攻撃動作に合わせて画面上にリングが表示され、中心点に向かって小さくなっていきます。",
+   "en": "Rings will appear on the screen during \\nthe unit's attack animation and will \\nbecome smaller while moving.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ユニットの攻撃回数が２回以上の場合、リングが消えない間に○ボタンを押すと「連撃」となり次の攻撃が発動します。",
+   "en": "Pressing {g0} before the ring \\ndisappears will activate a Chain Attack \\nwhen a unit can attack more than once.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "なお、攻撃の際、ユニット正面よりも横から、横からよりも背後からのほうがより大きなダメージを与えることができます。",
+   "en": "When attacking an enemy unit, you can \\ndeal more damage from the sides and from \\nthe back.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "「連撃の自動成功」について。",
+   "en": "[About Automatic Success]",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "敵ユニットへの攻撃中Ｌ１ボタンを押したままにしている間だけ連撃が必ず繋がります。連撃が苦手な方はこの操作をお試しください。",
+   "en": "When attacking an enemy unit, holding \\n{g6} will result in an \\nautomatic Chain Attack.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "敵ユニットへの攻撃中Ｌボタンを押したままにしている間だけ連撃が必ず繋がります。連撃が苦手な方はこの操作をお試しください。",
+   "en": "When attacking an enemy unit, holding \\n{g6} will result in an \\nautomatic Chain Attack.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "エルルゥは連撃が「回復」となっている特殊ユニットです。",
+   "en": "Eruruu is a special unit with a Chain \\nRecovery instead of a Chain Attack.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "敵ユニットを攻撃するのと同じように、ダメージを負っている味方ユニットに対して体力の回復を行うことができます。",
+   "en": "You can recover the HP of an ally who \\nhas taken damage.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "「属性」について。",
+   "en": "[About Elements]",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "各ユニットはそれぞれ「属性」を持っています。属性には相性があり、それにより有利不利が発生します。",
+   "en": "Each unit possesses an element. Elements \\nhave Affinity with each other and \\nresults in advantages and disadvantages.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "与えるダメージ、また受けるダメージに影響しますので、属性相性を上手く利用しましょう。",
+   "en": "The damage received and damage dealt \\nwill be affected, so use Elemental \\nAffinities wisely.",
+   "pt": ""
+  }
+ ]
+}

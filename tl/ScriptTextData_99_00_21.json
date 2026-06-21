@@ -1,0 +1,60 @@
+{
+ "file": "ScriptTextData_99_00_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "報告します",
+   "en": "Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "南六条において、賊の襲撃ありとのことです。",
+   "en": "There have been reports of a bandit \\nattack on the sixth district!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "賊はおそらく、潜伏していたインカラ皇の残党と思われます。",
+   "en": "The bandits are most likely remnants of \\nthe old regime who were in hiding.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "燻り出されたか‥‥",
+   "en": "Did we smoke them out...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "莫迦が‥‥大人しくしていればいいものを。",
+   "en": "How foolish... \\nThey should have stayed in hiding.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "見逃してやったというのに、何故一人の民として暮らしてゆけない。",
+   "en": "We even let them live. Why couldn't \\nthey settle down and live in peace as \\nordinary citizens?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "この手で引導を渡してやるのが、せめてもの情けか‥‥",
+   "en": "I guess the new owlo should personally \\ngive them their last rites...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[出陣*で]るぞ！",
+   "en": "Let's go.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "file": "ScriptTextData_98_30_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『{W8}我{W8}ハ{W8}‥{W8}‥{W8}ウ{W8}ィ{W8}ツ{W8}ァ{W8}ル{W8}ネ{W8}ミ{W8}テ{W8}ア{W8}ト{W8}呼{W8}バ{W8}レ{W8}シ{W8}者{W8}』",
+   "en": "\"I {W8}am{W8}... {W8}the {W8}one {W8}called {W8}Uitsualnemetia.{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "『{W8}汝{W8}等{W8}ニ{W8}崇{W8}メ{W8}ラ{W8}レ{W8}、{W8}ウ{W8}タ{W8}ワ{W8}レ{W8}ル{W8}モ{W8}ノ{W8}』",
+   "en": "\"I {W8}am {W8}the {W8}one {W8}you {W8}worship{W8}. {W8}The {W8}legend sung{W8}.\"",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『{W8}我{W8}ハ{W8}始{W8}マ{W8}リ{W8}也{W8}』",
+   "en": "\"I {W8}am {W8}the {W8}very {W8}beginning{W8}.\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『{W8}ソ{W8}シ{W8}テ{W8}我{W8}コ{W8}ソ{W8}ガ{W8}[禍*ワザワイ]{W8}』",
+   "en": "\"And {W8}it {W8}is {W8}my {W8}existence {W8}that {W8}begets {W8}misfortune{W8}.\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『{W8}我{W8}コ{W8}ソ{W8}ガ{W8}元{W8}凶{W8}』",
+   "en": "\"I {W8}am {W8}the {W8}root {W8}of {W8}all {W8}evil{W8}.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『{W8}我{W8}ガ{W8}子{W8}等{W8}ヨ{W8}』",
+   "en": "\"My {W8}dear {W8}children{W8}.\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『{W8}我{W8}ヲ{W8}‥{W8}‥{W8}』",
+   "en": "\"Seal{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『{W8}我{W8}ヲ{W8}封{W8}ゼ{W8}ヨ{W8}‥{W8}‥{W8}』",
+   "en": "\"Seal me{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『{W8}我{W8}ヲ{W8}封{W8}ゼ{W8}ヨ{W8}‥{W8}‥{W8}‥{W8}』",
+   "en": "\"Seal me{W8}...{W8}...{W8}...{W8}\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『{W8}我{W8}ヲ{W8}封{W8}ゼ{W8}ヨ{W5}ォ{W5}ォ{W3}ォ{W3}ォ{W3}ォ{W3}ォ{W3}ォ{W3}ォ{W2}ォ{W2}ォ{W2}ォ{W2}ォ{W2}ЦЪ{W2}』",
+   "en": "\"Seal {W8}me{W5}e{W5}e{W3}e{W3}e{W3}e{W3}e{W3}e{W3}e{W2}e{W2}e{W2}e{W2}e{W2}!!!{W2}\"",
+   "pt": ""
+  }
+ ]
+}

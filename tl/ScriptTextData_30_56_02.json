@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_30_56_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "き、貴様ら…賊かЧ",
+   "en": "A-Are you... thieves?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "命が惜しかったらさっさと積荷を置いて逃げるんだな！",
+   "en": "If you wish to live, then leave your \\ngoods and run!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "オボロ…似合いすぎてるぞ。",
+   "en": "Oboro... you're too good at this.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "貴様…トゥスクルの者かЧ",
+   "en": "Are you... from Tuskur!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "答える必要はありません。",
+   "en": "I need not answer.",
+   "pt": ""
+  }
+ ]
+}

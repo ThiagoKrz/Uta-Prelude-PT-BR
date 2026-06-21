@@ -1,0 +1,252 @@
+{
+ "file": "ScriptTextData_20_34_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふぅ━━やれやれ、負けちまったか…",
+   "en": "Phew... Oh, man. I lost... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ホレ、持ってきな。",
+   "en": "Here... Go ahead.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "クロウはその場であぐらをかくと、手刀でトントンと首を叩く。",
+   "en": "Kurou sits down cross-legged, and hits\\nhis neck with his hand in a chopping\\nmotion.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "いらんよ、そんなもの。",
+   "en": "That won't be necessary.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "おいおい、そんなモノはないだろ。相手の首を掲げるのが[武人*もののふ]としての礼儀だろうに。",
+   "en": "Hey, hey, that's not how you do it. \\nIsn't it a mononofu's right to take \\nhis enemy's head?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "[生憎*あいにく]だが、こっちは[武人*もののふ]ではない。\\nそんな礼儀に付き合う必要はないな。",
+   "en": "Sorry, but I'm not a mononofu, so those\\nrules don't apply to me.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "生かしておいて、後で背後から斬りかかられたら、どうするんで？",
+   "en": "If you let me live, what? Do I just show \\nup and stab you in the back later?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "そんな男が[武人*もののふ]の礼儀を持ち出したりするとは思えんがな。",
+   "en": "I don't think the type of man who\\nbrings up the traditions of a mononofu\\nwould do such a thing.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "行くぞ。",
+   "en": "Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "そんなに死にたければ、自害でもするんだな。",
+   "en": "If you want to die so badly, then die.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "なんスかい？",
+   "en": "What's going on!?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "動かないでください、傷の手当をしますから。",
+   "en": "Please don't move. I'll heal your \\nwounds.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "お━━おいおい、\\n信じられんことしなさんなって。",
+   "en": "H-Hey, hey. Don't do something so \\nunbelievable.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "このまま嬢ちゃんを人質にするなり、首をへし折るくらいは簡単に出来るんですぜ。",
+   "en": "I could take you as a hostage and \\neasily kill you, you know...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "もう‥‥人が死ぬのは見たくないの‥‥",
+   "en": "I... don't want to see any more people \\ndie.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "終わりました。",
+   "en": "I'm done.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "こりゃ‥‥どうも。",
+   "en": "Ah... Thanks...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "旅立った後は、残される人がいること‥‥忘れないでください。",
+   "en": "Please remember... people are left \\nbehind when you die.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ペコリッ━━",
+   "en": "*Nod*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ぉ‥‥‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "大将‥‥ホントに‥‥‥‥負けちまいやしたよ‥‥",
+   "en": "General... I really... lost...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "でぁЧ",
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "な、なんですかい、小さな嬢ちゃん。",
+   "en": "Wh-What is it, little one?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "傷は舐めると治る。",
+   "en": "Licking heals wounds.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "はぁЧ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "舐めてあげる。",
+   "en": "Lick you.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "い、いゃ、そいつぁ嬉しいが━━",
+   "en": "U-Um, that's nice of you, but--",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ムックル。",
+   "en": "Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『ヴォ』",
+   "en": "\"Aroo.\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あ━━？",
+   "en": "Huh--?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ベロ、ベロ、ザリッ、ザリッ━━",
+   "en": "*Lick* *lick* *scrape* *scrape*...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ぐがッЧ",
+   "en": "Gah!!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "デ、デデ━━コ、コイツか、コイツなのか┻╋┳！",
+   "en": "U-Uh--this is wh-what you meant!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "舌が━━痛ェ、生臭ェ、おい[囓*かじ]ってる、[囓*かじ]ってるって━━",
+   "en": "His tongue--ouch, it stinks! Hey, he's \\nbiting me! He's biting me!",
+   "pt": ""
+  }
+ ]
+}

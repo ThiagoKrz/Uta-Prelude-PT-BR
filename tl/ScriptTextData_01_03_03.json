@@ -1,0 +1,330 @@
+{
+ "file": "ScriptTextData_01_03_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "少し、よろしいですか？",
+   "en": "Excuse me, do you have a moment?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ハ、ハイッЧ",
+   "en": "Y-Yes!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "え‥‥あ‥‥ど、どうぞ！　\\nあっ━━でもその、こんな所に━━",
+   "en": "Um... Uh... P-Please enter! Ah... But, \\num, what are you--",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "失礼します。",
+   "en": "I'm sorry for intruding.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "素敵な部屋ですね。",
+   "en": "What a lovely room you have.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "そ、そう‥‥ですか？",
+   "en": "R-Really...?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ええ、とっても。",
+   "en": "Yes, really.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ、あの…？",
+   "en": "U-Um...?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "いい香り‥‥",
+   "en": "What a pleasant scent...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ここは、とても懐かしい香りが\\nするのですね‥‥",
+   "en": "It's very nostalgic...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "は、はぁ…",
+   "en": "H-Huh...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "もし、エルルゥ様。",
+   "en": "Now, Lady Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "えЧ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "あ…その、ウルトリィ様が\\nわたしに『様』だなんて、\\nそんな‥‥おそれ多いです。",
+   "en": "Ah... Um, it feels wrong for you to \\ncall me \"Lady\", Your Highness...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "まぁ…どうしてでしょう？",
+   "en": "Oh? Why would that be?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "どうしてって‥‥\\nウルトリィ様とわたしなんかじゃ、\\n身分が違いすぎますし、その‥‥",
+   "en": "\"Why\"? Our social status is too \\ndifferent, and...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "身分ですか。",
+   "en": "Social status?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "[私*わたくし]が言うのも[烏滸*おこ]がましいことですが、\\nウィツァルネミテアの元には、\\n人が定めた身分など無意味です。",
+   "en": "This may sound absurd, but under \\nUitsualnemetia, the social order \\nestablished by people means nothing.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ですから、気になさらないで下さい。",
+   "en": "Please do not pay it any mind.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "で、でも…",
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "それに、エルルゥ様の[仰*おっしゃ]る通りですと、\\nエルルゥ様はハクオロ聖上の[親族*ウタル]‥‥",
+   "en": "Besides, Lady Eruruu, you are His \\nMajesty's beloved family.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "いわば皇族です。",
+   "en": "That makes you royalty.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ですから何の問題もありません。",
+   "en": "Please, it's no problem at all.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "それでしたら、[私*わたくし]からは\\n『エルルゥ』と呼び捨てでお呼びします。",
+   "en": "If you must insist, I could simply call \\nyou \"Eruruu\".",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ですから、エルルゥ様も[私*わたくし]のことを\\n『ウルト』と呼んで下さい。",
+   "en": "And you may call me \"Uly\" instead.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そ、そんな━━それこそできません。",
+   "en": "N-No... I really can't...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "でしたら、エルルゥ様でよろしいですか？",
+   "en": "Then is \"Lady Eruruu\" acceptable, then?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "えと‥‥は、はい‥‥",
+   "en": "Um... Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "失礼ですが、もしやエルルゥ様はトゥスクル様の‥‥",
+   "en": "May I ask... are you and Lady Tuskur \\nrelated?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "おばあちゃ━━じゃなくて、\\n祖母を知ってるんですか？",
+   "en": "You knew Gran--I mean, my grandmother?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "一度でも医術を志した者に、\\nトゥスクル様を知らぬ者はおりません。",
+   "en": "Anyone who even attempts to learn the \\nart of healing knows of Lady Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "薬の扱いが似てらしたので、\\nもしかしたらと思ったのですが‥‥\\nそうですか、御祖母様なのですね。",
+   "en": "The way you handle medicine reminded me \\nof her, so I wondered if it was \\npossible. She was your grandmother?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "お話はうかがいました。\\nとても‥‥とても残念です。",
+   "en": "I heard about what happened. It is... \\nan incredible shame.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "もう一度お会いして、\\n御口授うけたまわりたいと思っておりましたのですが‥‥",
+   "en": "I wished to meet with Lady Tuskur \\nonce more and study under her, but...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "‥‥ごめんなさい。\\n無神経な事を言ってしまいましたね。",
+   "en": "...I'm very sorry. That was insensitive \\nof me to say, wasn't it?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "い、いえ、もう平気ですから。\\nいつまでも悲しんでたら、おばあちゃんに\\n叱られちゃいますし、それに‥‥",
+   "en": "N-No, I'm fine now. Grandma would scold \\nme if I stayed sad all the time, \\nand...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "それに‥‥",
+   "en": "And...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あっ━━！",
+   "en": "Ah...!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "ウルトリィがそっと手を伸ばし、\\nエルルゥを優しく抱き寄せる。",
+   "en": "Ulthury gently reaches out and\\nhugs Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ウルトリィは何も言わず、\\nただエルルゥを抱擁し、\\n頭を優しく撫で続ける。",
+   "en": "Without saying a word, Ulthury simply\\nembraces Eruruu, and gently strokes\\nher head.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "それに戸惑いの表情を浮かべるエルルゥだったが、やがてクシャリと顔を歪め、ウルトリィの胸に顔を埋めた。",
+   "en": "Eruruu looks perplexed at first, which\\ngradually fades into acceptance. Then\\nher face is engulfed by Ulthury's chest.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "『ぅ‥‥うぅ、えぐっ‥‥\\nヒック‥‥うぅぅぅぅぅぅぅ‥‥』",
+   "en": "\"*Sniff* *sob*...\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "もう‥‥すっかり立ち直ったものだとばかり思っていた",
+   "en": "...I thought she had already gotten\\nover her loss...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "いや、そう思いこもうとしていたのか。",
+   "en": "But, no... That was just what I wanted to think. ",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "そんな筈がないのに‥‥",
+   "en": "\\nThere's no way she could've...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "私はなんて愚かな‥‥",
+   "en": "I'm so stupid...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  }
+ ]
+}

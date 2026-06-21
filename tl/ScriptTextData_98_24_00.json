@@ -1,0 +1,228 @@
+{
+ "file": "ScriptTextData_98_24_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ハクオロさん━━",
+   "en": "Hakuowlo--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "動くな。",
+   "en": "Don't move.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あぅЧ",
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ぅ…つ、何だ…[躰*からだ]が動か‥‥",
+   "en": "What's... this!? \\nMy body... i-it won't move...!!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "これは‥‥あの時と同じ‥‥",
+   "en": "This is... the same thing that happened \\nlast time...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "まさか…兄者なのか？　何故‥‥どういうことだ、兄者Ц",
+   "en": "Don't tell me... Is that you, big bro?\\nWhy...? What are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "聖上‥‥",
+   "en": "Your Majesty...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "う～、うぅ└┐、ムックル動く！",
+   "en": "Ughhh... Move, Mukkuru!!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『ヴォゥ～ヴォウォゥ└┐』",
+   "en": "\"Grr...\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ガチャタラ！",
+   "en": "Gachatara!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『キュ└┐』",
+   "en": "\"Kyuu...\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ハクオロさん、どうして…",
+   "en": "Hakuowlo, why...?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ハクオロ‥‥さん？",
+   "en": "Haku... owlo...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "まだ‥‥言ってなかったな。私の本当の名を‥‥",
+   "en": "I still haven't told you my real name, huh? My true name is...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "だめ‥‥",
+   "en": "Don't...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "私の名は━━",
+   "en": "My name is--",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "駄目ぇ┻╋┳Ц",
+   "en": "DON'T--!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "あ‥‥ぁ‥‥",
+   "en": "Ah... ahh...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『マタ‥‥止メルノカ』",
+   "en": "\"Thou art trying to stop me... again.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "言わない。言ってももう‥‥無駄だから。",
+   "en": "I won't say it. Even if I do... \\nit's too late.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥お父様は目的を忘れている。",
+   "en": "...You've forgotten your purpose, Father.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "何の為にここに来たのか忘れている。",
+   "en": "You've forgotten the reason why you've \\ncome here.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『目的…？』",
+   "en": "\"My purpose...?\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "お父様達がもう一度顔を合わせてしまったら、互いに自分を抑えきれない。",
+   "en": "If you see each other again, you will \\nnot be able to hold back.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "自分で自分が許せない。",
+   "en": "You won't be able to forgive yourself.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "自己憎悪。",
+   "en": "You hate yourself.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "だから‥‥殺し合う。",
+   "en": "That's why... you'll kill each other.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "死ねないのに、相手が死ぬまで殺し合う。",
+   "en": "Even though you can't die, neither of you\\nwill stop before killing the other.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ずっと‥‥ずっと‥‥",
+   "en": "Forever... and ever...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "そしてお父様達は‥‥また、わたしの事を忘れてしまう。",
+   "en": "Then you'll both forget about me again...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "わたしがどんなに胸焦れても‥‥",
+   "en": "No matter how much I worry about you...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "あの子のことは‥‥忘れないのに。",
+   "en": "Even though you never forget about her...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そんなのイヤ‥‥",
+   "en": "I don't want that...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "だから…もう行くななんて言わない。",
+   "en": "But I won't stop you.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "もう一人のお父様にも‥‥ここでお休みしてもらうから。",
+   "en": "I'll let both of you rest here.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "file": "ScriptTextData_99_51_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "経験値取得について、\\n高レベルで防御力が低いユニットが狙い目。\\n増援にも注意してみて下さい。",
+   "en": "The best way to obtain EXP is to aim \\nfor high-level units with low DEF. \\nWatch out for reinforcements!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "戦闘後半に登場する敵の増援、\\n[戦利品*アイテム]を所持している場合があります。\\n障害物にも注意してみて下さい。",
+   "en": "In the latter half of the stage, enemy \\nreinforcements may carry rewards. \\nWatch out for obstacles as well!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "難易度と取得できる[戦利品*アイテム]について、\\n難易度『普通』でも『難しい』でも同じです。",
+   "en": "Regardless of the level of difficulty \\nset, Obtainable Rewards will be \\nthe same.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "敵の倒し方で、回避できる増援があります。\\n倒さなかった増援ユニットの[戦利品*アイテム]は取得できません。",
+   "en": "You may be able to avoid enemy \\nreinforcements, but you cannot obtain \\nrewards from enemies you do not defeat.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "全パターンを勝利していることが条件の増援ユニットがいます。",
+   "en": "Some reinforcements will only appear \\nafter you have cleared a stage on all \\npatterns multiple times.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "同じパターンを何度も繰り返し勝利すると、\\n敵の難易度が上がります。",
+   "en": "When you clear a stage multiple times \\non the same pattern, the enemy \\ndifficulty will increase.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "敵ランクは最大５まであります。",
+   "en": "Maximum enemy rank is 5.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "勝利回数で上がった難易度のリセットに[ついて*　]\\n拠点・兵どもの夢跡で『移動』を行います。\\n※取得アイテムはリセットされません。",
+   "en": "Resetting the difficulty increase after \\nclearing a stage multiple times:",
+   "pt": ""
+  }
+ ]
+}

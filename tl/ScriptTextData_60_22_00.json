@@ -1,0 +1,462 @@
+{
+ "file": "ScriptTextData_60_22_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "なぜ、我々がこのようなことを‥‥",
+   "en": "Why do we have to do this...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "本当にやるつもりですか。",
+   "en": "Do you really intend to?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "仕方ないのだ。でなければ、かわりに私達が皆殺しにされてしまう。",
+   "en": "We have no choice. Otherwise, we'll all \\nbe killed instead.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "それは…",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "きっと大丈夫だ。クンネカムンはシャクコポル族という非力な民だけの単一民族國。私達にも勝機はある。",
+   "en": "I'm sure it'll be fine. Kunnekamun is a homogenous country of the powerless Shakukopolu. We have a chance of winning.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "彼らには気の毒だが、これも生き延びる為…",
+   "en": "I feel sorry for them, but it's for the \\nsake of our survival...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "しかし、クンネカムンには得体の知れない力があると言われてます…",
+   "en": "But it's said Kunnekamun has a \\nmysterious power...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "確かにそう噂されているが、それはあくまでも噂…",
+   "en": "There are rumors, but they're only rumors.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "実際には、それを見た者はいません。",
+   "en": "No one has ever seen it for themselves.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "それに、もしもの時はノセシェチカの助けがある筈…",
+   "en": "And... Noseshechika will come to our \\naid if necessary...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "まさか、ノセシェチカが助けてくれると本気で信じているのですか？",
+   "en": "Don't tell me you really believe that?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "信じる以外‥‥他に何が出来るんです。信じるしかないじゃないですか。",
+   "en": "If we don't... what else can we do?\\nWe have no other choice.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ハァ‥‥それでは進軍します。",
+   "en": "*Sigh*... Let's advance.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "報告します。",
+   "en": "Reporting.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "エルムイがクンネカムンへ進軍を開始。",
+   "en": "Elemui is commencing their advance \\ntowards Kunnekamun.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "クンネカムンとの[國境*くにざかい]を越えたとのことです。",
+   "en": "Apparently, they've already crossed the \\nborders.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "始まったか…",
+   "en": "It's begun, huh?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "いや、何でもない。",
+   "en": "It's nothing, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "クーヤ…",
+   "en": "Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『愚かな‥‥』",
+   "en": "\"How foolish...\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『先の戦いから、既に十数年もの刻が過ぎたとはいえ、再び我等に牙を[剥*む]く者が出ようとは』",
+   "en": "\"Although it has been over ten years since\\nour last war, we did not expect any to be\\nso foolish as to dare bare fangs at us again.\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "この[戦*いくさ]、先陣は自分めに御命じ下さい。",
+   "en": "Please allow me to spearhead this \\nbattle!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "いえ、是非とも私めに。必ずや、聖上の期待にお応えしましょう。",
+   "en": "No, please allow me. I shall live up to \\nyour expectations, Your Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『いや、この[戦*いくさ]‥‥余自らが出る』",
+   "en": "\"No... This battle... I shall lead it \\nmyself.\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『余に牙を[剥*む]けばどうなるか‥‥今一度、世に示さねばならぬ』",
+   "en": "\"I will show the world once more what\\nhappens to those who bare their\\nfangs at me.\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『ヒエンは右方、ハウエンクアは左方に回るがよい』",
+   "en": "\"Hien, follow on the right. Hauenkua, \\nthe left.\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『[彼奴等*あやつら]は傀儡にすぎぬ。背後の奴等を燻り出すのだ』",
+   "en": "\"They are but mere puppets. We must \\ndrive out the man orchestrating this.\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ハッ",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『ゲンジマル、出るぞ』",
+   "en": "\"Genjimaru, forward.\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "御意。",
+   "en": "As you command.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "どうか、お気をつけて。",
+   "en": "Please be careful.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『うむ、行ってくる』",
+   "en": "\"Yes, I shall return.\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ここにも誰もいない…",
+   "en": "There's no one here...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ここまで来て人一人居ないとは、一体どういう‥‥ん？",
+   "en": "We've come all this way, but... there's \\nno one... What exactly--hm?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "あれは…？",
+   "en": "What's that...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "『う、うわぁぁぁぁぁぁぁぁぁぁぁあЦ』",
+   "en": "\"A-Aaaaahhhhhhhhhhhhhhhh!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "な、な、な━━",
+   "en": "Wh-Wh-Wha--",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "『おやぁ、どこへ行く気だい？』",
+   "en": "\"Oh? Where are you going, hm?\"",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "『これからが楽しいんだから、逃げちゃ駄目だよ』",
+   "en": "\"Don't run away! The fun is just about \\nto begin!!\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "『アハハハハ、アーッハハハハハハハハハハハハハハハハЦ』",
+   "en": "\"Hahahaha... Hahahahahahahahahahaha!!\"",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "『[某*それがし]が名はヒエン』",
+   "en": "\"My name is Hien!\"",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『参る━━Ц』",
+   "en": "\"Here I come--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "げふぅ…",
+   "en": "*Belch*...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『ヒィ、ヒィ、ヒィィ━━』",
+   "en": "\"Ah, ah, aaahh--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "カンホルダリ様━━こんな、こんな話は聞いていません。",
+   "en": "Emperor Kanhordari--I... I didn't know \\nabout this.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "どうかお助け━━",
+   "en": "Please, help--",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ひぎっ！",
+   "en": "Eeek!!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "[退*の]け、糞蟲。",
+   "en": "Get out of my sight, maggot.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "…おまけに後をつけられたようだな。ほとほと糞の役にも立たん糞蟲が…！",
+   "en": "Tch, it seems you even led them here. \\nYou worthless, stupid maggot!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "え、えШ",
+   "en": "H-Huh!??",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "急信！　クンネカムンの軍勢が皇都に\\n向かって進軍中です！",
+   "en": "Urgent report! Kunnekamun's forces are advancing on our capital!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "━━あっ…！",
+   "en": "Ah...!!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "[下衆*ゲス]共が図に乗りおって…！\\n思い知らせてくれるわЦ",
+   "en": "They're pushing their luck...! \\nI'll teach these scum a lesson!!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ふん、糞蟲が。",
+   "en": "Tch, that maggot...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "何ィЩ",
+   "en": "What!!?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "ぬおぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉッЦ",
+   "en": "Arghhhhhhhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "クハッЦ",
+   "en": "*Cough* *cough*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "な…なんだ‥‥こいつら‥‥",
+   "en": "Wh-What... are they...?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "なんなんだ‥‥",
+   "en": "What... What...?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "俺様が…このカンホルダリ様が…糞蟲共に‥‥",
+   "en": "For me...? Emperor Kanhordari... \\nto be defeated by those maggots...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "こんな馬鹿なこと…",
+   "en": "What nonsense...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "馬鹿なことあってたまるかァァァЦЪ",
+   "en": "As if something so stupid is possible!!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "カ‥‥",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "━━ッ、ハァ、ハァ、ハァ…",
+   "en": "Ha... Ha... ha...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "人が‥‥死んだ‥‥",
+   "en": "A life... was taken...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "余の…手で‥‥",
+   "en": "By... my hand...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "聖上、御心をしっかりお持ち下さい。",
+   "en": "Your Majesty, you must remain strong.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "『つまらぬ情けは怨恨を生む…』",
+   "en": "\"Trivial emotions foster resentment.\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "『全軍に伝えよ。進軍する！』",
+   "en": "\"Inform the army. Advance!\"",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "御意。",
+   "en": "As you command.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "『‥‥‥‥‥‥ハクオロ』",
+   "en": "\"...Hakuowlo.\"",
+   "pt": ""
+  }
+ ]
+}

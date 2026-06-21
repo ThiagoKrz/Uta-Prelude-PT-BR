@@ -1,0 +1,84 @@
+{
+ "file": "ScriptTextData_03_00_06.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "すぅ～…すぅ～‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "すぅ～‥‥すぅ～‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "寝ているのか…",
+   "en": "Are they sleeping?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "見るとウルトリィは赤ちゃんを守るように自分の翼で包み込んでいる。",
+   "en": "I see Ulthury with her wings wrapped\\naround the baby, protecting her.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "どうやらフミルィルを寝かしつける時に、自分も寝てしまったらしい",
+   "en": "I guess she somehow fell asleep\\nwhile putting Fumirul to sleep.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "毎日の子守で疲れているのだろうな",
+   "en": "She must be exhausted after taking\\ncare of Fumirul every day...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ん‥‥すぅ～‥‥すぅ～‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "すぅ～…すぅ～‥‥",
+   "en": "Zzz... Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "二人して、あどけない寝顔して…",
+   "en": "They both look so peaceful like this...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "二人を起こさないようにしないとな",
+   "en": "I better not wake them up...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ウルトに毛布を掛けると、二人を起こさないようにそっと部屋を出た。",
+   "en": "I drape a blanket over Uly,\\nthen leave as quietly as I can.",
+   "pt": ""
+  }
+ ]
+}

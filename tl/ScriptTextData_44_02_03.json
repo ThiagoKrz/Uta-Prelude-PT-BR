@@ -1,0 +1,282 @@
+{
+ "file": "ScriptTextData_44_02_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "カムチャタール様、何故そこまで━━",
+   "en": "Princess Kamuchataal, why must you go \\nto such lengths--",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥いえ、もはや語りますまい。",
+   "en": "...No. I shall say no more.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "その物言い、相変わらずやなぁ。案外お節介でお喋りなところもなぁ。",
+   "en": "There you go again, protesting as \\nalways. Your comments are unnecessary.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "………",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "姫さん、どうして戻ってきたんです。",
+   "en": "Why'd you come back, Princess?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "アンタほどの器量と才覚かあれば、どこでも気ままに、好きに生きていけたでしょうに。",
+   "en": "Someone with your beauty and brains \\nshould always be carefree and live life \\nthe way they want.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "お前の言うとおりさぇ。だから、こうして好きにしている。",
+   "en": "It's as you say, Kurou. I'm doing as I \\nplease.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "何か悪いのかぇ？",
+   "en": "What's wrong with that?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "姫さん！",
+   "en": "Princess!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "考えることは俺の領分じゃない。",
+   "en": "It isn't my job to think about such \\nthings.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "だが、この國の‥‥兄者の災いとなるのであれば見逃すわけにはいかんな。",
+   "en": "But if it may bring disaster to this country... to big bro... then I can't let this go.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ふん、何が言いたいんだぇ？",
+   "en": "Hm? Do you have something to say to me?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "大したことじゃない。消えてもらう、ただそれだけだ。",
+   "en": "Nothing important. Just disappear.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "っ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "あの、気になることが。どうしてそんなに意地をはるんですか？",
+   "en": "Um, there's something that has been \\nbothering me. Why are you hiding your \\nfeelings?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥何のことかぇ？",
+   "en": "...What did you say?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "やっぱりクロウさんのことが━━",
+   "en": "After all, aren't you in lo--",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "黙りや！",
+   "en": "Silence!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "わわっЧ",
+   "en": "Whoaaa!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それ以上喋るのなら、その可愛い声が潰れるほど鳴き叫んでもらうが、ええのかぇЧ",
+   "en": "If you continue, I will make you scream \\nuntil you can speak no longer! \\nHow about that!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "え、えええ、遠慮しますЦ",
+   "en": "N-N-N-No, thank you!!",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "あの～、質問を。どうしてそんなに意地をはるんですか？",
+   "en": "Um, a question... Why are you being \\nso stubborn about your feelings?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥何のことかぇ？",
+   "en": "...What did you say?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "もしかして、それでクロウさんに━━",
+   "en": "Well, is it just me, or are you and \\nLord Kurou--",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "黙りや！",
+   "en": "Silence!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "わわっЧ",
+   "en": "Whoaaa!?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "それ以上喋ったら、その白い柔肌が斑模様に染まることになるが、ええのかぇЧ",
+   "en": "If you continue, I'll dye your lovely \\nskin with blood! How about that!?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "え、えええ、遠慮しますЦ",
+   "en": "N-N-N-No, thank you!!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ぬふふふ～。ここまでやるとは、さすがはボクちんの永遠の好敵手。",
+   "en": "For you to make it this far... you \\ntruly are my eternal rival...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "でも、ボクちんを本気にさせちゃったからには、ここまでさ。",
+   "en": "But since you've made me unleash my \\ntrue power, this is the end for you.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "今ここに、永きに渡るボクちん達の戦いに、終止符が打たれる～！",
+   "en": "Here and now! I will put an end to our \\nendless battle!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "そ、そうですか…",
+   "en": "I-Is that so...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "クロウしゃん、チミにウラミはないけれど、これもお嬢様のため。",
+   "en": "Mister Kurou, I bear no ill will \\ntowards you. This is for the princess.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "チミには死んでもらうよん。",
+   "en": "Time for you to diiiee...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "ほぅ…恨みありありの目ェしてるがな。まぁいい、相手してやるよ。",
+   "en": "Ohh... you look like you're bearing a \\ngrudge... Oh, fine. I'll take you on.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "ゲッ、ゲッ、ゲッ、ゲッ━━",
+   "en": "Geh, geh, geh--",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "クッ…コイツ‥‥",
+   "en": "Kgh, this kimamau...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "クギャ、ギグッグ、グギーグЦ",
+   "en": "Kuugyaa, giigyaaa, guugigi!!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "何を言ってるか判らないけど…",
+   "en": "I have no idea what it's saying.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "フンハ～ッ！\\nギャッ、ギャッ、ウギ～ッЦ",
+   "en": "Hoowah!! Gya, gya, uuugi!!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "判らなくて良かった気がする…",
+   "en": "I think it's better that I do not know.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "クギャ、ギグッグ、グギーグЦ",
+   "en": "Kuugyaa, giigyaaa, guugigi!!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "何を言ってるか判らないけど…",
+   "en": "I have no idea what it's saying.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "フンハ～ッ！\\nギャッ、ギャッ、ウギ～ッЦ",
+   "en": "Hoowah!! Gya, gya, uuugi!!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "判らなくて良かった気がする…",
+   "en": "I think it's better that I don't know.",
+   "pt": ""
+  }
+ ]
+}

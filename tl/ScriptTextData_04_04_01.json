@@ -1,0 +1,516 @@
+{
+ "file": "ScriptTextData_04_04_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ふぁぁぁぁ～…",
+   "en": "*Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ふぅ、今日はここまでにしておくか。",
+   "en": "Phew... I better call it for today.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "今の羽音はウルト…いや、カミュか？",
+   "en": "Were those Uly's wings I heard flapping?\\nNo, it sounded more like Camyu's...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "こんな夜更けに外で何を…",
+   "en": "Why is she up so late at night...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "よいしょっと。",
+   "en": "Hup.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "スタッ、キョロキョロ…",
+   "en": "*Looks around nervously*...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "カミュ…",
+   "en": "Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "誰も見てないよね…",
+   "en": "No one's watching, right...?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "外へ出るつもりか。こんな夜更けにコソコソと何処へ行くつもりだ",
+   "en": "Looks like she intends to sneak off,\\nbut where could she be going?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ましてや女の子が一人歩きなど…",
+   "en": "Anyway, she really shouldn't be\\ntraveling by herself...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "連れ戻すか‥‥いや、もう少し様子を見てみるか",
+   "en": "Hmm, should I stop her...\\nor see what she's up to?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "こんな時間に何処へ行くのか気になるしな",
+   "en": "I really wanna know where she's\\ngoing at this time of night.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "都をぬけて、こんな所まで…",
+   "en": "She really had to wind her way\\nthrough the entire city to make\\nit out this far...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "むぅ、やはり連れ戻した方がよさそうだな…って、カミュはЧ",
+   "en": "Hmm, guess I should've stopped her...\\nWhere did she go?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "しまった、見失った！",
+   "en": "Damn, I lost her!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "そっちか━━",
+   "en": "Maybe she went this way...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "それは幻想的な光景だった…",
+   "en": "This is an amazing view...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "月明りの下、カミュがまるで舞踊るように水面の上を飛んでいる。",
+   "en": "It looks like the moon is shining\\na spotlight on Camyu as she dances\\nabove the surface of the water.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "どこからか現れた小さな光が一つ、スゥッと目の前を横切った。",
+   "en": "A small light suddenly appears,\\nzooming across my field of vision.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "螢？",
+   "en": "Is that a firefly?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "それはカミュに近づき、じゃれるようにカミュの周りを漂う。",
+   "en": "The light approaches Camyu, and then\\nfloats around her in a playful manner.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "見ると、光の玉はそれだけでなく、一つ、また一つと、カミュのそばへと飛んでくる。",
+   "en": "As I'm watching, I see a second light\\nemerge and flit around Camyu, and then\\na third.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あはっ、来てくれたんだ。",
+   "en": "Hehe, you're here.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "おいで。一緒にあそぼ。",
+   "en": "C'mon, let's play together!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "おぉ━━",
+   "en": "Whoa--!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "カミュが腕を広げると、それに応えるように光の玉が岩や木々、水の中からこぼれ出てくる。",
+   "en": "Camyu spreads her arms out, which seems\\nto invite more lights from behind rocks\\nand trees, and even from the water...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "螢などではない。これはまるで‥‥",
+   "en": "These aren't fireflies...\\nThey almost seem like...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "あはっ、ふふふっ。",
+   "en": "Ahahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "美しい‥‥",
+   "en": "How beautiful...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "まるで…この世の光景でないみたいだ…",
+   "en": "It's almost like... an otherworldly\\nspectacle...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥[この世*ツァタリィル]の？",
+   "en": "...Otherworldly...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "そう…か、ではあれは…",
+   "en": "Hmm, in that case...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "みんな～、こっちだよ、こっち。",
+   "en": "This way, everyone!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "オンカミヤムカイの[巫*カムナギ]。この世ならざる者に愛される少女‥‥",
+   "en": "This girl, a kamunagi of Onkamiyamukai,\\nis beloved by things from beyond this\\nworld...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "━━よいしょっと。",
+   "en": "Hup.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ふぅ、誰にも見られてないよね…",
+   "en": "Phew, no one saw me, right...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "見られてはいけない事でもしていたのか？",
+   "en": "Was no one supposed to see that?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "はわぁんЧ",
+   "en": "Whoaaa!?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "お、お、お、おじ様！",
+   "en": "U-U-Uncle!!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "あ、えと、その…ど、どうしたの、こんな遅くに。",
+   "en": "Ah... Uh, um...! Isn't it pretty\\nlate to be wandering around?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ふむ、その質問をそのまま返させてもらおう。こんな夜更けに何処へ行ってた。",
+   "en": "Hmhm, I was going to ask you the very\\nsame thing. Where were you off to at\\nthis time of night?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "う…それは…その…",
+   "en": "Uh... That's... um...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "[何*いず]れにせよ、心配させる悪い[娘*こ]にはお仕置が必要だな。",
+   "en": "I suppose it doesn't matter. However,\\nI need to punish naughty children who\\ncause me to worry.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "お、お仕置って…",
+   "en": "P-Punish...?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "お尻ペンペンの刑とほっぺた引き延ばしの刑、どちらがいい？",
+   "en": "Which should it be, a spanking\\nor pinching your cheeks?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "あわわわわっЧ",
+   "en": "Whaaaaaa!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ハ└─┐ッ、お尻ペンペンの刑がいいか。",
+   "en": "Hmm, are you asking for a spanking?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ぅ…",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "　ポキッ、ポキポキッ━━",
+   "en": "*Slight twist*...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ほっぺた引き延ばしの刑がいいか。",
+   "en": "Or do you want me to pinch your cheeks?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "うぅ…",
+   "en": "Uggghhh...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "どっちにする。",
+   "en": "Which one is it?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ど、ど、どっちも遠慮したいなぁ…なんて。",
+   "en": "N-N-Neither...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥‥‥テヘ。",
+   "en": "...Hehe...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "では、ゲンコツだな。",
+   "en": "OK, it's the fist then...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "いえええっЩ",
+   "en": "Whaaaaaa!!?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "カミュの頭上に拳を振り上げる。",
+   "en": "I raise my fist above Camyu's head.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "━━はうっЦЪ",
+   "en": "Augh!!!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "　ぽふっ‥‥",
+   "en": "*Boink*...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥え？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ウルトが心配する。はやく戻るんだ。",
+   "en": "Uly's going to be worried. Hurry back.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ぁ‥‥う、うん…",
+   "en": "Ah... Y-Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "あの…おじさま‥‥",
+   "en": "Um... Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ん？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "ごめんなさい‥‥",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "判ればいい。",
+   "en": "As long as you understand.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "カミュの頭をクシャクシャ撫でると、銀色の美しい髪もクシャクシャになった。",
+   "en": "I rustle Camyu's beautiful,\\nsilver hair with my hand.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "お、おじ様ぁ～",
+   "en": "U-Uncle...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "ハハハハ。さぁ、おやすみ。明日は寝坊しないようにな。",
+   "en": "Hahaha, now, go to bed. And you\\nbetter not sleep in tomorrow.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ハイ、お休みなさい、おじ様。",
+   "en": "Alright... Good night, Uncle.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "カミュはお辞儀をして走り出そうとするが、何かを思いだしたように足を止める。",
+   "en": "Camyu bids me good night and starts\\nheading back, but then suddenly stops,\\nas if she just remembered something.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "あ、あの。",
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "どうした、行かないのか？",
+   "en": "Why'd you stop? I thought you were\\nheading back home.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あのね、おじ様。もしかして…",
+   "en": "Um, Uncle. Did you... maybe...?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "もしかして？",
+   "en": "\"Maybe\"?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "もしかして‥‥見てた‥‥の？",
+   "en": "Maybe... see... me?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "あ‥‥ううん、何でもないの。",
+   "en": "Ah... No, never mind.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "それじゃ、ホントにお休みなさい。",
+   "en": "Alright, good night for real this time!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ああ、おやすみ。",
+   "en": "OK, good night.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "『見てたの』‥‥か",
+   "en": "\"See me\"... huh?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "あの事については、何も聞いたりしない方がよさそうだな",
+   "en": "It seems like it would be best not\\nto ask what she was doing...",
+   "pt": ""
+  }
+ ]
+}

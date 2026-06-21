@@ -1,0 +1,162 @@
+{
+ "file": "ScriptTextData_31_22_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "兄者、本当にやるのか。",
+   "en": "Are we really doing this, big bro?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "こうでもしなければ、まともに話し合えそうにないからな。",
+   "en": "If we don't, we probably won't get a\\nchance to speak honestly.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "何故そこまでする。この[戦*いくさ]、もはや俺達の優位は変わらん。なのにこんな危険を冒してまで。",
+   "en": "Why go to these lengths? We already \\nhave the advantage, and yet, \\nyou'd take such a risk?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "これは、私自らが決着をつけねばならない事だからだ。",
+   "en": "This is something I must settle on\\nmy own.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "では、後は頼む。",
+   "en": "Now then, please take care of the rest.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "兵を分散され、地を押えられ‥‥\\n残りの兵は今やこれだけとは‥‥",
+   "en": "You've scattered my soldiers and taken \\ncontrol of the land... To think... I \\nhave so few soldiers remaining...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "まだ諦められるのはお早い。",
+   "en": "It's still too early to give up!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "そうですとも。我等は流浪の民。\\n態勢など、すぐにでも立て直すことが\\n出来ましょう。",
+   "en": "He's right. We are nomads, used to \\nregrouping without delay.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "誰が諦めるものか。",
+   "en": "Who said I was conceding!?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あの男の喉笛を喰い千切るまでは、\\n何度でも這い上がってくれる。",
+   "en": "Regardless of how often I fall, I will \\nrise up until I have sliced that man's \\nthroat into a thousand pieces.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "━━Ч",
+   "en": "Huh...!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "貴様ッЦ",
+   "en": "You bastard!!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ま、待て、逃げるかッЦ",
+   "en": "W-Wait, you shall not escape from me!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "オリカカン様！",
+   "en": "Your Majesty!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "おのれ…",
+   "en": "Curse you...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "いけません、おそらくこれは罠。",
+   "en": "You shouldn't! It's most likely a trap!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ええい、放せ！\\n罠であろうがなかろうが、あの男が‥‥\\nラクシャインが目の前に居るのだ！",
+   "en": "Argh, unhand me! If this is a trap, I \\ncare not! That man... Rakshain is \\nbefore our very eyes!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それがどうして退けようか！",
+   "en": "You tell me to hesitate!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥来たか。",
+   "en": "...Ah, you're here.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "後は向こうまで誘い込めば‥‥",
+   "en": "And now, if we can lure them over\\nthere...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "少しの間だけ奴等の足止めを頼む。",
+   "en": "You just need to keep them from\\nleaving for a little while.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "だが、限界を感じたら迷わず撤退しろ。いいな。",
+   "en": "But, if it gets too dangerous for you,\\nwithdraw at once! Do you hear me?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "「「ハッ！」」",
+   "en": "\"Understood!\"",
+   "pt": ""
+  }
+ ]
+}

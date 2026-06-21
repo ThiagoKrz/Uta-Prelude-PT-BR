@@ -1,0 +1,84 @@
+{
+ "file": "ScriptTextData_50_37_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "何だ、地震Ч",
+   "en": "What is it!? An earthquake!?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "何だ、この水面の波立ちは‥‥？",
+   "en": "Why is the surface of the water \\nrippling...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『雨の日って…こんな感じだったかなって思って』",
+   "en": "\"I just wonder... is this how it usually \\nis on a rainy day?\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そう言われれば、確かに何か違和感を感じる。一体何が‥‥",
+   "en": "Now that she mentioned it, something \\nreally does feel off. What in the \\nworld is...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "雨‥‥水‥‥水面‥‥‥‥水面？",
+   "en": "Rain... Water... The surface of the \\nwater... The surface of the water...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "待て━━何日も雨が続いているのに、何故こんなにも川の流れが穏やかで低い",
+   "en": "Wait... It's been raining for days, \\nso why is the river current so calm \\nand low?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "普通なら、もっと流れが速く水嵩も増しているはずだ",
+   "en": "Usually, it should be fast, and the \\nwater level should have risen...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "だったらその水は‥‥",
+   "en": "That means...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "まさか‥‥",
+   "en": "Could it be...?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "まさかこの地響き━━やられたЦ",
+   "en": "Could those tremors be--\\nThey've got us!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "退け┻╋╋┳ッ！\\n全力で岸まで撤退だ、大水が来るぞЦЪ",
+   "en": "Retreat--!! Evacuate to land!! \\nA flood is coming!!!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『ЦЪ』",
+   "en": "\"!!!\"",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "file": "ScriptTextData_03_00_03.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "どうしましょうか、困りました…",
+   "en": "Oh, no... What shall I do...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どうした？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あ、ちょうどいいところに‥‥少しの間だけ、この子をお願いします。",
+   "en": "Ah, what wonderful timing you have... \\nCould you please look after this child \\nfor a moment?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "何？",
+   "en": "Uh...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "それでは、お願いします。",
+   "en": "I'll be counting on you.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "お、おい━━急にお願いと言われてもな…",
+   "en": "Hey! Don't just hand me a baby and run off...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "あう└┐…",
+   "en": "Ooh...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "お母さんは行ってしまったぞ。",
+   "en": "Your mom's not here.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "だ～あ└┐…",
+   "en": "Daaa...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ぺちぺちぺち…",
+   "en": "*Slap* *slap* *slap*...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "むぅ、そんなに私の顔を叩くのが好きか？",
+   "en": "*Sigh*... Do you really enjoy\\nslapping my face this much?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "あ～きゃう└┐…",
+   "en": "Hahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ぺちぺちぺち…",
+   "en": "*Slap* *slap* *slap*...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "そうか、好きか。",
+   "en": "I guess you do.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "キャハ、キャハハ‥‥",
+   "en": "Hahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "あれ？　お姉様は？",
+   "en": "Huh? Where's Sis?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ああ、カミュか。ほ～らフミルィル、カミュおばさんだぞ。",
+   "en": "Oh, Camyu! Look, Fumirul!\\nIt's Auntie Camyu!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "お、おばさんЧ",
+   "en": "A-AUNTIE!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ウルトが母親代わりなら、カミュは叔母さんということにならないか？",
+   "en": "If Uly's standing in for her mother,\\ndoesn't that make you her aunt?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "うぅ、この歳で叔母様なんて、なんかヤだ。",
+   "en": "Ugh, I don't wanna be called an auntie \\nat my age...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "だ└┐",
+   "en": "Daaa...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "その時、フミルィルがカミュに手を伸ばすと、容赦なくその頬を引っ張る。",
+   "en": "Just then, Fumirul reaches her hand\\nout to Camyu and mercilessly pulls\\non her cheeks.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "い、いひゃい～！",
+   "en": "O-ooooowwww!!!!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "ひ、[ひっひゃっひゃ、らめ*ひっぱっちゃだめ]\\n[ひっひゃっひゃ、らめ*ひっぱっちゃだめ]└┐Ц",
+   "en": "S-Stop pulling, stop pulling!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "キャハ、キャウ～‥‥",
+   "en": "Hahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "うぅぅぅぅ、非道い‥‥",
+   "en": "Uuughh, that was meeean...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "随分と、この子に好かれているな。",
+   "en": "She's really taken a liking to you.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そう…なのかなぁ‥‥",
+   "en": "R-Really...?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "はぁ、赤ちゃんの世話が、お手伝いだけでもこんなに大変だなんて知らなかったよ。",
+   "en": "*Sigh*... I didn't know that taking care of babies was so hard... Even just helping out is tough.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "そんなに大変なのか？",
+   "en": "Is it really that difficult?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "うん‥‥",
+   "en": "Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "夜中に何度も起きて、お腹空いたって泣くし引っ張るし…それでお遊びの相手をさせられて…",
+   "en": "She wakes up at night all the time and \\nstarts crying and pinching me cuz she's \\nhungry and I have to play with her...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "昼は昼でオシメ替えたり洗濯したり、またお遊びの相手をさせられて、お昼寝させて…",
+   "en": "And we gotta change her and wash her \\ndiapers and play with her AGAIN and \\nput her down for naps during the day...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "うぅ…",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "大変…なんだな。",
+   "en": "That... really does sound difficult.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "うん‥‥",
+   "en": "Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "でもね、お姉様はそれと比べ物にならないくらい沢山のことしてるから、カミュが大変だなんて言えないし…",
+   "en": "But Sis is doing so much that no one \\ncan compare... I can't keep complaining \\nabout it being tough...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ま、まぁ、将来子供を産んだときの、いい経験になるじゃないか？",
+   "en": "W-Well, don't you think this is good\\npractice for when you have a child of\\nyour own later on?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "確かにそうだけど、うぅ、赤ちゃんは可愛いけど‥‥う～ん、う～ん‥‥",
+   "en": "Maybe, but ugh... Babies are cute \\nbut... Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "余程、非道い目にあってるらしいな…",
+   "en": "It seems like this has really been\\nhard on them...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あれ？　このニオイ…",
+   "en": "Huh? This smell...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ん？　このニオイ‥‥",
+   "en": "Ngh!? That smell...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "まさか━━",
+   "en": "It can't be...!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あ～ぅ～キャオ～…",
+   "en": "Ah... Kaha...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "やってくれた‥‥まいったな、オシメを取り替えないと。",
+   "en": "She's done the big one...\\nGuess we better change her...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "しかし、詳しいやり方を知らない",
+   "en": "But I don't know how to do that...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そうだ、カミュ━━",
+   "en": "So... Camyu...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "カミュ？",
+   "en": "Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『ごめんなさ┻╋┳いЦ』",
+   "en": "\"SOOOOOORRRRYYYY!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "に‥‥",
+   "en": "She...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "逃げられた‥‥",
+   "en": "...ran away...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "やれやれ仕方がない。見よう見まねでやってみるか",
+   "en": "Uh-oh... Guess there's no getting\\naround it. I just have to try to\\nimitate what I've seen.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ええと、まずはお尻を奇麗にふいて‥‥と",
+   "en": "OK, first, I gotta wipe her bottom\\nclean... And then...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "キャハ、キャハハハハ…",
+   "en": "Hahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "こ、こら、動くんじゃない。",
+   "en": "H-Hey, hold still.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ええと、それから布をこう当てて‥‥まてよ、こうだったか？",
+   "en": "Ummm, then I have to hold the diaper\\nlike this... Wait, or was it like this?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "まぁいい。それから、こうグルグルと巻いていけば‥‥‥",
+   "en": "Whatever. Then, I gotta wrap it\\naround like this...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "何か‥‥[蓑蟲*みのむし]みたいになってしまった",
+   "en": "It... kinda looks like a bagworm moth.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "もう一度━━まず、これをこうして‥‥こう？",
+   "en": "Alright, let's try this again... First,\\nthis goes here... or was it here?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『それでは解けてしまいます』",
+   "en": "\"It will come undone if you do that.\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ここはこうして、二つに折ったらまたこうして…",
+   "en": "Here is how it goes from this step. \\nFold it twice and then do this once \\nmore...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "はい、出来上がりです。",
+   "en": "There we go.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "これはまた‥‥随分と手慣れたな",
+   "en": "Wow... You've gotten very good at this.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "あ～、あ└┐…",
+   "en": "Ah... ah...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "はい、何ですか。",
+   "en": "Yes, what is it?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "マ～…",
+   "en": "Ma...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "マ～マ…",
+   "en": "Mama...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "マ～マ…",
+   "en": "Mama...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "あぁ━━",
+   "en": "Ahh--",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "[私*わたくし]が‥‥[私*わたくし]が[マーマ*おかあさん]‥‥？",
+   "en": "I'm... I'm a \"mama\"...?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "ハクオロ様、この子…[私*わたくし]をマーマって…",
+   "en": "Your Majesty, she called me Mama...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ウルトリィはそう呟くと、目に涙を浮かべ、フミルィルに頬ずりする。",
+   "en": "Ulthury starts mumbling and stroking\\nFumirul's cheeks as tears well up in\\nher eyes.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "マ～…マ～マ…",
+   "en": "Ma... Maaama...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "はい、マーマはここにいますよ。",
+   "en": "Yes, Mama is here.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "きゃうお～",
+   "en": "Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "確かに、こうして見ると、まるで本当の親子みたいだ…",
+   "en": "At this very moment, they really\\ndo look like mother and child.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "だぅ～…",
+   "en": "Daaa...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ぺちぺちぺち…",
+   "en": "*Slap* *slap* *slap*...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ん～？　どうした。",
+   "en": "Huh? What is it?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "パ～…",
+   "en": "Pah...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "パ└┐…",
+   "en": "Paaah...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "ぺちぺちぺち…",
+   "en": "*Slap* *slap* *slap*...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "パ、パーとは失礼だな。",
+   "en": "It's not nice to spit on me...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "お父さん‥‥って。",
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "お父さんって言ってるんです。",
+   "en": "She is saying \"father\".",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "お父さん？",
+   "en": "Father?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "パ～、パ～…",
+   "en": "Pa... pa...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "ぺちぺちぺち…",
+   "en": "*Slap* *slap* *slap*...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "お父さん‥‥私が‥‥",
+   "en": "I'm... her father...?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ぺちぺちぺち…",
+   "en": "*Slap* *slap* *slap*...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ふふっ。ね、フミルィル。",
+   "en": "Hehe, isn't that right, Fumirul?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "きゃお～",
+   "en": "Aaahhh...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "私が‥‥‥",
+   "en": "I'm her...",
+   "pt": ""
+  }
+ ]
+}

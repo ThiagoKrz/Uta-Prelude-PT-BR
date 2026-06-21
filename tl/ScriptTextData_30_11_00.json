@@ -1,0 +1,407 @@
+{
+ "file": "ScriptTextData_30_11_00.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "これで…やっとこれで最後だ…",
+   "en": "And finally... that's the last one...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "う‥‥‥‥‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "民への衣食配給と復興の見積です。\\n早急に目を通し、印をお願いします。",
+   "en": "...The estimate for restoration and food \\nand clothing distribution to citizens. \\nPlease look it over and sign here.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "まだ‥‥あるのか？",
+   "en": "There's... still more?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "あります。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "この後には\\n[御目見得*おめみえ]の儀による豪族等の忠孝の礼。",
+   "en": "After this, you must greet the nobility and\\naccept their oaths of allegiance. Then...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "新國家の律令制定。\\n財政建て直しの新案作成に役職への人材配置。\\n農地開墾案の設計及び推進等━━",
+   "en": "Establish the laws of our new nation.\\nAppoint personnel to rebuild our finances.\\nDevise and plan the promotion of agricultural--",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "[如何*いかが]致しました、突っ伏したりして。",
+   "en": "What's the matter? You've fallen over.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "どうして自分が、\\nこんな事をしなくてはならない…",
+   "en": "Why do I have to do these kind of\\nthings...?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "[皇*オゥルォ]だからです。",
+   "en": "Because you are the owlo.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "[だから*・・・]、[何故*・・]、[私が*・・]、\\nいつの間に[皇*オゥルォ]をやらされているんだ。",
+   "en": "Again... why... was I all of a sudden forced to be the owlo?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "貴方が民を煽動したのです。\\nその責任は取っていただかなくては\\nなりません。",
+   "en": "You led the rebellion. You must take \\nresponsibility.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "[皇*オゥルォ]という存在が無くなった今、\\n放っておけば豪族達が覇権を巡って争うか、\\n他國に侵略されるか‥‥",
+   "en": "In the absence of an owlo at a time like this, the nobility would vie for power, or another country would invade.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "いずれにせよ、この國は再び\\n戦乱の渦に巻き込まれるでしょう。",
+   "en": "In either event, it is likely this \\ncountry would be entangled in war \\nonce again.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "貴方は民を煽動するだけしておいて、\\n用済みになったら見捨てるのですか。",
+   "en": "Having incited the people to rebellion, do you plan to abandon them now that they've served your purpose?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ぐ…",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "もし、そのことで少しでも責任を\\n感じるのなら覚悟をお決め下さい。",
+   "en": "If you feel the slightest bit of \\nresponsibility, then please prepare \\nyourself.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "むぅ…",
+   "en": "*Groan*...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "総大将、ちょいと話があるんですがね。",
+   "en": "Your Majesty, I got something to say.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "兄者、ちょっといいか？",
+   "en": "Big bro, do you have a moment?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ちょっと待て、こっちが先だ。",
+   "en": "Hold on, I am first.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "後から来て何言ってやがる。\\nおめェは後だ後。",
+   "en": "What are you talkin' about? You got \\nhere after I did! You go after me!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ハッ━━どうせまた、[騎兵衆*ラクシャライ]の頭数を\\n増やす相談だろうが。",
+   "en": "Hah--you were probably going to talk \\nabout increasing the numbers of our \\nrakusharai anyway.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "応よ！　これからは機動力が戦局を左右する時代だ。だから[ウマ*ウォプタル]を育てる為に[厩所*うまやどころ]を広げてもらわにゃあな。",
+   "en": "Of course! In this era, mobility decides \\nthe flow of battle! We gotta expand \\nthe stables so we can raise more woptors!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "少し足場が悪くなっただけで立ち往生するような[も*・][の*・]が戦局を左右するとはな。笑わせてくれる。",
+   "en": "A beast that freezes whenever the \\nterrain barely changes will decide the \\nflow of battle? Don't make me laugh.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "テメ━━\\nそう言う、おめェは、\\n無駄に兵を増やす算段か？",
+   "en": "Why, you--and what about you!? Were you gonna ask for another wasteful increase in soldiers!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "誰かさんの後先考えねえ戦っぷりで、\\n狗死にした屍の山が目に浮かぶぜ。",
+   "en": "I can already picture a pile of corpses, \\nthanks to someone's lack of strategy \\nin battle!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "鍛えられた漢に\\n無駄など無ければ狗死にもない！",
+   "en": "If the men are trained, then it won't \\nbe a waste, and there will be no \\nbrutal deaths!!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "大体な、[厩所*うまやどころ]なんてものがあるだけで\\n兵を何年食わせられると思ってる！",
+   "en": "Do you know how many mouths could be fed without those unnecessary stables!?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "それだけの値打ちがあるってこった。\\nおめェも、その身で\\n散々味わったんじゃねぇのか、あぁЧ",
+   "en": "They're worth every last scrap they eat!\\nYou've ridden before! You should know!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そして、優秀な[ウマ*ウォプタル]ってなあ、\\n丹誠込めて育ててこそ完成するものなんだよ。",
+   "en": "And woptors grow into outstanding beasts \\nif you raise them with sincerity!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それまでに何年かける気だ。",
+   "en": "And how long is that going to take?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "今大事なのは即戦力と、\\n俺達一人一人の団結と技の向上だ。",
+   "en": "What matters is increasing our immediate \\ncombat potential, our sense of \\ncamaraderie, and our skills!",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "馬ッ鹿ヤロ、\\nもう少し先の事を考えやがれ。",
+   "en": "You gotta think about the future a \\nlittle more, ya idiot.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "そっちは考えすぎだ。\\n脳ミソが筋肉で出来ているくせに細かい。",
+   "en": "You're overthinking it! You think too much for a man whose brains are made entirely of muscle!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "おめェはスジで出来てんだろうが。\\n後先、考えなさすぎなんだよ。",
+   "en": "Well, yours are mostly sinew, and you're not thinking of the future enough!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "━━っく、汚いな、唾を飛ばすな。",
+   "en": "Damn, you're filthy! Your saliva is \\nflying all over the place!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "汚い？　\\n俺の聖なる雫のどこが汚ぇ。\\nこれでも喰らえ。",
+   "en": "Filthy? What's so filthy about my \\nsacred spit, huh!? Here, have some \\nmore!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ぺっぺっぺっ。",
+   "en": "*Spit* *spit* *spit*...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "この…やったな。",
+   "en": "You... Now you've done it.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ぺっぺっぺっぺっ。",
+   "en": "*Spit* *spit* *spit* *spit*...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "やりやがったな、テメ━━",
+   "en": "You've done it even MORE, you little...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ぺっぺっぺっ！",
+   "en": "*Spit* *spit* *spit*...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ぺっぺっぺっぺっぺっぺっ！",
+   "en": "*Spit* *spit* *spit* \\n*spit* *spit* *spit*...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ぺっぺっぺっぺっぺっぺっぺっぺっ！",
+   "en": "*Spit* *spit* *spit* *spit* \\n*spit* *spit* *spit* *spit*...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ぺっぺっぺっぺっぺっぺっぺっぺっぺっぺっぺっぺっぺっぺっぺっぺっ━━",
+   "en": "*Spit* *spit* *spit* *spit* \\n*spit* *spit* *spit* *spit*\\n*spit* *spit* *spit* *spit*...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "あ゛└─┐、判ったЦ　\\n判ったから耳元で唾を飛ばし合うなЦ",
+   "en": "Ahhh! I've got it, so you can stop trying to drown each other in spit!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "二人の意見は近い内に何とかする。\\nそれでいいな！",
+   "en": "I'll do something to address both of\\nyour concerns in the near future. Is\\nthat good enough for both of you!?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "[此奴*こいつ]も一緒…と言うのが気になるが…\\nまあいい、感謝するぞ。",
+   "en": "I'm... a little concerned about you \\nputting us on the same level... \\nbut anyway, you have my gratitude.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ウイッス！　さすが、話が判りやすぜ。",
+   "en": "Yes, sir! You really do get it.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥まったく、次から次へと。",
+   "en": "...Son of a--it's one thing after\\nanother.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥こうなったら、まとめて面倒見る。\\nそれでいいのだろ。",
+   "en": "...When these things happen, I'll take\\ncare of them at once. That should work,\\nright?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "御心に感謝いたします。",
+   "en": "I am grateful.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "本来なら私は、\\n一人の将として國と運命を共にすべきでした。",
+   "en": "Once, I believed a general tied his fate to the country.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ですが、聖上が必要として下さるなら、\\nこの命尽きるまで供をいたしましょう。",
+   "en": "But if Your Majesty says that I am needed, I will accompany you until my life is exhausted.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "当たり前だ。\\nあんなの残して自分だけ逃げようなどと思うなよ。",
+   "en": "Of course. It's only natural that we\\nboth suffer the consequences for what\\nwe've done.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "━━っくしЦ",
+   "en": "Achoo!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "真似するな！",
+   "en": "Stop mimicking me!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "おめェもな！",
+   "en": "No, you!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "お前にはこれからも働いてもらう。いいな。",
+   "en": "I would like you to continue working\\nhere from this day forward. Got it?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "御心のままに。",
+   "en": "I understand.",
+   "pt": ""
+  }
+ ]
+}

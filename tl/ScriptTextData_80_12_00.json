@@ -1,0 +1,1212 @@
+{
+ "file": "ScriptTextData_80_12_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『ハクオロ皇、御出座であるЦ』",
+   "en": "\"Emperor Hakuowlo is in attendance!!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "どうだ、少しは休めたか。",
+   "en": "How are you? Did you rest a little?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "御心遣い、感謝の程を。",
+   "en": "You have my utmost gratitude for your \\nconsideration.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "サクヤ、ゆっくり休めたか。",
+   "en": "Sakuya, were you able to sleep well?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ハ、ハイ。ありがとう…ございます。",
+   "en": "Y-Yes. Thank you... very much.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥さて、ここへ呼んだ[理由*わけ]、言わなくても判るな。",
+   "en": "...I'm sure you know why I've called \\nyou here.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "お前には聴きたい事が山ほどある。山ほどあるが‥‥、問詰めたところで話しはしないだろうな。",
+   "en": "I have a lot to ask you... but you won't \\ntalk if I press you for an answer, \\nright?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "だが、これだけは聞かせてもらうぞ。何の為に‥‥何を目的としてここへ来た。",
+   "en": "But would you at least tell me this? \\nWhy did you... For what purpose did \\nyou come here?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ここへ逃げてきた事、ただの偶然ではあるまい。",
+   "en": "There's no way you ran here purely by \\ncoincidence.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "これすら語れないのであれば、こちらもこれ以上の事はしてやれん。",
+   "en": "If you will not speak even of that, \\nthen I can no longer do anything else.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "[某*それがし]が主、アムルリネウルカ・クーヤ様をお救いする為に。",
+   "en": "I am here in order to save my master, Kuuya Amrulineulka, the owlo of Kunnekamun.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "クンネカムンは‥‥聖上は破滅の道を歩みつつあります。",
+   "en": "Kunnekamun is... Our owlo is walking \\na path of destruction.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "他族との共存を拒み、他の全てを支配しようとなさっておられる。",
+   "en": "Our owlo has rejected the idea of \\ncoexisting with other tribes and is \\nattempting to control them all.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ですが、単一部族での支配など、どだい無理な話。",
+   "en": "However... a rule under a single tribe \\nis simply impossible.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "例え一時は従える事が出来ても、いずれは歪みが生じ、最後には多大な犠牲を伴い崩壊するは必定。",
+   "en": "Peace may be achieved temporarily, but cracks will always appear, and in the end such a land will fall amidst great bloodshed.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "それだけは何としても避けねばなりませぬ。",
+   "en": "That outcome must be avoided by any \\nmeans necessary.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "それで‥‥多少の犠牲を伴ったとしても。",
+   "en": "No matter... how much I must sacrifice.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "つまり、私に兵を率いてクンネカムンに攻込めと‥‥言うのだな。",
+   "en": "So you're asking my army to invade \\nKunnekamun.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "御意に。",
+   "en": "It is as you say.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "このゲンジマルが案内役となりましょうぞ。",
+   "en": "I, Genjimaru, shall gladly escort you \\nonce more.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "深々と頭を下げるゲンジマル。その厳つい顔からは真意は読みとれない。",
+   "en": "Genjimaru bows his head. I can't discern \\nhis true intentions behind that serious \\nexpression.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "半分‥‥いや、それ以下か。他に何を隠している。",
+   "en": "That's half... no, not even half of the truth. You're hiding something, aren't you, Genjimaru?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "お前程の漢が、その程度の事に手を焼くとは思えん。",
+   "en": "I don't believe that's enough to drive a man such as you to come running to me.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "クーヤは‥‥",
+   "en": "Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "クーヤの身に何があった。",
+   "en": "What happened to Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "クーヤは他族を支配しようだなどと考える女ではない。そのクーヤが何故。",
+   "en": "Kuuya isn't the type of person who would \\ntry to conquer other tribes. So why...?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "それは答えられないか。",
+   "en": "You won't answer, huh?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "サクヤ。",
+   "en": "Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ビクッ━━",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "あ‥‥ハ、ハイ‥‥",
+   "en": "Oh... Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "クーヤに何があった。",
+   "en": "What happened to Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あ‥‥ぅ‥‥あぅ‥‥",
+   "en": "Ah... um...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "何があった。",
+   "en": "What happened?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "でも‥‥あの‥‥",
+   "en": "But... um...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "オロオロと、こちらとゲンジマルの顔を見比べる。",
+   "en": "She looks back and forth between me and \\nGenjimaru, hesitantly.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "答えろ。",
+   "en": "\\nAnswer me.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "も‥‥申しわけありません、申しわけありません‥‥",
+   "en": "I-I'm so sorry... I'm so sorry...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ふぅ、もういい…",
+   "en": "*Sigh*... Fine.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "だがゲンジマル。いくら忠義の為とはいえ、お前がしようとしている事はあきらかな謀反だ。",
+   "en": "But... Genjimaru, no matter how \\nloyal you claim to be, your \\nrequest is clearly treasonous.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "お前は主を‥‥クーヤを裏切るというのか。",
+   "en": "...Are you going to betray Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "例え裏切り者と罵られ、この身が[地獄*ディネボクシリ]に堕ちようと、我が決意に変わりはありませぬ。",
+   "en": "Even if I am to be labeled a\\ntraitor and fall to Denebokshiri,\\nmy determination shall not waver.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "誠の忠義とは、君主の道を正すことにありますれば。",
+   "en": "True loyalty lies in correcting the \\npath of my master.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "成程な‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "だがもう一つ。",
+   "en": "One more question, then.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "お前の話は判った。だが、それが罠だということもあり得る。",
+   "en": "I believe your claims, but it's also \\npossible this is a trap.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "いくらお前がエヴェンクルガとはいえ、\\n[戦*いくさ]となるのであれば鵜呑みに出来ない。",
+   "en": "You may be an Evenkurugan, but I cannot \\nblindly accept your word when it comes \\nto war.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "しかもお前は、これ以上を語ろうともしない。",
+   "en": "You don't intend on telling me more.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "何の理由も話さず信用しろとは、蟲が良すぎないか？",
+   "en": "You want me to believe you, but you \\nwon't tell me why. Aren't you asking \\ntoo much of me?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "無論、口先で信じていただこうとは思いませぬ。",
+   "en": "Of course. I do not expect you to \\nbelieve me blindly.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "では、どうする。",
+   "en": "Then... what will you do?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥サクヤよ。",
+   "en": "...Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ハ、ハイ…",
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "サクヤがどうかしたのか。",
+   "en": "What does Sakuya have to do with \\nanything?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "このサクヤを[皇*オゥルォ]の末室にお納め下さい。",
+   "en": "Please accept Sakuya as one of your \\nwives.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥何？",
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "サクヤは身内としての[贔屓*ひいき]を抜きにしても、愛らしくよく気が付く娘であります。",
+   "en": "She is my granddaughter, and a lovely \\nand intelligent girl.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "必ずや、貴方様の為に尽すでしょう。",
+   "en": "I have no doubt she will be a good wife \\nto you.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "どうか、このサクヤに御寵愛を。",
+   "en": "Please accept her as your wife.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "サクヤを室に入れろ‥‥か",
+   "en": "As my... wife?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "その意味するところ、[即*すなわ]ち、[身代*ひとじち]",
+   "en": "In other words... she's a hostage.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "もし自分が裏切るようなことがあれば、サクヤを‥‥と言うわけか",
+   "en": "If he were to doublecross me, then...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "そうか、そのつもりでサクヤを連れてきたのか",
+   "en": "So that's why you brought Sakuya \\nwith you.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "サクヤ。",
+   "en": "Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "は、はひ！",
+   "en": "Y-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "サクヤはそれでいいのか。",
+   "en": "Are you OK with this?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "えっ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "待て…",
+   "en": "Wait...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "違和感が徐々に形となってくる。",
+   "en": "I'm beginning to see why the situation \\nfeels strange.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "まさか━━",
+   "en": "It can't be--",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "あっ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "サクヤの所にまで歩むと、サクヤの足首に巻かれている布を解く。",
+   "en": "I walk towards Sakuya and unwrap \\nthe cloth around her ankles.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "そうか‥‥",
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "何故、ずっとゲンジマルに抱きかかえられていたのか気にはなっていた",
+   "en": "I was wondering why Genjimaru was \\ncarrying her around this entire time...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "これでは、歩けるはずがない",
+   "en": "In this state, she wouldn't be able \\nto walk.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ゲンジマル、貴様‥‥逃げられぬよう\\nサクヤの足の腱を切ったのか！\\n自分の孫の足をЦ",
+   "en": "Genjimaru, you...! You cut the tendons \\nin her legs so she can't run away!? \\nShe's your granddaughter!!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "[如何*いか]にも。",
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "貴様━━Ц",
+   "en": "You--!!",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "違うんです！　これはあたしが━━あたしがするって言ったんです！",
+   "en": "You've got it wrong! \\nI... I asked him to do it!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "サクヤ？",
+   "en": "...Sakuya?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "何でもします！　一生懸命働きます！　お願いです、クーヤ様を…クーヤ様を助けてください。",
+   "en": "I'll do anything! I'll do my very best! \\nPlease save Kuuya...!!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "サクヤ…",
+   "en": "Sakuya...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "これが[某*それがし]の‥‥いえ、[某*それがし]等の覚悟に御座いまする。",
+   "en": "This is my... no, our resolve.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "ここまで…",
+   "en": "They went this far...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "これが‥‥エヴェンクルガか",
+   "en": "This is the resolve of an Evenkurugan?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "‥‥判った。汝を信じよう。",
+   "en": "...I understand. I believe you.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "我等の命運、汝に預ける。案内役、よろしく頼む。",
+   "en": "Our fate is in your hands. I'm depending \\non you to lead us there, Genjimaru.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "感謝いたしまする。",
+   "en": "You have my gratitude.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "エルルゥ。",
+   "en": "Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "あ、はい。",
+   "en": "Y-Yes.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "サクヤに合わせて、ひとつ部屋を用意してやってくれ。",
+   "en": "Please prepare a room for Sakuya.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "わかりました。",
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "すみません、これからよろしくお願いします。",
+   "en": "Thank you. I hope we'll get along well.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "エルルゥです。こちらこそ、よろしくお願いします。",
+   "en": "I hope so, too. I'm Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "あ、あたし、サクヤです！",
+   "en": "I-I'm Sakuya!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "それじゃあ行きますね。後で、他の皆さんにも改めて紹介します。",
+   "en": "Come along... I'll properly introduce \\nyou to everyone else later.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "は、はひ！",
+   "en": "O-OK!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "はぁ、優しそうな人で良かった…",
+   "en": "Phew... I'm glad she's so nice.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "[皇*オゥルォ]の御心、感謝します。",
+   "en": "I am grateful for your compassion as an \\nowlo.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "気にするな。私も、もう一度クーヤと会って話がしたいからな。",
+   "en": "Don't worry about it. I'd like to see \\nKuuya again too... I want to speak \\nwith her.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ゲ、ゲンジマル様！",
+   "en": "L-Lord Genjimaru!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "其の方は‥‥",
+   "en": "You are...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "うむ、何となく面影がある。ウンケイの娘、トウカか。",
+   "en": "Ah, yes. I remember. You must be Touka, \\nUnkei's daughter.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "‥‥！",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "[某*それがし]を覚えてて下さったのですかЧ",
+   "en": "You... You remember me?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "うむ、久しいな。",
+   "en": "Yes. It has been some time, Touka.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "はいっ！",
+   "en": "Yes, sir! Indeed!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "あの頃はまだこんなに小さかった。時の流れは早いものだ。",
+   "en": "You were a small child then. \\nHow quickly time passes.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "では、そなたがウンケイの意志を継いだのだな。",
+   "en": "It must mean you are fulfilling the \\nwill of Unkei.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "は、はいっ！",
+   "en": "Y-Yes, sir!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "そうか。良き主に巡り会えたな。",
+   "en": "I see. You have met a fine master.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "は━━",
+   "en": "Ye--",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "え？　あ、いえ、はいっ！",
+   "en": "\\nHah... um... ah... y-yes, sir!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "何故そこで止まる？",
+   "en": "Why is she so flustered...?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "お話の途中、いいかしら？",
+   "en": "If I may interrupt?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "ん？　どうした、カルラ。",
+   "en": "Hm? What is it, Karulau?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "残念ですけど、用があるのはそちらの方ですの。",
+   "en": "Unfortunately, he's the one I have \\nbusiness with.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "[某*それがし]か、よかろう。",
+   "en": "Me? Very well.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "あるじ様、それでは後ほど。",
+   "en": "I'll talk to you later, Master.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "何だ？　カルラの雰囲気がいつもと違うような‥‥",
+   "en": "Karulau seems different than usual...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "気になる‥‥",
+   "en": "This is concerning...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "トウカ。",
+   "en": "Touka.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "にへら└┐",
+   "en": "Heh...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "トウカ。",
+   "en": "Touka.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "‥‥‥‥ッ、ハッ！",
+   "en": "...!!\\nY-Yes, Your Majesty!?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "そ、[某*それがし]としたことが！",
+   "en": "I-It seems I have no luck today...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "どうしたんだ。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "ゲンジマル様は我々エヴェンクルガにとって、希代の英雄であり、生ける伝説なのです。",
+   "en": "For us Evenkuruga, Lord Genjimaru is an unparalleled hero, a living legend!",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "特に先の大戦で、ギリヤギナの[皇*オゥルォ]との七度にわたる一騎打ちの話、聖上は御存じありませんか？",
+   "en": "Does Your Majesty know of the tale? How he fought the Giriyaginan owlo in single combat seven times?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "もちろん[某*それがし]もゲンジマル様は憧れであり、目指すべき目標。",
+   "en": "Of course I admire Lord Genjimaru. \\nHe is the ideal I aspire to.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "エヴェンクルガであれば、そう思わぬ者は誰一人おりません。",
+   "en": "There is not a single Evenkurugan who \\ndoes not share this aspiration.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "成程。",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "ああ…その御方が‥‥[某*それがし]の事を‥‥‥‥",
+   "en": "Yes, and to think... he remembered me!! \\nI...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "小さな頃に一度お会いしただけなのに、まさか憶えててくれるなんて‥‥",
+   "en": "I only met him but once, during my \\nchildhood! To think he remembered me...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "ああ‥‥‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "また何処かへいってしまった。",
+   "en": "It seems like she's daydreaming again.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "目標か…",
+   "en": "She really admires him, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "あれだけの漢だ。志とするのも無理ないとは思うが。",
+   "en": "With a man like that around, it's not \\nimpossible to see why she aspired to \\nbe like him, but...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "‥‥‥しかし、ギリヤギナの[皇*オゥルォ]？",
+   "en": "...The Giriyaginan owlo?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "━━あれはЧ",
+   "en": "\\nThat's--!?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "カルラ！　ゲンジマルЦ　\\n何をしているッ！",
+   "en": "Karulau! Genjimaru!\\nWhat are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "何って、見ての通り、稽古ですわ━━フッ！",
+   "en": "What do you mean? We're just training--\\nHmph!!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "ムン！",
+   "en": "Mmph!!",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "稽古？　これが？　どうみても死合いではないか！",
+   "en": "Training!? ...No matter how you look at \\nit, this is definitely a fight to \\nthe death!!",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "どうしたというんだ、カルラ！",
+   "en": "What's going on here, Karulau!?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "どうもしませんわ。",
+   "en": "Nothing.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "ただ、あの父を倒した漢がどんな者か知りたいだけ━━",
+   "en": "I just wish to know what kind of man \\nwould be able to defeat my father--",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "あのカルラの剛剣をこともなげに片腕で\\n受け止めている‥‥！",
+   "en": "He's able to stop Karulau's sword as if \\nit's nothing...!",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "普通なら刀ごとまっぷたつだろうに。",
+   "en": "Usually, every sword it hits is cut \\nright in half...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "…生ける伝説か。",
+   "en": "...A living legend, huh?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "生前[あの男*・・・]が、嬉しそうに貴方の事を話していましたわ。",
+   "en": "Before he passed, he always spoke so \\nhighly of you.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "正直、妬けましてよ‥‥ッ！",
+   "en": "Honestly, I'm a little jealous...!\\nHmph...!!",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "ギリヤギナ皇の御息女か。",
+   "en": "So you are the daughter of the \\nGiriyaginan owlo.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "なかなかのお手前。",
+   "en": "You are rather skilled.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "しかし、それではまだ父君には遠く及びませぬ。",
+   "en": "You pale in comparison to your father, \\nhowever.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "ん？　あの低い構え…カルラと同じ‥‥",
+   "en": "Huh? That stance...\\nIt's the same as Karulau's...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "本物の父君が技、お見せしよう。",
+   "en": "Allow me to show you the technique your \\nfather used... as it should be.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "いや、こちらの方が更に低く、捻れている。",
+   "en": "No, he's twisting down even farther...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "━━来るЦ",
+   "en": "He's--!!",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "これで威力は本物の半分ほど。",
+   "en": "I am exerting about half of my strength.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "━━ッ。",
+   "en": "Tch--!!",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "そこまでЦ",
+   "en": "That's enough!!",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "まだ決着はついてませんわ。",
+   "en": "It's not over yet.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "いや、その刀ではもう無理だろう。",
+   "en": "No, that sword can't handle any more...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "カルラの持つ刀が、音を立てて真っ二つに折れる。",
+   "en": "With a snapping sound, Karulau's sword \\nbreaks cleanly in two.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "そう…",
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "ですわね。",
+   "en": "\\nYou are right.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "勝負は一時おあずけですな。では[某*それがし]はこれにて。",
+   "en": "We shall duel another time. \\nNow, if you would excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "大丈夫か、カルラ。",
+   "en": "Karulau, are you alright?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "ふう。新しい刀を注文しないといけませんわね。",
+   "en": "*Sigh*... I'll have to order a new sword.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "あるじ様。今すぐ、お願いしますわ。",
+   "en": "Master, please see to it right away.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "…ん？　今すぐ？",
+   "en": "...Hm? Right away?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "今すぐ、ですわ。",
+   "en": "Yes, right away.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "あ、ああ。…わかった。",
+   "en": "Ah, yeah... OK.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "カルラ━━",
+   "en": "Karulau--",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥‥‥‥└┐ッ』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "ref_ja": "そこには彼女が今まで見せた事のない、悲しい涙があった。",
+   "en": "Never before had I seen Karulau cry tears of sadness.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "ref_ja": "カルラ‥‥‥‥‥",
+   "en": "Karulau...",
+   "pt": ""
+  }
+ ]
+}

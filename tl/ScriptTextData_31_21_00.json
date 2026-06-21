@@ -1,0 +1,762 @@
+{
+ "file": "ScriptTextData_31_21_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ラクシャイン‥‥",
+   "en": "Rakshain...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "己の野望の為に、\\n親も妻も子も殺した男━━",
+   "en": "A man who killed his wife and child\\nfor his own desires...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "それが‥‥私なのか？",
+   "en": "That's... who I am?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふぅ━━",
+   "en": "Egh...!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "酒が不味い‥‥",
+   "en": "This sake tastes awful...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あ‥‥",
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "エルルゥか。どうした、こんな夜更けに。",
+   "en": "Eruruu? What are you doing up this\\nlate at night?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "あの‥‥まだ起きてたんですか。",
+   "en": "Um... You're still awake?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ああ、なんだか眠れなくてな‥‥",
+   "en": "Yeah, for some reason, I can't sleep... ",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "ん？　酒が切れてしまった。",
+   "en": "Huh? I'm all out of this terrible sake...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "すまない、酒をもってきてくれ。",
+   "en": "Sorry, but could you go bring me some\\nmore?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "でも、もうかなり呑んで…",
+   "en": "But you've already had so much to drink...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "頼む…",
+   "en": "Please...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ぁ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ハイ。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『憶えておけ、貴様の名はラクシャイン！　妻と子と、何百もの[同胞*はらから]の命を奪った忌むべき男だЦ』",
+   "en": "\"Remember this! Your name is Rakshain! \\nYou stole the lives of hundreds of \\ninnocents, you detestable man!\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "私が‥‥",
+   "en": "I'm...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "お酌します。",
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ああ‥‥",
+   "en": "Thanks...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "えと…その、今日は、いいお天気でしたね。",
+   "en": "Um... It was nice out today.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "そうか。",
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "だから、みんなでお洗濯をしたんです。そしたら…",
+   "en": "I did the laundry with everyone, and \\nthen...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "そうか。",
+   "en": "Uh-huh.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "私は‥‥",
+   "en": "I'm...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ハ、ハイ？",
+   "en": "Y-Yes?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "私は‥‥\\n自分の妻と子を殺した男なのだそうだ。",
+   "en": "I've heard... that I'm a man who\\nkilled his wife and child.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ぁ‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "その様子では、既に耳にしていたようだな。",
+   "en": "Sounds like you've heard that, too.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "そんなの、そんなのただの噂です！",
+   "en": "Th-That's just a rumor!",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "いつの間にか、\\nそんな根も葉もない噂が広まってて…\\nもう、イヤですよね。",
+   "en": "These rumors were flying around before \\nI knew it... It's annoying, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そんなの嘘に決まってるのに。",
+   "en": "It can't be true.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "本当だとしたら‥‥どうする？",
+   "en": "What if it is true...? What would you\\ndo?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "え…？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "噂のとおり、\\n自分が本当に妻と子を殺したのだとしたら…",
+   "en": "What if the rumors are true, and I\\ndid kill my wife and child...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "そんなこと‥‥",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "あり得ないことではない。\\n今まで何をしてきたのか記憶に無いんだ。\\n何をしてたとしても不思議ではない。",
+   "en": "It's a possibility. I have no memory of\\nanything before you found me. We can't\\nsimply rule it out.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "知らなかった‥‥記憶がないというのは、\\nこんなにも不安で怖いものなんだな。",
+   "en": "Until now, I never realized... how\\nscary it could be to not have any\\nprior memories.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "きっと、何かの間違いですから…",
+   "en": "It has to be a mistake... I'm sure of \\nit.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "だから、気にしない方が…いいです。",
+   "en": "It's better not to pay any attention to \\nit.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "今まで一緒にいた私には判ります。",
+   "en": "I know because I've been with you for \\nso long.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ハクオロさんは、そんなことする人じゃない‥‥。そんなことしていない。",
+   "en": "You're not that kind of person, \\nHakuowlo... You would never do \\nsomething like that.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "何があっても、わたしはずっと…\\n側にいますから…",
+   "en": "No matter what happens, I'll always... \\nstay with you...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "いますから…",
+   "en": "I'll stay with you...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "だから‥‥",
+   "en": "So, please...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "すぅ～‥‥すぅ～‥‥くぅ└┐‥‥‥",
+   "en": "*Snore*...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "エルルゥの可愛い寝息が聞こえてくる。",
+   "en": "I can hear Eruruu's adorable snoring.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "ふふっ、可愛い寝顔をしている‥‥と、着物がはだけたままだな。このままでは風邪をひいてしまうか",
+   "en": "Haha, she looks so cute when she's\\nsleeping... Her kimono is wide open.\\nYou're going to catch a cold...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ありがとう、エルルゥ…",
+   "en": "Thank you, Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ん～…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "待たせたな。",
+   "en": "Sorry for keeping you waiting.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ふぁ└─┐っ、待ちくたびれたぞ、兄者。",
+   "en": "*Yawn*... I grew tired of waiting, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "こっちはもう、何時だって[出陣*で]られるぞ。",
+   "en": "We're prepared to head out, any time \\nyou wish.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ウチの血の気の多い連中なんか、\\n早く戦わせろと[五月蠅*うるさ]いくらいだ。",
+   "en": "My men are looking forward to it. They \\nwere practically begging to go into \\nbattle.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "同じく、何時でも[出陣*で]られます。",
+   "en": "Likewise. We are ready to depart at any \\ntime.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "全軍に知らせよ！　\\n日の出とともに出陣するとЦ",
+   "en": "Let the entire army know!\\nWe depart at sunrise!!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『応ッЦЪ』",
+   "en": "\"Yes, sir!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "‥‥あっЧ",
+   "en": "...Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "あ‥‥あの、ハクオロさ‥‥あぅЧ",
+   "en": "Uh... Um, Hakuowlo... Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "[朦朧*もうろう]としていた…",
+   "en": "I'm only semi-cognizant...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "濁った意識に身を任せ、\\nエルルゥを押し倒すと襟を掴み強引に\\n着物をはだけさせる。",
+   "en": "In my drunken stupor, I push Eruruu onto the bed, then grab her sleeves as I loosen her kimono.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "━━━━",
+   "en": "Ah...!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "突然のことに息をのむエルルゥ。",
+   "en": "Eruruu draws a sharp inhalation of surprise.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ぁ…ぅ‥‥",
+   "en": "A-Ah...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "エルルゥは[躰*からだ]を強張らせ、抵抗どころか\\n身動きしようともしない。",
+   "en": "Eruruu's body tenses, but she doesn't\\nresist. In fact, she remains perfectly\\nstill.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "エルルゥの頬に手を添えた。",
+   "en": "I place my hands on her cheeks.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "ビクッ━━",
+   "en": "*Gasp!*",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "エルルゥは更に[躰*からだ]を強張らせ、\\nキュッと目を[瞑*つむ]った。",
+   "en": "Eruruu's body tenses even more,\\nand she tightly shuts her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "何を‥‥そんなに震えている。",
+   "en": "Why are you... quivering so much?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "自分で言って、初めて気付いた腕に伝わる\\n微かな震え。",
+   "en": "I just now realize I said that, after\\nfeeling a slight quiver passing from\\nher body, up my arms.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "‥‥震えている？",
+   "en": "...Quivering?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "何故‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "何故震える‥‥怖いから？　何故怖い‥‥",
+   "en": "Why are you quivering...? Are you\\nscared? Why would you be scared...?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "待て‥‥私は‥‥私は何をしている‥‥",
+   "en": "Wait... What... am I doing...?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "何故エルルゥを‥‥",
+   "en": "Why am I...? This is Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "頬にそえた手をどける。",
+   "en": "I move my hands away from her cheeks.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ハクオロ‥‥さん？",
+   "en": "Hakuowlo...?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "すまない…",
+   "en": "Sorry...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "ぇ…？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "もう‥‥いいんだ。すまなかった。",
+   "en": "I'm... fine now. Sorry about that.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "そう言ってエルルゥから離れた。",
+   "en": "As I say that, I back away from her.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "どうして…ですか？",
+   "en": "What's wrong...?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "少し呑み過ぎたようだ、どうかしていた。怖がらせてしまったな。",
+   "en": "I guess I had too much to drink.\\nSomething took over me. I'm sorry\\nfor scaring you.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "この[娘*こ]に何をしようとした‥‥",
+   "en": "What was I trying to do to this girl...?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "感情の溺れるままに身をまかせ、\\n押し倒し…",
+   "en": "I gave into my emotions, pushed her\\ndown, and thrust myself on top of her...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "なのに、エルルゥは怯えながらも\\n受け入れようとしてくれてた‥‥",
+   "en": "Yet, even though she was frightened at first, Eruruu accepted me...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "わたしの[躰*からだ]‥‥どこか変ですか。",
+   "en": "Is something... wrong?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "違う…",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "そんなに‥‥わたしって魅力、無いですか？",
+   "en": "Am I really so...?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "そうじゃない！",
+   "en": "It's not that!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "そうじゃないんだ‥‥",
+   "en": "It's not like that at all...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "今、お前を抱きたいと思っている。\\nお前のぬくもりが欲しい。",
+   "en": "I got a sudden urge to embrace you.\\nI wanted to feel your warmth.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "だが、こんな形でお前を抱きたくない。",
+   "en": "But, I don't want to do it like this.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "初めてエルルゥを抱く時は、\\nこんな抱き方をしたくないんだ。",
+   "en": "I don't want the first time I embrace\\nyou... to be like this.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "でも、わたしは‥‥それでも‥‥んう？",
+   "en": "But I... I still--mm?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "エルルゥがすべて言い終わらないうちに\\n唇を唇でふさぐ。",
+   "en": "I press my lips against Eruruu's\\nbefore she can finish that thought.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ただ唇を重ねるだけの[口吻*くちづけ]。",
+   "en": "It's just a simple kiss...\\na peck on the lips.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "そのまま、顔に手を添え、\\n髪をゆっくりと撫でる。",
+   "en": "During the kiss, I raise my hand up to\\nher head and start stroking her hair.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "んぅ…んふ…",
+   "en": "Mm... Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "はふ‥‥",
+   "en": "Ha...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "それに、いま抱いてしまったら、エルルゥを色々と口では言えないようなことをして\\n可愛がってしまいそうだ。",
+   "en": "Also, if I embrace you now, I'm afraid\\nI'll do unspeakable things to you that\\ncan never be undone.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "え…？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "しばらくキョトンとしていたエルルゥだが、何を想像したのか火が付いたように\\n顔が真っ赤に染まった。",
+   "en": "Eruruu stares blankly at me, then she\\nblushes a bright red, as if her\\nimagination kindled a fire within her.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ははは、冗談だ。",
+   "en": "Hahaha, just kidding.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ひ、ひどいです、からかったんですか。",
+   "en": "Y-You're so mean. Were you just teasing \\nme?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "悪かった。そのかわり…",
+   "en": "Sorry. To make up for it...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "あうっ？",
+   "en": "Ah?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "エルルゥの胸にそっと顔を埋めて呟く。",
+   "en": "I lay my head down on Eruruu's chest\\nand whisper...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "しばらくの間、このままでいさせてくれ…",
+   "en": "Please let me stay like this for a\\nlittle while...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "‥‥‥‥はい。",
+   "en": "...Alright.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "包み込むようにしてエルルゥが\\n抱きしめてくれる。",
+   "en": "Eruruu wraps her hands around me in a\\ntender embrace.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "エルルゥの温もりと感触。",
+   "en": "I can feel her warmth.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "やがて‥‥溶けるように‥‥\\n闇の中へと沈んでいった‥‥",
+   "en": "Then... I drift back into the\\ndarkness... and feel as if I'm\\nmelting...",
+   "pt": ""
+  }
+ ]
+}

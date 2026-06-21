@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_20_33_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ここであんたさえ討ち取ればこの國は助かる！",
+   "en": "If I beat you here, this country is \\nsaved!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "…本当にそう思っているのか？",
+   "en": "...Is that what you really think?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "冗談でさ…だが、それでもやんなきゃならねえんでい！",
+   "en": "I'm kidding... but even so, I gotta!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ここを通すわけにはいかねぇな。",
+   "en": "I can't let you through here.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "なんとしてでも通る！　そして奴を…倒す！",
+   "en": "We'll get through no matter what! And \\nI'll defeat... him!",
+   "pt": ""
+  }
+ ]
+}

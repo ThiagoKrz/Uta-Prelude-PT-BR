@@ -1,0 +1,552 @@
+{
+ "file": "ScriptTextData_50_44_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ク…クク‥‥",
+   "en": "Ke... keke...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "クカカカカッ‥‥して、やられたというわけか。",
+   "en": "Kekehahahaha... So... I have been \\ndefeated...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥全軍に投降を。私は血に飢えた獣ではないのでな、これ以上の流血は好まない。",
+   "en": "...Order your army to surrender. I'm not \\na bloodthirsty beast. I prefer there to \\nbe no more bloodshed.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "クッククク…",
+   "en": "Kekekeke...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ぬ？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "クカカカカカカカカカカカ‥‥さて、それはどうかな。",
+   "en": "Kekehahahahahaha... I wonder if you \\nhave truly won...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "一つ良いことを教えてやろう。三流は獣を罠へ追い込むが、一流は誘い込むものだ！",
+   "en": "Allow me to give you some advice. \\nThird-rate hunters chase beasts into \\ntraps. First-rate hunters lure them in!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "グッЧ",
+   "en": "Agh!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "クッカッカッカ‥‥待っていたぞ、この時をな。",
+   "en": "Kekehahaha... I have been waiting for \\nthis moment.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "まさか…",
+   "en": "It can't be...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "全てはこの時の為に‥‥",
+   "en": "Everything was all... for this very \\nmoment...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "ハクオロさんЦ",
+   "en": "Hakuowlo!!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いけません。",
+   "en": "This can't be.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "先に行け。ここはもう落ちる。",
+   "en": "Get out of here. This place is \\nabout to fall.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "でも━━！",
+   "en": "But--!!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "行くんだЦ",
+   "en": "Go!!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "私もすぐに行く。だから行け！",
+   "en": "I'll be right behind you, so go!!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "では始めようか。",
+   "en": "Shall we begin?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "クカカカッ、そうこなくてはな。",
+   "en": "Kehahahaha, this is how it ought to \\nbe...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "でぁぁぁぁぁぁぁぁぁぁぁッЦ",
+   "en": "Gaaaaaaahhhhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "カァァァァァァァァァァァァァァァッЦ",
+   "en": "Kaaaaaaaaaaaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あぁぁぁぁぁぁぁぁぁッ！",
+   "en": "Aaaaaaahhhhhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ぬうぅぅぅぅぅぅぅぅぅッЦ",
+   "en": "Haaaaaaaaaaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "フゥ、フゥ、フゥゥゥゥゥッ！",
+   "en": "Heh... heh... heeehh!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "熱い‥‥",
+   "en": "It's hot...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "炎が咽を灼き、髪を焦がし、肉を炙る…",
+   "en": "The flames are burning my throat, \\nscorching my hair, and torching my \\nflesh...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ふ‥‥ふふッ‥‥",
+   "en": "Ha... ha... ha...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "だが、この[昂揚*こうよう]感はどうだ‥‥",
+   "en": "But what is this... feeling...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ククッ‥‥クカカカカ‥‥",
+   "en": "Keke... kehahaha...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ッ━━ク、クククク‥‥疼く‥‥[躰*からだ]が疼く",
+   "en": "Ack--\\nHurts... my body... aches...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "燃える‥‥血が煮えたぎるぞ━━",
+   "en": "Burning... My blood is boiling--",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "カァァァァァァァァァッЦ",
+   "en": "Kaaaaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ガッ━━",
+   "en": "Agh--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "痛ミすら心地よイゾ‥‥",
+   "en": "Even pain feels... good...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "づァッЦЪ",
+   "en": "Yaaaaaahh!!!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "カハッЦ",
+   "en": "Gaaahh!!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "クカカカカカ、討取ったりィィィЦ",
+   "en": "Kehahahaha, I have you now!!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "その首頂くとしようかЦ",
+   "en": "Your head is mine!!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "ムЧ",
+   "en": "Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "『{W10}⑧{W10}…{W10}』",
+   "en": "\"{W10}⑧{W10}...{W10}\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ぬ━━ぬうッЧ",
+   "en": "U-Ugh!?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『{W10}⑦{W10}⑩{W10}⑦{W10}…{W10}⑥{W10}⑨{W10}⑧{W10}⑤{W10}④{W10}‥{W10}‥{W10}』",
+   "en": "\"{W10}⑦{W10}⑩{W10}⑦{W10}...{W10}⑥{W10}⑨{W10}⑧{W10}⑤{W10}④{W10}...{W10}...{W10}\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "なに━━",
+   "en": "What--",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "『⑤┻╋╋┳ЦЪ』",
+   "en": "\"⑤--!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "貴様‥‥‥！",
+   "en": "You little...!!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ゴボッ‥‥",
+   "en": "*Cough*...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "カカ‥‥カカカッ‥‥",
+   "en": "Kehaha... hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "やはりこの目に狂いは…なかった‥‥",
+   "en": "My judgement... was correct after \\nall...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "貴様こそが‥‥最高の獣‥‥‥‥",
+   "en": "You truly are... the greatest beast...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "さぁ…喰らうがいい‥‥",
+   "en": "Now... Devour me...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "我等の間に存在するは、喰うか喰われるかよ‥‥",
+   "en": "It is either eat or be eaten...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "クク‥‥クカカカ‥‥",
+   "en": "Keke... kehaha...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "クカカカカカカカカカカカカカカカカカカカカカカカカカカ━━",
+   "en": "Kehahahahahahahaha--",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥う、くッ。",
+   "en": "...Urghh... Grk...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "こ、これは‥‥一体？",
+   "en": "Wh-What in the world...?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "何が‥‥‥‥",
+   "en": "What happened...?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "只今戻りました。",
+   "en": "I have returned.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "御苦労だった。それでどうだった。",
+   "en": "Good job. How did it go?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "はい。ほぼシケリペチム樹立前の安定した状態に戻っています。",
+   "en": "The stability that existed prior to the \\nfounding of Shikeripechim has nearly \\nreturned in full.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "大きくなるのも早ければ分散するのも早いか…",
+   "en": "As soon as the war with Shikeripechim was \\nover, the country fell apart...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "彼の地はもともと小國の点在する場所でありましたから。",
+   "en": "As you know, the land was originally \\nscattered with small countries.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "[皇*オゥルォ]ひとりの力に因っていた部分が大きかったか。",
+   "en": "So it depended on their owlo to hold \\nthem together.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "その後は、各地の代表者や豪族の自治に任せる形で話を終えました。",
+   "en": "The discussion ended by entrusting \\nregional representatives and their \\nnobility with self-governance.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "前皇腹心の配下や残存兵が未だ一部で残っていますが、勢力としては極めて小さいものです。",
+   "en": "His confidants and a handful of loyalist soldiers still remain, but their power is miniscule.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "私達が手を下す必要もなく、遠からず沈静化するでしょう。",
+   "en": "We needn't worry. Before long, matters \\nshould quiet down.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "これで少しは平和になる…か。",
+   "en": "Finally we'll have some peace, huh?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "以上、報告を終わります。",
+   "en": "That concludes my report.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "御苦労だった。疲れているだろう、ゆっくり休んでくれ。",
+   "en": "Good job, Benawi. You must be tired, \\nso take it easy.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ありがとう御座います。では私はこれで。",
+   "en": "Thank you very much. I shall take my \\nleave.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "あのとき‥‥",
+   "en": "That time...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "[殺*や]られたと思った次の瞬間、気が付いたら既にニウェが倒れていた‥‥",
+   "en": "One moment I thought I was done for, and the next Niwe had already been defeated...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "[あ*・][れ*・]は自分がやった事なのか？",
+   "en": "Did I... do that?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "戦い[最中*さなか]のあの感覚、あの高揚感…",
+   "en": "That feeling during battle...\\nThat complete adrenaline rush...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "一体‥‥私は‥‥",
+   "en": "What am I...?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "あの…大丈夫ですか？　何か顔色が悪いです…",
+   "en": "Um... are you alright? You look kind of \\nunwell...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "あ、ああ。大丈夫だ。",
+   "en": "Huh? Oh, yeah. I'm fine.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "エルルゥ、すまないがお茶をもらえないか。",
+   "en": "Sorry, Eruruu, but could you bring me \\nsome tea?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "あ…はい。",
+   "en": "Oh... yes, of course.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "エルルゥ。",
+   "en": "Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "はい？",
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "熱いやつを頼むよ。",
+   "en": "Please make it piping hot.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "はいっ。",
+   "en": "OK!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "そうだ、不安がってる場合じゃない。あの[娘*こ]等のためにも━━",
+   "en": "Right... Now's not the time to have \\nsecond thoughts. For their sakes, \\nI should...",
+   "pt": ""
+  }
+ ]
+}

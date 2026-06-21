@@ -1,0 +1,42 @@
+{
+ "file": "ScriptTextData_20_23_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あんたにはまんまとやられちまったな。",
+   "en": "You totally got us.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "しかし完璧ではなかった。半分はあの男の読み勝ちだ。",
+   "en": "However, it wasn't perfect.\\nHe anticipated half of it.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "…やっぱあんたは危険だよ。ウチの大将と同じくらいなっ！",
+   "en": "You're dangerous, after all. Just like \\nmy general!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ウチの大将が出るまでもねぇ、俺ひとりで十分でい！",
+   "en": "Until my general shows up, I'm more \\nthan enough by myself!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "それはこっちの台詞だ！",
+   "en": "I should be the one saying that!",
+   "pt": ""
+  }
+ ]
+}

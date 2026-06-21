@@ -1,0 +1,36 @@
+{
+ "file": "ScriptTextData_02_01_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あ…",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "やっぱり逃げるのか",
+   "en": "She ran away, after all.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "まいったな…",
+   "en": "*Sigh*...",
+   "pt": ""
+  }
+ ]
+}

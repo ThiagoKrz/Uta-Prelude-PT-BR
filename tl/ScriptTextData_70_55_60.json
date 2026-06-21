@@ -1,0 +1,834 @@
+{
+ "file": "ScriptTextData_70_55_60.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "慌てるな。慌てなくとも大丈夫だ。",
+   "en": "Don't hurry. It'll be fine even if you \\ntake your time.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "おばあさん、掴まって下さい。",
+   "en": "Hold onto me, ma'am.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あぁ、ありがとうございます。",
+   "en": "Ahh, thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "もう少しですから頑張ってくださいね。",
+   "en": "We're almost there, so please hang in \\nthere!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "キャЧ",
+   "en": "Aaahh!?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ハクオロさん、今の…",
+   "en": "Hakuowlo, that was...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "突破された…",
+   "en": "They've broken through...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "まだだ、まだ早い…",
+   "en": "It's still too soon...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "あと少しだけ‥‥\\n皆がここを離れるまでは━━",
+   "en": "Just a little longer... Just until \\neveryone has safely evacuated--",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ハクオロさん？",
+   "en": "Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "何でもない。エルルゥは向こう側の列の誘導をたのむ。",
+   "en": "It's nothing. Eruruu, why don't you take \\nthat line over there?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ、はい。",
+   "en": "Ah, OK...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "すまない…",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "おと～さん？",
+   "en": "Daddy?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『おやおや‥‥これはこれは。\\n大将様のお出ましじゃないか』",
+   "en": "\"My, my... looks like the general \\nhimself has shown up.\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『てっきり恐怖に震えて、\\n糞尿たらしながら命乞いしてるのかと\\n思ったよ』",
+   "en": "\"I thought you'd tremble with fear and \\nbeg for your life while pissing your \\npants.\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ほぅ、人は恐怖に震えると\\n糞尿をたらすものなのか‥‥\\n知らなかったぞ。",
+   "en": "Oh? People piss their pants when they \\ntremble with fear? I didn't know that.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『へぇぇ、強がりを言うじゃないか。\\n内心、怖くて泣き叫びそうなくせに』",
+   "en": "\"Hm, you sure know how to act tough. \\nThough I'm sure it's just an act and \\nyou're crying like a baby deep down.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『泣き叫べ。\\n地に這いつくばって命乞いしろよ』",
+   "en": "\"Cry out loud instead! You can even get \\non the ground and beg for your life.\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『そうしたら、助けてやったっていいんだよ？』",
+   "en": "\"If you do... well, I don't mind \\nsparing you, heheh.\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥ほほぅ、泣き叫び、地に這いつくばって命乞いすれば助けてもらえるものなのか。\\nそれも知らなかった。",
+   "en": "Haha, people can be saved if they just \\nget on the ground and start groveling? \\nI didn't know that either.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "よく、そんなことを知っているな。\\nまるで、経験したことがあるみたいだ。",
+   "en": "You seem like you know what you're \\ntalking about. Is that from firsthand \\nexperience?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『‥‥‥‥何か…言ったかい？』",
+   "en": "\"...Did you... say... something...?\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "図星か。適当に言ってみただけなんだが\\n‥‥悪いことをしたな。",
+   "en": "Did I hit the bull's-eye? I said it\\nwithout thinking, but... it looks\\nlike I've crossed the line.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "恐怖に怯え、糞尿をたらしながら\\n地に這いつくばって命乞いをした、\\nなんて言ったことは忘れてくれ。",
+   "en": "Please forget the part where I reminded you of how you pissed yourself, quivering with fear and groveling on the ground.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『ハ…ハハ‥‥』",
+   "en": "\"Ha... haha...\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "『ハハハハハハハ‥‥‥‥』",
+   "en": "\"Hahahahaha...\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『アハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハ━━』",
+   "en": "\"Ahahahahahahahahahahaha--\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "『面白い！　お前、面白いよЦ』",
+   "en": "\"How interesting!! You're a really \\ninteresting guy!!\"",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "『だから、ちょっとだけ、\\nお前と遊びたくなっちゃった』",
+   "en": "\"That's why I just wanna play a little.\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "『連れてこいとは言われてたけど‥‥\\n生きたままとか言われてないし、\\nちょっとくらい壊れてもいいよね』",
+   "en": "\"I have orders, but no one said I had to \\nbring you in one piece. I'm sure it's \\nfine if I break you a little...\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "『さぁ、何して遊ぶ？』",
+   "en": "\"Now what game should we play?\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "『そうだね‥‥お前達は下がってな』",
+   "en": "\"Right... Men, fall back.\"",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "さて、挑発して\\n注意を全てこちらに向けさせることは\\n出来たが‥‥",
+   "en": "Well, I provoked him and drew his \\nattention towards me, but...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "まともに一撃食らったら、それだけで終わりだ",
+   "en": "If I take a direct hit, it'll be all \\nover.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "避けて時間を稼ぐことだけに集中しろ",
+   "en": "I better focus on buying time for the \\nevacuation.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ハクオロさん、これで最後の列です！　\\nハクオロさんЧ",
+   "en": "This is the final group, Hakuowlo!\\nHakuowlo!?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "何処に‥‥",
+   "en": "Where are you...!?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "アルルゥ、ハクオロさんは━━\\n…アルルゥ？",
+   "en": "Aruruu, Hakuowlo's--\\nAruruu...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "アルルゥも‥‥",
+   "en": "Aruruu, too...!?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "まさか━━",
+   "en": "Don't tell me--",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "『チョコマカチョコマカ‥‥\\nなかなかしぶといじゃないか』",
+   "en": "\"You're moving so much. Hmph, aren't you \\na persistent one... Just like a bug.\"",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "『この‥‥』",
+   "en": "\"You...\"",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そろそろ潮時だ‥‥",
+   "en": "It's time I got out of here...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "後は‥‥隙をみて‥‥",
+   "en": "Now... is there an opening...?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ッ━━！",
+   "en": "\\nAck...!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "不味い‥‥[躰*からだ]が‥‥",
+   "en": "Shit... my body...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ッ━━、ハァ、ハァ、ハァ、ハァ━━",
+   "en": "...!\\n*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "これ以上は[躰*からだ]がもたない…",
+   "en": "My body won't be able to handle \\nany more...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『コノ‥‥』",
+   "en": "\"You little...\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "逃げなければ‥‥",
+   "en": "I have to run...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "『コノ、コノ━━』",
+   "en": "\"Agh...\"",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ハァ、ハァ、ハァ、ハァ、ハァ、ハァ、\\nハァ、ハァ、ハァ、ハァ、ハァ、ハァ、\\nハァ、ハァ━━",
+   "en": "*Pant* *pant* *pant* *pant*...\\n*Pant* *pant* *pant* *pant*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "逃げ‥‥なければ‥‥",
+   "en": "Gotta... run...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "グッ━━",
+   "en": "Aghh--!!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "『‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『ハハ‥‥』",
+   "en": "\"Haha...\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "『アハハハハハハハハハハハハハハハハ‥‥』",
+   "en": "\"Ahahahahahahaha...\"",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "『あ゛ぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁッЦЦ』",
+   "en": "\"AHAHAHAHAHAHAHAHAHAHAHAHAHA!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "━━Щ",
+   "en": "--!!?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "『ハァ、ハァ、ハァ、ハァ━━\\nハ、アハハハハハ、\\n最初っから、こうすれば良かったんだよ』",
+   "en": "\"*Pant* *pant*... Hahahaha, I should have done this right from the start.\"",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "『おやぁ‥‥どうしたんだい。\\n大口叩いといて、もう終りかい？』",
+   "en": "\"Oh? What's wrong? \\nAre you done talking big?\"",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "『もっと遊んでよ。いいだろ└─┐？』",
+   "en": "\"It's fine if you play with me some \\nmore, right?\"",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ゲホッ、ゲホッ‥‥カ‥‥ゴボッ━━",
+   "en": "*Cough* *choke*... Gah... *Cough*...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『クッククククク‥‥』",
+   "en": "\"Hahaha...\"",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "『アハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハ━━』",
+   "en": "\"AAAAAAHAHAHAHAHAHAHA--\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "行けЦ",
+   "en": "Go!!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "『何ッЧ』",
+   "en": "\"What!?\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "おと～さん！",
+   "en": "Daddy!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "なにを‥‥している‥‥来るなЦ",
+   "en": "What... are you going...\\nStay away...!!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "私の‥‥ことはいい‥‥逃げろ‥‥",
+   "en": "Forget... about me...\\nRun...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ダメ、おと～さんも一緒。",
+   "en": "No. Come too, Daddy.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『やってくれるじゃないか‥‥』",
+   "en": "\"Now you've done it...\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "何を…逃げろ！",
+   "en": "What are you doing...!?\\n...Run!!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "『僕の美しいアヴ・カムゥに‥‥\\nちょっぴり傷がついちゃったよ‥‥』",
+   "en": "\"You've scratched... my beautiful Abh-kamu...\"",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "行け！",
+   "en": "Go!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "『この下等生物が┻╋┳ッЦ』",
+   "en": "\"You little... worm!!\"",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "『ギャウ┻╋┳ンЦ』",
+   "en": "\"Awr--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "アルル┻╋┳ッЦ",
+   "en": "Aruruu--!!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "アルルゥ、しっかりしろアルルゥЦ",
+   "en": "Aruruu...!! Hang on, Aruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "返事がない。いや、反応すらない。",
+   "en": "There's no response at all.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "水たまりを‥‥\\nもっと粘質なものを踏んだような音。",
+   "en": "I hear the sound of someone stepping \\ninto a puddle... no, something more \\nviscous...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "それは水たまりではなかった。",
+   "en": "It isn't a puddle of water.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "それはアルルゥの[躰*からだ]から\\n湧出るように流れている、血だまり‥‥",
+   "en": "It's blood... coming from Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "アル…ルゥ？",
+   "en": "Aru... ruu?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "広がってゆく…",
+   "en": "The pool of blood is spreading.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "どんどん血だまりが広がってゆく…",
+   "en": "It's spreading slowly...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "アルルゥ、しっかりしろ、目を開けるんだ！",
+   "en": "Aruruu, hang on...! Open your eyes--!!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "頼む、目を開けてくれЦ",
+   "en": "I'm begging you...!! \\nOpen your eyes, Aruruu!!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ピクッ…",
+   "en": "*Flinch!*",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "アルルゥ？",
+   "en": "Aruruu?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "おと‥‥さん‥‥",
+   "en": "Dad... dy...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "気が付いたか！　待ってろ、すぐに━━",
+   "en": "You're awake!! Aruruu--",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "カクン…",
+   "en": "Aruruu goes limp.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "アル‥‥ル‥‥？",
+   "en": "Aru... ruu...?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "アルルゥ、冗談は止めるんだ‥‥",
+   "en": "Aruruu, stop messing around...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "アルルゥ、アルルゥЦЪ",
+   "en": "Aruruu, Aruruu!!!!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "ユサユサユサ‥‥",
+   "en": "*Shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "いくら揺すっても、アルルゥは目を開けなかった。",
+   "en": "No matter how many times I shake her, \\nshe won't open her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "動かなかった…",
+   "en": "She's not moving.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "動く事はないタダの肉のカタマリ‥‥",
+   "en": "She's no longer able to move...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "アル",
+   "en": "Aru...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "\\n...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "『あ～あ、せっかくの別の玩具が、\\nもう壊れちゃったよ』",
+   "en": "\"Aw, I just got a new toy, \\nand it broke already?\"",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "『まぁいいか。\\n遊ぶのにも、もう飽きちゃったし』",
+   "en": "\"Oh, well. I'm tired of playing.\"",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "アルル‥‥",
+   "en": "Aruruu...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "『お前も、潰れちゃいなよ』",
+   "en": "\"I'll crush you, too.\"",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "『さ～て、お前達。引き揚げるよ』",
+   "en": "\"Men, let's pull back.\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "『ああ、そうだ。そいつの肉片でも持っていかないと。一応、命令だしね』",
+   "en": "\"Oh, right, we gotta bring him with us. \\nOrders are orders, after all.\"",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "『誰か‥‥』",
+   "en": "\"Someone...\"",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "『誰か助けて‥‥』",
+   "en": "\"Someone, please help...\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "『止まらない‥‥血が止まんないよ…』",
+   "en": "\"It won't stop... \\nThe blood won't stop...\"",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "『寝ちゃ駄目…お願い、目を覚まして…』",
+   "en": "\"Don't go to sleep... \\nPlease, wake up...!\"",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "『お願い‥‥』",
+   "en": "\"Please...!\"",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "『誰でもいいから‥‥誰か助けて‥‥』",
+   "en": "\"Someone... Anyone, help...!\"",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "『誰かぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁЦЪ』",
+   "en": "\"ANYOOOOOONE!!!\\nHEEEEEEEEELP!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "『ソノ願イ‥‥叶エヨウ』",
+   "en": "\"I shall grant... thy wish.\"",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "『{W10}③{W10}‥{W10}‥{W10}』",
+   "en": "\"{W10}③{W10}...{W10}...{W10}\"",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "『{W10}⑥{W10}①{W10}⑦{W10}…{W10}⑧{W10}‥{W10}‥{W10}』",
+   "en": "\"{W10}⑥{W10}①{W10}⑦{W10}...{W10}⑧{W10}...{W10}...{W10}\"",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "『‥‥あ？』",
+   "en": "\"...Huh?\"",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "『⑤━━━━━━━━━━』",
+   "en": "\"⑤--\"",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "『な、なんだ‥‥‥』",
+   "en": "\"Wh-What...?\"",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "『何なんだ‥‥こいつ‥‥』",
+   "en": "\"What... is this guy...?\"",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "『{W10}⑨{W10}‥{W10}‥{W10}』",
+   "en": "\"{W10}⑨{W10}...{W10}...{W10}\"",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "『{W10}②{W10}…{W10}④{W10}⑩{W10}‥{W10}‥{W10}』",
+   "en": "\"{W10}②{W10}...{W10}④{W10}⑩{W10}...{W10}...{W10}\"",
+   "pt": ""
+  }
+ ]
+}

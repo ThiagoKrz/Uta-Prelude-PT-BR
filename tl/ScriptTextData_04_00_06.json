@@ -1,0 +1,306 @@
+{
+ "file": "ScriptTextData_04_00_06.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あれっ、おじ様。",
+   "en": "Ah, Uncle!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "何だ、出かけるところか。",
+   "en": "Oh, are you on your way out?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "うん。今日はお天気もちょうどいいし、\\nアルちゃんとユズっちで、\\n大通りへ遊びに行くんだ。",
+   "en": "Yep. It's nice outside today, so I'm\\ngonna play on the main street with\\nAru and Yuzucchi.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "大通りに？　\\nあんな人混みの中を、\\nユズハを連れ回して歩いても平気なのか。",
+   "en": "The main street? Are you sure Yuzuha\\ncan handle all that walking?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "大丈夫だよ、ムックルに乗ってくから。",
+   "en": "She'll be okay. We're riding on Mukkuru.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ムックルに…ね",
+   "en": "Oh, Mukkuru... Right...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "逃げまどう人々の中、背に三人を乗せて\\n上機嫌で大通りを闊歩するムックルの姿が\\n目に浮かぶ。",
+   "en": "I'm imagining all three girls riding on\\nMukkuru's back as he proudly struts down\\nthe main street--and the crowd fleeing.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "か、考えるな。\\n大丈夫だ、\\nだいじょうぶだいじょうぶだいじょうぶ‥‥",
+   "en": "Just stop thinking about it...\\nIt's going to be fine...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そうだ。おじ様も一緒に行こうよ。",
+   "en": "Know what? You should come too, Uncle!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "いや、\\nウルトに相談したいことがあってな。\\nカミュ達だけで楽しんでくるといい。",
+   "en": "Sorry, there's something I need to\\ndiscuss with Uly. You go ahead and\\nhave fun with your friends.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "そうなんだ、残念。\\nそれじゃ、お姉様呼んでくるね。",
+   "en": "Aw, man. That sucks.\\nI'll call my sister.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『お姉様└┐、おじ様が用事あるって└┐！』",
+   "en": "\"Big Sis! Uncle wants to talk to you!\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "それじゃ、行って来るね。",
+   "en": "Okay, bye! I'll be back later!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "気をつけてな。",
+   "en": "Take care!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "うん！",
+   "en": "Yup!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "無邪気で明るい[娘*こ]だ",
+   "en": "She's such a cheerful and innocent\\nlittle girl...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ならば、あれは何だったんだ…",
+   "en": "But then, what was all that...?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "夢などではないのなら、あれは一体‥‥",
+   "en": "If it hasn't all been a dream,\\nthen what in the world is going on...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お待たせして申し訳ありません。\\nようこそ御出下さいました。",
+   "en": "My apologies for keeping you waiting. \\nThank you for coming.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "すぐに茶の用意を致しますので、\\nどうぞ中へ。",
+   "en": "I will prepare some tea immediately, so \\nplease come inside.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "いや、気をつかわないでくれ。\\nウルトには、少し尋ねたいことがあって\\n来たんだ。",
+   "en": "No, please don't go to any trouble. Uly,\\nI've come because there's something I\\nwant to talk to you about.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "やはりここは、\\nカミュを一番よく知っている彼女に\\n聞いてみたほうが良いかもしれない",
+   "en": "After all, the smart thing to do is ask\\nthe person who knows Camyu the best.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "[私*わたくし]にお答えできることでしたら何なりと。",
+   "en": "I shall endeavor to be of help.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "それでしたら尚のこと、\\n立ち話も何ですから、どうぞ中へ。",
+   "en": "Please do come in, since you are already \\nhere.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "それで、お尋ねの事とは。",
+   "en": "What would you like to discuss with me?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "ああ、その事なんだが。",
+   "en": "OK, so...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "はい。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "いや待てよ。まさか『貴女の妹は男の生き血を啜って悦に浸る嗜好があるのか？』　なんて直球ド真ん中の質問はな",
+   "en": "Wait, I can't just straight up ask\\nher, \"Does your little sister have a\\npenchant for the lifeblood of men?\"",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "ましてや、あんな出来事を話すというのも、\\n非常にまずいというか、\\n後ろめたいというか…",
+   "en": "Not to mention bringing up what happened\\nTHAT one time... It would be extremely\\nawkward, and she might get defensive...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "その‥‥だな。",
+   "en": "Well... you know...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "何でしょうか。",
+   "en": "What might it be?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "むぅ‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "失礼なことを承知で尋ねるが、\\n怒らないで聞いてくれ。",
+   "en": "I am fully aware that what I'm about\\nto ask you may be very rude, so please\\ndon't get upset with me.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "貴女達オンカミヤリューの民は、\\n人の血を‥‥飲んだりするのか？",
+   "en": "Do Onkamiyaryu--such as you and Camyu--drink... people's blood?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "血を…？",
+   "en": "Blood...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "気に障ったら許してくれ。\\nただ、少し気になってな。",
+   "en": "Please forgive me if I have offended\\nyou, but I'm a little concerned.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "お気になさらないでください。\\n血を‥‥ですか。",
+   "en": "Please don't worry about my feelings. \\nDid you say... blood?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "そんなことはいたしませんが、\\nそれがどうかなさいましたか？",
+   "en": "We don't consume blood, but... was there \\na reason you brought this up?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "そうか‥‥いや、何でもないんだ。",
+   "en": "I see... Oh, no reason.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "変なことを聞いてすまなかった。",
+   "en": "Sorry for asking you such an absurd\\nquestion.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "やはり血を吸うなどということは\\n無かったか",
+   "en": "I guess she never sucked my blood\\nafter all...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "だとしたら、あれは",
+   "en": "In that case...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "血‥‥ですか…",
+   "en": "Blood...?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "あ、いえ、何でもありません。",
+   "en": "Ah, no... It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "そうか。",
+   "en": "OK...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

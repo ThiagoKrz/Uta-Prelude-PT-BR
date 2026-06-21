@@ -1,0 +1,402 @@
+{
+ "file": "ScriptTextData_04_00_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "ごちそうさま‥‥",
+   "en": "Thanks for the meal...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "もういいのですか。お水ばかりで、\\nほとんど手を付けてないみたいですが。",
+   "en": "You're done, already? You haven't\\ntouched anything but your water.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "うん‥‥なんだか食欲がないの。",
+   "en": "Yeah... I'm not really hungry today.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "へえ？　\\nカミュが食欲無いなんて珍しいな。\\n明日は雨でも降るんじゃないのか。",
+   "en": "Really? That's a rare sight. Will \\nflightless beasts fly, next?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "やだな。\\nカミュだって食欲無い時くらいあるよ。",
+   "en": "Aw, come on. I get times when I don't \\nfeel like eating.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥ん？　\\nどうした、元気ないじゃないか。\\nどこか具合でも悪いのか。",
+   "en": "...Hm? What's the matter? You are \\nbehaving unusually seriously. Are you \\nunwell?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "別に具合が悪いとこは‥‥ないよ。\\nでも、なんだか元気がでないの。",
+   "en": "I'm not... I can't seem to cheer up \\nthough...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥本当に元気がなさそうだな。\\nエルルゥ、ちょっと診てやってくれないか。",
+   "en": "...You haven't been acting like your\\nusual self lately. Eruruu, would you\\nmind taking a look at her?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "はい。\\nカミュちゃん、ちょっといい？",
+   "en": "Of course. Camyu, would you mind?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "そう言い、エルルゥはカミュの額に\\n自分の額を重ねる。",
+   "en": "With that, Eruruu puts her forehead\\nup against Camyu's.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ん～、ちょっと熱があるみたいですね。",
+   "en": "Hm, it seems you have a slight fever.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "でも、ほんの少し高いだけで咽とか腫れてませんから、風邪とは違うみたいです。",
+   "en": "But it isn't high, and your throat isn't\\nswollen. It doesn't seem like a cold.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ね、熱があるですとЧ　\\nエルルゥ様、どうかお薬を！　\\nどうか姫様を診てやって下され！",
+   "en": "A-A fever, you say!? Lady Eruruu,\\nplease prepare some medicine for her!\\nI beg you! You must treat her!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ムントってば、\\nそんなに大騒ぎしなくても平気だよ。\\nちょっと食欲がないだけだから。",
+   "en": "C'mon, Munto. You don't have to make \\nsuch a big fuss. I just lost my \\nappetite... That's all.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "何を[仰*おっしゃ]いますか。\\n病はそのちょっとしたことから\\n始まるのですぞ！",
+   "en": "What nonsense! Illness begins with \\nminor ailments!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "姫様にもしものことがございましたら、\\nこのムント、生きてはおられませぬЦ",
+   "en": "If anything were to befall Her Highness, \\nI would not be able to continue on!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "もぉ、大げさだなぁ…",
+   "en": "Ugh, you're making such a big fuss...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "‥‥大丈夫？",
+   "en": "...Are you all right?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "あ‥‥うん、ありがとう。",
+   "en": "Ah, yeah. Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "何だか、ユズっちに言われると\\n変な感じだね。",
+   "en": "It's kinda weird that you're the one \\nasking, Yuzucchi...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "それじゃ、カミュはもうお部屋に戻ってるから。",
+   "en": "OK then, I'm gonna go to my room.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "[畏*かしこ]まりました。\\nささ、こちらへ…",
+   "en": "Understood. This way, quickly...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "一人で平気だよ。\\nカミュだって、\\nもう子供じゃないんだから。",
+   "en": "I can go by myself!! I'm not a kid \\nanymore.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "何を[仰*おっしゃ]いますか。\\n例え姫様がお幾つになろうと、\\n姫様は姫様で御座います。",
+   "en": "What nonsense! No matter your age, \\na princess is a princess!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "よろしいですか。そもそも━━",
+   "en": "Now, shall we? In the first place...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "行こ。",
+   "en": "Come.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "アルルゥがカミュに手を差し出す。",
+   "en": "Aruruu offers her hand to Camyu.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "一緒に行こ。",
+   "en": "Together.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "あ‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ユズっちも一緒。",
+   "en": "Yuzucchi, too.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ハイ…",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "うん！",
+   "en": "OK!",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "━━で、あるからして、つまり…？\\nああ、姫様、お待ちを！　姫様！",
+   "en": "...Therefore, that is to say--\\nAh, Princess, please wait! Princess!!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "モグモグ‥‥\\nしかし、あの姫様が食い物残すなんてな。",
+   "en": "*Munch* *munch*... It's rare for the princess not to clean her plate.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "てことは‥‥",
+   "en": "That means...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "いただきッЦ",
+   "en": "Her portion's up for grabs!!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "クッ━━",
+   "en": "Urgh--",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "ふん、甘えゼ。",
+   "en": "Heh, ya let your guard down.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "こ、この└─┐",
+   "en": "Wh-Why you--!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "ぬ…ぐッ‥‥",
+   "en": "*Munch* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "醜いですわね、大の男二人して。",
+   "en": "That is rather unsightly for two\\ngrown men.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "そんな醜い争いの原因なんか、\\nこうしてあげますわ。",
+   "en": "And because it was caused by such\\na stupid reason, I shall do this.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ヒョイ、パク…ヒョイ、パク‥‥",
+   "en": "*Whoosh, gulp!* *Whoosh, gulp!*",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "な━━テメ！",
+   "en": "Wha--!? You little...!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "何をするЦ",
+   "en": "What are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "ふぅ‥‥意地汚いですわ、たかがこれしきの事で。",
+   "en": "*Sigh*... You are quite gluttonous,\\nespecially when it comes to such a\\ntrivial matter.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "喰ったオマエが言うな！",
+   "en": "You're one to talk! You're the one who \\nate it!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "そんなに返してほしければ、返しますわ。はい、どうぞ。",
+   "en": "If you want it back so badly,\\nthen here you go.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "皮‥‥",
+   "en": "Skin...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "骨‥‥",
+   "en": "Bones...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "この人達は‥‥",
+   "en": "Those three...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "アハハ‥‥",
+   "en": "Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "どうしたウルト。\\nやはりカミュが心配か？",
+   "en": "What's wrong, Uly?\\nAre you worried about Camyu?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "妹を心配しない姉はおりません。\\nただ‥‥",
+   "en": "All older sisters worry about their \\nyounger sisters, but...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ただ？",
+   "en": "\"But\"...?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "‥‥‥いえ、\\nきっと[私*わたくし]の思い過ごしですね。",
+   "en": "...No. I must be worrying too much.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "それではハクオロ様、おかわりをお持ちします。",
+   "en": "Your Majesty, would you like another \\nhelping?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ん？　ああ、頼む。",
+   "en": "Huh? Oh, yes, please.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "はい。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "ウルトはさっき、何を言おうとしたんだ？",
+   "en": "I wonder what Uly was about to say...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ただ‥‥ただ、何なのか",
+   "en": "\"But\"... \"But,\" what?",
+   "pt": ""
+  }
+ ]
+}

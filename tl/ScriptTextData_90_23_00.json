@@ -1,0 +1,576 @@
+{
+ "file": "ScriptTextData_90_23_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "うぉ━━お、おいどうした落ち着け。",
+   "en": "W-Wait, what? Calm down...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "怯えているのです、この気配に。",
+   "en": "It's frightened by this strange aura.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "気配？",
+   "en": "Huh? What aura?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "もう少し、前に出てみれば判ります。",
+   "en": "Step forward. You shall understand then.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "うぷ━━な、何だ、このヌルッとした気味悪い感じは。",
+   "en": "Ugh... Wh-What's this gross feeling...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "障気と呼ばれるものです。みなさん、気をしっかりと持つようにして下さい。",
+   "en": "It is something called miasma. Please be extremely careful, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "でないと、この障気に[躰*からだ]を蝕まれてしまいますから。",
+   "en": "If not, the miasma will eat away at \\nyour body.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "さすが[大神が眠りし地*オンカミヤムカイ]。禍々しさこの上ありませんわ。",
+   "en": "As expected of Onkamiyamukai. There is \\nnowhere more ominous than here.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ちょっと待て、どういう意味だ。もっとも神聖な場所が禍々しいなどと。",
+   "en": "Wait a moment. What is the meaning of \\nthis? Why would you say such a thing \\nin reference to this holy place?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "どういう意味も何も‥‥事実を言ったまでですわ。こんな禍々しい場所が他にありまして？",
+   "en": "I mean exactly what I said... and I only \\nspoke the truth. Have you ever been \\nanywhere else more ominous?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "それは‥‥しかし‥‥\\nここは[大神が眠りし地*オンカミヤムカイ]では‥‥",
+   "en": "But I thought Onkamiyamukai was \"the land where the Onkami rests\"...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "ウィツァルネミテアが[禍日神*ヌグィソムカミ]そのものだからですわ。",
+   "en": "It's because Uitsualnemetia itself is a Nugwisomkami.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "な━━",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "疑問に思った事はありませんこと？",
+   "en": "Did you never consider it?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "二つの顔を持つウィツァルネミテア。ヒトに生命と生きる知恵を与えた反面、厄や病などで命を奪う。",
+   "en": "Uitsualnemetia has two sides. One gives life through wisdom, and the other takes life through disaster.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "片方だけをみたら[禍日神*ヌグィソムカミ]そのものでなくて？",
+   "en": "If you only look at that one side,\\ndoesn't that sound like a Nugwisomkami?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "それは…いや、何を馬鹿な。",
+   "en": "That cannot... no, what foolishness \\nyou speak, Karulau!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "そうですわね。そう思っても、大抵の方は慌てて否定しますわ。",
+   "en": "Indeed. Most people would dismiss it \\nquickly even if they thought of it.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "だって禁句ですものね。",
+   "en": "It's taboo, after all.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "貴殿は…禁句と知ってて否定しないのか。",
+   "en": "You do not deny it then!? That what you \\nhave said is indeed heresy?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "興味ありませんもの。神サマが何であろうと知った事ではありませんわ。",
+   "en": "I'm simply not interested. \\nI don't care about the gods.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "それにもう一人、そこにも否定されない方がいますし。",
+   "en": "Besides... there's one person here who \\nhasn't denied what I said.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "まさか…否定なさらないのですか、[巫*カムナギ]である貴女様が。",
+   "en": "Do not tell me... Princess Ulthury, you are a kamunagi. You do not deny it?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "カルラの言った事は、ある意味間違いではないのです。",
+   "en": "...What Karulau said is not entirely incorrect.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ウィツァルネミテアは[私*わたくし]達に様々な恩恵を与えて下さると同様に、様々な幸を奪ってゆくと言われています。",
+   "en": "It is indeed said Uitsualnemetia grants \\nus many blessings, but... takes away \\nmuch happiness as well.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "代償として‥‥ウィツァルネミテアが、\\nそれを望んでいないとしても。",
+   "en": "It comes at a cost... even if \\nUitsualnemetia does not wish \\nfor us to pay it.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『だから封じたの』",
+   "en": "\"That's why I sealed him away.\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "━━誰だッЧ",
+   "en": "Who's there!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "お前は…",
+   "en": "You're--",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "やはり‥‥貴女様が始祖様だったのですね。",
+   "en": "You are the progenitor, are you not?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "[私*わたくし]達オンカミヤリューの最初のヒトにして、ウィツァルネミテアの娘。",
+   "en": "The first of us Onkamiyaryu...\\nUitsualnemetia's daughter.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "でもどうしてなのです‥‥どうして[あの子*カミュ]が！",
+   "en": "But why--!!\\nWhy Camyu--!?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あの子は憑代…",
+   "en": "That girl was merely my vessel.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "[微睡*まどろ]みの永い時を過ごす私のつくられた人格の一つ。",
+   "en": "She was but one of many personalities I \\ncreated before my long slumber.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "お前…何が目的だ。何故そうまでして邪魔をする。",
+   "en": "You...!! What do you aim to achieve? \\nWhy do you insist on getting in our \\nway?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "お父様を安らかに眠らせる為。",
+   "en": "To let my father rest in peace.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "お父様の願い‥‥自分で自分を止められない、悲痛な叫び。",
+   "en": "My father's last wish... He screamed in \\npain because he couldn't stop himself.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "だから私は‥‥お父様を死なせてあげたかった。",
+   "en": "That's why I tried to let him die.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "何を‥‥言ってるんだ。",
+   "en": "What... what are you saying?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "でも‥‥お父様は死ねない。",
+   "en": "But... my father can't die.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "私ごとき小さな存在では傷一つ負わせられない。",
+   "en": "I'm too weak to even injure him.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "だから封じ込めたの。静かに‥‥悠久の時を安らかにお眠りしていただく為。",
+   "en": "That's why I sealed him away... so he \\ncould rest in peace and quiet forever.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "その眠りを邪魔してはいけないの。",
+   "en": "I can't let you get in the way of that.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "でも‥‥もう。",
+   "en": "But it looks like it's too late.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "きっと、もう一人のお父様は、ここに来た目的を忘れている。",
+   "en": "I'm sure my other father has forgotten \\nhis purpose in coming here.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "ここに来た目的…",
+   "en": "My purpose for coming here...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "もう‥‥止められない。",
+   "en": "It's too late to stop it.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "待てЦ",
+   "en": "Wait!!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥‥‥糞ッ、またか。",
+   "en": "...Dammit, not again.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "兄者、聞いてもいいか。",
+   "en": "Can I ask you something, big bro?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "兄者と奴は、どんな関係があるんだ。",
+   "en": "...How are you related to her?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "いったい兄者は何者なんだ。",
+   "en": "Who... exactly are you?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "オボロ。",
+   "en": "Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "判っている！",
+   "en": "I know--!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "判ってはいるが‥‥",
+   "en": "I know, but...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "もうすぐ判る。",
+   "en": "You will understand soon.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "兄者？",
+   "en": "Big bro?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "まさか‥‥記憶が。",
+   "en": "Don't tell me... your memories...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "引返しましょう‥‥",
+   "en": "Let's turn back.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥は？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "引返しましょう、今すぐに！",
+   "en": "Let's turn back, I said! Right away!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "エルルゥ殿、ここまで来て何を言っているのですか。",
+   "en": "Lady Eruruu, what are you saying? \\nAfter we have come so far...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "でも━━",
+   "en": "But--",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "エルルゥ、私は…",
+   "en": "Eruruu, I'm...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "だめ‥‥駄目です！",
+   "en": "No... you can't!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "カミュちゃんのことでしたら、わたしが行きます！",
+   "en": "I'll go and bring Camyu back!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "わたし一人で行きますから！",
+   "en": "I'll go by myself!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "だからハクオロさんは、ここから引返して下さいЦ",
+   "en": "Please turn back, Hakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ちょ━━姐さん、何言ってるんですかい。",
+   "en": "Wai--what are ya saying, Eruruu!?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ハクオロさんは‥‥ハクオロさんはこの先へ行っちゃ駄目なんです！",
+   "en": "Hakuowlo... he shouldn't go any further!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "だから━━",
+   "en": "So...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "すまない‥‥‥",
+   "en": "I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "‥‥‥‥すまない‥‥‥",
+   "en": "...I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "今まで‥‥‥‥ありがとう。",
+   "en": "Thank you... for everything.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "エルルゥには本当に感謝している。",
+   "en": "I'm truly grateful to you, Eruruu.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "どうして‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "どうしてそんなこと‥‥言うんですか‥‥",
+   "en": "Why are you saying... such a thing...?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "んう━━Ч",
+   "en": "Mm--!?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "ん‥‥んっ‥‥",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "それでもお前を‥‥",
+   "en": "Even though you...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "お前を‥‥",
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "お前を‥‥‥",
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "H-Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "エ{W8}ル{W8}ル{W8}ゥ{W8}‥{W8}‥{W200}今{W8}こ{W8}こ{W8}に{W8}て{W8}、{W200}汝{W8}と{W8}の{W8}契{W8}約{W8}を{W8}破{W8}棄{W8}す{W8}る{W8}。",
+   "en": "Eruruu{W8}...{W8}...{W200} now{W8},{W200} I{W8} break{W8} my{W8} pact{W8} with{W8} thee{W8}.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ぇ‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "これでお前は‥‥自由だ。",
+   "en": "Now, you're... free.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "‥{W8}‥{W8}‥{W8}‥{W115}だ{W8}め{W8}‥{W8}‥",
+   "en": "...{W8}...{W8}...{W8}...{W115}You {W8}can't{W8}...{W8}...",
+   "pt": ""
+  }
+ ]
+}

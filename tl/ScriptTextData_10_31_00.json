@@ -1,0 +1,1020 @@
+{
+ "file": "ScriptTextData_10_31_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "アンタぁ、昼だよぉ！",
+   "en": "Darling, it's time for lunch!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "おぅ！\\nみんなぁ、メシにしようやЦ",
+   "en": "Hey, everybody! Let's eat!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『お└┐う』",
+   "en": "\"OK!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ふぅ、もうそんな時間か",
+   "en": "Phew, it's lunchtime already?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "どうぞ、これで汗を拭いて下さい。",
+   "en": "Here you go. Please dry yourself off.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ああ、ありがとう。",
+   "en": "Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "みなさんもどうぞ。",
+   "en": "Here you go, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "助かるたい。",
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "こりゃすまんダニ。",
+   "en": "Thanks!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ、ありがとう…",
+   "en": "Th-Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "あら？　アルルゥは‥‥？",
+   "en": "Huh? Aruruu...?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "見ると、アルルゥは\\n畑に生えてるモロロの[蔦*ツタ]を\\n引っぱって遊んでいた。",
+   "en": "I look over and see Aruruu playing\\naround, pulling up a mororo vine\\nfrom the field.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "アルルゥ、イタズラしちゃダメったら。\\nほら、お昼にしよ。",
+   "en": "Aruruu, stop messing around. It's time for lunch.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ん。",
+   "en": "Mmm.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ダッハッハ、\\nどうなってるか気になるんだろ。\\nうっしゃ、ちょいと見してやるか？",
+   "en": "Hahaha, you must be curious about it, yeah? Do ya wanna see?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "親ッさんは立ち上がると、\\nモロロが傷つかないように\\n畑を掘りはじめる。",
+   "en": "Teoro stands up and starts digging carefully.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そこからは少し小振りながらも、\\nいくつか連なったモロロが姿を現した。",
+   "en": "He unearths a row of mororo.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "わ━━",
+   "en": "Whoa...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お～‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "どうでぇ、このモロロは？",
+   "en": "How about it? Whaddaya think of these mororos?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "ホントに…出来ちゃった‥‥",
+   "en": "You... really did it...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "何だ、\\nエルルゥは俺達を信じてなかったのか。",
+   "en": "Wh--!? Eruruu, you didn't think we could do it?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あっ、あの、そういうわけじゃ━━",
+   "en": "N-No, it's not that I didn't--",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ダーハハハハハッ、",
+   "en": "Ahahahaha.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "見直しただろ。",
+   "en": "\\nWell, now you think differently, eh?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "なにを威張ってるの。\\nハクオロのおかげじゃないのさ。",
+   "en": "Why are you gloating?\\nIsn't this all thanks to Hakuowlo?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "ング━━い、いいじゃねぇか、\\nちょっとぐらい花を持たせてくれてもよ。",
+   "en": "Huh? C-Come on... Gimme a little credit, here...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "自分は何もしてないですよ。\\nただあれこれと口を出しただけで、\\n後はみんなが汗を流した結果です。",
+   "en": "Yeah, I didn't do anything. I just told\\nthem to do this and that. This is the\\nfruit of their labor.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "そう‥‥ここまでに、みんながどれだけ汗を流したか",
+   "en": "That's right... Everyone had to work\\nreally hard to get to this point.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "満足に作物が育たないこの土地を変える為、\\nあきらかに無茶な注文も\\n歯を食いしばって耐えてくれた",
+   "en": "In order to transform this barren soil, everyone had to do difficult labor and follow my demanding instructions.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "こうして作物が実ったのはその結果だ…",
+   "en": "And because of that, these crops are growing...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "あ、いや、\\nそう言われると困っちまうんだがな。",
+   "en": "Ah... You can't say it like that...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "あと少し。あと少しで収穫できる",
+   "en": "Just a little longer. We'll be able to\\nharvest soon.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あと少し━━━━",
+   "en": "Soon...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "『てぇへんだ、アンちゃん！』",
+   "en": "\"Brother, we got bad news!\"",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "朝━━寝惚けまなこで顔を洗っていた時に\\nそれは起こった。",
+   "en": "Early in the morning... As I'm washing\\nmy face, he comes and tells me...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "なんです親ッさん、そんなに慌てて…",
+   "en": "What happened, Teoro? You're all worked up...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "いいからちょっと来てくれ！",
+   "en": "Forget that, c'mon!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "何だ…これは‥‥",
+   "en": "What... happened...?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そこで目に入ったもの…",
+   "en": "I follow him to see...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "それは何者かに荒らされ、\\n無惨に変わり果てた畑だった。",
+   "en": "...that somebody has thoroughly and\\nruthlessly ruined the field.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "畑が‥‥みんなの畑が‥‥‥",
+   "en": "The field... that everyone worked so hard on...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "ひどい‥‥",
+   "en": "That's horrible...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "チックショウ、いってぇ誰がこんな真似を。",
+   "en": "Dammit, who would do something like this!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "━━ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "掘り返された地面に転がっていたモロロを\\n手に取る。それは何かに囓られたように\\n不自然に欠けている。",
+   "en": "I pick up a mororo from the torn-up ground.\\nIt is unnaturally misshapen, as if something\\nhas been chewing on it.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "こいつは…歯形？",
+   "en": "Are these... bite marks?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "クイッ、クイッ…",
+   "en": "*Tug* *tug*...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "あの‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "クイッ、クイッ、クイッ…",
+   "en": "*Tug* *tug* *tug*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "あ、あの、ハクオロさん…",
+   "en": "U-Um, Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "あれ…",
+   "en": "That...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『あれ』？",
+   "en": "\"That\"?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "エルルゥの指先を目で追ってみる。\\nそこには━━",
+   "en": "I turn my attention to the direction\\nEruruu is pointing. There, I see...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ボリ、ボリ、モリモリモリ…",
+   "en": "*Munch* *munch* *munch*...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "その先には何か毛むくじゃらなヒト程の大きさのモノがモロロを喰っていた。",
+   "en": "...something that is about the size of a person, covered in hair, eating a mororo.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥‥‥‥‥何だ…アレは？",
+   "en": "...What... in the world is that?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "ぬあッ、アイツ等━━Ц",
+   "en": "Grr... They--!!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "『くぉらぁテメエ等かぁ！\\n何してやがる┻╋╋┳Ц』",
+   "en": "\"Hey, you little...! \\nWhat are you doing!?\"",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "あ…行っちゃった。",
+   "en": "Ah, there he goes.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "相変わらず後先考えないダニ～。",
+   "en": "He never thinks before he acts...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "だな。",
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "『キ┻╋┳ッ』",
+   "en": "\"*Glare*...\"",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "その生き物は、\\n迫り来る親ッさんの姿を見つけると、\\nすぐに逃げだして近くの木によじ登った。",
+   "en": "As soon as the creature sees Teoro coming at it, it scrambles up a nearby tree.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "そして手にしていた食いかけのモロロを\\n親ッさんめがけて投げつける。",
+   "en": "Then it throws the mororo it was eating at Teoro.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "『ぬほあッ？\\nこ、この、降りてこいチクショ┻╋┳Ц』",
+   "en": "Grr!! You... you...!! \\nGet down here, you son of a--!!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "親ッさんはムキになって拳を振り回すが、\\n当然の事ながらそいつ等が\\n降りてくる気配はない。",
+   "en": "Teoro gets mad and shakes his fist,\\nbut naturally, it shows no sign of\\ncoming down.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "それどころか‥‥",
+   "en": "And then...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "ムリッ、ブリリ└┐",
+   "en": "*Brrrt*...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "尻から汚物をひねり出すと、\\n今度はそれを投げはじめたのだ。",
+   "en": "It squeezes out a poop and throws it at him.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "『うべッ、ふべッ━━』",
+   "en": "\"Ack, bleh--\"",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "ウゲ‥‥",
+   "en": "Ewww...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "あれがあるニ～…",
+   "en": "There it goes.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『ゲッゲッゲ└┐』",
+   "en": "\"Geh geh geh!\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "歯グキをむき出しにして笑ってる。\\nあれは絶対に馬鹿にしてるな",
+   "en": "It's baring its gums and laughing.\\nIt's definitely mocking him.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "まったく‥‥逃げ足の速いキママゥを、\\n無闇に追い回しただけで\\n捕まえられるわけないでしょ。",
+   "en": "Ugh, now that it knows where you are,\\nthere's no way you can catch that\\nkimamau. They're way too fast.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "一体…何なんです[あ*・][れ*・]はЧ",
+   "en": "What... in the world is that?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "[あ*・][れ*・]？",
+   "en": "\"That\"?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ああ、アレね。キママゥよ。",
+   "en": "Oh, that? It's a kimamau.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "森を[住処*すみか]にしてる食い意地の悪いヤツでねぇ、\\n時々ああやって森の中を食い荒らすから\\n困ってるんだけど…",
+   "en": "They're gluttonous creatures that live\\nin the forest. Sometimes, they act like\\nthat there, too. It bothers us, but...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "でもまさか、こんな所にまで来るなんてねぇ。",
+   "en": "...To think they'd come all the way here.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ち、チックショオ、逃げられた。\\nあのクソッタレめ…",
+   "en": "Damn, it got away! \\nThat shit-flinging shithead...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ちょっと、臭いから向こうで\\n[躰*からだ]を洗っといでよ。",
+   "en": "Hold up! Go wash off over there, smelly.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "そ、そりゃねェだろ。\\nあいつらを追っ払ったんだぞ。\\nなぁ、エルルゥ。",
+   "en": "Aww, come on... At least I chased it\\noff, right, Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "う…",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "エルルゥ？",
+   "en": "Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "うう‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "アルルゥ━━…",
+   "en": "Aruruu--",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "すでに居ない。",
+   "en": "She's gone already.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "くはぁ、これだから女共は薄情だよな\\n━━って、何オメエ等も逃げてんだよ。\\nおい、アンちゃんまでЧ",
+   "en": "*Sigh*... Well, that's why they say \\nwomen are coldhearted, ri--wait!! \\nWh-Why are you all running off, too!?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "いや、その‥‥",
+   "en": "Uh, well...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "アンタが悪いんでしょ。\\nもう、相変わらず後先考えないんだから。",
+   "en": "It's your fault! Ugh, you never think \\nabout the consequences.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ホラ、はやく[躰*からだ]を洗って。",
+   "en": "Hurry up and wash off!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ング━━",
+   "en": "Grr...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "チクショー、あいつら\\n今度あったらタダじゃおかねぇ！",
+   "en": "Dammit... I'll make 'em pay for this!!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "まったく━━",
+   "en": "He's hopeless...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "ま━━そこが可愛いんだけど…",
+   "en": "Haha, but that's what makes him cute.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "アハハ‥‥",
+   "en": "Ah... haha...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "エルルゥ？",
+   "en": "Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "せっかく…",
+   "en": "After all your hard work...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "せっかくみんな\\n一生懸命がんばったのに‥‥",
+   "en": "Everyone... worked so hard...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "あと…もうちょっとだったのに‥‥",
+   "en": "W-We were so close...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ソポクさんはエルルゥを優しく抱き寄せ、\\nそっと背中をたたく。",
+   "en": "Sopoku tenderly embraces Eruruu,\\nand softly pats her on the back.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "ん？　何だ？　ソポクさん、\\nこっちを見てしきりに片目を瞬いてる",
+   "en": "What's going on? Sopoku is staring at me pointedly, and she keeps winking.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "目に塵でも入ったのか？",
+   "en": "Did she get something in her eye?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "ゴスッЦ",
+   "en": "*Smack!*",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "ぐふッЧ",
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "ひ、肘打ちが‥‥",
+   "en": "I-I got hit with an elbow...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "（何寝ぼけてんのよ、このお馬鹿！　\\nこんな時、男のアンタが\\n励まさないでどうするの）",
+   "en": "(What are you spacing out for!? What is \\nshe going to think if you don't comfort \\nher at a time like this!?)",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "は‥‥？",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "（『は？』じゃなくて━━あぁ、もう！　\\nウチの宿六といい、どうしてここの男共は、\\nこうも唐変木なの）",
+   "en": "(Ughh! It's not just Teoro... Why are \\nmen so dense!?)",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "（い、い、か、ら、さっさとおし！）",
+   "en": "(Listen to me! Hurry up!)",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "うわっЧ　ハ、ハイ━━！",
+   "en": "Wha--!? O-OK!",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "あ‥‥う…あ、その、なんだ、\\nまだ諦めるのは早い。\\n幸い半分は無事なんだ、まだなんとかなる。",
+   "en": "Oh... um... we can't give up yet.\\nLuckily, the other half of the field\\nis OK, so we can still make do.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "ハクオロの言う通りよ。\\nだから、あきらめちゃダメ。",
+   "en": "Hakuowlo's right. Don't give up!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "いい、エルルゥ。辺境の女はね、\\n絶対にあきらめちゃいけないの。\\n諦めたら、それで終わりだから。",
+   "en": "Listen closely, Eruruu. Women that live \\non the outskirts must never give up. \\nOnce we do, it's over.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "‥‥‥‥コクッ。",
+   "en": "*Nod*...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "ふぅ、焦った…どうしてここの女性達は、\\nこうも怒ると怖いんだ",
+   "en": "Phew, that was close... Why are all the\\nwomen here so scary when they get mad?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "でもよ、アンちゃん。\\n一度でこんなに荒らされたってこたぁ━━",
+   "en": "Y'know... if they did this much damage \\njust once--",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "もう一度荒らされたら全滅‥‥だな。",
+   "en": "Then the next time, the field'll be...\\ncompletely ruined.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "ああ。どうする？　\\nこんなおいしいエサ場‥‥\\nヤツ等、絶対もう一度来るぜ。",
+   "en": "Yeah, what are we gonna do? It's a \\ngreat feeding ground... No doubt \\nthey'll be back...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "入ってこれないように、\\n柵か何かで囲うとかは…どうかな？",
+   "en": "What if... we built a fence so they \\ncan't get in?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "あの身軽なヤツ等が\\n入ってこれない柵なんてなぁ、無理だ。",
+   "en": "There's no fence in the world that can keep those things out. It's just impossible.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "罠とかはどうかニ？",
+   "en": "How 'bout a trap?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "悪くはネェが、一匹二匹捕まえたところで\\n肝心の畑が荒らされちゃあなぁ。",
+   "en": "Not bad, but they'll wreck the field by the time we catch just one or two of them.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "それに、誤って誰かが掛かったら？　\\n子供とかもいるから、\\nこの辺りで罠を放置するのはね…",
+   "en": "And what if someone here got into it? \\nThere are kids here, so let's not make \\nany traps...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "やっぱ、\\n交代でずっと見張りするしかねぇか…",
+   "en": "The only thing we can do is just keep \\nstanding watch.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "今は仕方ないとしても、\\nそれをずっと続けるとなると…",
+   "en": "That's OK for now, but forever...?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "それにキママゥは[狡*ズル]賢いニ。\\nちっとした隙をついて\\nちょろまかすなんてのは、お手のもんダニ。",
+   "en": "Kimamaus are smart and sneaky, too. \\nIf ya let yer guard down for even a \\nsecond, they'll pick yer pocket.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "ハァ…\\nやっぱ、いっそのこと\\n一網打尽するしかネェか。",
+   "en": "Phew... I guess we gotta round 'em all \\nup sooner or later.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "どうやって？",
+   "en": "How are you gonna do that?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "そりゃあオメエ‥‥",
+   "en": "Well, you...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "ダハハハハハハЦ",
+   "en": "Hahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "笑って誤魔化さないの。\\n肝心な時にコレだからもぅ…",
+   "en": "Hey, hey... Don't dodge the question! \\nThis is important!",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "おお、そうだ！",
+   "en": "Oh, I got it!",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "頼んだぜ、アンちゃん。",
+   "en": "I'll just leave it up to you, brother.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "は？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "な、何ですか、いきなりЧ",
+   "en": "H-How'd this suddenly all fall to me?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "こんな時は、アンちゃんに任せるのが\\n一番だ。",
+   "en": "At times like this, it's best to just\\nleave it all up to you.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "ああ、そうだねぇ。",
+   "en": "Ah, you're right.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "そうダニ。\\nワシらがウダウダ考えているより、\\nずっといいニ。",
+   "en": "Hmm, that's better than us goin' on 'bout it.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "だな。",
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "うん。",
+   "en": "Mmhm!",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "ちょ、ちょっとみんな━━",
+   "en": "W-Wait a minute, everyone...!",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "てなわけで、何かいい方法考えてくれや。",
+   "en": "Try to think of a good plan!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "い、いや、急にそんなこと言われても…",
+   "en": "U-Uh, I really don't know what to say...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "ホラ、二人とも。",
+   "en": "Come on, you two.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "あ━━えっと、がんばって下さい。",
+   "en": "Ah... U-Um, we're counting on you.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "‥‥‥‥‥‥ばれ～。",
+   "en": "...Counting.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "男だろハクオロ。\\n女にこう言われたら、やるしかないねぇ。",
+   "en": "You're a man, Hakuowlo. If a woman says something like this, you have no choice but to make her proud.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "う‥‥",
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "大丈夫、アンちゃんなら何とかなるって！",
+   "en": "It's OK, brother's gonna figure something out!",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "ダハハハハハハハハハハЦ",
+   "en": "Hahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "何とかなるって…",
+   "en": "\"Figure something out\"...?",
+   "pt": ""
+  }
+ ]
+}

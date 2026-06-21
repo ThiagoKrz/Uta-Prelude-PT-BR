@@ -1,0 +1,684 @@
+{
+ "file": "ScriptTextData_10_81_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『アンちゃん、ちょいといいか』",
+   "en": "\"Brother, can we talk for a minute?\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "聞いたかアンちゃん。噂じゃヒッタの集落が[『主』*ムティカパ]に襲われたって話だ。",
+   "en": "Did you hear? Rumors are going around that the village of Hitta was attacked by Mutikapa.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "この間、トトゥが襲われたばかりだってのによ…",
+   "en": "And Totou was just attacked, too...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "クソッタレめ！",
+   "en": "Son of a bitch!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ここもまた、いつ襲われるか判らねえ。\\nキリクリん時のように、仲間が喰われるのを黙ってるなんざ、俺には我慢できねぇ。",
+   "en": "We don't know when it's gonna attack \\nhere, too. I can't sit by quietly \\nwhile our friends get eaten!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "なぁアンちゃん、何かいい知恵は\\n無ぇのかЧ",
+   "en": "Brother, don't you have some sage \\nwisdom or somethin'!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "アンちゃん、聞いてんの━━",
+   "en": "Are ya listenin'--!?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "あん？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "さっきから何をいじくってんだ。何かの糸みてぇだが…",
+   "en": "What're you messing with? \\nThat a piece of thread?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥親ッさん、どんな方法を使ってもいいから、こいつを切ってみてくれ。",
+   "en": "...Teoro, use any method you want,\\njust please try to cut this.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "アンちゃん、今は真剣な話をしてる最中だろ。",
+   "en": "Brother, this is a serious conversation \\nwe're in the middle of!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "いいから。",
+   "en": "Just give it a shot.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "└─┐切るってコイツをか？",
+   "en": "Cut? This thing??",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "まぁ、そのくれぇワケねぇが、\\n何でまた━━ん？",
+   "en": "Well, it's nothing, but--huh?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "ヨッ━━ク━━ぬぁЧ",
+   "en": "*Grunt*... Umph...!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "き、切れねェ…",
+   "en": "I-I can't cut it...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "なんなら、刃物を使ったっていい。多分、無駄ですけど。",
+   "en": "OK, next try a sharpened blade.\\nI'm guessing it still won't work.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "おいおい、いくら何でも刃物を使えば、こんな糸ワケないだろ。",
+   "en": "C'mon, it's just a thread.\\nAny sharp edge can cut it.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "そうですか？",
+   "en": "You sure about that...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "何だぁ、えらく挑戦的だな。そこまで言うなら、こいつを使わせてもらおうか。",
+   "en": "What the--it's real stubborn. If you \\ninsist, I gotta try this.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "そう言い、テオロは腰にぶら下げた斧を手に取る。",
+   "en": "And with that, Teoro takes the axe hanging at his waist in hand.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "どうぞ。",
+   "en": "Go ahead.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "どうぞって、本当に使ってもいいのか？\\nコレだぜ、コレ。",
+   "en": "Really? Can I really do it? This axe!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ええ。そんなものでよければ。",
+   "en": "Yes. Please give it a shot.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "おいおい、まぁそれなら軽く‥‥",
+   "en": "Well, then I'll just...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "そらよっとЦ",
+   "en": "HERE I GO!!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "あ？",
+   "en": "\\nHuh?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "いや、今のは軽くしすぎた。もう一度な。",
+   "en": "No, I was too gentle. I gotta try again.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "でいЦ",
+   "en": "Hyah!!",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ぐ━━、こいつはチョイとばかし気が[弛*ゆる]んでたんだ。",
+   "en": "Hmm--I lost focus that time.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "こいつでどうだЦ",
+   "en": "How about this!?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "切れねえ、どうなってやがる‥‥アンちゃん、こいつは一体。",
+   "en": "I can't cut it... What's going on? \\nBrother, what is that thing?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "そいつが、[『主』*ムティカパ]の体毛ですよ。",
+   "en": "It's Mutikapa's fur.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "あの後、何本か落ちていたのを\\n拾ったんです。",
+   "en": "After what happened, I picked up some\\nof its fur that it left behind.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "自分だって何も考えてなかった訳じゃない。だからこうやって、落ちていた毛を調べていたんですが。",
+   "en": "I haven't just been sitting around.\\nI've been trying to study Mutikapa's\\nfur.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "一見細く柔らかでも‥‥ご覧の通り、引っ張ろうが斬りつけようが切ることが出来ない。",
+   "en": "At first glance, it seems thin and\\nlithe... but as you just saw, if you try\\nto pull or cut it, it can't be severed.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "ちなみに、火で[炙*あぶ]っても駄目でした。",
+   "en": "And before you ask, scorching it with\\nfire is also useless.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "んじゃ、ンなモンで全身を覆われてたら…",
+   "en": "So, if Mutikapa's covered in it, then...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "俺達じゃ手も足も出ねえってことなのかЧ",
+   "en": "We're screwed, aren't we?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "なのに自分達は助かった‥‥",
+   "en": "Even so, we were spared...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "あの時‥‥",
+   "en": "That time...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "恐れるものは無いはずの[『主』*ムティカパ]が、獲物を目の前にして何故立ち去る必要がある？",
+   "en": "The fearless Mutikapa had its prey dead\\nin its sights, so why did it run away?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "もう満腹だったのか、それとも単なる気まぐれか‥‥",
+   "en": "Was it full, or was it simply a whim...?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "どうも腑に落ちない。",
+   "en": "I don't understand.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "もしかしたら、立ち去る理由が他にあったのかも‥‥例えば、何か苦手なことや嫌なこと‥‥",
+   "en": "Maybe there was a reason it left...\\nlike it saw something it doesn't like,\\nor something it can't be around...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "考え過ぎかもしれないが、あの事がどうしても引っ掛かるんです。",
+   "en": "I may be overthinking it, but I can't\\nlet it go.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "は└┐ん‥‥苦手なモンねぇ‥‥",
+   "en": "Hmm... Something it can't be around...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "『おと～さん』",
+   "en": "\"Daaaddy!\"",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "『ダメよ邪魔しちゃ。今、大事なお話をしてるんだから』",
+   "en": "\"No, they're having an important \\nconversation right now. Don't intrude.\"",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "『‥‥‥お姉ちゃん、なにしてるの？』",
+   "en": "\"...What are you doing, Sis?\"",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "『これ？　ハクオロさんにお茶をね』",
+   "en": "\"Huh? I was bringing Hakuowlo some tea.\"",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "『アルルゥが持ってく』",
+   "en": "\"Aruruu will help, too!\"",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "『え？　あっ━━ちょっと、アルルゥ！』",
+   "en": "\"Huh? W-Wait, Aruruu!\"",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "おと～さん、お茶━━",
+   "en": "Daaaddy! Tea--!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "ガッ━━",
+   "en": "*Thud!*",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "あうЧ",
+   "en": "Ow!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "うわちゃちゃちゃちゃちゃ┻╋┳ッЦ",
+   "en": "Ahh! Hot hot hot hot--!!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "アチチ━━あ～あ～、びしょ濡れだぁ。",
+   "en": "Ahh!!! Hot, hot!! I'm soaking wet...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "‥‥びしょ濡れ？",
+   "en": "...Soaking wet?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "びしょ濡れ‥‥‥びしょ濡れ‥‥‥‥何だ、何か引っ掛かる‥‥",
+   "en": "Soaking wet... Soaking wet...\\nSoaking wet... I'm kinda stuck\\non this...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "びしょ濡れ‥‥‥‥濡れる？",
+   "en": "Soaking wet... Wet!?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "雨‥‥‥",
+   "en": "Rain...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "確かあの時━━",
+   "en": "That's right, just as it--!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "まさか‥‥な。",
+   "en": "It... can't be.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "何気なく、茶で濡れてしまった[『主』*ムティカパ]の体毛を引っ張る。",
+   "en": "I pull on a strand of Mutikapa's fur that was accidentally drenched in tea.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "すると…",
+   "en": "And then...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "プッ━━",
+   "en": "*Pluck!*",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "お、おい、アンちゃん‥‥？",
+   "en": "H-Hey, brother...?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "切れた‥‥",
+   "en": "It split...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "まさか‥‥本当に‥‥",
+   "en": "Did this really just...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "ではあの時、[『主』*ムティカパ]が立ち去ったのは、気まぐれでも何でもない‥‥濡れるのが嫌だった？",
+   "en": "Then, that time, Mutikapa didn't leave\\non a whim... it left because it doesn't\\nlike getting wet...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "いや、濡れるのだけは避けなければならなかった。",
+   "en": "No, it's not simply because it\\ndoesn't like getting wet...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "何故なら[『主』*ムティカパ]にとって濡れるということは、致命的な欠点をさらけ出すことになるから‥‥？",
+   "en": "It's because when Mutikapa's wet,\\nits fatal weakness is exposed.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "て、こたぁ━━",
+   "en": "That means--",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "ああ、よくやったな、偉いぞアルルゥ！",
+   "en": "Yeah, you did it! Great job, Aruruu!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "あぅЧ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "アルルゥを思いっきり抱き寄せ、クシャクシャと頭を撫でる。",
+   "en": "I hug Aruruu with all my might, then pat\\nher on the head, messing up her hair.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "んぅ└┐",
+   "en": "Mmm...!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "ヌオォォォォッЦ　これであン畜生に目に物見せてやれる。",
+   "en": "Whoooooo-hoooooo!! Now, we got a \\nfightin' chance!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "そうと判ったら、こうしちゃいられねぇ。早速、[『主』*ムティカパ]退治の集会だ！",
+   "en": "We can't waste a second! We gotta hold \\na meeting right away to get rid of \\nMutikapa!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "え？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "アンちゃんはそれまでに何かいい策を考えといてくれЦ",
+   "en": "Brother, think of something good by \\nthen!!",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "ちょ、ちょっと親ッさん！",
+   "en": "T-Teoro, wait!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "『頼んだぜェ┻╋╋┳Ц』",
+   "en": "\"We're counting on you--!!\"",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "親ッさ└─┐ん！",
+   "en": "Teoro...!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "退治って‥‥親ッさん判ってるのか。弱点が判ったと言っても、相手はあの[『主』*ムティカパ]だって事‥‥",
+   "en": "...Does Teoro understand that even if we know its weakness, we still need to fight Mutikapa...?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥‥‥‥‥ふぅ。",
+   "en": "...*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "だが‥‥",
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "やるしかないんだな‥‥",
+   "en": "We've got no other choice...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "『アルルゥ、あ━━コラ、何処に持ってくの』",
+   "en": "\"Aruruu, h-hey! Where are you taking \\nthat?\"",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "おと～さん。",
+   "en": "\"Daaaddy.\"",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "気がつくと、アルルゥが土壺を持って立ってる。",
+   "en": "The next thing I know, Aruruu is\\nstanding there, holding a pot.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "どうした？",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "何か期待を込めた嬉しそうな目の色。煮えたぎる熱湯が入った土壺。",
+   "en": "Her eyes beam happily in anticipation.\\nThe pot is full of boiled water.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "不意に先程のことが思い浮かぶ。",
+   "en": "And then I suddenly realize what's\\ngoing on.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "『よくやったな、偉いぞアルルゥ！』",
+   "en": "\"You did it! Great job, Aruruu!\"",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "アルルゥを見る。",
+   "en": "I just stare at Aruruu.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "何か期待を込めた嬉しそうな目の色。煮えたぎる熱湯が入った土壺。",
+   "en": "Her eyes beam happily in anticipation.\\nThe pot is full of boiled water.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "ま、まさか‥‥ち、違う━━",
+   "en": "No, she wouldn't...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "ん～",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ザバ┻╋╋┳ッ。",
+   "en": "*Ker-splash!*",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "ぎゃわ┻╋╋┳Щ",
+   "en": "Aggghhh!!?",
+   "pt": ""
+  }
+ ]
+}

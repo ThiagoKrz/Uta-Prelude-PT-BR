@@ -1,0 +1,150 @@
+{
+ "file": "ScriptTextData_09_08_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "サク‥‥ん？",
+   "en": "Saku--huh?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "誰かいるのか",
+   "en": "Is somebody there?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『[大老*タゥロ]。明日の準備しておきましたですよ』",
+   "en": "\"The preparations for tomorrow are \\nready, Tauro.\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "『いつもどおり、えっと…こっちの袋が薬で、こっちが食料ですから』",
+   "en": "\"As usual, um... the medicine is in this \\nbag, and the food is in this one.\"",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『[大老*タゥロ]…？』",
+   "en": "\"Tauro...?\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『すまぬ。思えば、お前には辛い思いばかりさせてきた』",
+   "en": "\"Forgive me, Sakuya. Now that I have \\nconsidered it carefully, I see that I \\nhave only caused you suffering.\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『[其方*そなた]が私の孫でさえなければ…\\nそしてヒエンも…』",
+   "en": "\"If only you... and Hien... were not my \\ngrandchildren...\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『あたしは━━』",
+   "en": "\"I'm--!\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "『あたしは[大老*タゥロ]の‥‥おじいちゃんの孫でよかったと思います』",
+   "en": "\"I'm really proud to be your \\ngranddaughter, Tauro.\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『だって‥‥だっておじいちゃんは、あたしの一番の自慢だから』",
+   "en": "\"Because... I'm proud to call you \\nmy grandfather!\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "『そんなおじいちゃんが大好きだから』",
+   "en": "\"I love you, Grandfather.\"",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "『だから、あたしは大丈夫ですから。だからおじいちゃんは、自分のお役目を…』",
+   "en": "\"Don't worry about me. \\nFulfill your duty...\"",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『サクヤが私を「おじいちゃん」と呼んでくれるのは‥‥ずいぶんと久しぶりだな』",
+   "en": "\"Sakuya... It has been so long since you \\nhave called me 'Grandfather'.\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『おじいちゃん‥‥』",
+   "en": "\"Grandfather...\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『この先のことなら心配いらない。きっと、[皇*オゥルォ]が大切にして下さるはずだ』",
+   "en": "\"There is no need to worry about the \\nfuture, Sakuya. I am sure that \\nHis Majesty will look after you.\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『後は頼んだぞ』",
+   "en": "\"I leave the future in your hands.\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "『おじいちゃん‥‥』",
+   "en": "\"Grandfather...\"",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『ヒック‥‥うっ‥‥ううぅ‥‥』",
+   "en": "\"*Sob*... Uuuwwaaa...\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『サクヤ‥‥幸せにな』",
+   "en": "\"Sakuya, be happy...\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『うっうぅぅぅ‥‥おじいちゃん…おじいちゃん‥‥』",
+   "en": "\"Uuuwwaaa... Grandfather... \\nGrandfather...\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "二人きりにしてあげた方が良さそうだ…",
+   "en": "I think I better give them some space...",
+   "pt": ""
+  }
+ ]
+}

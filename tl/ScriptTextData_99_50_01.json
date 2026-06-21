@@ -1,0 +1,66 @@
+{
+ "file": "ScriptTextData_99_50_01.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "道具収集、完全達成おめでとうございます！",
+   "en": "Congratulations on unlocking all item \\nentries and completing the list!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ます。",
+   "en": "'Grats.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "本日は、そのお祝いも兼ねて、物語の中、\\n重要な役割を演じた皆さんにお集まり頂きました。",
+   "en": "We've invited all the important \\ncharacters in the story to gather \\nhere to help celebrate!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "ん！",
+   "en": "Yeah!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "皆さん、言いたいこと、やりたいこと、色々あったと思います。",
+   "en": "I'm sure you have a lot to talk about.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ある！",
+   "en": "Lots!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "と、いうことで道具収集、完全達成記念\\n‥‥夢の共演、総大将祭りを開催します！",
+   "en": "The Ensemble of Dreams and the Great \\nGeneral Festival will now commence!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "する！",
+   "en": "Let's go!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "思いのたけを相手にぶつけちゃってください！では、戦闘開始です！",
+   "en": "Clash with your opponents to your \\nheart's content! Let the battle begin!",
+   "pt": ""
+  }
+ ]
+}

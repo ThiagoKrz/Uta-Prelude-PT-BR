@@ -1,0 +1,204 @@
+{
+ "file": "ScriptTextData_90_21_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『カハッ━━』",
+   "en": "\"*Cough*...\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ここまでだな。",
+   "en": "It's over.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『ハァーッ、ハァーッ、ハァーッ━━\\nグ‥‥ゴホッ、ゴフッ━━』",
+   "en": "\"*Pant* *pant* *pant*...\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥悪いが通してもらうぞ。",
+   "en": "...Sorry, but let us pass.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『待て‥‥』",
+   "en": "\"Wait...\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "もうやめろ。それ以上やって、あの男の二の舞になりたいか。",
+   "en": "Give up. Any more and you'll end up \\nlike Hauenkua.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『ふ‥‥ふふ、勘違いなさるな』",
+   "en": "\"Heh... heheh... Do not be mistaken.\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "『自分の負けだ。通るがいい』",
+   "en": "\"I've lost. Go ahead.\"",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『そして‥‥自分がその道を開こう』",
+   "en": "\"And... I shall leave the path open.\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "『やはり、道を塞ぐおつもりか。それでは約束が違いませぬか』",
+   "en": "\"Do you intend to block the path?\\nThat is not what I promised.\"",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "行かせるわけにはゆかないの‥‥どんな事をしても。",
+   "en": "I can't let you pass... no matter what.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "な━━",
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "どんな事をしてでも…",
+   "en": "No matter what I have to do...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "私達すべてを消滅させる気か━━",
+   "en": "Do you intend to obliterate us all--",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "ヒエン‥‥Ч",
+   "en": "Hien...!?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "どうして邪魔をするの？",
+   "en": "Why are you getting in my way?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "『ここで‥‥約束を破るということは‥‥自分を侮辱するということ』",
+   "en": "\"To break my promise here... would be to dishonor myself.\"",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "『自分の名はヒエン。かのゲンジマルの血を引く[武人*もののふ]‥‥』",
+   "en": "\"My name is Hien. I am a mononofu\\ndescended from Genjimaru.\"",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "『それだけは‥‥それだけはさせない‥‥』",
+   "en": "\"I won't let you... \\nI won't let you do that...\"",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『おぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉぉЦ』",
+   "en": "\"Ohhhhhhhh!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "邪魔。",
+   "en": "You're in the way.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "『カハッ━━Ц』",
+   "en": "\"*Cough*...\\n!!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "どいて。",
+   "en": "Move.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『ゲッ、ゴブ━━』",
+   "en": "\"*Choke* *cough*...\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "どかないと死ぬ。",
+   "en": "You'll die if you don't.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "『は‥‥はは、この程度‥‥か？』",
+   "en": "\"Haha... is this all you've... got?\"",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "どうして‥‥",
+   "en": "Why...?",
+   "pt": ""
+  }
+ ]
+}

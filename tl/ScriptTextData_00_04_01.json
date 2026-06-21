@@ -1,0 +1,419 @@
+{
+ "file": "ScriptTextData_00_04_01.bin",
+ "columns": {
+  "ja": 2,
+  "ko": 1,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "あれは‥‥",
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "張り詰めた雰囲気の中、手にそれぞれの得物を握り、身動きすることなく対峙する二人。",
+   "en": "In this tense environment, two people\\ngrip their weapons and face each other,\\nunmoving.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "この感じ‥‥いくさ場と同じ空気だ。",
+   "en": "This feels... like a battlefield.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "まさか‥‥",
+   "en": "Could it be...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "『総大将、こっちですぜ』",
+   "en": "\"Your Majesty, over here.\"",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "あれは、組手を始める気か。",
+   "en": "Looks like they're going to start\\nsparring.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "ういっス。",
+   "en": "Yes, sir.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "若大将が本組手するって言い出しやしてね。",
+   "en": "The young general said\\nhe wants to spar.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "それで、いつバッサリいってもいいように姐さんにも立ち合ってもらってるわけです。",
+   "en": "We're having Eruruu stand by\\nso they can start whenever.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "わたしは…こんなの反対なんです。",
+   "en": "I'm... against all of this.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "でも、どうしてもって言うから…",
+   "en": "But they wouldn't listen, so...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "なぁに、心配いりやせんよ。あの二人の腕なら滅多なことはありやせんって。",
+   "en": "What? There's no need to worry.\\nWith their skills, nothing bad's\\ngoing to happen.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "もし滅多な事が起きても、そん時は即死ですから、姐さんの手は煩わしやせんしね。",
+   "en": "Besides, even if something DID happen,\\nit'd be a quick death, so it shouldn't cause\\nany more work for you.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "クロウさん！",
+   "en": "Kurou!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "っと、こりゃ失敬。",
+   "en": "Oh, uh... my bad.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "もぅ…",
+   "en": "Sheesh...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "‥‥始まるぞ。",
+   "en": "Look. They're starting.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "え？　ぁ━━",
+   "en": "Huh? Oh--",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "先程にも増してピリピリとした緊張感が伝わってくる。",
+   "en": "I can feel their tense energy\\nincreasing.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "コクッ━━",
+   "en": "*Nod*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "その時、緊張からかエルルゥが手にしていた薬壺を滑らせる。",
+   "en": "Just then, Eruruu's anxiety gets the\\nbetter of her and the medical kit\\nshe's holding slips out of her hands.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "壷はそのまま地面に吸い込まれるように落下し━━",
+   "en": "The kit falls to the ground, like a magnet pulled to metal.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ふッЦ",
+   "en": "Heh.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "オボロが動いた。一瞬でベナウィの懐に飛び込み、そのまま斬りつける！",
+   "en": "Oboro begins to charge toward\\nBenawi's torso to cut him!",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "おぉぉぉぉぉぉぉぉぉぉぉッЦ",
+   "en": "Hrrraaaaaaaaah!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "だが、ベナウィはそれらを易々と受け止め、流してゆく。",
+   "en": "But Benawi easily blocks and\\ncounters the attack.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "チッ━━",
+   "en": "Tch--",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "一瞬、オボロの太刀筋が鈍る。",
+   "en": "Oboro's swordsmanship falters\\nfor a second.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "その瞬間━━ベナウィの槍が唸りを上げた。",
+   "en": "And in that moment, Benawi thrusts\\nhis spear.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "オボロはそれを受け止めるも、衝撃に弾かれる。",
+   "en": "Oboro blocks it, but the impact\\npushes him back.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ハッ、そんな大振りが━━",
+   "en": "Hmph. Like that large swing would actually--",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "違う、それは[受けさせた*・・・・・]んだ。そこはベナウィの間合いだぞ。",
+   "en": "No, he wanted you to block it.\\nBenawi will seize the opportunity.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "避けなさい！",
+   "en": "Dodge it!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "ク━━",
+   "en": "Kr--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "チィィィィィッЦ",
+   "en": "Raaaaaahhh!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "雨が降り注ぐようにベナウィの槍の穂先が\\nオボロに襲いかかる。",
+   "en": "The tip of Benawi's spear charges\\ntoward Oboro like fierce rain.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "オボロはそれを受け流してゆくが、不用意に近づけない。",
+   "en": "Oboro dodges it, but he can no longer\\nget close without being cautious.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "すごい‥‥",
+   "en": "Wow...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "あれを繰り出すベナウィも凄まじいが、それと互角にやり合うオボロもさすがだ。また腕を上げたか",
+   "en": "Benawi's attacks are incredible,\\nbut Oboro's ability to keep up is\\nsomething else. He's gotten stronger.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "だが、そのままでは間合いを詰めるどころか、そのまま圧されてしまう。どうするオボロ",
+   "en": "But at this rate, he'll soon be\\noverwhelmed. I wonder what he'll do...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "━━━━━━",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "ム‥‥",
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "あの攻撃を紙一重で[躱*かわ]しつつも、更に間合いを詰めるか。",
+   "en": "As he closes in, he dodges the\\nattack by a hair...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "やるねぇ‥‥",
+   "en": "Impressive...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "シッ━━",
+   "en": "Sh--!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "斬るような気合━━",
+   "en": "You could easily cut the tension\\nwith a knife.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "同時に刀身を[螻首*けらくび]に引っかけると、そのまま地に突き刺した。",
+   "en": "Suddenly, he deflects the shaft of\\nthe spear and drives it straight\\ninto the ground.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ベナウィの槍が‥‥動きが止まった━━",
+   "en": "Benawi's spear is stuck!",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "もらったァЦ",
+   "en": "This battle is mine!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "甘い━━",
+   "en": "It is not--",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "仕込み━━",
+   "en": "He's about to--!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "なに━━Ч",
+   "en": "What--!?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "ク‥‥‥‥",
+   "en": "Kr...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "そこまで！",
+   "en": "That's enough!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "━━ッЦ",
+   "en": "Tch...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "見事です。ですが、攻を封じたからといって相手が無力になったと思わないことです。",
+   "en": "I'm impressed. But even though you halted\\nan attack, you should not easily assume\\nyour opponent is powerless.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "手は常に二手三手、先があると思いなさい。",
+   "en": "Always remember your opponent\\nmight have backup plans.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "それと、戦い方に[斑*むら]があります。",
+   "en": "Also, your fighting style is \\ninconsistent.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "気が練られた時の捌きや胆力は驚愕に値しますが、そこに至るまでに時間がかかりすぎます。",
+   "en": "Your judgement and tenacity are \\nsurprising when you focus, but it takes \\ntoo long for you to reach that state.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "とはいえ、あの頃から比べれば格段の進歩‥‥",
+   "en": "That being said, you've vastly improved\\nfrom last time.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "更に腕を上げましたね。",
+   "en": "You're much stronger now.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "負けは負けだ。勝てなければ意味はない。",
+   "en": "A loss is a loss. There's no point\\nif I don't win.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "やれやれ、大将をここまで追い詰めたってのに、贅沢な奴だね。",
+   "en": "Geez. You pushed him pretty far, \\nthough. Must be nice to be so skilled \\nyou can even say that.",
+   "pt": ""
+  }
+ ]
+}

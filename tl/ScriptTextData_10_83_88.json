@@ -1,0 +1,90 @@
+{
+ "file": "ScriptTextData_10_83_88.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "罠の上に乗ったよ！",
+   "en": "It's right over the trap!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "今ダニ！",
+   "en": "Now!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ぬうぅぅぅぅぅんЦ",
+   "en": "Arghhhh!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "やったかЧ",
+   "en": "Did it work!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "イヨッシャアЦ　やった━━ぜ…？",
+   "en": "Yeah!! We did it--",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "‥‥なぁ、アンちゃん。もしかしてあちらさん、エライご機嫌ナナメじゃねえか？",
+   "en": "...Hey, do ya think our friend over \\nthere looks kind of mad?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "まぁ…嫌いな水にどっぷり浸かったんだし‥‥もしかしなくても‥‥ご機嫌ななめ‥‥ですか？",
+   "en": "Well... it was completely soaked in\\nwater, which it hates... It's almost\\ncertainly... pissed off... right?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "んじゃ、そんなのと戦わにゃならん俺達は‥‥どうなるんだ？",
+   "en": "Then... what's gonna happen to us when \\nwe fight it?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥そこまで‥‥考えてなかった。",
+   "en": "...I didn't... think that far ahead.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

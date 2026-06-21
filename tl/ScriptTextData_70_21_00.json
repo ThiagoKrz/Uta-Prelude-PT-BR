@@ -1,0 +1,756 @@
+{
+ "file": "ScriptTextData_70_21_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "な、何だЧ",
+   "en": "Wh-What was that!?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ッ━━敵襲かЩ",
+   "en": "...!\\nAn enemy attack!!!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "何だ？　何も‥‥起きて無いじゃないか",
+   "en": "What? Nothing's... wrong?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ん？　あれは‥‥",
+   "en": "Hm? Is that...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "どうした、何があった。",
+   "en": "What's going on?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "聖上、これを。",
+   "en": "Your Majesty, please take a look.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "ベナウィが指差した地面。そこはまるで何かがぶつかったように大きくえぐれていた。",
+   "en": "Benawi points to the ground. There's a \\nlarge hole, like something crashed \\ninto it.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "そして、その周りには砕けた石が飛散っている。",
+   "en": "Then I notice the shattered rocks \\nscattered in the surrounding area.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "砕け散った石にえぐれた穴‥‥か。まるで隕石か何かが落ちてきたみたいだな",
+   "en": "Pieces of broken rock in a hole...? \\nIt almost looks like a meteorite \\nor something...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "さっきの音と衝撃はこれか…",
+   "en": "Was it just... this?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "しかし、隕石とは違うような…",
+   "en": "But I don't think this is a meteorite...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "それに、このえぐれ方からして、飛んできたのはもっと浅い角度",
+   "en": "And by the looks of it, the rock hit the \\nground from a shallow angle.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "例えば、むこうの山の方から━━ぬわЧ",
+   "en": "That mountain over there might--huh!?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "うぅむ、鈍い男だな、まだ気付かぬのか。",
+   "en": "*Sigh*... What a dense man. Has he still not realized what is happening?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "次はもう少し大きめな岩を投げ込んでみようか。",
+   "en": "Shall I try throwing a larger stone \\nnext time?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "せぃの━━",
+   "en": "Here we--",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "ま、待て、待てェЦ",
+   "en": "W-W-Wait!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "おお、来たか。",
+   "en": "Oh, you have arrived?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ハァ、ハァ、ゼィ、ゼイ━━",
+   "en": "*Pant* *pant* *gasp* *gasp*...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "そんなに急いで来てくれるとは嬉しいぞ。",
+   "en": "I am pleased you made such haste for me.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ゼィ、ゼィ、ゼィ、ゼヒィ━━",
+   "en": "*Pant* *pant* *gasp* *gasp*...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "どうした、何を言っているのか判らんぞ。",
+   "en": "What is the matter? I cannot \\nunderstand what you are saying.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "━━あ、危ないだろう、石を投げ込むとは。",
+   "en": "Th-Throwing rocks is dangerous!!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "心配いらぬ。ちゃんと人の居ないところを狙ったのだ。",
+   "en": "You need not worry. I made sure to aim \\nfor an unoccupied area.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "そうは言うがな━━",
+   "en": "You say that, but--",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "それとも、このまま乗り込んだ方が良いのか？　余はそれでも構わぬが。",
+   "en": "Or would it be better for me to enter \\nyour castle freely? I do not mind doing \\nso if I must.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "あ゛└┐…",
+   "en": "Urghhh...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "どうした、頭を抱えたりして。",
+   "en": "What is wrong? You are holding your \\nhead.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "クーヤ、そんなに私を困らせて楽しいか。",
+   "en": "Kuuya, do you like bothering me \\nthat much!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "余が‥‥[其方*そなた]を？",
+   "en": "I... what? To you?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "余がいつ[其方*そなた]を困らせたと言うのだ。",
+   "en": "When have I troubled you?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "これまでに余が[其方*そなた]を困らせたことなど、一度たりともあったか？",
+   "en": "Have I troubled you even once?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ま、まったく自覚してないのか‥‥",
+   "en": "Sh-She hasn't realized at all...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "‥‥ん？",
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "どうしたハクオロ、キョロキョロと。",
+   "en": "What is the matter, Hakuowlo? You are \\nlooking around restlessly.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "今日は他に誰もいないのか。",
+   "en": "Is no one else with you today?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "うむ。余、一人だ。",
+   "en": "Yes, I am quite alone.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "皆には黙って、一人で出てきたのでな。",
+   "en": "I left by myself without informing \\nanyone else.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "黙ってって‥‥では、今頃大騒ぎになってるのではないのか。",
+   "en": "Without informing anyone...? \\nWouldn't they be losing their \\nheads over that, then?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "構わぬ。",
+   "en": "It matters not.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "構わぬって…",
+   "en": "You say that, but...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "構わぬと言ったら構わぬ！",
+   "en": "If I say it matters not, then it \\nmatters not!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "余はクンネカムン皇、\\nアムルリネウルカ・クーヤぞ！",
+   "en": "I am the owlo of Kunnekamun, Kuuya \\nAmrulineulka!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "それを…絶対である余のすることを、\\n何故はばからねばならぬЦ",
+   "en": "Why must I, one who holds absolute \\npower, worry about the thoughts of \\nothers!?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "余は…余は━━Ц",
+   "en": "I am... I am...!!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "ずいぶんと荒れているというか、不機嫌そうだな。何かあったのか。",
+   "en": "You're in a really bad mood. \\nDid something happen?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "‥‥‥‥‥‥何もない。",
+   "en": "...Nothing happened.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "そうか。で、どうした？",
+   "en": "...I see. Then what's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "無いと言っておろうに！",
+   "en": "Did I not say it was nothing!?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "そう言って、クーヤは睨むようにこちらを\\n見つめた後、ぷいと視線をそらす。",
+   "en": "Kuuya glares at me, but then she averts \\nher gaze.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "‥‥そうか。",
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "どう見ても何かあったのだろうが‥‥\\nまぁ、クーヤがそう言うなら、\\nこれ以上は触れない方がいいだろう",
+   "en": "Something definitely happened, but... \\nif Kuuya doesn't want to talk about it, \\nthen I shouldn't push her...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "しかし…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "クーヤ。",
+   "en": "Kuuya.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "今度はだんまりか。まるで[拗*す]ねた子供だな",
+   "en": "She's quiet now? She's like a child, \\nsulking in the corner.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "今の自分に構うな話しかけるなという\\n態度をしているが、そのくせ構って\\n欲しそうな雰囲気がありありと感じられる",
+   "en": "She says it doesn't matter and to\\nleave her alone, but it feels like she\\nwants attention at the same time...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "やれやれ、仕方ない…",
+   "en": "Good grief... I guess it's come to this.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "ほいっと。",
+   "en": "There we go.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "うわっЧ",
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "　コロン…",
+   "en": "Kuuya falls onto my lap.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "なっ━━何を…",
+   "en": "Wha--What are you...!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "いいからいいから。",
+   "en": "It's OK. Don't worry.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "い、いいからとは何だ。余は…子供ではないのだぞ。",
+   "en": "D-Do not worry!? I am... no child, you \\nknow!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "このような…このような…",
+   "en": "I do not need to be treated... in this \\nmanner... in a manner such as this...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "慌てふためくクーヤを後目に、頭をそっとなでる。",
+   "en": "Kuuya starts making a commotion, but I \\nignore it and gently stroke her head.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "ん‥‥ぅ‥‥‥‥",
+   "en": "Mm... Uh...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ハッЧ　な、何をするかЦ",
+   "en": "Huh!? Wh-What are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "余はクンネカムンの[皇*オゥルォ]なのだぞ。\\nそれを━━",
+   "en": "I am the owlo of Kunnekamun, you know! \\nDon't--",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "クーヤがクンネカムンの[皇*オゥルォ]なら、\\n私はトゥスクルの[皇*オゥルォ]だ。",
+   "en": "And I'm the owlo of Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "それなら問題はないだろう。",
+   "en": "There's no problem, right?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "　なでりなでり…",
+   "en": "*Stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "はふ‥‥",
+   "en": "*Exhale*...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "だ…駄目だ‥‥このような所を誰かに見られたら‥‥",
+   "en": "W-We cannot... If someone were to see \\nus...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "心配いらない。ここにいるのは私達だけだ。",
+   "en": "Don't worry about it. We're the only \\nones here.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "しかし‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "いいから、しばらくこうしているといい。",
+   "en": "Don't worry. It's fine to stay like this \\nfor just a little while.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "こうしてると、心地いいだろう。",
+   "en": "Isn't it comfortable like this?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "　なでりなでり…",
+   "en": "*Stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "んふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "心地よくはないか？",
+   "en": "Is this OK?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "そんな…こと‥‥",
+   "en": "That... Well...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "まぁ、本当に嫌だというならやめるが。",
+   "en": "If you really don't like it, I'll stop.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "‥‥ぁ。",
+   "en": "...Ah.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "どうする？",
+   "en": "What do you say?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "クーヤ？",
+   "en": "Kuuya?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "べ、別に…そなたがどうしてもしたいのであれば、特別に許可してもよい。",
+   "en": "I-I do not... well, if you really \\nMUST do this, then... I shall give \\nyou special permission to do so.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "いや、どうしてもしたいわけではないが。",
+   "en": "It's not that I have to.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ぅ‥‥",
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "やめるか？",
+   "en": "Should I stop?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "ぁ‥‥ぅ‥‥つ、続けるがよい。",
+   "en": "Ah... um... c-continue.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ん？",
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "い、いいから続けるがよい！",
+   "en": "It is fine, so you may continue!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "そうか。",
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "　なでりなでり…",
+   "en": "*Stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "あぅ‥‥‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "ほ、他の者には内緒だぞ。",
+   "en": "K-Keep this from the others.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "そうだな。",
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "絶対に内緒であるからな！",
+   "en": "This is only between us!",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "はいはい。",
+   "en": "You got it.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "　なでりなでり…",
+   "en": "*Stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "ん‥‥ぁ‥‥",
+   "en": "Mm... ah...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "なぁ、クーヤ…",
+   "en": "Hey, Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "ん…",
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "何があったかなど無理に聞くつもりはないし、話したくなければそれでいい。",
+   "en": "If you don't want to talk about it,\\nthat's fine. I'm not going to make you\\ntell me.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "だが、何でも一人で抱え込まないことだ。",
+   "en": "But don't deal with it all by yourself.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "お前の側にはゲンジマルがいる。サクヤがいる。悩みがあるのなら、少しだけでも二人に話すといい。",
+   "en": "Genjimaru is by your side. Sakuya, too. \\nIf you feel troubled, you should confide \\nin them.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "完璧な者などいはしない。誰でも悩み、\\n傷つき、苦しみ、そして誰かに頼りたい、\\n助けてもらいたいと思っているのだから。",
+   "en": "There's no such thing as a perfect \\nperson. Everyone has worries and wants \\nto rely on someone to help them.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "そう‥‥であるな‥‥",
+   "en": "You... are correct...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "余は‥‥一人ではないのだったな‥‥",
+   "en": "I am... I am not alone, am I?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "その通りだ。ふふ、可愛いなクーヤは…",
+   "en": "That's exactly it. Haha, you're cute \\ntoday, Kuuya...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "な━━",
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "なでりなでりなでり…",
+   "en": "*Stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "くふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "なでりなでり‥‥",
+   "en": "*Stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "なでりなでりなでり…",
+   "en": "*Stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "ハクオロ‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,1194 @@
+{
+ "file": "ScriptTextData_10_80_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "え～、願いましては‥‥と",
+   "en": "Hmm, if my calculations are correct...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ん～、大分、畑を広げることは出来たが、\\n問題はこの先だな",
+   "en": "Yup... We've expanded the field quite\\na bit, but now we have a new problem\\nto deal with.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "次の予定地まで、岩盤が邪魔をして\\n水路が掘れないか‥‥",
+   "en": "The site of the next field is\\nblocked by bedrock, so we can't\\ndig an irrigation canal...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "掘れないなら、いっそのこと簡単な水道橋を作ってやれば‥‥",
+   "en": "If we can't dig a canal, then what\\nif we build an aqueduct...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ん？",
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "まだ…起きてたんですか？",
+   "en": "Are you... still awake?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "エルルゥ…もしかして起こしたか。",
+   "en": "Eruruu... did I wake you up?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "いえ、なんだか眠れなかったんです。",
+   "en": "No, I couldn't sleep.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ…もしかしてそれ、畑の図面ですか？",
+   "en": "Oh, is that a plan for the field?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ああ、少しでも畑を広げることが出来れば\\nと思ってな。",
+   "en": "Yes. I thought it would be good if\\nwe could widen the field, even if\\nit's just a little.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あの、ハクオロさん。",
+   "en": "Um, Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "ん？",
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "どうして…",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "どうして‥‥‥",
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "どうして‥‥何かな？",
+   "en": "Why, what?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "あっ、いえ。やっぱり何でもないです。",
+   "en": "Ah! U-Um, never mind...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それより、もう寝たほうがいいです。",
+   "en": "M-More importantly, you should go to \\nbed.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "あんまり根を詰めると[躰*からだ]をこわしちゃいます。",
+   "en": "If you burn the candle at both ends like \\nthis, you'll end up sick.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "ん？　\\nああ、これが一区切りしたら、\\nそうさせてもらうよ。",
+   "en": "Huh? OK, once I reach a stopping point,\\nI'll do just that.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "でも‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "切りのいいところまでやっておきたいんだ。",
+   "en": "I'd really like to reach a good\\nstopping point first.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "それじゃあ、\\n何か温まるものを煎れてきますね。",
+   "en": "In that case, I'll make something warm \\nfor you.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "気を遣わせてしまったかな",
+   "en": "I didn't mean to make her worry.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "いい[娘*こ]だ、あの[娘*こ]は‥‥",
+   "en": "She's such a nice girl...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "家事はそつなくこなすし、よく気も利く",
+   "en": "She's flawless when it comes to\\nhousework, and she's very attentive.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "将来、良い妻、良い母になるのだろうな",
+   "en": "I bet she'll make a good wife and\\nmother someday.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "どうぞ、ハチミツ酒でいいですか？",
+   "en": "Here you go. Is honey mead OK?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ああ、ありがとう。",
+   "en": "Absolutely, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ん、温かくて甘酸っぱくて‥‥\\nハチミツと柑橘系の果実みたいだ",
+   "en": "Hmm, it's warm and bittersweet...\\nIt kinda tastes like honey mixed\\nwith a citrus fruit.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "[躰*からだ]の芯から温まる感じだ",
+   "en": "It feels like it's warming me to my\\ncore.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "うん、美味い。",
+   "en": "Wow, it's delicious.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "よかったぁ。あ━━これ、わたしが\\n漬けたんです。なんといっても、\\nソポク姉さん直伝なんですよ。",
+   "en": "I'm glad. I made it, but this is a \\nrecipe handed down from Sopoku.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "そう言うエルルゥはちょっと誇らしげだ。",
+   "en": "I could hear the pride in her voice.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "おかわり、どうですか？",
+   "en": "Would you like some more?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "じゃあ、もう一杯だけ頼もうか。",
+   "en": "Well, may I have just one more cup?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "はいっ。",
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "━━え？",
+   "en": "H-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "どうした？",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "あ…その、何だか急に蟲の鳴き声が\\nしなくなったから。",
+   "en": "I don't know why, but... the crickets stopped chirping all of a sudden.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "蟲の鳴き声？",
+   "en": "The crickets...?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "そう言われれば、やけに静かだ‥‥",
+   "en": "Now that she mentions it, it has\\ngotten awfully quiet...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "いつの間にか、\\nあんなに騒がしかった蟲や動物達の鳴き声が\\n消えてる。",
+   "en": "The animals and insects were making plenty of noise a minute ago, but not now.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "何だろ‥‥この‥‥感じ‥‥",
+   "en": "What is this feeling...?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ピクン━━",
+   "en": "*Twitch*...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "エルルゥは\\n落ち着かないようにソワソワしながら\\n辺りを見回す。",
+   "en": "Eruruu nervously fidgets while\\nsurveying her surroundings.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "耳が小刻みに動き何かを探るようなその姿は、\\nまるで危険を感じている小動物のようだ。",
+   "en": "Her ears twitch, listening for the\\nslightest sound, like an animal\\nsensing danger.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "エルル━━",
+   "en": "Eru--!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "━━━━━━Ц",
+   "en": "--!!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "突然、エルルゥは毛を逆立てたかとおもうと、\\n頭を抱えるようにして身をかがめた。",
+   "en": "Just as her hair starts to ruffle up,\\nshe drops down and covers her head.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "なに‥‥何これ‥‥‥",
+   "en": "Wh-What... is this...?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "やだ‥‥やだ‥‥‥",
+   "en": "No... No...!",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "エルルゥ？",
+   "en": "Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "肩に手を触れると\\n小刻みに震えているのがわかる。",
+   "en": "As I place my hand on her shoulder,\\nI can feel her trembling.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "どうした、いったい何が…",
+   "en": "What in the world is happening...?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "やだ…やだぁ‥‥",
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "まるで何かに脅えてるようだ。\\n一体‥‥この脅え方は普通じゃないぞ",
+   "en": "She seems terrified of something.\\nWhatever it is... she's panicking.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "ひッЦ",
+   "en": "GAAAAAAH!!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "何だ、今のはЧ",
+   "en": "What was that just now!?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "まるで獣の咆哮のような━━",
+   "en": "It almost sounded like a beast's roar...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "『ギャァァァァァァァァァァァァァァァッЦ』",
+   "en": "\"Aaaaaagggggghhhhhh!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ッЧ",
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "今の悲鳴━━何があったЧ",
+   "en": "That scream--! What happened!?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "エルルゥ、ここで待っているんだ。\\n様子を見に行ってくる。",
+   "en": "Eruruu, wait here. I'm gonna go\\ncheck it out.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "ダメッ！",
+   "en": "No!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "行っちゃダメЦ　\\nハクオロさんも食べられちゃうЦ",
+   "en": "You can't!! You'll be eaten, too, \\nHakuowlo!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "喰われる？",
+   "en": "\"Eaten\"?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "喰われるって…",
+   "en": "She definitely said eaten...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ダメ…行っちゃダメ‥‥",
+   "en": "N-No... You can't go...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "それでは今、人を喰らうような何かが\\n来てるって事なのかЧ",
+   "en": "So, does that mean something that\\neats people is on its way here now!?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "[『主』*ムティカパ]様‥‥",
+   "en": "M-Mutikapa...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "[『主』*ムティカパ]様Ч",
+   "en": "Mutikapa!?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "『グルルルルルオォォォォォォォォォォォ！』",
+   "en": "\"Grrroooaaarrr!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "『だ、誰かぁЦ　助け━━\\nヒギャァァァァァァァァァァァァァァッЦЪ』",
+   "en": "\"S-Someone!! Save--!\\nAgggggghhhhhh!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "━━Ц",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "いいかエルルゥ、\\n絶対に外へ出るんじゃないぞЦ",
+   "en": "Listen, Eruruu, no matter what\\nhappens, do not go outside!!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ダメЦ　ダメェЦЪ",
+   "en": "N-No! You can't!!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "は、放すんだ、急がないと━━",
+   "en": "L-Let go of me! If I don't hurry--",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "もう間に合わないです！\\nだから！　だから━━━━",
+   "en": "You won't make it in time! \\nS-So, please! Please--",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "まだそうと決まったわけじゃない。\\nグズグズしてたら本当に手遅れになる。",
+   "en": "We don't know that yet. But unless I\\nleave right now, it really will be too\\nlate.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "[『主』*ムティカパ]様のことを知らないから、\\nそんなこと言えるんです！",
+   "en": "You're only saying that because you don't know about Mutikapa!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "誰にも‥‥どうにも出来ないんです‥‥\\nだから‥‥",
+   "en": "No one can... There's nothing you can \\ndo. Please...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "エルルゥ‥‥ん？",
+   "en": "Eruruu... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "『‥‥‥‥‥‥‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "静かに…なった…",
+   "en": "It suddenly got really quiet...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "‥‥‥‥‥‥行ってくる。",
+   "en": "...I'll be right back.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "ダメ…",
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "エルルゥの言う通りかも知れない。\\nだが、だからといって見捨てるわけには\\nいかないんだ。",
+   "en": "Eruruu might be absolutely right,\\nbut I can't just leave people to die.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "あっ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "ref_ja": "不気味なくらい、静かだ",
+   "en": "It's eerily quiet.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "ref_ja": "悲鳴があったのは、確かこの辺りから‥‥",
+   "en": "I'm sure the scream came from somewhere\\naround here...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "ref_ja": "ッ…何だ、この生温かな甘い匂いは",
+   "en": "Huh...? What's with this warm,\\nsweet smell?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "ref_ja": "[噎*む]せ返りそうだ…",
+   "en": "I feel like I'm suffocating...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "ref_ja": "パキン…グチャ…クチャ…クチャ…クチャ…",
+   "en": "*Snap* *splatter* *splat*\\n*splatter* *splat*...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "ref_ja": "何だ、この音‥‥？",
+   "en": "What's that sound?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "ref_ja": "クチュ…ムチュ…ゴキッ…グチャ…ボリ‥‥",
+   "en": "*Snap* *splatter* *crunch*...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "ref_ja": "ッЦЪ",
+   "en": "!!!!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "ref_ja": "人を喰って━━何だ、コイツはЦЧ",
+   "en": "It's eating someone...\\nWhat is that thing!?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "ref_ja": "コイツが[『主』*ムティカパ]━━Ч",
+   "en": "This is Mutikapa...!?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "ref_ja": "『ヴォルルルルルルルルル…』",
+   "en": "\"Grrroooaaarrr!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "ref_ja": "しまった━━Ц",
+   "en": "Damn!!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "ref_ja": "『ゴオォォォォォォォォォォォッЦ』",
+   "en": "\"Grrrrrrrrrrrr!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "ref_ja": "ぐあ┻╋┳ッЦ",
+   "en": "Argh--!!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "ref_ja": "‥ぅ‥‥ごふッ、ごほッ、げほッ━━",
+   "en": "...Urgh... *Cough* *cough* *cough*...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "ref_ja": "く‥‥こういう…ことか‥‥\\nエ…エルルゥが‥‥必死に止めるわけだ‥‥",
+   "en": "...! ...This is... why... E-Eruruu...\\ntried so hard to stop me...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "ref_ja": "たった一撃で‥‥この[様*ざま]か‥‥",
+   "en": "Just one blow... and I'm already\\nlike this...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "ref_ja": "『グフ┻╋┳、グフ┻╋┳、グフ┻╋┳』",
+   "en": "\"Grrr! Grgh! Grrrrrr!\"",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "ref_ja": "グッ‥‥ゥ‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "ref_ja": "『ヴォルルルルルルル‥‥』",
+   "en": "\"Grrrrrrrrrrrr!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "ref_ja": "グッ━━脚が‥‥",
+   "en": "Agh!! My leg...!",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "ref_ja": "つかまって下さい！",
+   "en": "Please hold on!",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "ref_ja": "なッЧ",
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "ref_ja": "　なぜ出てきた、\\n自分はいいからはやく逃げろ！",
+   "en": "\\nWhat are you doing out here!?\\nForget about me! Run home!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "ref_ja": "そんなこと━━はやくっ！",
+   "en": "I couldn't--\\nHurry!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "ref_ja": "駄目だ、さっきので足をやられた。\\n自分ではとても逃げきれない！",
+   "en": "It's no use, my leg is done for.\\nI can't run!",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "ref_ja": "エルルゥだけでも逃げるんだ！",
+   "en": "Eruruu, you need to save yourself!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "ref_ja": "イヤ、イヤです、一緒に━━",
+   "en": "No, I can't... leave you...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "ref_ja": "『グフゥゥ┻╋╋┳…』",
+   "en": "\"Grrroar...!\"",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "ref_ja": "あ‥‥ぁ‥‥‥‥",
+   "en": "Ah... Ah...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "ref_ja": "クッ、せめてこの[娘*こ]は…\\nこの[娘*こ]だけは━━",
+   "en": "Dammit! At least... let this girl...!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "ref_ja": "いいか、コイツは自分が引きつける。\\nその間に━━",
+   "en": "Alright, I'm gonna draw its attention.\\nThat's when you--",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "ref_ja": "ふるふるふるふる！",
+   "en": "*Shake, shake, shake!*",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "ref_ja": "しかし、エルルゥは激しく首を振ると\\nギュッとしがみついてきた。",
+   "en": "Instead, Eruruu adamantly shakes\\nher head and grabs hold of me.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "ref_ja": "なにをしてる、逃げろЦ",
+   "en": "What are you doing!? Run!!",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "ref_ja": "ふるふるふるふるふるふるふる！",
+   "en": "*Shake, shake, shake, shake, shake!*",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "ref_ja": "な━━",
+   "en": "Uh--!",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "ref_ja": "『グルルルルルル‥‥』",
+   "en": "\"Grrroar...!\"",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "ref_ja": "来る━━！",
+   "en": "Here it comes...!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "ref_ja": "『ヴォォォォォォォォォォォォォッЦ』",
+   "en": "\"Grrroooaaarrr!!!\"",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "ref_ja": "『グルルルル‥‥‥‥‥‥‥‥』",
+   "en": "\"Grrr...\"",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "ref_ja": "‥‥どうした、何故来ない？",
+   "en": "...What happened? Why did it stop?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "ref_ja": "『グフゥゥ┻╋╋┳…』",
+   "en": "\"Grrr...\"",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "ref_ja": "ダダッ━━‥‥",
+   "en": "*Thud* *thud*...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "ref_ja": "‥‥‥‥‥‥なに？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "ref_ja": "何故‥‥立ち去る‥‥",
+   "en": "Why... did it leave...?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "ref_ja": "もしかして、助かった‥‥‥‥のか？",
+   "en": "We... were spared...?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "ref_ja": "何故‥‥",
+   "en": "But, why...?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "ref_ja": "ガタガタガタガタ…",
+   "en": "*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "ref_ja": "あ‥‥",
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "ref_ja": "ガタガタガタガタ…",
+   "en": "*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "ref_ja": "エルルゥ…",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "ref_ja": "ブルブルブルブル…",
+   "en": "*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "ref_ja": "もう大丈夫だ。",
+   "en": "It's OK now.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "ref_ja": "ブルブルブルブル…",
+   "en": "*Shake* *shake* *shake*...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "ref_ja": "あいつはもうどこかへ行った。\\n助かったんだ。",
+   "en": "It just... ran off somewhere.\\nWe're alive.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "ref_ja": "‥‥‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "ref_ja": "助かったんだよ。",
+   "en": "We're alive.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "ref_ja": "ぁ‥‥‥‥",
+   "en": "A-Ah...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "ref_ja": "まったく、無茶な真似を‥‥",
+   "en": "How could you be so reckless...?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "ref_ja": "人には行くなと言っておいて、\\n自分が飛び出してくるとは。",
+   "en": "Why'd you come out? Weren't you the one who told me to stay inside?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "ref_ja": "助かったからいいものの━━？",
+   "en": "I'm glad that we were spared, but...?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "ref_ja": "う‥‥うぅ‥‥‥‥",
+   "en": "*Whimper* *whimper*...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "ref_ja": "えっ…えぐっ‥‥えぐっ‥‥",
+   "en": "*Sob* *sob*...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "ref_ja": "怖かった‥‥怖かったよぉ‥‥",
+   "en": "I... was so scared...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "ref_ja": "エルルゥ‥‥",
+   "en": "Eruruu...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "ref_ja": "えぐっ‥‥ぇく‥‥ひぐっ‥‥",
+   "en": "*Sob* *sob*...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "ref_ja": "すまない、怖い思いをさせたな。",
+   "en": "I'm sorry. This was my fault.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "ref_ja": "うっう、うっ…うえぇぇぇぇぇぇぇ‥‥",
+   "en": "*Sob* *sob* *sob*...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "ref_ja": "もう怖くない。怖くないから…",
+   "en": "It's OK, we're fine now...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "ref_ja": "えぐっ、うっううぅ‥‥ひっく‥‥‥",
+   "en": "*Sob* *sob* *sob*...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "ref_ja": "そうかぇ、キリクリの家のモンは‥‥",
+   "en": "I see... The Kirikuri family...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "ref_ja": "カミさんも子供も…みんな喰われちまった。",
+   "en": "Even the wife and kid... \\nThey were all eaten...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "ref_ja": "チクショウめ！　\\n子供はまだ、赤ん坊だってのに！",
+   "en": "Dammit, the kid was just a baby!",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "ref_ja": "[村長*むらおさ]。",
+   "en": "Chief.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "ref_ja": "どうじゃった。",
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "ref_ja": "やっぱ壊れとったニ。\\nしかも、誰かが壊したような感じだったニ。",
+   "en": "It was destroyed. Looks like \\nsomeone really did a number on it.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "ref_ja": "むぅ‥‥何てことを。",
+   "en": "Hm, why would someone do that?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "ref_ja": "この件とあの[霊宿*タムヤ]、何か関係あるんですか。",
+   "en": "Is all this related to that shrine?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "ref_ja": "大ありさね。",
+   "en": "Oh, most definitely.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "ref_ja": "あれは[森の神さま*ヤーナゥン・カミ]を[祀*まつ]ると同時に[『主』*ムティカパ]様を静める為のものなのさ。",
+   "en": "The shrine was built as a place for us \\nto pray to Yaanaun Kami, but it was \\nalso to pacify Mutikapa.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "ref_ja": "だったら、それを直せば？",
+   "en": "So... what if we rebuild it?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "ref_ja": "横に首を振る。",
+   "en": "She shakes her head.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "ref_ja": "一度こうして暴れちまったら、\\nもう止められないんだよ。",
+   "en": "Once Mutikapa starts rampaging,\\nit cannot be stopped.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "ref_ja": "これから‥‥どうするつもりです。",
+   "en": "Then, what are we gonna do?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "ref_ja": "ワシらに出来ることは、\\n[『主』*ムティカパ]様の怒りが静まるまで、\\n夜になったら息を潜めることくらいだよ。",
+   "en": "All we can do is hold our breath at \\nnight until Mutikapa's rage has calmed.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "ref_ja": "じゃあ、このままヤツに喰われるのを\\n待てって言うんですかい！",
+   "en": "Are you telling us to wait \\nand become dinner!?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "ref_ja": "ワシとて、それを望んでいるわけではない。",
+   "en": "Of course that isn't what I want.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "ref_ja": "じゃが、あれの恐ろしさは、\\nお前さんも身をもって知ったはず。",
+   "en": "But you have to experience it to know...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "ref_ja": "強く、素早く、賢く‥‥そして何より、\\n矢も槍も貫くことが出来ないその[躰*からだ]じゃ。",
+   "en": "It's strong, agile, intelligent... and \\nabove all, no weapon can pierce its \\nhide.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "ref_ja": "どうあがこうが、ワシらがどうこう出来る相手ではない。まして、下手に刺激すればもっと悲惨な結末を迎えるじゃろうて。",
+   "en": "No matter what we do, we are no match \\nfor it. If we rile it up, we'll most \\nlikely come to an even more tragic end.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "ref_ja": "そう‥‥あの時のようにな…",
+   "en": "Yes... Just like back then...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "ref_ja": "表情を歪ませ、\\n絞り出すようなトゥスクルの声に、\\nみんなは押し黙る。",
+   "en": "Everyone falls silent, noticing that Tuskur is straining to force her voice through her lips.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "ref_ja": "‥‥あの時？",
+   "en": "...\"Back then\"?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "ref_ja": "それではこれで散会じゃ。\\nええかぇ、夜になったら\\n決して物音をたてるでないよ。",
+   "en": "...Alright then. That's all for this \\nmeeting. Listen closely. When night \\nfalls, make no sound.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

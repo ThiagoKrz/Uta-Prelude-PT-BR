@@ -1,0 +1,192 @@
+{
+ "file": "ScriptTextData_70_42_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "突如、全土統一を唱え、侵攻を開始したアムルリネウルカ・クーヤ率いるクンネカムン軍は破竹の勢いで侵攻していった。",
+   "en": "Kunnekamun changed its stance to one of unification by conquest, and Kuuya Amrulineulka led the invasion herself.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "強力なクンネカムン軍のアヴ・カムゥになすすべもなく、一國、また一國と抵抗も空しく滅んでいく…。",
+   "en": "Without the means to stand against Kunnekamun's Abh-kamus, their targets were destroyed, one after another.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "ふふふ‥‥",
+   "en": "Hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "総て‥‥",
+   "en": "Everything...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "総て僕の思う通りだ。",
+   "en": "Everything's going according to plan.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "クックククク‥‥",
+   "en": "Hahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『行くよ、お前達。少しでも遅れたら串刺しだからね』",
+   "en": "\"Let's go. If you fall behind, \\nI'll get you for it.\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "これでまた‥‥また楽しくなるよ",
+   "en": "Now... things are going to be fun again.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "ふふ‥‥ふふふ‥‥",
+   "en": "Haha... hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あはははははははははははははははははははははははッЦ",
+   "en": "Ahahahahahahahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ハウエンクア率いるアヴ・カムゥ部隊の戦場跡は見るも無残で、誰一人として生き延びたものはいなかった。",
+   "en": "The squad led by Hauenkua raged \\nmercilessly across the battlefield. \\nThere were no survivors.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "クンネカムンの侵攻はとどまるところを知らず、次々と他國を蹂躙していった。",
+   "en": "Kunnekamun's invasion didn't stop, and \\nthey trampled country after country...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "オンカミヤムカイからの使者が、是非とも聖上にお目通りをと。",
+   "en": "An envoy from Onkamiyamukai requests \\nan audience with Your Majesty \"by any \\nmeans\".",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "『また出しゃばってきたか。ウィツァルネミテアなどという[禍日神*ヌグィソムカミ]を崇める者共が』",
+   "en": "\"The ones who revere the Nugwisomkami, \\nUitsualnemetia? Tch, are they \\nintruding once again?\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "『[彼奴等*あやつら]の言うことは想像がつく。どうせ、この[戦*いくさ]を止めよとの事だろう』",
+   "en": "\"I can already imagine what they will \\nsay. Something about halting our \\ncampaign at any cost, most likely.\"",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "『ならば、二度と吠えられぬようにしてくれよう』",
+   "en": "\"Hmph, we shall make it so they will \\nnever be able to bark at us again.\"",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "『ヒエン、我が供をせよ』",
+   "en": "\"Hien, come along.\"",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "御意。",
+   "en": "As you will.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "なりませぬ。",
+   "en": "We must not.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "ウィツァルネミテアは民の支え。\\nオンカミヤムカイを攻めることは、\\n全ての民を敵に回すと等しきこと。",
+   "en": "Uitsualnemetia is the backbone of their \\nsociety. Attacking Onkamiyamukai means \\nmaking an enemy of all other countries.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "総てのものより孤立なさるおつもりか。",
+   "en": "Do you truly wish for us to be \\ncompletely isolated?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "『ゲンジマル、既に我等は孤立しているのではなかったか』",
+   "en": "\"Genjimaru, are we not already \\nisolated?\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "『我等シャクコポルの者と一緒にいたいと思う者がいるとでも思うのか？』",
+   "en": "\"Do you think there is anyone who \\nwould want to be with us? \\nThe Shakukopolu?\"",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "あの御方のぬくもりを、お忘れになられたか。",
+   "en": "Have you forgotten the warmth that man \\nhas shown you?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "聖上は、そのぬくもりを手放そうとしておられる。",
+   "en": "You would be letting go of that warmth, \\nYour Majesty.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "『‥‥‥‥‥‥‥‥』",
+   "en": "\"...\"",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "『ならば‥‥もう一度手に入れるまでだ』",
+   "en": "\"Then... I shall procure it once more.\"",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "力ずくで手に入ると、お思いか‥‥",
+   "en": "You intend to take it by force, then...?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『ヒエン、[出陣*で]る』",
+   "en": "\"...Hien, let us be off.\"",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "聖上…",
+   "en": "Your Majesty...",
+   "pt": ""
+  }
+ ]
+}

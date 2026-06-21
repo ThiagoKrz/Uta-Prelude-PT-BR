@@ -1,0 +1,210 @@
+{
+ "file": "ScriptTextData_20_31_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "大打撃を受けた敵軍は統制を失い、ハクオロ軍は破竹の勢いで勢力を広げて行く。",
+   "en": "The enemy army suffered a heavy blow\\nand lost ground, while Hakuowlo's army\\nfanned out, unopposed.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "もはや優劣は明らかであり、各集落だけでなく藩主や豪族までもが様々な思惑のもと、傘下に加わってきた。",
+   "en": "Now it was clear--not just to the\\nvillages, but to the feudal lords and\\nnobility--which army was superior.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "むかえに参りやしたぜ、大将。",
+   "en": "General, I've come to pick you up.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "戦況は、どうなってますか。",
+   "en": "How is the war?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "[彼奴*あいつ]の指揮する第弐軍は敗退。\\nほぼ壊滅状態となりやした。",
+   "en": "The army he commanded was defeated. \\nWe're almost completely done for.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "[彼奴*あいつ]自身は戦死か、\\nそれとも‥‥[何*いず]れにせよ消息は不明。",
+   "en": "Whether he died in battle or... well, \\neither way, his whereabouts are \\nunknown.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "叛軍は現在、\\nここに向かって集結しつつありやす。\\n早ければあと数刻で[戦*いくさ]になりやすぜ。",
+   "en": "The rebel army is amassing troops and \\nheading here. It might be war in a few \\nhours.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "聖上はどうなさってますか？",
+   "en": "How is His Majesty?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥髪の手入れの真っ最中。",
+   "en": "...He's getting his hair done.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "最近抜け毛が激しいもんで、\\n念入りにやってやす。\\n誰も邪魔するなと言ってやしたぜ。",
+   "en": "He's been extra careful lately because \\nhis hair's been falling out so much. He \\nsaid not to let anyone bother him.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "そうですか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "いっそのこと、このまま永遠に━━",
+   "en": "Considering everything, I wish he'd stay in there forever--",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "と、\\nこりゃ失礼。",
+   "en": "No, that's rude.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "全軍、出陣します。",
+   "en": "Deploy the entire army.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "大将、本当にいいんですかい？",
+   "en": "General, are ya sure?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "気付いてるハズですぜ。\\nこの國にはもう、\\n護るべき価値は何もないって。",
+   "en": "You musta noticed by now. This \\ncountry isn't worth protecting.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうですね。\\nもはやこの國の崩壊は必然でしょう。",
+   "en": "You are correct. This country will \\ninevitably collapse before long.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "だったら、どうして。",
+   "en": "Then why?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "大将なら、\\nどの國だって高く受け入れてくれやす。",
+   "en": "You're a general. Any nation will \\naccept you.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "いや、大将さえその気なら━━",
+   "en": "In fact, if you wanted to...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "クロウ、そこまでです。",
+   "en": "Kurou, that's enough.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "‥‥‥‥出過ぎた真似を。",
+   "en": "...I went too far.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "あなたの心遣いは感謝します。\\nですが、それでも私は\\nこの國の[侍大将*オムツィケル]なんですよ。",
+   "en": "I'm grateful for your thoughtfulness. \\nBut even so, I am still a samurai \\ngeneral of this country.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "私には、\\nこの國と運命を共にする義務があるのです。",
+   "en": "As such, I am obligated to tie my fate \\nto it.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "ですがね…",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "全兵に伝えておいて下さい。",
+   "en": "Please inform all the troops that...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "『劣勢となった場合、すぐに投降せよ』と。",
+   "en": "When we're at a disadvantage, they are to surrender at once.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "大将、まさか‥‥",
+   "en": "General, you can't mean...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "行きましょう。\\nこれが最後の戦いとなります。",
+   "en": "Let's go. This is the final battle.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "‥‥‥‥‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ういっス。一丁、ハデにやりやすかい。",
+   "en": "Yes, sir. Let's go out with a bang.",
+   "pt": ""
+  }
+ ]
+}

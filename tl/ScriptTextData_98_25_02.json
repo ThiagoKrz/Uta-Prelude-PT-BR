@@ -1,0 +1,72 @@
+{
+ "file": "ScriptTextData_98_25_02.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "『退イテもらおうカ！』",
+   "en": "\"Please withdraw...!\"",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "やっぱり忘れてる‥‥この[娘*こ]を取り戻しに来たはずなのに。",
+   "en": "You really did forget. You were \\nsupposed to come and retrieve that \\ngirl you want so badly to bring home.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "『忘れてなどいナイ、その為にも後ろにイル者に用がある！』",
+   "en": "\"I have not forgotten, but I must settle \\nmatters with him in order to do so!\"",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "嘘‥‥",
+   "en": "You're lying...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "ただ、戦う相手が欲しいだけ。",
+   "en": "You just want someone to fight.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "『違う！　私ハ‥‥私はぁ━━ッ！』",
+   "en": "\"Wrong! I am... I am--agh!!\"",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "『ム…ムツミ…』",
+   "en": "\"Mu... Mutsumi...\"",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "お父様、もうつらいのでしょう。",
+   "en": "Isn't it difficult, Father?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "『ググ…グガアッ』",
+   "en": "\"Agh... gah...\"",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "お休みなさい…あの時のように。",
+   "en": "Go to sleep... Just like last time.",
+   "pt": ""
+  }
+ ]
+}

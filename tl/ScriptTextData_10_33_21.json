@@ -1,0 +1,156 @@
+{
+ "file": "ScriptTextData_10_33_21.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "てぇい、この！　コイツ等しつけェ━━アンちゃん、なんかヤベェぞЦ",
+   "en": "These bastards! They're persistent--\\nWe're in trouble, brother.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "ク━━思ったより手強い。親ッさん、コイツ等って弱いんじゃなかったんですかЧ",
+   "en": "Damn, they're stronger than I thought...\\nWeren't they supposed to be weak?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "あぁ━━Ч\\n誰もそんなこと言ってねえってЦ",
+   "en": "Huh!? Nobody said anything like that!!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "じゃあ、今までコイツ等を退治したこととかは━━",
+   "en": "Does that mean, you've never taken any\\nof them out?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "無ェЦ",
+   "en": "No!! Never!!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "ね、無ェЧ",
+   "en": "Never!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "初めてだ！　何しろコイツ等ぁ、すぐに逃げるからなぁЦ",
+   "en": "This is the first time I've fought one! \\nThey usually just run away!!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "し━━",
+   "en": "Sh...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "しまった‥‥Ц",
+   "en": "Shit!!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "エル━━何しに出てきたЦ",
+   "en": "Eru--why are you still here!?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "わ、わたしもやります！",
+   "en": "I-I'll help!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "な━━何言ってる、危険だから下がれ！",
+   "en": "Wh-What are you saying!? It's too\\ndangerous! Go back!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "わたし、簡単な手当てくらいはできます、だから！",
+   "en": "I'm a healer, so please--!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "いいから下がるんだ！",
+   "en": "We're not hurt! Please!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "でも━━",
+   "en": "But--",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "エルルゥ、こっちに頼まぁ！",
+   "en": "Eruruu, help me out over here!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "親ッさんЧ",
+   "en": "Teoro!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "アンちゃん、こんな時に『オマエは俺が命に代えてでも護ってやる！』って[吐*ぬ]かすのが漢ってモンだぁ！",
+   "en": "Brother, this is the time to say \\nsomething like, \"Even if it costs me \\nmy life, I will protect you\".",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "それによ、この状況‥‥後ろ盾がねぇと冗談ヌキでやべェ。",
+   "en": "But jokes aside, we kinda need the help right now... This is real bad.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "ク‥‥",
+   "en": "Damn...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "絶対に‥‥自分達の側から離れるな。",
+   "en": "Under no circumstances... are you to\\nleave our side.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "あ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "は、はいっ！",
+   "en": "\\nI-I won't!",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "file": "ScriptTextData_20_32_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "やっと来たかい。待ちくたびれたぜ。",
+   "en": "You're finally here. You sure made me \\nwait.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "この前は悪かったな。\\n途中で抜け出しちまって。",
+   "en": "Sorry about before. Leaving in the \\nmiddle like that.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "まぁ、お詫びと言っちゃなんだが、\\n今日は最後まで相手するから、それで勘弁してくれや。",
+   "en": "I'll stick it out until the end today \\nas an apology. So please forgive me.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "こちらとしては、出来れば相手をしてほしくはないんだがな。",
+   "en": "As for me, I'd like to avoid fighting,\\nif possible.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "馬鹿言っちゃ、いけやせんぜ。\\nそれじゃ、失礼ってモンだし、第一‥‥",
+   "en": "Don't speak so foolishly. It's \\ndisrespectful, and more importantly...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "つまらんだろ？",
+   "en": "That's no fun, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "さぁ、始めようかい。どちらかの息の根が止まるまでなぁ。",
+   "en": "...Should we get started? Let's see who \\nfalls first.",
+   "pt": ""
+  }
+ ]
+}

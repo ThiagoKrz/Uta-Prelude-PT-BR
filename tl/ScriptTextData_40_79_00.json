@@ -1,0 +1,588 @@
+{
+ "file": "ScriptTextData_40_79_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "何とか間にあったようですね。\\nご無事ですか。",
+   "en": "It appears we have made it in time. \\nAre you alright?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "助けてくれと頼んだ覚えはないものを‥‥余計な真似をしてくれたな。",
+   "en": "Tch, I don't remember asking for your \\nhelp. Unnecessary...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "な…",
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "無礼な！\\nそれが命を救われた者の言う言葉か。",
+   "en": "How rude! You say this to those who \\nhave saved your life!?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "一応、礼は言っておく。\\nだが、俺は助けなど必要ないと言ったはずだ。",
+   "en": "I'll thank you, but I thought I said I \\ndidn't need your help.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "もう少しで死ぬところだったのに、\\nまだそんなことを申すつもりか。",
+   "en": "Had we been any later, it would have \\nbeen over for you, but still, you \\ncontinue on like this!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "俺は死なん。\\n現に、俺はこうして生きている。",
+   "en": "I won't die. In fact, look at me right \\nnow, I'm alive and well.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "それは我々がいたから━━",
+   "en": "That is because we were there--",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "確かに今回は生き延びたかもしれないが、次も無事とは限らないでしょうに！",
+   "en": "You may have survived this time, but it \\nmay not be the case the next time!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "それで死んだのなら、\\n所詮俺は、その程度の男だったというだけだ。",
+   "en": "If I die, it just means I was only able \\nto go that far.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "ク‥‥",
+   "en": "Agh...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "タムァ、お前は何ということを‥‥",
+   "en": "Tamua... What have you done...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "捨てておけ。愚かな男だ‥‥どのような理由であれ、裏切り者には相応の末路しかないものを。",
+   "en": "What a foolish man... Forget him. \\nWhatever the reason, there's only one \\nsuitable end for a traitor.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "ガッ━━ЦЪ",
+   "en": "Agh--!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "突然、デリホウライが吹き飛び、\\n地を転げ回る。",
+   "en": "Suddenly, Derihourai is blown away.\\nHe then rolls over on the ground.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "あら御免なさい、手が滑りましたわ。",
+   "en": "Oh wow, I'm sorry. My hand just slipped.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "随分と豪快な手の滑りかただな…",
+   "en": "That was quite a spectacular \"mistake\"...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "ッ━━、貴様Ц",
+   "en": "...! You!!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "小さな男‥‥裏切られて当然ですわね。",
+   "en": "What a small man you are... It's only\\nnatural that you were betrayed.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "なに…",
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "あなた、一度でも弱い者の立場で、ものを考えたことがありまして？",
+   "en": "Have you ever put yourself in the\\nshoes of the weak, even once?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "弱い者の立場？",
+   "en": "The shoes of the weak?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "何故、自分より弱い者が、あなたの盾となって死んだか‥‥考えたことがありまして？",
+   "en": "Have you ever spared a thought as to\\nwhy those weaker than you died\\nin your stead?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "ギリヤギナの俺が、どうして弱い者の立場など考えねばならない。",
+   "en": "I'm a Giriyaginan. Why do I have to \\nthink about the position of the weak?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ギリヤギナね‥‥",
+   "en": "Giriyaginan, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "その強さ故に高慢で、弱い者の痛みを知ろうともしなかった一族。",
+   "en": "The race that grew proud because of\\ntheir strength and never once tried to\\nunderstand the pain of the weak...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "そして、だからこそ滅んだ者達…",
+   "en": "And they were destroyed for that very reason...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "貴様も末席といえど、ギリヤギナに位置する者だろう。それ以上の侮辱は許さんぞ。",
+   "en": "You might be the lowest of us, but you're\\na Giriyagina yourself! I won't let you\\ninsult us any further.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "ただ事実を述べただけですわ。",
+   "en": "I was only being honest.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "貴様などにギリヤギナの何が判る！",
+   "en": "What would YOU know of the Giriyagina!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "少なくとも‥‥\\nあなたよりかは知ってますわね。",
+   "en": "Well, actually...\\nI know more about them than you do.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "おのれ━━",
+   "en": "You--",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "ふぅ‥‥",
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "どうやら、口で言っても判らないようですわね。",
+   "en": "Looks like words aren't going to get\\nthe point across.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "でしたら、[躰*からだ]に教えてあげますわ‥‥\\nギリヤギナがどういうものか。",
+   "en": "In that case, I'll give your body a lesson... about what it really means to be a Giriyaginan.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "そして、弱い者の気持ちというものを。",
+   "en": "And how it feels to be weak.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "面白い、このデリホウライと戦おうと\\n言うのか。",
+   "en": "Interesting... Are you saying you want \\nto fight me?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "戦う？　ふふっ…",
+   "en": "Fight? Haha...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "何が可笑しい。",
+   "en": "What's so funny?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "あなた、自分が[弄*もてあそ]ばれることを、戦うと言いますの？",
+   "en": "Would you really call it a fight when you're just being toyed with?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "そこまで言ったのだ。相応の覚悟は出来ていような。",
+   "en": "Now you've done it. \\nYou seem ready to fight.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "どうした、何故構えない。",
+   "en": "Why aren't you assuming a fighting \\nstance?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "‥‥避けなさい。",
+   "en": "Dodge this.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "━━Ч",
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "次の瞬間、地響きがする程の衝撃音と共にデリホウライの[躰*からだ]が宙に吹き飛ばされる。",
+   "en": "Immediately, there's an impact sound\\nloud enough to shake the earth.\\nDerihourai is launched into the sky.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "っ‥‥大丈夫なのか、あれは。\\n人が空中で縦回転しながら\\n転がってゆくのなど、初めて見たぞ",
+   "en": "Uh... Is he going to be okay? That's\\nthe first time I've ever seen someone\\nspinning like that while airborne.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "本当に何も知りませんのね。\\nギリヤギナに構えなどありませんのに。",
+   "en": "You really are clueless, huh? Besides,\\nGiriyaginans don't assume\\nfighting stances.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "ぅ‥‥あぅ‥‥",
+   "en": "Hah... ah...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "ほぅ、[あ*・][れ*・]で起きあがれるか。\\nそれは驚嘆に値するが、白目をむきグラグラと揺れては‥‥すでに意識が飛んでいるか",
+   "en": "Whoa, he's getting back up after THAT? \\nA noble effort, but his eyes are bugged \\nout and twitching... He's gonna faint.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "たっぷりと教えてあげますわ。\\n自分が[如何*いか]にちっぽけな存在かということを。",
+   "en": "I'll teach you a lesson... about how pathetic a creature you really are!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "う‥‥ぅ‥‥‥‥",
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "デリ様Ц",
+   "en": "Lord Derihourai!!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "大丈夫ですか、しっかりして下さい！",
+   "en": "Are you alright!? Please hang on!!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "安心なさい、気絶しただけですわ。\\nこの程度でどうにかなるのなら、ギリヤギナを名乗る資格はありませんもの。",
+   "en": "Eh, he's just unconscious. If he really\\ngot hurt by such a weak attack, he'd\\nhave no right to say he's a Giriyaginan.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "うわ～、ボコボコ…",
+   "en": "Whoa... *Cough* *cough*...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "申し訳御座いませぬ。私がデリホウライ様に半端な体術を教えたばかりに。",
+   "en": "My deepest apologies. It was my fault \\nfor teaching Master Derihourai \\nimproper martial technique.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "そうしなければ、幼かったこの子が生き延びることは出来なかった‥‥\\n感謝していますわ。",
+   "en": "If you hadn't, though, he wouldn't\\nhave survived as a youth...\\nI'm grateful for what you did.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "もったいなき言葉を…",
+   "en": "Y-Your words are too kind...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "‥‥で、もう一度聞くが、これから\\nどうする。",
+   "en": "...Well, I guess I should ask again.\\nWhat should we do now?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "カル‥‥いえ、どなたか存じませぬが、\\nそのお力を見込んでお願い申上げます！",
+   "en": "Lady Karu--no, whomever you may be... \\nI shall rely on your strength...\\nI must make this humble request!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "どうか私共に、デリホウライ様に、\\nそのお力をお貸し下されЦ",
+   "en": "Please lend us--and Master Derihourai-- \\nyour strength!!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "我が主デリホウライ様は大器を持つ漢。\\nですがその器、未だ完成せず。",
+   "en": "My master is a man with great \\npotential, but he has yet to \\nfulfill that potential.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "そして‥‥我等が不甲斐ないばかりに、\\nこのままではその器が歪んでしまわれ…",
+   "en": "Due to our incompetence, his potential \\nwill surely be wasted if things \\ncontinue on as they are now...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "どうか、そのお力でデリホウライ様の器を鍛え上げてくだされいЦ",
+   "en": "Please train Master Derihourai so \\nthat he may reach his full potential!!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "お断りしますわ。",
+   "en": "Forget it.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥そ、そうで‥‥ありますか。",
+   "en": "...I-Is... is that so...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "それを決めるのは私達の主である\\nこの御方ですもの。",
+   "en": "It's up to this guy, who's also\\nmy master.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "ふぅ‥‥でもあるじ様は、お節介で人情に厚い御方。",
+   "en": "Hmm... Then again, my master IS a \\nbenevolent man who likes to get himself \\ninvolved in other people's business.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "願いを断るような野暮な男ではありませんもの‥‥またこんな安いお仕事を引き受けられるのですわね。",
+   "en": "He wouldn't be so uncouth as to turn \\ndown a request... I'm sure he'll \\ntake on a simple task, as usual.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "で、では━━",
+   "en": "Th-Then--",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "そうですわよね？",
+   "en": "Isn't that right?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "やれやれ、そういう事にしておこうか。",
+   "en": "Goodness. Let's just leave it at that,\\nshall we?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "クスッ…",
+   "en": "Hehe...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "まったく、素直でないというか…",
+   "en": "Phew... She's pretty cunning...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "ゾクッ‥‥",
+   "en": "*Shiver*...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "何だ、背筋が‥‥",
+   "en": "Huh... My spine is...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "└─┐",
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "ぬぁЧ",
+   "en": "Agh!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "ご、御報告申し上げますЦ",
+   "en": "R-Reporting in!!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "必要ないわ…",
+   "en": "There's no need for that.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "は？　いえ、しかし…",
+   "en": "Huh? Well, but...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "あなたごときの知らせが、まだ私の耳に入っていないとでも思っているの？",
+   "en": "Do you honestly believe the news has \\nnot already reached my ears?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "そして、あなたが尻尾を巻いて逃げ帰ってきたことも…",
+   "en": "Hmph, and you even came running back \\nwith your tail between your legs...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "ヒッ━━お、お許し…",
+   "en": "Eeek! P-Please forgive me...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "クケ‥‥",
+   "en": "Ack...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "片づけなさい。",
+   "en": "Clean it up.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "『ハッ！』",
+   "en": "\"Yes, Your Majesty!\"",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "帰ってきた‥‥",
+   "en": "You've returned...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "私の下に帰ってきたのね‥‥‥‥カルラ。",
+   "en": "You've returned to me... Karulau.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "フフ‥‥",
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "フフフフ‥‥",
+   "en": "Hahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "ンフフフフフフフフフフフフフフフフフフフフフフフフフフフフフフフ‥‥",
+   "en": "Hahahahahahahahahahahaha...",
+   "pt": ""
+  }
+ ]
+}

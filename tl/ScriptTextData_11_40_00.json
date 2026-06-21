@@ -1,0 +1,588 @@
+{
+ "file": "ScriptTextData_11_40_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "朝日か‥‥",
+   "en": "The morning sun...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "やっと、永かった夜が明ける‥‥",
+   "en": "The long night is finally over...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "言われた通り、この一帯の制圧は完了した。\\n次は何をすればいい。",
+   "en": "As you predicted, we were able to secure this area. What is our next move?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "‥‥ここを拠点とし陣を構える。\\nここほど[戦*いくさ]をするのに適した場所は\\n他にないからな。",
+   "en": "...Let's set up a base camp here. This\\nis the best place to stage a battle.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "やることは山ほどあるが、まずは人員の配備と物資の調達だ。同時に破壊された箇所の修復や補強をしてくれ。",
+   "en": "We have much to do. First, we have to\\nsend people to get supplies, while the\\nrest work on repairing the damage.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "いつ敵襲があるかわからないからな、\\n出来るだけ急いでほしい。",
+   "en": "We don't know when the enemy will\\nattack, so we need to do this as\\nsoon as possible.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "わかった、任せろ。",
+   "en": "I understand. Leave it to me.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "どうぞ、お茶を持ってきました。",
+   "en": "Here, I brought some tea.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "あ‥‥ああ、ありがとう。",
+   "en": "O-Oh... thank you.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "オボロさんも、どうぞ。",
+   "en": "Here you go, Oboro.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "俺にか？　悪いな。",
+   "en": "For me? Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "まだ‥‥寝てなくてもいいのか。",
+   "en": "Are you sure... you don't need to go\\nto sleep?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "はい、何だか眠れなくて。\\n今はこうして動いてたいんです。",
+   "en": "Yes, I... couldn't sleep. I'd like to \\nkeep myself occupied.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "目元が赤くはれている…\\nやはり眠れなかったのか",
+   "en": "Her eyes are red and puffy...\\nShe couldn't sleep, after all.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "‥‥親ッさん達と、\\n一緒に戻っててもよかったんだぞ。",
+   "en": "...You could have gone back with Teoro\\nand the others.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "親ッさん達は、一旦村へ戻っている。\\n物資をここまで運ぶことと、\\nトゥスクルさんの亡骸を埋葬する為だ。",
+   "en": "Teoro and the others returned to the\\nvillage to bury Tuskur's remains\\nand bring supplies back here.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "その言葉に、エルルゥは何も言わず\\nただ寂しそうに首を横に振った。",
+   "en": "Eruruu only responds by solemnly\\nshaking her head.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "そうか‥‥",
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "へぇ、なかなか美味いな。",
+   "en": "Oh, it's not bad.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "ref_ja": "お茶は、おばあちゃん仕込みですから。",
+   "en": "It's because Grandma taught me how to \\nmake tea.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "ref_ja": "初めましてと言うべきか‥‥\\nトゥスクル様には随分と世話になった。",
+   "en": "Should I say it's nice to meet you \\nor...? I am greatly indebted to \\nLady Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "ref_ja": "こんな時じゃなければ、話したいことが\\n山ほどあるんだがな。",
+   "en": "If it were any other time, I would have mountains' worth of things to say.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "ref_ja": "はい‥‥",
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "ref_ja": "『にゃむ…おばぁちゃん‥‥』",
+   "en": "\"Mmm... Grandma...\"",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "ref_ja": "ぁ‥‥すみません、アルルゥが…",
+   "en": "Ah... Sorry, Aruruu is...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "ref_ja": "‥‥ん？　ああ、このことか。",
+   "en": "...Huh? Oh, you mean this?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "ref_ja": "戦いの後、\\nアルルゥは側を離れたがらなかった。",
+   "en": "Since the battle, Aruruu hasn't wanted\\nto leave my side.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "ref_ja": "何処へ行くにも何をするにも付いて回り、\\n今は肩車のまま、頭にしがみつくようにして\\n眠ってしまってる。",
+   "en": "No matter where I went or what I did,\\nshe followed me everywhere. She finally\\nfell asleep while riding my shoulders.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "ref_ja": "構わんよ。\\n自分には、こんな事しか出来ないから。",
+   "en": "I really don't mind. After all,\\nthis is all I can do for her.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "ref_ja": "でも、重くないですか？",
+   "en": "But isn't she heavy?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "ref_ja": "ハハ、大丈夫。軽いくらいだ。",
+   "en": "Haha, it's fine. She's pretty light.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "ref_ja": "ハクオロさん‥‥",
+   "en": "Hakuowlo...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "ref_ja": "さて‥‥\\n次は━━次はどうする‥‥",
+   "en": "Alright... so... what should I do\\nnext...?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "ref_ja": "陣を構える前に、\\n組の編成も考えないといけない‥‥",
+   "en": "Before we set up camp here, I need\\nto think about choosing a leadership\\ngroup.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "ref_ja": "頭になる者達を集めて、少し打合わせを\\n‥‥それと兵糧や武具の調達も早急に━━",
+   "en": "Then gather them together for a\\nmeeting... we need to procure weapons\\nand other army provisions right away.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "ref_ja": "‥‥ぅ？",
+   "en": "...Wha--?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "ref_ja": "ハクオロさん…？",
+   "en": "Hakuowlo...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "ref_ja": "いや、少し‥‥目眩がしただけだ。\\n大丈夫、何でもない。",
+   "en": "Um, sorry, I just got a little...\\ndizzy, that's all. Nothing to worry\\nabout. I'm fine.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "ref_ja": "あの‥‥もう休んだ方が‥‥ハクオロさん、\\nホントはそんなに長く動ける[躰*からだ]じゃ‥‥",
+   "en": "U-Um, please... Hakuowlo, you should\\nrest. If you stay up any longer, your body will...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "ref_ja": "オボロ、\\nお前の所で武力と統率力に優れている者を\\n何人か選んでおいてくれ。",
+   "en": "Oboro, pick a few people from your area\\nwho are good fighters and can lead.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "ref_ja": "それは構わないが‥‥\\nそれより、エルルゥの言う通り\\n少し休んだほうがいいんじゃないのか。",
+   "en": "I don't mind, but... more importantly, \\nI agree with Eruruu. Shouldn't you \\nrest?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "ref_ja": "あまり顔色が良くないぞ。",
+   "en": "You do not look well.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "ref_ja": "そう‥‥か？",
+   "en": "Oh... really?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "ref_ja": "とりあえず言われたことはやっておく。\\nだから、あんたは少し休んでてくれ。",
+   "en": "I'll carry out your orders, so please \\nrest for a little while.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "ref_ja": "いや、そうは言っていられない。\\n今の内に、出来るだけのことは\\nやっておかないと。",
+   "en": "No, I can't. I need to do whatever I\\ncan while I have the chance.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "ref_ja": "まぁ、このくらいは大丈夫だ。",
+   "en": "Besides, I can handle this much.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "ref_ja": "やれやれ‥‥\\nエルルゥ、\\nこの男を寝室まで強制連行だ。",
+   "en": "Good grief. Eruruu, this man must be \\nforced to rest.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "ref_ja": "どうやら、この男は\\n自分という立場を全然理解していないらしい。",
+   "en": "It seems he does not realize his \\nimportance.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "ref_ja": "ハイ。",
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "ref_ja": "お、おい‥‥",
+   "en": "H-Hey...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "ref_ja": "統括しているあんたに倒れられたら、俺達は総崩れだ。だから、ここは大人しく言う通りにしてもらわないとな。",
+   "en": "You united us. If you fell, we would \\nfall apart. Please rest. This is \\nnon-negotiable.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "ref_ja": "ま━━後は俺達に任せてくれればいい。",
+   "en": "Now... you should leave the rest to us.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "ref_ja": "しかしな‥‥",
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "ref_ja": "ギュッ…",
+   "en": "*Hug*...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "ref_ja": "？",
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "ref_ja": "‥‥エルルゥ？",
+   "en": "...Eruruu?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "ref_ja": "そう‥‥だったな",
+   "en": "They're... right.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "ref_ja": "それじゃあ、少し休ませてもらうか。",
+   "en": "Alright, I guess I'll get a little\\nsleep.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "ref_ja": "アルルゥも、ちゃんとした所で\\n寝かせないとな。",
+   "en": "We need to put Aruruu in a proper bed,\\nwhile we're at it.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "ref_ja": "どうしたエルルゥ、\\n案内してくれるんじゃないのか？",
+   "en": "What's wrong, Eruruu? Aren't you going\\nto show me there?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "ref_ja": "あ━━",
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "ref_ja": "ハ、ハイ！",
+   "en": "\\nY-Yes!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "ref_ja": "では、後は頼んだぞ。",
+   "en": "Alright, I'm counting on you to handle\\nthe rest.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "ref_ja": "ああ、任せておけ。",
+   "en": "Yes, leave it to me.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "ref_ja": "兄者は次の戦いに備えて\\nゆっくり休んでくれ。",
+   "en": "Rest well for the next battle, big bro.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "ref_ja": "‥‥‥‥ん？",
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "ref_ja": "今…何て言った？",
+   "en": "What did he... just call me?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "ref_ja": "はい、こっちです。",
+   "en": "This way, please.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "ref_ja": "あ━━ああ‥‥",
+   "en": "A-Alright...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "ref_ja": "ここです。暗いので気を付けて下さい。",
+   "en": "We're here. Please be careful... It's \\ndark.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "ref_ja": "っと‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "ref_ja": "ん└─┐…",
+   "en": "Mmm...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "ref_ja": "こらアルルゥ、\\nそこはハクオロさんの寝床‥‥\\nダメってば！",
+   "en": "Hey, Aruruu! That's Hakuowlo's bed... I \\ntold you not to!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "ref_ja": "別に構わんよ。\\nなんならエルルゥも一緒に寝るか？",
+   "en": "It's OK, Eruruu. Would you like to\\nsleep here, too?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "ref_ja": "えЧ　あ‥‥その‥‥えと‥‥",
+   "en": "Huh!? Ah... Well, u-um...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "ref_ja": "はは、冗談だ。",
+   "en": "Haha, I'm kidding.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "ref_ja": "い、イタタタ━━何故つねるЧ",
+   "en": "Owowow... Why are you pinching me!?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "ref_ja": "もぅ‥‥",
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "ref_ja": "ふぅ‥‥",
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "ref_ja": "あ、そのまま‥‥",
+   "en": "Ah... Like that...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "ref_ja": "エルルゥが掛布をポンポンと\\n整えてくれる。",
+   "en": "Eruruu tucks me in with a few pats.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "ref_ja": "何か懐かしい‥‥",
+   "en": "This feels like old times...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "ref_ja": "とても‥‥懐かしい感じがする‥‥",
+   "en": "Actually, it feels very... nostalgic...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "ref_ja": "確{W6}か{W6}に{W6}‥{W6}‥{W6}疲{W6}れ{W6}て{W6}い{W6}る{W6}よ{W6}う{W6}だ{W6}‥{W6}‥",
+   "en": "I really am... tired...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "ref_ja": "[躰*からだ]{W6}が{W6}‥{W6}‥{W6}鉛{W6}の{W6}よ{W6}う{W6}に{W6}‥{W6}‥{W6}重{W6}い{W6}‥{W6}‥{W6}‥{W6}‥",
+   "en": "My body... feels heavy...\\nlike it's made of lead...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "ref_ja": "闇{W6}の{W6}中{W6}に{W6}‥{W6}‥{W6}沈{W6}ん{W6}で{W6}ゆ{W6}く{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥",
+   "en": "Sinking... into the darkness...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "ref_ja": "♪{W6}～{W6}♪{W6}～{W6}…",
+   "en": "♪~ ♪~ ♪~",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "ref_ja": "こ{W6}の{W6}歌{W6}は{W6}‥{W6}‥{W6}？",
+   "en": "What song is this...?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "ref_ja": "た{W6}し{W6}か{W6}‥{W6}‥{W6}ど{W6}こ{W6}か{W6}で{W6}‥{W6}‥{W6}‥{W6}\\n聞{W6}い{W6}た{W6}こ{W6}と{W6}が{W6}あ{W6}る{W6}‥{W6}‥{W6}‥",
+   "en": "I've certainly... heard it...\\nsomewhere... before...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "ref_ja": "こ{W6}の{W6}‥{W6}‥{W6}優{W6}し{W6}い{W6}歌{W6}‥{W6}‥{W6}‥{W6}‥\\nど{W6}こ{W6}か{W6}で{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥",
+   "en": "This... kind song... Somewhere...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "ref_ja": "あぁ{W6}‥{W6}‥{W6}‥{W6}‥{W6}そ{W6}う{W6}か{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥{W6}‥",
+   "en": "Oh yeah... that's right...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "ref_ja": "あ{W6}れ{W6}は{W5}‥{W4}‥{W3}‥{W2}‥{W1}‥‥‥‥‥‥",
+   "en": "That was...",
+   "pt": ""
+  }
+ ]
+}

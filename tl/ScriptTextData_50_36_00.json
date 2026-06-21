@@ -1,0 +1,132 @@
+{
+ "file": "ScriptTextData_50_36_00.bin",
+ "columns": {
+  "ja": 0,
+  "ko": 1,
+  "zh": 2,
+  "en": 3
+ },
+ "target": "en",
+ "lines": [
+  {
+   "id": 0,
+   "ref_ja": "そろそろ中に入った方がいいです。雨の中、何時までもこうしてたら風邪引きます。",
+   "en": "You should head inside soon. You'll \\ncatch a cold if you stay out here in \\nthe rain.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "ref_ja": "‥‥‥‥‥‥",
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "ref_ja": "こんな所で足止めを喰らうとはな。",
+   "en": "I can't believe we've been stayed at this stage...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "ref_ja": "そういえば、今日でえっと‥‥六日もここにいますね。",
+   "en": "Speaking of which... we've been here \\nsix days now, including today...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "ref_ja": "厄介な処に陣を布いてくれた。こうも攻めにくくては…",
+   "en": "They set up base in such a troublesome \\nlocation. It's difficult to attack...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "ref_ja": "このままズルズルと引き延ばすのは不味い。どうするか…",
+   "en": "If they keep dragging it out like this, \\nit won't end well for us. What should \\nwe do...?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "ref_ja": "わたしは‥‥そういうのはよく判りませんけど、でも…",
+   "en": "I'm... not too sure about these things, \\nbut...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "ref_ja": "でも？",
+   "en": "But?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "ref_ja": "もう中に戻って下さい。本当に風邪を引いちゃいます。",
+   "en": "Please come back inside already. You'll \\nreally catch a cold like that.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "ref_ja": "あ‥‥ああ、そうだな。",
+   "en": "Ah... Yeah. I understand.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "ref_ja": "‥‥？",
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "ref_ja": "どうした。",
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "ref_ja": "あ‥‥いえ、何かへんな感じがして。",
+   "en": "Oh, it's nothing important. I just had \\nan odd feeling...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "ref_ja": "へんな感じ？",
+   "en": "An odd feeling?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "ref_ja": "よく…判らないですけど、何か違和感というか。",
+   "en": "I... don't really know why, but \\nsomething feels... off.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "ref_ja": "雨の日って…こんな感じだったかなって思って。",
+   "en": "I just wonder... is this how it usually \\nis on a rainy day?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "ref_ja": "雨の日が‥‥こんな感じ？",
+   "en": "How it usually is... on a rainy day?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "ref_ja": "‥‥‥‥ッЦ",
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "ref_ja": "きゃっЧ",
+   "en": "Aaahh!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "ref_ja": "敵襲か！",
+   "en": "An enemy attack!",
+   "pt": ""
+  }
+ ]
+}
