@@ -1,0 +1,9 @@
+# Normalize line endings (silences CRLF warnings; keeps LF in the repo)
+* text=auto eol=lf
+
+# Binary assets — never apply text conversion
+*.exe binary
+*.tga binary
+*.tex binary
+*.sdat binary
+*.bin binary
